@@ -5,8 +5,7 @@ that a learned controller can align and phase-lock a small array of beams autono
 commodity hardware and camera feedback alone. It covers the optical configuration, the detection
 chain and its constraints, the two-stage actuation the concept note did not have, a revised hardware
 budget, three phases of success criteria, the hard go/no-go metrics, and what a negative result would
-mean and how it would be told apart from a mistake. It is the cheapest and most immediately
-actionable part of the whole repository, and it should be built.
+mean and how it would be told apart from a mistake.
 
 **This proof of concept is unaffected by the feasibility verdict in
 [03-feasibility](03-feasibility.md).** That verdict is about a nuclear reaction: helium-4 has no
@@ -14,17 +13,23 @@ bound excited state below breakup, so there is no ladder for multi-photon absorp
 helium-3 production route fails by orders of magnitude for reasons that have nothing to do with beam
 control. This bench tests the control hypothesis. Coherent beam combining is useful to a gamma source
 ([05-gamma-source](05-gamma-source.md)), to a wakefield driver, to directed-energy and free-space
-communication work, and to every large laser array that will ever be built. Build it exactly as
-designed here, and read its result as a statement about control, not about physics.
+communication work, and to every large laser array that will ever be built.
 
 ---
 
 ## 1. Purpose and scope
 
+**The current proof of concept covers the simulator, synthetic training set, trained network and
+bill of materials.** Procurement, physical assembly, the manual alignment baseline and closed-loop
+bench measurements were dropped on 25 November 2026. The physical design and test criteria below
+are retained as a reference for a future bench.
+
+The reference bench has this goal:
+
 **Demonstrate autonomous alignment and phase-locking of 5-10 beams using commodity hardware and camera
 feedback, with no human in the loop once running.**
 
-In scope:
+The reference experiment covers:
 
 - coarse alignment to beam overlap at a common focus, autonomously;
 - fine phase control, autonomously. **Two bars apply and they must not be confused**: λ/20 RMS is the
@@ -37,7 +42,7 @@ In scope:
 - measuring how the effort scales from 2 to 10 channels, which is the only part of the experiment
   that speaks directly to the 100- and 500-channel array.
 
-Out of scope, and stated so nobody later reads a result as covering it:
+The reference experiment excludes:
 
 - **group delay.** The bench runs continuous-wave or narrowband, so the group-delay problem described
   in [07-ai-control](07-ai-control.md) section 2.2 does not arise and is not tested.
@@ -328,7 +333,9 @@ concept note's central practical point and it stands.
 
 ## 6. Phased success criteria
 
-Preserved from the concept note, extended for the piezo stage and the disturbance measurement.
+The reference bench phases are preserved from the concept note, extended for the piezo stage and
+the disturbance measurement. The current scope includes the synthetic training in Phase 2 and the
+software and bill of materials listed in §1.
 
 ### Phase 1: basic alignment and characterisation
 
@@ -427,6 +434,9 @@ every report written about this work.
 ---
 
 ## Open questions
+
+These questions belong to the reference bench specification. Physical measurements and bench
+staffing would matter if the experiment were resumed.
 
 - **What is the real disturbance spectrum of the bench?** Phase 1 measures it. Until then every claim
   about 10 Hz being sufficient is an inference from typical optical-table figures, not a measurement.

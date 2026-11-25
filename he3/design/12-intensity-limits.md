@@ -311,7 +311,8 @@ to the nuclear dipole is the 0.53 eV figure computed there.
 
 **The focal volume is tiny.** A 1 µm³ focus holds of order 10¹⁰ helium nuclei at liquid density. Even
 a per-nucleus reaction probability of 10⁻⁶ per shot at 1 kHz is 10⁷ reactions per second, which is
-four orders below the bremsstrahlung rate in §6 and thirteen below what 50 g/day needs. Concentration is
+8.77 x 10⁸ / 10⁷ = 88 times below the isotropic reference rate of §6, and thirteen below what
+50 g/day needs. Concentration is
 the thing superposition buys, and concentration is precisely the wrong currency for a rate problem:
 every joule spent making the spot smaller is a joule not spent making more of them.
 
@@ -325,9 +326,10 @@ how many there are, and [03-feasibility](03-feasibility.md) Part 2 depends only 
 ## 6. The bremsstrahlung route, costed
 
 §5.3 opens a route the set has not previously costed, so it is costed here. It is the route the
-originating "heat a point" intuition actually implies, and it turns out to be **better than the
-inverse Compton route the programme currently designs around**, by about two orders of magnitude.
-That is a real finding and it does not rescue anything.
+originating "heat a point" intuition actually implies. Before geometric collection it is **better
+than the inverse Compton route the programme designs around**, by about two orders of magnitude.
+§6.4 derives an isotropic reference for the documented cell; the actual converter collection is
+awaiting calculation. That reference does not rescue production or establish a delivered rate.
 
 ### 6.1 The chain
 
@@ -339,11 +341,11 @@ Laser to hot electrons to bremsstrahlung to photodisintegration, with each step'
 | Hot electrons to bremsstrahlung | 0.50 | thick high-Z converter; generous |
 | Fraction of bremsstrahlung **energy** above 20.578 MeV | exp(-E_th / T_hot) | see below |
 | Photon energy to photon number | mean photon above threshold ≈ E_th + T_hot | |
-| Fraction of photons reacting in the target | 2.83 x 10⁻³ | liquid He-II over 1 m at 1.3 mb, from [03-feasibility](03-feasibility.md) Step 5 |
+| Fraction of photons reacting in the target | 2.83 x 10⁻³ | liquid He-II over 1 m at the 1.3 mb working value, from [03-feasibility](03-feasibility.md) Step 5 |
 
-The third row is the one worth deriving. Thick-target bremsstrahlung from an exponential hot-electron
-spectrum exp(-E/T) gives a photon spectrum dN/dk ∝ (T/k) exp(-k/T), so the photon energy above a
-threshold k_th is
+The third row is the one worth deriving. The working spectrum here is the analytic approximation
+dN/dk ∝ (T/k) exp(-k/T) for an exponential hot-electron population. It is not a converter transport
+calculation. In this model the photon energy above a threshold k_th is
 
 ```
   ∫ k (T/k) exp(-k/T) dk  from k_th to ∞  =  T² exp(-k_th/T)
@@ -351,43 +353,202 @@ threshold k_th is
 
 and the total is T², so **the fraction of bremsstrahlung energy above threshold is simply
 exp(-k_th/T_hot)**. At T_hot = 18.83 MeV and k_th = 20.578 MeV that is 0.33, which is remarkably
-favourable and is the reason this route beats inverse Compton scattering at all.
+favourable. The photon-number conversion also approximates the mean energy as E_th + T_hot;
+neither it nor a constant 1.3 mb cross-section is an integral over the actual emitted spectrum.
 
 ### 6.2 The result
 
 | Route | Average power | Reactions/s | He-3 per year | Shortfall vs 50 g/day |
 |---|---|---|---|---|
 | Inverse Compton, canonical ([03](03-feasibility.md)) | 5 kW | 4.29 x 10⁸ | 6.78 x 10⁻⁸ g | 2.7 x 10¹¹ |
-| **Bremsstrahlung, same average power** | **5 kW** | **1.12 x 10¹¹** | **1.78 x 10⁻⁵ g** | **1.0 x 10⁹** |
-| Bremsstrahlung, 10% geometric collection | 5 kW | 1.12 x 10¹⁰ | 1.78 x 10⁻⁶ g | 1.0 x 10¹⁰ |
-| Bremsstrahlung, 100 x Dira array | 50 kW | 1.12 x 10¹² | 1.78 x 10⁻⁴ g | 1.0 x 10⁸ |
+| Bremsstrahlung, every above-threshold photon traverses 1 m | 5 kW | 1.12 x 10¹¹ | 1.78 x 10⁻⁵ g | 1.0 x 10⁹ |
+| Bremsstrahlung, isotropic point-source reference (§6.4) | 5 kW | 8.77 x 10⁸ | 1.39 x 10⁻⁷ g | 1.28 x 10¹¹ |
+| Bremsstrahlung, same isotropic reference at the 50 kW array | 50 kW | 8.77 x 10⁹ | 1.39 x 10⁻⁶ g | 1.28 x 10¹⁰ |
 
-**The mechanism is about 260 times more efficient than inverse Compton scattering at equal average
-power**, because it skips the wakefield stage and the 10⁻⁴ scattering conversion entirely. Against
-the thermodynamic ceiling of [03-feasibility](03-feasibility.md) Step 2 it runs at 7.3 x 10⁻⁵, which
-is consistent: 0.30 x 0.50 x 0.33 x 0.52 x 2.83 x 10⁻³.
+The second row is a step, not a rate the geometry can deliver: it is what §6.1 gives if collection
+is 1. The third and fourth rows additionally assume isotropic emission from the centre of the
+entrance window, with no window or converter attenuation. They are illustrative model rates;
+the actual rate into the cell is awaiting converter and spectrum transport.
+
+**The mechanism, before collection, is about 260 times more efficient than inverse Compton
+scattering at equal average power**, because it skips the wakefield stage and the 10⁻⁴ scattering
+conversion entirely, within the working estimates of §6.1. Against the thermodynamic ceiling of [03-feasibility](03-feasibility.md)
+Step 2 that step runs at 7.3 x 10⁻⁵, which is consistent:
+0.30 x 0.50 x 0.33 x 0.52 x 2.83 x 10⁻³. Collection multiplies it by 7.83 x 10⁻³, so the delivered
+fraction of the ceiling is 7.3 x 10⁻⁵ x 7.83 x 10⁻³ = 5.7 x 10⁻⁷, about twice the canonical
+2.83 x 10⁻⁷ rather than two orders above it, under that isotropic reference alone.
 
 ### 6.3 What it costs to gain that, and why the verdict is unchanged
 
-Three things are worse about this route and one of them is fatal to the programme's surviving mission.
+The spectrum and geometry limit this route; the branching model does not add a third penalty.
+The spectrum is the limit fatal to the surviving mission.
 
 - **The spectrum is broad.** Bremsstrahlung is a continuum from zero to the electron energy.
   [02-nuclear-physics](02-nuclear-physics.md) already records why that is unacceptable for the
   work the programme is now for: a continuum source cannot measure a cross-section without unfolding,
-  and the historical disagreement in the helium-4 photonuclear data is largely an argument between
-  continuum and monochromatic experiments. **The programme's best surviving justification is a
+  which adds a spectrum-dependent inference. Section 02 §4.3 also shows disagreement between
+  laser-Compton measurements, so source type alone does not resolve the data. **The programme's best surviving justification is a
   quasi-monochromatic gamma source, and this route cannot produce one.**
-- **Tritium co-production gets worse.** The proton channel opens 0.764 MeV lower and a continuum
-  populates it preferentially, so the branching moves against helium-3 relative to the 25 to 27 MeV
-  band [00-summary](00-summary.md) §2 recommends.
-- **The geometry factor is unestimated and will not be kind.** Hot electrons from laser-solid
-  interaction have a broad angular distribution, so the fraction of bremsstrahlung entering a metre of
-  liquid helium is well below unity. The 10% row above is an illustration, not an estimate.
+- **The model does not predict worse tritium co-production.** §6.5 works the continuum against the
+  same p-wave factors as [02-nuclear-physics](02-nuclear-physics.md) §2.2 and gets 1.15 tritium per
+  helium-3, against about 1.2 on the 26 MeV line. The pure-tritium window is real and it is where the
+  cross section has barely risen, so it does not dominate. What the continuum removes is the ability
+  to choose that ratio, not the ratio itself.
+- **The geometry remains a calculation to do.** §6.4 gives 7.83 x 10⁻³ for an isotropic point
+  source, which removes most of the model rate advantage. A broad angular distribution alone
+  does not establish that reference as the converter's collection factor.
 
-And the arithmetic that decides it: **1.0 x 10⁹ is still 1.0 x 10⁹**. Two orders of magnitude off a
-shortfall of eleven leaves nine, and the levers analysis in [03-feasibility](03-feasibility.md) Part 3
-is unaffected because the bounded levers are bounded for the same reasons. The verdict on production
-does not move, and nothing in this section should be read as moving it.
+In the isotropic reference the shortfall is 1.28 x 10¹¹, the same order as the
+canonical 2.7 x 10¹¹, not the 1.0 x 10⁹ of the collection-equals-1 step. The levers analysis in
+[03-feasibility](03-feasibility.md) Part 3 is unaffected because the bounded levers are bounded for
+the same reasons. The verdict on production does not move, and nothing in this section should be
+read as moving it. The production target in that verdict is unreachable by 2.7 x 10¹¹ at the
+canonical realistic rate.
+
+### 6.4 Geometric collection into the 1 m cell
+
+The cell this set specifies is the one in [06-target-and-capture](06-target-and-capture.md): a
+one-metre column of 20 mm bore, 314 cm³. The converter sits on the entrance window. A ray from the
+centre of that window at angle θ to the axis travels 1/cos θ metres in the liquid if it clears the
+far window, and (10 mm)/sin θ metres if it hits the wall first. The full metre is available only
+inside
+
+```
+  bore radius / length = 10 mm / 1,000 mm = 0.010
+```
+
+which is 10.0 mrad. An inverse Compton beam at threshold is 0.48 mrad ([14](14-surviving-mission.md)),
+so this cell collects essentially all of it. Bremsstrahlung does not arrive like that.
+
+The converter in §6.1 is thick, which is where the assumed factor 0.50 comes from. The
+[Particle Data Group multiple-scattering expression](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-passage-particles-matter.pdf)
+§34.3 gives a projected electron angular width, approximately 13.6 MeV/(βcp) at one radiation
+length for a relativistic electron. Taking pc = 20 MeV gives the illustrative scale
+
+```
+  13.6 MeV / 20 MeV = 0.68 rad
+  0.68 rad / 0.010 rad = 68
+```
+
+Sixty-eight times the full-path aperture, but **that does not establish isotropic photon
+emission**. The photon angle depends on its energy and the electron trajectory at emission,
+which changes through the converter. The [Geant4 Physics Reference Manual's bremsstrahlung
+angular distributions](https://geant4.web.cern.ch/documentation/pipelines/master/prm_html/PhysicsReferenceManual/electromagnetic/electron_incident/bremsstrahlung/livermore_bremsstrahlung.html)
+retain these energy and angular dependences. No converter material, thickness, incident electron
+phase space or photon transport calculation is specified here.
+
+For a point source at the centre of the entrance, let q = R/L = 0.010 and θ_c = arctan(q).
+For any normalised emitted photon angular density p(E,Ω), the thin-target path factor at energy E is
+
+```
+  G(E) = ∫ p(E,Ω) min(sec θ, q / sin θ) dΩ, over 0 <= θ < π/2
+```
+
+Backward photons contribute zero. A real converter also needs its spatial emission distribution,
+photon attenuation and energy-dependent nuclear cross-section folded into the reaction yield.
+Those inputs are not determined by the bore or the multiple-scattering width.
+
+An **isotropic point-source reference**, p = 1/(4π), can still be calculated exactly. Its
+path-length-weighted factor is
+
+```
+  G_iso = (1/2) ∫[0,θ_c] tan θ dθ + (q/2) ∫[θ_c,π/2] dθ
+        = (1/2) ln(sec θ_c) + (q/2)(π/2 - θ_c)
+  θ_c ≈ 0.00999967 rad at q = 0.010
+  (1/2) ln(sec θ_c) = 0.0000249988
+  (0.010/2)(π/2 - θ_c) = 0.00780398
+  0.0000249988 + 0.00780398 = 7.83 x 10⁻³
+```
+
+The first term integrates the cap rays' actual sec θ path rather than treating every one as
+exactly 1 m. The second is every steeper forward ray, weighted by its path to the wall.
+**The isotropic reference factor is 7.83 x 10⁻³; the actual converter factor is awaiting
+calculation.** Applied to the working collection-equals-1 row, this reference gives
+
+```
+  1.12 x 10¹¹ x 7.83 x 10⁻³ = 8.77 x 10⁸
+  1.78 x 10⁻⁵ x 7.83 x 10⁻³ = 1.39 x 10⁻⁷
+  1.0 x 10⁹ / 7.83e-3 = 1.28 x 10¹¹
+  8.77 x 10⁸ / 4.29 x 10⁸ = 2.04
+  260 x 7.83 x 10⁻³ = 2.04
+```
+
+**About 2.04 times the canonical inverse Compton rate in this isotropic reference.** The 50 kW row is the same
+factor of ten on average power: 8.77 x 10⁸ x 10 = 8.77 x 10⁹ reactions/s, and the shortfall divides
+by ten, 1.28 x 10¹¹ / 10 = 1.28 x 10¹⁰.
+
+For this isotropic reference at small R/L, the factor scales as (R/L) times about π/4:
+
+```
+  3.1416 / 4 = 0.7854
+  0.10 / 0.7854 = 0.1273
+  0.1273 x 2 x 1,000 mm = 254.6 mm
+```
+
+The leading small-R/L approximation would put a 10% factor at a bore of 254.6 mm on a 1 m
+column, already outside the documented geometry. It is not an exact bore solution, and it does
+not apply to an arbitrary broad source. No wider cell is adopted here.
+
+### 6.5 Tritium per helium-3 under the continuum
+
+[02-nuclear-physics](02-nuclear-physics.md) §2.2 gives about 4.8 tritium per helium-3 at 21 MeV and
+about 1.2 at 26 MeV, from ((E - 19.814)/(E - 20.578)) raised to 3/2. A continuum is not one row of
+that table. The weight at each energy is the product of three things already in the set: the photon
+spectrum of §6.1, proportional to (1/k) exp(-k/18.83 MeV); that same p-wave factor on each channel;
+and a dipole envelope of width 10 MeV centred at 26 MeV, the width section 02 uses for its sum-rule
+estimate, 25/((k - 26)² + 25).
+
+The table is a midpoint rule in arbitrary common units. The proton and neutron weights are the
+spectrum, the envelope and the p-wave factor, multiplied by the bin width. It assumes equal channel
+normalisations and the same dipole envelope; it does not integrate measured excitation functions,
+and the threshold p-wave scaling has been extrapolated beyond its near-threshold domain.
+
+| Bin (MeV) | Proton weight | Neutron weight |
+|---|---|---|
+| 19.814-20.578 | 0.0013 | 0 |
+| 20.578-22 | 0.0205 | 0.0068 |
+| 22-24 | 0.1072 | 0.0710 |
+| 24-26 | 0.2408 | 0.1896 |
+| 26-28 | 0.3271 | 0.2763 |
+| 28-32 | 0.5373 | 0.4780 |
+| 32-40 | 0.4278 | 0.3979 |
+| 40-60 | 0.1939 | 0.1866 |
+| 60-100 | 0.0283 | 0.0278 |
+
+```
+  0.0013 + 0.0205 + 0.1072 + 0.2408 + 0.3271 + 0.5373 + 0.4278 + 0.1939 + 0.0283 = 1.884
+  0.0068 + 0.0710 + 0.1896 + 0.2763 + 0.4780 + 0.3979 + 0.1866 + 0.0278 = 1.634
+  1.884 / 1.634 = 1.15
+```
+
+**The model gives 1.15 tritium nuclei per helium-3 nucleus**, against about 1.2 on the 26 MeV
+line from the same phase-space model. Refining the integration leaves that rounded ratio unchanged;
+it does not remove the nuclear-model uncertainty. The first bin
+is the pure-tritium window:
+
+```
+  0.0013 / 1.884 = 6.9 x 10⁻⁴
+```
+
+of the proton column. A wider envelope would weight the high-energy tail, where the two channels
+converge toward 1, and still would not reproduce the threshold-band ratio of about 5. The estimate
+sits with the 26 MeV row, not with the 21 MeV row.
+
+This model does not predict a worse branching ratio than the design point. The actual continuum
+ratio awaits measured excitation functions and energy-dependent collection. The continuum gives no
+direct choice of the ratio and no direct event-by-event photon-energy tag. That is the objection in
+[02-nuclear-physics](02-nuclear-physics.md) §2.3 and §4.2, and it is unchanged.
+
+### 6.6 Which route the set carries
+
+Inverse Compton scattering. Not both.
+
+The production mission is closed, and the isotropic reference rate is still short by 1.28 x 10¹¹,
+the same order as the canonical figure. The measurement mission needs a line that can be swept.
+Bremsstrahlung is a continuum, and the model ratio of §6.5 does not establish a useful measured
+selectivity advantage. Section 12 keeps the comparison. It is not a second gamma source, and
+[05-gamma-source](05-gamma-source.md) does not gain a second mission from it. The key-decisions
+tables record the choice.
 
 ---
 
@@ -400,26 +561,27 @@ does not move, and nothing in this section should be read as moving it.
 | A 100-channel array of catalogue thin-disk amplifiers reaches 3.7 x 10²¹ W/cm² | **New here.** Route (b) of [04](04-laser-array.md) §2.3, quantified |
 | Hot-electron temperature at that intensity is 18.83 MeV, at the nuclear scale | **New here.** The originating thermal intuition is vindicated |
 | Multi-photon absorption is rejected | Unchanged. [03](03-feasibility.md) Part 1 |
-| Direct bremsstrahlung beats inverse Compton by ~260x | **New here.** Does not change the verdict |
-| Production shortfall is 10⁹ to 10¹¹ | Unchanged. Best case improves from 10¹¹ to 10⁹ |
+| Direct bremsstrahlung is ~260x before collection in the working chain, and 2.04x in the isotropic cell reference | **Conditional model in §6.4.** Actual collection is awaiting calculation |
+| Production shortfall is 10⁹ to 10¹¹ | Unchanged. That range is the feasibility bound. The isotropic bremsstrahlung reference is 1.28 x 10¹¹ short |
 | The array and its control problem are worth building | Unchanged, and better supported than before |
 
 ---
 
 ## Open questions
 
-- [ ] **No vendor has been asked for a price.** Every system in §3.1 is quoted to order and none
-      publishes a figure. A 100-channel Dira array is the single largest capital number this programme
-      could generate and it is currently unknown to within an order of magnitude. Three quotations
-      (Amplitude, Light Conversion, TRUMPF) at N = 1, 10 and 100 would settle it, and the volume
-      discount slope is the number that actually matters.
+- [ ] **The converter's energy-resolved collection is awaiting calculation.** Specify its material,
+      thickness and position, the incident electron energy, position and angular distributions, and
+      the window geometry; then transport the photons into the documented cell and fold their
+      paths with σ(E). The 7.83 x 10⁻³ isotropic point-source reference is not that calculation.
+- **Route (b) capital cost remains unknown.** The systems in §3.1 are priced to order. The
+  supplier-quotation work was dropped on 24 November 2026, and the architecture choice remains open.
 - [ ] **The 0.6 combining efficiency is inherited, not derived for thin-disk beams.** It comes from
       [04-laser-array](04-laser-array.md) §3.2 for a fibre array with small beamlets. A 100-element
       array of 1.5 cm beams has a different fill factor and a different pointing-stability budget, and
       the number should be recomputed rather than carried across.
-- [ ] **The geometric collection factor in §6.2 is a placeholder.** It needs a real solid-angle
-      calculation for a converter target and a metre-long cryogenic helium column, and it could
-      plausibly cost another order of magnitude.
+- [ ] **The tritium ratio in §6.5 is not an integral over measured excitation functions.** It uses
+      the p-wave factors of [02-nuclear-physics](02-nuclear-physics.md) §2.2 and a 10 MeV envelope.
+      Evaluated curves would replace the 1.15; the midpoint sum is what this section can check.
 - [ ] **Whether 100 thin-disk amplifiers can be phase-locked at all is unestablished.** Every
       demonstration in the record, including the 107-beam result that holds the channel-count record,
       is a fibre array. Thin-disk amplifiers have no equivalent of a fibre stretcher and their thermal

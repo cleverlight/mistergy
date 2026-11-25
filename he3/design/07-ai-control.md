@@ -740,12 +740,12 @@ so reaching the 0.222 rad per-edge budget derived in §9.4, at V = 1, needs
   N_ph = 1 / (0.222 × 0.222) = 20.3
 ```
 
-about twenty detected photons. Set against the global metric at the same channel count:
+20.3 detected photons. Set against the global metric at the same channel count:
 
 | Measurement | What it observes | Detected photons required |
 |---|---|---|
 | Global far field, one channel dithered at δ = 0.3 rad, N = 500 | 1.8 × 10⁻⁴ fractional intensity change (§8.2) | 3.1 × 10⁷ for a 1σ detection |
-| Pairwise interferogram, V = 1 | the relative phase directly | ~20 for 0.222 rad RMS |
+| Pairwise interferogram, V = 1 | the relative phase directly | 20.3 for 0.222 rad RMS |
 
 The ratio between them is
 
@@ -757,9 +757,10 @@ That factor is the whole argument for the architecture, and it is an information
 a hardware one: the pairwise measurement is not more sensitive, it is asking a question whose answer
 is not shared out among 500 channels.
 
-Read it as an idealised bound in the same spirit as §4.1 of [00-summary](00-summary.md). Read noise,
-background, finite visibility, pick-off amplitude imbalance and the separate photon cost of the
-pointing measurement all erode it, and none of those is calculated here.
+Read it as an idealised bound in the same spirit as §4.1 of [00-summary](00-summary.md). §9.7
+calculates how dispersion and pick-off amplitude imbalance move it, and what one cited sensor's read
+noise does to it. Background, and the separate photon cost of the pointing measurement, are still
+not calculated.
 
 ### 9.2 Time multiplexing fails, and the arithmetic is the one in §1.4
 
@@ -881,7 +882,7 @@ requirement for each candidate topology:
 | Topology | Depth from reference | Required per-edge σ_e | In waves |
 |---|---|---|---|
 | Chain of 500 | up to 499 | 0.01406 rad | λ/447 |
-| Two tiers, 27 clusters of 19 | 2 | 0.222 rad | λ/28 |
+| Two tiers, 27 clusters of up to 19 | 2 | 0.222 rad | λ/28 |
 | Star, one global reference | 1 | 0.314 rad | λ/20 |
 
 **A chain is disqualified outright**, and this is worth stating plainly because a chain is exactly
@@ -903,6 +904,56 @@ so 27 clusters of up to 19, and the top tier sees 27 super-channels, which is th
 **The structure that makes the combining tractable is the same structure that keeps the sensing graph
 shallow**, and that coincidence is the strongest argument for it.
 
+The 27 clusters are sized evenly, not as 26 full hexagons and a remainder of 6:
+
+```
+  14 × 19 = 266
+  13 × 18 = 234
+  266 + 234 = 500
+```
+
+A cluster of 19 is the radius-2 hexagon. Count nearest-neighbour edges from the degrees. The
+radius-1 interior has 7 sites, each of degree 6; the six corners are degree 3; the other six boundary
+sites are degree 4.
+
+```
+  3 × 1 × 1 + 3 × 1 + 1 = 7
+  6 × 7 + 3 × 6 + 4 × 6 = 84
+  84 / 2 = 42
+  3 × 2 × (3 × 2 + 1) = 42
+```
+
+An 18-site cluster is that hexagon with one corner removed. The corner had three neighbours, so the
+edge count falls by 3:
+
+```
+  42 - 3 = 39
+```
+
+The shearing form in §9.6 instruments every intra-cluster nearest neighbour, not only a spanning tree:
+
+```
+  14 × 42 = 588
+  13 × 39 = 507
+  588 + 507 = 1,095
+```
+
+The top tier adds the 26 routed edges of §9.6 and nothing else, because that tier is a tree. Edges
+the recommended topology instruments:
+
+```
+  1,095 + 26 = 1,121
+```
+
+Closure loops sit inside the clusters. With 27 components the cyclomatic count is
+
+```
+  1,095 - 500 + 27 = 622
+```
+
+and the top-tier tree adds none. The 1,500 figure in §9.5 is a different graph, the all-neighbour
+ceiling on one flat lattice, and the boundary correction to it is calculated there.
+
 ### 9.5 Redundancy buys closure, and closure is what makes the graph self-diagnosing
 
 Around any closed loop in the graph the measured phase differences must sum to zero:
@@ -917,8 +968,16 @@ array: a bad edge, a 2π wrap, a dropped sensor, a channel that has silently los
 observable in this design that separates a sensing fault from a real drift, and
 [04-laser-array](04-laser-array.md) §6.2 is explicit that the silent failure is the one that matters.
 
-Redundancy is cheap on a near-field lattice. A hexagonal close-packed aperture has of order 3N
-nearest-neighbour edges, against the N-1 a spanning tree needs.
+Redundancy is cheap on a near-field lattice. In the interior of a hexagonal lattice each vertex has
+six neighbours and each edge is shared by two, so the edge count is exactly 3N. Against the N-1 a
+spanning tree needs, that is a redundancy of about 3. The boundary of a finite aperture lowers it.
+For N = 500 the interior formula is
+
+```
+  3 × 500 = 1,500
+```
+
+and the compact aperture below is 1,422, which is 78 fewer.
 
 **The table below is the all-neighbour ceiling, not the recommended graph.** It instruments every
 nearest-neighbour pair on a flat lattice of 500, whereas §9.4 and §9.6 recommend 27 sheared clusters
@@ -929,19 +988,60 @@ recommended topology trades away in exchange for confining the non-common-path p
 | Quantity | Value at N = 500, all neighbours instrumented |
 |---|---|
 | Spanning-tree edges | 499 |
-| Nearest-neighbour edges, hexagonal lattice | ~1,500 |
-| Independent closure loops, E - N + 1 | ~1,001 |
-| Redundancy factor | ~3 |
-| Noise improvement from a least-squares solve over the redundant graph | ~√3, about 1.7 |
+| Nearest-neighbour edges, interior formula 3N | 1,500 |
+| Nearest-neighbour edges, compact 500-site aperture | 1,422 |
+| Independent closure loops on that aperture, E - N + 1 | 923 |
+| Redundancy factor, E / (N - 1) | 2.85 |
+| Noise improvement from a least-squares solve over the redundant graph | awaiting graph-covariance calculation; edge count alone does not determine it |
 
-The closure-loop count is the cyclomatic number of the sensing graph:
+The interior closure-loop count, kept so the old estimate stays visible, is
 
 ```
   1,500 - 500 + 1 = 1,001
 ```
 
-The ~3N edge estimate behind it is the interior count, where each vertex has six neighbours and each
-edge is shared between two. The boundary reduces it and by how much is not calculated here.
+The compact aperture is the radius-12 hexagon plus a 31-site arc of ring 13. Radius R holds
+3R² + 3R + 1 sites. The edge count is the same degree count as the 19-site cluster: every site inside
+radius R-1 has degree 6, six corners have degree 3, and the remaining boundary sites have degree 4.
+At R = 12 that is
+
+```
+  3 × 12 × 12 + 3 × 12 + 1 = 469
+  3 × 11 × 11 + 3 × 11 + 1 = 397
+  6 × (12 - 1) = 66
+  6 × 397 + 3 × 6 + 4 × 66 = 2,664
+  2,664 / 2 = 1,332
+  3 × 12 × (3 × 12 + 1) = 1,332
+```
+
+Ring 13 has 6 × 13 = 78 sites. Six of them are corners and touch the filled disk at one site; the
+other 72 lie on the flat sides and touch it at two. Corners are spaced 78 / 6 = 13 sites apart. The
+compact placement is a run of 31 that starts just after a corner, so it contains the corners 13 and
+26 sites along and not the corner at 39. That is 2 corners and 29 side sites. Bonds into the disk,
+plus the 30 bonds along the run:
+
+```
+  2 × 29 + 1 × 2 = 60
+  60 + 30 = 90
+  1,332 + 90 = 1,422
+  1,422 - 500 + 1 = 923
+  1,500 - 1,422 = 78
+  1,422 / 499 = 2.85
+```
+
+A run of 31 that includes three corners instead of two has one fewer edge:
+
+```
+  2 × 28 + 3 = 59
+  59 + 30 = 89
+  1,332 + 89 = 1,421
+```
+
+The figure in the table is the compact one, 1,422. Taking the square root of the edge redundancy
+would give about 1.7, but that is only a count-based heuristic. Least-squares phase covariance depends
+on the graph Laplacian, the reference constraint and the edge-error covariance. An edge count does
+not establish the noise improvement. That calculation remains open; the edge and closure counts above
+do not depend on it.
 
 **So triplets do earn a place in this design, and it is not the one intuition suggests.** They are not
 a faster way to align. They are a consistency check, a fringe-order disambiguator and the mechanism by
@@ -970,7 +1070,8 @@ Three mitigations, in increasing order of how much they actually solve:
 
 **The recommendation is the shearing form for the intra-cluster tier**, with routed pick-offs kept only
 for the cluster-to-cluster tier, where the apertures are not adjacent and a routed path is unavoidable.
-That confines the non-common-path problem to the 26 top-tier edges instead of all ~1,500.
+That confines the non-common-path problem to the 26 top-tier edges. The all-neighbour ceiling would
+have put it on all 1,422 edges of §9.5; the recommended graph puts it on 26 of the 1,121.
 
 ### 9.7 A candidate answer to the group-delay multiplexing question
 
@@ -1003,12 +1104,174 @@ fringes, and that case still needs mechanical metrology to get within a picoseco
 architecture §2.2 describes is unchanged. This proposal replaces the middle layer's per-channel scan
 with a parallel read and nothing else.
 
-Three things would settle whether it works, none of them done here:
+Three things settle whether the parallel read works. The photon budget and the visibility are
+calculations, done here. The sensor is a brochure check, not a measurement on a bench of ours. This
+is the group-delay layer. [04-laser-array](04-laser-array.md) §3.4 keeps the kHz phase lock on the
+electro-optic modulator, and this frame does not have to serve that loop.
 
-- the photon budget per spectral element, which is the frame photon count divided by the number of
-  resolved spectral elements and is not computed;
-- whether fringe visibility survives the dispersion and the pick-off amplitude imbalance;
-- whether a sensor exists with enough rows, well depth and frame rate to carry ~1,500 dispersed edges.
+**Spectral elements.** §2.2's useful range runs to 2 ps across 4.4 THz. Fringes across the band, and
+the Nyquist count at two samples per fringe:
+
+```
+  4.4 × 2 = 8.8
+  2 × 8.8 = 17.6
+```
+
+**Photons.** The N = 500 specification in [04-laser-array](04-laser-array.md) is 0.10 J per channel.
+With the 1.204 eV photon energy from [05-gamma-source](05-gamma-source.md):
+
+```
+  1.204 × 1.602 × 10⁻¹⁹ = 1.929 × 10⁻¹⁹
+  0.10 / (1.204 × 1.602 × 10⁻¹⁹) = 5.185 × 10¹⁷
+  5.185 × 10¹⁷ / 17.6 = 2.946 × 10¹⁶
+```
+
+If a fraction f of one channel pulse reaches one edge and is spread evenly over those 17.6 elements,
+the budget per element is 2.946 × 10¹⁶ × f photons, before quantum efficiency. The fraction
+at which each element holds the 20.3 photons of the §9.1 shot-noise bar, at unit quantum efficiency, is
+
+```
+  20.3 × 17.6 / (5.185 × 10¹⁷) = 6.89 × 10⁻¹⁶
+```
+
+Route (a) in [04-laser-array](04-laser-array.md) is about 1 mJ rather than 0.10 J:
+
+```
+  0.10 / 0.001 = 100
+```
+
+a factor of 100 fewer photons, so the same bar sits at 100 times that fraction. Either way the
+fraction is far below
+what a pick-off optic is cut to. Shot noise does not set the pick-off. The fraction is still a free
+design choice; what sets it is the sensor's read noise and full well, below.
+
+**Visibility.** Two beams whose intensities differ by a ratio r have fringe visibility 2√r / (1 + r).
+At a fourfold imbalance the square root is 2, and the §9.1 count rises from 20.3 to 31.7:
+
+```
+  2 × 2 / (1 + 4) = 0.8
+  0.8 × 0.8 = 0.64
+  20.3 / 0.64 = 31.7
+```
+
+The imbalance that doubles the photon count, taking the square root of 2 as 1.414:
+
+```
+  1 + 1.414 = 2.414
+  2.414 × 2.414 = 5.827
+  2 × 2.414 / (1 + 5.827) = 0.707
+  0.707 × 0.707 = 0.500
+  1 / 0.500 = 2
+```
+
+Sharing one grating does not by itself cut visibility: each wavelength is still a two-beam fringe.
+Averaging that fringe over a resolution element does. At the 17.6-element minimum the element is half
+a fringe wide at 2 ps, and the average of a unit sine over half a period is 2/π:
+
+```
+  8.8 / 17.6 = 0.5
+  2 / 3.1416 = 0.637
+  0.637 × 0.637 = 0.406
+  1 / 0.406 = 2.46
+  20.3 × 2.46 = 49.9
+```
+
+At 30 fs, the short end of the §2.2 range, that argument shrinks with the delay and the washout goes
+away:
+
+```
+  0.5 × 30 / 2,000 = 0.0075
+```
+
+Both effects together, at 2 ps and a fourfold imbalance:
+
+```
+  0.637 × 0.8 = 0.510
+  0.510 × 0.510 = 0.260
+  1 / 0.260 = 3.85
+  20.3 × 3.85 = 78.2
+```
+
+Visibility survives. It does not stay at 1. At that worked point the shot-noise count rises from 20.3
+photons to 78.2, which is still the same kind of number as §9.1, not an extinction.
+
+**Sensor.** The recommended graph instruments 1,121 edges, one row each. The 1,422-edge ceiling of
+§9.5 is the bound that graph trades away, not the format it has to fill. The delay bar the frame has
+to hold is 3 µm, which is 3,000 nm, against the 1.15 nm/s thermal slew from §9.2:
+
+```
+  3,000 / 1.15 = 2,609
+```
+
+seconds to consume the bar. Vibration in §1.3 is 1,000 nm and acoustic coupling is 100 nm, both
+under 3,000 nm, so those bands do not walk the envelope out of the delay bar.
+
+Princeton Infrared Technologies' [1280SCICAM brochure, 3110-0006 v6, 30 January
+2020](https://s3.amazonaws.com/jo.www.bucket/princetonirtech/ckeditor_assets/data/76/3110-0006_1280scicam_v6.pdf),
+for model 1280SC-12-A1-InGaAs-1.7, specifies:
+
+| Parameter | Brochure value |
+|---|---|
+| Array | 1,280 × 1,024 InGaAs pixels |
+| Response band | 0.4-1.7 µm |
+| Quantum efficiency | above 75% from 1.0-1.6 µm in the feature list; the table quotes 0.75 at 1.5 µm |
+| Full-frame rate | 93 frames/s in the table, above 93 in the feature list, at 14 bits |
+| Read noise at 20 °C | 35 electrons RMS typical, 45 maximum |
+| Full well | 38,000 electrons minimum, 45,000 typical |
+
+The laser line at 1.03 µm is inside the feature list's quantum-efficiency band. These are published
+specifications for that revision, not measurements of a camera acquired for this programme.
+
+The 1,280-pixel axis covers the recommended edge list and misses the all-neighbour ceiling:
+
+```
+  1,280 - 1,121 = 159
+  1,422 - 1,280 = 142
+```
+
+The 1,024-pixel axis is available for the spectrum. It is finer than the 17.6-element minimum, so
+this camera does not have to be run at the half-fringe washout above:
+
+```
+  1,024 / 17.6 = 58.2
+```
+
+Use the brochure's maximum read noise of 45 electrons at 20 °C in the same idealised estimator as
+§9.1. At unit visibility, with n detected electrons and read noise r, it gives
+
+```
+  sigma_phi = sqrt(n + r^2) / n
+  sigma_phi^2 n^2 - n - r^2 = 0
+  n = (1 + sqrt(1 + 4 sigma_phi^2 r^2)) / (2 sigma_phi^2)
+
+  0.222 × 0.222 = 0.049284
+  45 × 45 = 2,025
+  4 × 0.049284 × 2,025 = 399.2004
+  √(1 + 399.2004) = 20.0050
+  (1 + 20.0050) / (2 × 0.049284) = 213.1
+  213.1 / 20.3 = 10.5
+```
+
+The model requires **213.1 detected electrons**, 10.5 times the 20.3-photon shot-noise bound, at unit
+visibility. It retains both shot noise and read noise. It still omits dark-current noise, background
+and estimator losses, so it is an illustrative signal floor rather than a camera operating point.
+With quantum efficiency taken conservatively as 0.75, the fraction of one 0.10 J pulse that supplies
+213.1 detected electrons to each of the 1,024 spectral pixels is
+
+```
+  213.1 × 1,024 = 218,214
+  218,214 / (0.75 × 5.185 × 10¹⁷) = 5.611 × 10⁻¹³
+```
+
+That fraction is defined at the detector input and excludes upstream transmission loss. The minimum
+38,000-electron well is far above this illustrative signal floor. A 93 frames/s read is the same
+order as the 100 Hz shot rate, without guaranteeing a frame for every shot, and is much faster than
+the 2,609 s thermal consumption of the delay bar.
+
+The published pixel count, well and rate therefore identify a sensor candidate for the recommended
+1,121-edge graph under the one-row-per-edge assumption. They do not establish an optical layout:
+cross-talk, row separation, bad pixels and a complete noise budget remain to be designed. The format
+does not cover 1,422 rows. No achieved phase error or pick-off fraction has been measured here.
 
 ### 9.8 What this leaves the learned controller
 
@@ -1050,27 +1313,37 @@ what replaces the camera afterwards.
 - **Is the phase-sign degeneracy of section 2.3 a practical problem or only a theoretical one?** It is
   cheap to insure against by jittering the layout, so the question is whether the insurance is
   necessary. Testable in simulation before any hardware exists.
-- **Does the dispersed pick-off array of §9.7 actually multiplex the group-delay measurement?** This
-  replaces the flat "what group-delay sensor architecture serves 500 channels?" that stood here before
-  §9 was written. Spectral interferometry and cross-correlation are both per-channel measurements
-  against a reference, and §9.7 proposes reading all edges in one dispersed frame instead. The
-  synthetic wavelength arithmetic works, at 68.0 µm against a 30 µm envelope. The photon budget per
-  spectral element, the fringe visibility after dispersion, and whether a sensor of the required
-  format exists are all uncomputed. Awaiting calculation. See [04-laser-array](04-laser-array.md).
+- **Does the dispersed pick-off array of §9.7 actually multiplex the group-delay measurement?** Resolved
+  as a calculation, not as a bench result. The Nyquist count across the 2 ps range is 17.6 spectral
+  elements. A 0.10 J channel holds 5.185 × 10¹⁷ photons, so each element holds 2.946 × 10¹⁶ × f
+  photons for a pick-off fraction f, and the §9.1 bar of 20.3 photons per element sits at
+  f = 6.89 × 10⁻¹⁶. Visibility survives a fourfold intensity imbalance (the shot-noise count rises
+  from 20.3 to 31.7) and survives half-fringe spectral averaging at 2 ps (it rises to 49.9); both
+  together take it to 78.2. The Princeton Infrared Technologies 1280SCICAM brochure states a
+  1,280 × 1,024 InGaAs sensor, quantum efficiency above 75% from 1.0 µm to 1.6 µm, 93
+  frames/s, maximum read noise of 45 electrons at 20 °C and a 38,000-electron minimum well. Its long
+  axis covers the 1,121 edges of the recommended graph, with 159 pixels spare, and is 142 pixels short of the 1,422
+  ceiling under the one-row-per-edge assumption. At unit visibility the shot-plus-read-noise model
+  wants 213.1 detected electrons, 10.5 times the shot-noise floor. Including 0.75 quantum efficiency,
+  the illustrative detector-input fraction is 5.611 × 10⁻¹³ for 1,024 pixels; optical packing and the
+  full noise budget remain unverified. See [04-laser-array](04-laser-array.md).
 - **What is the residual non-common-path drift of a routed pick-off bench?** This is the number that
   decides whether §9.6's routed form is usable at all, and unlike most questions here it is a
   measurement rather than a calculation: build two pick-off paths, interfere them against a common
   source, and watch. If it exceeds the 51.5 nm budget over the control interval, the shearing form is
   not merely preferable but mandatory. Awaiting measurement.
 - **What per-edge measurement error does a real bench achieve?** §9.4 derives a requirement of
-  0.222 rad RMS per edge for the two-tier graph, from the λ/20 budget and a √d accumulation. Nothing
-  here shows that a bench meets it, and §9.1's twenty-photon figure is a shot-noise bound that ignores
-  read noise, background and visibility loss. Awaiting measurement.
-- **Does the ~3N nearest-neighbour edge count survive the aperture boundary?** §9.5 uses the interior
-  count for a hexagonal lattice and says explicitly that the boundary reduces it. The closure-loop
-  count and the √3 noise improvement both scale with it. This bounds the all-neighbour ceiling rather
-  than the recommended 27-cluster topology, whose intra-cluster edge counts and 26 top-tier edges are
-  fixed by §9.4 and do not depend on it. Awaiting calculation.
+  0.222 rad RMS per edge for the two-tier graph, from the λ/20 budget and a depth of 2. §9.7 moves
+  the shot-noise floor of 20.3 photons to an illustrative 213.1 detected electrons in the
+  shot-plus-read-noise model, and calculates the visibility penalties above. Nothing here shows
+  that a bench meets 0.222 rad. Awaiting measurement.
+- **Does the ~3N nearest-neighbour edge count survive the aperture boundary?** Resolved for the compact
+  aperture. The interior formula is exactly 1,500. The radius-12 hexagon plus a 31-site arc of ring 13
+  has 1,422 nearest-neighbour edges and 923 closure loops, 78 edges below the interior formula, at a
+  redundancy of 2.85. Edge count alone does not establish the least-squares noise improvement;
+  graph covariance remains awaiting calculation.
+  This remains the all-neighbour ceiling. The recommended 27-cluster graph instruments 1,121 edges
+  (1,095 intra-cluster, 26 on the top-tier tree) and does not use this count.
 - **Does a policy trained at small N genuinely transfer to large N?** The permutation-equivariant
   argument says it should. Nothing here demonstrates it, and the scaling steps in
   [09-roadmap](09-roadmap.md) are the place it would be tested.

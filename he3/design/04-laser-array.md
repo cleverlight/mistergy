@@ -134,17 +134,14 @@ See [05-gamma-source](05-gamma-source.md) §4.2.
 
 ### 2.4 Recommendation: route (a)
 
-**Keep fibre, hold P_avg at 1-5 kW and E_pulse at 10-50 J, and let the channel count float to of order
-10⁴.** The 10 W per element is the figure that gives way; at 100 Hz and ~1 mJ each channel delivers
+**Keep fibre, hold P_avg at 1-5 kW and E_pulse at 10-50 J, and let the channel count float to about
+10,000-50,000.** The 10 W per element is the figure that gives way; at 100 Hz and ~1 mJ each channel delivers
 0.1 W average, and the array's total average power is preserved by having 100× more channels.
 
-**This recommendation has not yet been adopted by the rest of the set.** [00-summary](00-summary.md)
-§3 now carries both cases side by side: the originating 100-500 x 0.10 J reference case, which this
-section shows is not buildable as fibre, and route (a) as the recommended case. Sections 09 and 10 are
-still staged on the reference case, because restaging the roadmap and recosting it around 10⁴ channels
-is a scope decision rather than a correction. Nothing in the feasibility assessment turns on it: the
-total average power is 1-5 kW either way, so every rate figure is unchanged. What changes is capital
-cost, which is dominated by channel count.
+**The originating reference case stands as the cost floor.** [00-summary](00-summary.md) §3 carries
+it alongside route (a), which remains a technical recommendation. Sections 09 and 10 use the
+reference case as their baseline. The two cases have the same total average power of 1-5 kW, so
+they give the same rate figures. Channel count dominates the difference in capital cost.
 
 Five reasons, in order of weight.
 
@@ -181,9 +178,9 @@ land anywhere near that figure. Three things soften it without removing it: per-
 steeply with volume and with monolithic integration, which is the core of the ICAN cost argument; the
 array can be built and useful in stages, so a 10³-channel machine at 1 J is a real instrument on the
 way to 10 J; and the proof-of-concept in [08-proof-of-concept](08-proof-of-concept.md) is 5-10 channels
-either way and is unaffected. The honest statement is that route (a) makes the full-scale machine
-substantially more expensive than the concept note assumed, and that
-[09-roadmap](09-roadmap.md) and [10-economics](10-economics.md) need to absorb that.
+either way and is unaffected. Route (a) raises the full-scale capital cost above the concept note's
+estimate. [09-roadmap](09-roadmap.md) and [10-economics](10-economics.md) retain the reference case
+as the cost floor.
 
 ---
 
@@ -728,9 +725,6 @@ redundancy claim.
 
 ## Open questions
 
-- [ ] **The channel count is the open architectural decision.** §2.4 recommends of order 10⁴, which
-      the concept note's budget does not accommodate. [10-economics](10-economics.md) needs a
-      per-channel cost model at volume before the recommendation can be confirmed or overturned.
 - [ ] **Achievable per-channel pulse energy awaiting calculation.** The 0.6 mJ B-integral estimate in
       §2.1 uses a 30 cm effective length and a 2 ns stretch. The real figure depends on the amplifier
       gain profile, the actual stretch ratio and the mode area of the chosen fibre, and it sets N

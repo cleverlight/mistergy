@@ -162,12 +162,10 @@ which turns an optics-metrology problem into a machine-learning problem where ch
 actuation are acceptable. **That idea is sound, unsolved, publishable and independent of what the
 array is eventually pointed at**, and it is the reason the programme survives its own physics review.
 
-How many lasers, and how much energy each, is not settled. This document set describes the
-originating reference case of 100-500 elements at 10 W and 0.10 J per pulse, while
-[04-laser-array](04-laser-array.md) §2.4 concludes that the buildable machine is of order 10⁴ fibre
-channels at ~1 mJ each. Both cases carry the same 1-5 kW of total average power, so nothing in the
-feasibility assessment moves either way. [00-summary](00-summary.md) §3 carries both and records the
-decision as open.
+[00-summary](00-summary.md) §3 records the decision to use the originating reference case of
+100-500 elements at 10 W and 0.10 J per pulse as the cost floor. [04-laser-array](04-laser-array.md)
+§2.4 retains its technical recommendation for a fibre array. Both cases carry the same 1-5 kW of
+total average power, so they give the same feasibility figures.
 
 ---
 
@@ -181,7 +179,7 @@ once, without apology, because every later section depends on them.
 | # | The concept note said | The corrected value | Why it matters |
 |---|---|---|---|
 | 1 | photodisintegration threshold **19.8 MeV** for ⁴He(γ,n)³He | **20.578 MeV**. 19.814 MeV is the ⁴He(γ,p)³H channel | a beam tuned to 19.8 MeV cannot make helium-3 at all. It makes **tritium**, which is a different product with a different licence, a different market and a 12.32 yr wait attached. See [02-nuclear-physics](02-nuclear-physics.md) |
-| 2 | giant dipole resonance peak cross-section **~8 mb** | **~1.3 mb** near 26-28 MeV for (γ,n) | helium-4 is the most tightly bound light nucleus and is anomalously weak in the GDR region; 8 mb is representative of heavier nuclei. The reacting fraction in any target falls by roughly six times |
+| 2 | giant dipole resonance peak cross-section **~8 mb** | **0.8 to 2.26 mb**, working value **1.3 mb**, near 26-28 MeV for (γ,n) | helium-4 is the most tightly bound light nucleus and is anomalously weak in the GDR region; 8 mb is representative of heavier nuclei. Against the working value, 8 / 1.3 = 6.15 |
 | 3 | focal intensity **~10²⁴ W/cm²** | **1.3 × 10²² W/cm²** for 100 lasers into a 1 µm spot | the note's own stated power, repetition rate and pulse duration give the lower figure. The N² framing is the likely source of the error: coherent combination multiplies **peak intensity** by N² relative to one beam filling the same aperture, but multiplies **available power** only by N. Both are true; only the second constrains an energy budget |
 
 All three errors ran in the optimistic direction, which is the normal failure mode and the reason
@@ -240,7 +238,7 @@ the most consequential gap in the original design.
         |  1. FIBRE LASER ARRAY                                     |
         |     100-500 elements, 10 W average each, ~1.03 um         |
         |     100 fs, 100 Hz, 0.10 J per element per pulse          |
-        |     (the per-element pulse energy is the open problem)    |
+        |     (reference cost floor, see note below)                |
         +-----------------------------------------------------------+
                                   |
                                   v
@@ -306,13 +304,13 @@ the most consequential gap in the original design.
                      pointing and bunch charge, ICS photon yield
 ```
 
-**Blocks 1 and 2 are drawn in the originating reference case, and that case is not settled.** The
-100-500 elements at 10 W and 0.10 J shown here are the concept note's own specification;
-[04-laser-array](04-laser-array.md) §2.4 finds 0.10 J per fibre channel to be roughly 100 times
-beyond fibre chirped-pulse amplification and recommends of order 10⁴ channels at ~1 mJ instead. The
-total average power is 1-5 kW in both cases, so every rate downstream of block 2 is unchanged and
-nothing in this diagram has been restaged. [00-summary](00-summary.md) §3 carries both cases and is
-the place the decision will be recorded.
+**Blocks 1 and 2 depict the originating reference case used as the cost floor.** The
+100-500 elements at 10 W and 0.10 J shown here are the concept note's own specification.
+[04-laser-array §2.4](04-laser-array.md#24-recommendation-route-a) finds 0.10 J per fibre channel to
+be roughly 100 times beyond fibre chirped-pulse amplification and recommends of order 10⁴ channels
+at ~1 mJ. The total average power is 1-5 kW in both cases, so every rate downstream of block 2 is
+unchanged. [00-summary §3](00-summary.md#3-laser-array-specification) compares both cases and records
+the cost-floor decision and the dropped restaging work.
 
 Two further features of this diagram differ from the original in ways worth stating explicitly.
 
@@ -348,9 +346,11 @@ defect to report.
 | Reaction channel | ⁴He(γ,n)³He at 20.578 MeV, single-photon | it is the only channel whose product is helium-3; the (γ,p) channel at 19.814 MeV makes tritium |
 | Multi-photon absorption | **rejected** | helium-4 has no bound excited state below breakup, so there is no ladder of real intermediate states to climb. [03-feasibility](03-feasibility.md) |
 | Gamma generation | inverse Compton scattering off a laser-wakefield electron beam | the demonstrated route to tunable quasi-monochromatic 10-30 MeV photons, and it uses the array as its driver rather than sidelining it |
+| Bremsstrahlung route | **Not carried.** It does not replace inverse Compton | a continuum needs spectral unfolding. [12](12-intensity-limits.md) §6.4 gives an isotropic point-source reference factor of 7.83 x 10⁻³, about twice the canonical rate; actual converter collection is awaiting calculation |
 | Electron energy | 1.06-1.21 GeV ideal; specify the accelerator to 1.25 GeV | 1.06 GeV puts the backscattered photon at the 20.578 MeV threshold; 1.21 GeV puts it at 27 MeV near the cross-section peak. The Compton recoil correction adds about 1%, taking the top of the band to ~1.22 GeV, so 1.25 GeV covers the whole range with margin |
 | Target | superfluid He-II at ~2 K | 2.18 × 10²² /cm³ against 2.41 × 10²⁰ for 10 bar gas; three orders of magnitude in reacting fraction, and the only configuration worth designing around |
 | Array architecture | coherently combined, tiled aperture, actively phase-locked | tiled aperture keeps per-element optics simple and makes element count a manufacturing variable rather than a redesign |
+| **Channel count** | **Cost floor:** 100-500 × 0.10 J. The roadmap retains this reference case. [04](04-laser-array.md) retains route (a) as a technical recommendation | [04-laser-array](04-laser-array.md) §2.4 explains the fibre pulse-energy limit. [00-summary](00-summary.md) §3 records the cost-floor decision and the dropped restaging work |
 | Alignment control | learned controller; camera feedback and no wavefront sensor at proof-of-concept scale, pairwise pick-off sensing on a two-tier graph at full scale ([07](07-ai-control.md) §9) | at bench scale the point of the demonstration is that commodity sensing suffices, and adding a wavefront sensor would prove a different and less interesting claim; at full scale a global metric carries only a 1/N share of the information about any one channel, so the camera formulation does not survive the scale-up |
 | Primary mission | gamma-ray source and photonuclear instrument | it is achievable with the specified hardware and has real users |
 | Production mission | **closed** (operator decision 2026-09-11); the ⁶Li route is a recorded finding | 12-60 g/yr against ≤ 0.24 g/yr at an unreachable 100% efficiency, so the assessment stands and is worth keeping. What changed is that this programme no longer carries the requirement. [11-alternative-routes](11-alternative-routes.md) |
@@ -370,7 +370,7 @@ The system shall:
 | G-3 | produce a 1.06-1.21 GeV electron bunch from a laser-wakefield stage driven by the combined array, with pointing and charge stability sufficient for a repeatable ICS luminosity; specify the accelerator to 1.25 GeV so the whole band is reachable once the ~1% Compton recoil correction is applied | [05-gamma-source](05-gamma-source.md), [00-summary](00-summary.md) §7 |
 | G-4 | maintain coherent combination of the full array at 100 Hz with residual piston phase error at or below **λ/20 RMS** (51.5 nm at 1.03 µm), target λ/40, giving a combining efficiency of 0.91 | [04-laser-array](04-laser-array.md), [00-summary](00-summary.md) §10. The proof-of-concept bench is held to the looser π/4 rad (λ/8) acceptance bar; the two are different stages, not a conflict |
 | G-5 | hold alignment autonomously, recovering from thermal and mechanical disturbance without human intervention, for at least one hour at prototype scale | inherited from the concept note's 20-beam scaling criterion |
-| G-6 | measure delivered photon flux and spectrum absolutely, to a precision better than the factor of two by which existing ⁴He(γ,n)³He measurements disagree | this is the scientific deliverable, not an ancillary diagnostic |
+| G-6 | measure delivered photon flux and spectrum absolutely, to a precision better than a factor of two | this is the scientific deliverable, not an ancillary diagnostic. The measured discrepancy is 2.26 / 0.8 = 2.825; it does not relax the precision requirement. [02-nuclear-physics](02-nuclear-physics.md) §4.3 |
 | G-7 | contain a fast-neutron source term of **4.29 × 10⁸ n/s** and the associated activation. This is a modest laboratory term, of the same order as a sealed D-T generator, not a facility needing metres of concrete. The 1 kW ceiling of 3.03 × 10¹⁴ n/s is a stated bound and assumes 100% conversion and 100% absorption; it must not be used to size the enclosure | [02-nuclear-physics](02-nuclear-physics.md) §6, [06-target-and-capture](06-target-and-capture.md), [00-summary](00-summary.md) §6 |
 | G-8 | detect helium-3 production as a **signal** rather than as a mass | see below |
 
@@ -429,10 +429,9 @@ the machine can do, and the whole value of this document set is that the numbers
       fibre channel is not achievable.** The B-integral and facet-damage limits are worked
       independently there and both land near a ~0.6 mJ ceiling, so the mJ scale is a physical bound
       rather than an effort problem. The recommendation is to hold total average power at 1-5 kW and
-      let the channel count float to of order 10⁴ at ~1 mJ each. What remains open is not the physics
-      but the programme decision, since the roadmap and this section are still staged on the
-      100-500 element reference case, and the change is a two-order-of-magnitude increase in channel
-      count that hits [10-economics](10-economics.md) hard. Carried in [00-summary](00-summary.md) §3.
+      let the channel count float to of order 10⁴ at ~1 mJ each. [00-summary](00-summary.md) §3 records
+      the decision to retain the 100-500 element reference case as the cost floor for the roadmap
+      and [10-economics](10-economics.md).
 - [ ] Whether the wakefield stage is driven by the full combined array or by a subset, and whether the
       inverse Compton scattering arm is split from the same pulse or supplied by dedicated elements.
       This determines whether the array is one machine or two.

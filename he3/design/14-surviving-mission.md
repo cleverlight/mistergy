@@ -60,10 +60,13 @@ Four properties follow from the kinematics, and the mission needs all four at on
 | **Polarised** | the gamma inherits the drive laser's polarisation | angular-distribution and parity measurements need it |
 | **Collimated** | emission into a cone of half-angle ~1/γ, 0.48 mrad at threshold | the beam reaches a small sample without a collimator throwing most of it away |
 
-**No other mechanism gives all four.** Bremsstrahlung from an electron linac is roughly 260x more
-efficient ([12-intensity-limits](12-intensity-limits.md) §6) and produces a continuum from zero to the
-electron energy, which disqualifies it for every application below except the fourth. Radioisotope
-sources are fixed-energy and weak. A reactor gives neutrons, not photons.
+**No other mechanism gives all four.** Direct laser bremsstrahlung, costed in
+[12-intensity-limits](12-intensity-limits.md) §6, gives about 260x the canonical rate before
+collection in its working chain, and about 2x under its isotropic point-source cell reference.
+Actual converter collection is awaiting calculation. Either model has a
+continuum from zero to the electron energy, which disqualifies it for every application below except
+the fourth. A linac bremsstrahlung beam is collimated differently, and §6 is not that comparison.
+Radioisotope sources are fixed-energy and weak. A reactor gives neutrons, not photons.
 
 This is the third independent argument in the set that converges on inverse Compton: the mission needs
 it here, [13-neutron-free-routes](13-neutron-free-routes.md) §2 needs a band-limited source to keep the
@@ -136,7 +139,7 @@ axis is also the axis nobody is asking about. [03-feasibility](03-feasibility.md
 constraint as "none serious; it is what the instrument is for".
 
 **The recursion, which should be stated openly.** This programme's own assessment rests on a
-⁴He(γ,n)³He cross-section disputed by roughly a factor of two, and the instrument the programme would
+⁴He(γ,n)³He cross-section whose 26.5 MeV laser-Compton tables differ by 2.26 / 0.8 = 2.825, and the instrument the programme would
 build is the right instrument to settle it. That is not a rhetorical flourish; it is
 [`he4-cross-section-spread`](../../docstech/users/cleverlight/todo.md), an open story in this
 repository.

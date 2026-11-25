@@ -12,6 +12,8 @@ fusion cycle would need.
 | **VHTR** | [`vhtr/`](vhtr/README.md) | Helium-cooled, graphite-moderated Very High Temperature Reactor. TRISO fuel, direct Brayton cycle, 950 °C core outlet, grid AC in a 20 m cube. | Draft design, 13 sections |
 | **He-3** | [`he3/`](he3/README.md) | A gamma-ray source and photonuclear instrument: a coherently combined laser array with AI-driven alignment, driving a wakefield accelerator and inverse Compton stage. Began as a helium-3 production scheme by photodisintegration; that mission has been assessed and reassigned. | Rescoped after feasibility assessment |
 
+Each programme's front page shows a thumbnail of every drawing in that section. Each thumbnail links to the full sheet: [VHTR gallery](vhtr/README.md#drawings), [He-3 gallery](he3/README.md#drawings).
+
 ## Why these two sit in one repository
 
 They are the two halves of the same question: what does a self-contained, carbon-free power

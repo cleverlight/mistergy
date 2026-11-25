@@ -2,7 +2,7 @@
 
 Instructions for AI assistants working on this repository.
 
-**Workspace-wide rules** live in [`../AGENTS.md`](../AGENTS.md) - story state machine, story tracking
+**Workspace-wide rules** live in `../AGENTS.md` - story state machine, story tracking
 format, commit policy, git workflow, edit verification, the em dash and en dash ban. Read both: the
 workspace file defines the cross-project rules, this file documents what is different about this
 repository. Document conventions are in [`CODING_STANDARDS.md`](CODING_STANDARDS.md).
@@ -12,7 +12,7 @@ repository. Document conventions are in [`CODING_STANDARDS.md`](CODING_STANDARDS
 Mistergy holds two theoretical engineering design programmes, written as markdown and SVG. See
 [`README.md`](README.md) for the index.
 
-It is the checks-only package [`../AGENTS.md`](../AGENTS.md) describes; this file is authoritative on
+It is the checks-only package `../AGENTS.md` describes; this file is authoritative on
 how far the checks reach, and the documents themselves cover everything they do not.
 
 **`/prod-ready` has a real gate here**: it runs `lint` and `test-jest` and reports Playwright as skipped.
@@ -22,7 +22,7 @@ deployment table gives mistergy `n/a` for both healthchecks and both Playwright 
 live. Do not add an application, a dev server or a deploy target; do extend the checks.
 
 `/fleet-check-updates` also has nothing to upgrade here, because there is no `check-updates` script, as
-[`../AGENTS.md`](../AGENTS.md) says of dependency waves, `/dev-status` and `/open-dev`.
+`../AGENTS.md` says of dependency waves, `/dev-status` and `/open-dev`.
 
 **The checks run with no dependencies, deliberately**, on Node's built-in `node:test` and `node:assert`,
 under the `test-jest` script name the workspace skills look up, and Node strips the TypeScript types

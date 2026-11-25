@@ -96,7 +96,7 @@ As the VHTR set, with the marker string:
 HE-3 PROGRAMME · SYSTEM SET · SHEET n OF 3
 ```
 
-n is A=1, B=2, C=3. Bottom rule disclaimer, 8.5 in faint ink:
+n is A=1, B=2, C=3. A data figure is not one of these sheets. [`he4-photoneutron-spread.svg`](he4-photoneutron-spread.svg) carries the marker `HE-3 PROGRAMME · DATA FIGURE · NOT A SYSTEM SHEET`, and it does not carry the eight-cell strip, the disclaimer below, or a sheet letter. Bottom rule disclaimer, 8.5 in faint ink:
 
 ```
 Preliminary design - every value is an estimate awaiting calculation. All values traced to design/00-summary.md and the linked sections.

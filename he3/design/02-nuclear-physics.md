@@ -2,7 +2,8 @@
 
 This section establishes the nuclear data the whole programme rests on: why helium-4 is the most
 awkward target in the periodic table, where the three photodisintegration channels open and which one
-gives helium-3, why the cross-section is roughly 1.3 mb rather than the 8 mb the concept note assumed,
+gives helium-3, why the measured (γ,n) central values run from 0.8 mb to 2.26 mb while the rate
+tables keep a 1.3 mb working value inside that range, and why the concept note's 8 mb sits above it,
 what photon energy the gamma source should be tuned to, and how large a neutron problem the target
 creates. Every threshold quoted here is derived from tabulated binding energies so the reader can
 check it. The cross-section figures are experimental and, unusually for a light nucleus, genuinely
@@ -139,7 +140,13 @@ tritium, and every photon below 19.814 MeV does nothing at all except deposit do
 apparatus. That is the structural argument for inverse Compton scattering over bremsstrahlung in this
 programme, and it is independent of the flux comparison in
 [05-gamma-source](05-gamma-source.md): a quasi-monochromatic source is not merely more elegant here,
-it is the only way to control what the target actually makes.
+it is the only way to control what the target actually makes. The yield-weighted ratio under the
+continuum is not the factor-of-five threshold row. [12-intensity-limits](12-intensity-limits.md) §6.5
+estimates it at 1.15 tritium per helium-3, close to the 1.2 of the 26 MeV row, under equal channel
+normalisations, a shared dipole envelope and no energy-dependent collection. In that model the
+pure-tritium window is where the cross section has barely risen. The actual continuum ratio awaits
+measured excitation functions and transport. The objection is the loss of direct spectral control
+and the unfolding problem in §4.2; a worse branching ratio is not established here.
 
 ### 2.4 The tritium is not entirely wasted, only very slow
 
@@ -204,10 +211,19 @@ This is why the architecture in [01-overview](01-overview.md) §4.2 makes **sing
 
 ## 4. The giant dipole resonance in helium-4
 
-### 4.1 The peak is about 1.3 mb, not 8 mb
+### 4.1 The cross-section is of order 1 mb, not 8 mb
 
-The (γ,n) cross-section peaks at roughly **1.3 mb near 26-28 MeV**. The concept note used ~8 mb,
-which is a reasonable figure for a medium-mass nucleus and is roughly six times too large here.
+The (γ,n) central values in the 26-28 MeV window run from **0.8 mb to 2.26 mb**. Section 4.3
+lists the EXFOR entry behind each end. The concept note used ~8 mb, which is a reasonable figure
+for a medium-mass nucleus. Against the working value the rate tables still use, and against the
+highest central value in the window:
+
+```
+  8 / 1.3 = 6.15
+  8 / 2.26 = 3.54
+```
+
+Either comparison shows the note was high.
 
 The reason is a sum rule, and it can be checked in three lines. The classical Thomas-Reiche-Kuhn
 dipole sum rule gives the energy-integrated photoabsorption cross-section as
@@ -221,7 +237,7 @@ The entire dipole strength available to helium-4 is 60 MeV·mb, full stop.
 
 | Nucleus | NZ/A | TRK integral (MeV·mb) | GDR centroid | Approximate peak σ |
 |---|---|---|---|---|
-| **⁴He** | **1.0** | **60** | ~26-28 MeV, very broad | **~1.3 mb** for (γ,n) |
+| **⁴He** | **1.0** | **60** | ~26-28 MeV, very broad | **0.8 to 2.26 mb** for (γ,n), §4.3 |
 | ¹²C | 3.0 | 180 | ~23 MeV | ~10 mb |
 | ⁵⁶Fe | 13.9 | 836 | ~18 MeV | ~90 mb |
 | ²⁰⁸Pb | 49.7 | 2,980 | ~13.4 MeV | ~640 mb |
@@ -234,8 +250,10 @@ in a four-nucleon system to keep the strength narrow:
   sigma_peak(total absorption)  ~  2 x 60 / (pi x 10)  =  3.8 mb
 ```
 
-Split between the (γ,p) and (γ,n) channels, that is roughly 1.9 mb each before any correction, and
-the measured (γ,n) peak of ~1.3 mb sits comfortably below it. The shortfall is expected: in
+Split between the (γ,p) and (γ,n) channels, that is roughly 1.9 mb each before any correction.
+The measured (γ,n) central values, 0.8 mb to 2.26 mb, sit around that estimate rather than on one
+side of it. The rate tables keep **1.3 mb** as a working value inside the same range. It is not
+itself an EXFOR point. The shortfall against the sum rule is expected: in
 helium-4 a substantial part of the dipole strength is pushed to very high excitation energy, tens to
 hundreds of MeV, by the short-range nucleon-nucleon correlations and the tensor force that make the
 nucleus so compact in the first place. Less of the sum rule sits in the GDR region than in a heavy
@@ -249,9 +267,14 @@ of NZ/A = 1**, and it cannot be engineered around by any choice of source, targe
 ### 4.2 The experimental situation is genuinely unsettled, and that is an opportunity
 
 It has to be said plainly: the ⁴He(γ,n)³He cross-section in and around the giant dipole resonance is
-**not well determined**. Measurements have disagreed by roughly a factor of two for decades, and the
-disagreement has not converged. The contributing reasons are structural rather than a matter of one
-bad experiment:
+**not well determined**. At 26.5 MeV the two laser-Compton active-target tables differ by the
+factor measured in §4.3:
+
+```
+  2.26 / 0.8 = 2.825
+```
+
+The disagreement has not converged. The contributing reasons are structural rather than a matter of one bad experiment:
 
 | Source of disagreement | Why it bites here |
 |---|---|
@@ -261,14 +284,57 @@ bad experiment:
 | Real versus virtual photons | electron-scattering measurements access the same strength through virtual photons and require a model-dependent conversion |
 | Theory has moved too | ab initio calculations with realistic two- and three-nucleon forces have themselves shifted as the treatment of the continuum improved, so there has been no fixed theoretical anchor to arbitrate |
 
-A factor of two on a 1.3 mb cross-section is a factor of two on every yield figure in this document
-set, so the programme has a direct interest in the answer. More importantly, **it is a legitimate and
-publishable contribution in its own right.** A tunable, quasi-monochromatic, well-calibrated gamma
-source in the 20-30 MeV band pointed at a liquid helium-4 target is close to the ideal instrument for
-settling it, which is why [00-summary](00-summary.md) §1 ranks this third among the things the
-programme should actually do, ahead of production. Facilities of this general type, HIgS and the
-ELI-NP gamma beam system, exist and do this class of measurement; none of them is optimised for
-helium-4 at 26 MeV.
+The canonical yields use the 1.3 mb working value, so they move with whichever scale is right.
+The upper central value against that working value, and the working value against the lower one:
+
+```
+  2.26 / 1.3 = 1.74
+  1.3 / 0.8 = 1.625
+```
+
+Either shift is the same shift on every yield figure in this document set, so the programme has a
+direct interest in the answer. More importantly, **it is a legitimate and publishable contribution
+in its own right.** A tunable, quasi-monochromatic, well-calibrated gamma source in the 20-30 MeV
+band pointed at a liquid helium-4 target is close to the ideal instrument for settling it, which is
+why [00-summary](00-summary.md) §1 ranks this third among the things the programme should actually
+do, ahead of production. Facilities of this general type, HIgS and the ELI-NP gamma beam system,
+exist and do this class of measurement; none of them is optimised for helium-4 at 26 MeV.
+
+### 4.3 The measured spread
+
+The numbers below were read on 2026-11-11 from the IAEA Nuclear Data Section master,
+[`IAEA-NDS/exfor_master` commit `2efecedd`](https://github.com/IAEA-NDS/exfor_master/tree/2efecedd83bd22133350a3e1b15bf74839a1c0c7/exforall). The live EXFOR retrieval at `nds.iaea.org` returned
+HTTP 403, so this is the exchanged master rather than a web session. Every cross-section in the
+table is the DATA column of the named subentry. Journals are the REFERENCE field of that entry.
+Nothing here is taken from memory of a table.
+
+[![4He(gamma,n)3He measurement spread](../diagrams/he4-photoneutron-spread.svg)](../diagrams/he4-photoneutron-spread.svg)
+
+The plot shows angle-integrated central values from 20 to 34 MeV. Dashed traces use the external
+normalisations identified below. That does not establish a shared normalisation with another
+plotted campaign. The horizontal line at 1.3 mb is the working value the rate tables multiply by.
+It is not a point in any of these entries. An "own absolute scale" below means that the entry
+does not identify a shared normalisation with another listed campaign; it is not a proof that
+every systematic error is statistically independent.
+
+| Campaign | EXFOR | What was measured | Scale | Value in or nearest 26-28 MeV |
+|---|---|---|---|---|
+| Shima et al., Phys. Rev. C 72, 044004 (2005), AIST TERAS, laser Compton, 4π TPC | M0680003, TABLE | (γ,n) | own absolute scale | **0.8 mb at 26.5 MeV** (the file writes .8; stat 0.06, sys 0.02). 1.35 mb at 29.8 MeV. Still rising. The entry comment records no peak at 26-27 MeV |
+| Berman, Faul, Meyer and Olson, Phys. Rev. C 22, 2273 (1980), Livermore, positron annihilation in flight, 4π BF3 | L0051002 | neutron yield, (γ,n)+(γ,np) | own absolute scale. Pure (γ,n) only below the 26.1 MeV (γ,np) threshold the entry states | **1.00 mb at 26.301 MeV**. 1.09 mb at 24.302 MeV, below that threshold. The tabulated error is statistical. The entry text puts the systematic uncertainty as large as 15% at about 25.3, 26.3 and 28.3 MeV |
+| Balestra et al., Nuovo Cimento A 38, 145 (1977), Turin, 85 MeV bremsstrahlung, cloud chamber | L0118003, CURVE from Fig. 2 | (γ,n), BRS | own scale as far as the entry shows. ERR-ANALYS says no information | **1.43 mb at 27.4 MeV** |
+| Gorbunov, Phys. Lett. B 27, 436 (1968), Lebedev, cloud chamber | M0489002, CURVE from Fig. 1 | (γ,n) | own scale. Systematic from the photon-beam intensity about 6% | **1.73 mb at 26.5 MeV**. 1.96 mb at 24.5 MeV |
+| Arkatov et al., JETP Lett. 17, 253 (1973), Kharkov, bremsstrahlung | G4076003, CURVE, digitised in the entry by GSYS2.4.7 | (γ,n), BRS | own scale. Statistical errors only | **1.63 mb at 26.8133 MeV** (file value 1.6253) and **1.84 mb at 28.8085 MeV** (file value 1.8391) |
+| Nilsson et al., Phys. Rev. C 75, 014007 (2007), MAX-lab, tagged bremsstrahlung, liquid ⁴He, time of flight | M0708016, TABLE VI | (γ,n), angle-integrated | own absolute scale | **1.61 mb at 26.7 MeV** (stat 0.064, sys 0.287) |
+| Tornow et al., Phys. Rev. C 85, 061001 (2012), HIgS, laser Compton, high-pressure ⁴He-Xe scintillator | L0175002, TABLE | (γ,n) | own absolute scale | **1.77 mb at 27.5 MeV** (total uncertainty +0.07, −0.12). 1.58 mb at 27.0 MeV |
+| Murata et al., Phys. Rev. C 107, 064317 (2023), NewSUBARU, laser Compton, MAIKo TPC | K2755002, TABLE II | (γ,n) | own absolute scale. COMMON systematics: efficiency simulation 10% (ERR-1), incident photon number 4% (ERR-2), target density below 0.1% (ERR-3) | **2.26 mb at 26.5 MeV** (stat 0.25, sys +0.25, −0.24). Highest central value in the window |
+| Malcom, Webb, Shin and Skopik, Phys. Lett. B 47, 433 (1973), Saskatchewan, time of flight | M0485002, CURVE from Fig. 1 | (γ,n) | **external deuteron normalisation.** MONITOR is ²H(γ,n), via Shin et al., Nucl. Phys. A 154, 482 (1970), normalised to Partovi, Ann. Phys. 27, 79 (1964). No shared normalisation with another plotted campaign is established | 2.07 mb at 26 MeV. Plotted dashed |
+| Irish et al., Can. J. Phys. 53, 802 (1975), Toronto, bremsstrahlung time of flight | M0327018 | (γ,n), BRS | **normalised to an earlier Irish measurement.** The entry says the total was obtained by normalising to the cross-section measured by Irish et al., and MONIT-REF is Irish et al., Phys. Rev. C 8, 1211 (1973), EXFOR L0228, a 98-degree differential. STATUS is DEP on M0327002 through M0327007. The earlier measurement is not a separate trace here | 1.84 mb at 27.3 MeV. Plotted dashed |
+
+**One campaign, counted once.** M0626003 (Shima et al. 2001) is STATUS `(SPSDD,M0680003)`, superseded by the 2005 table, and is not a second scale. M0669003 (Nilsson et al., Phys. Lett. B 626, 65, 2005) is the same MAX-lab facility, the same detector description and agreeing numbers (1.613 mb at 27 MeV against 1.61 mb at 26.7 MeV in the 2007 table). The entry does not mark it superseded. Treating the two as one campaign is an inference from that agreement, and the plot uses M0708016. M0998002 (Gorbunov and Spiridonov, JETP 7, 596, 1958) is the same Lebedev cloud-chamber laboratory and method; the 25.0 to 27.5 MeV bin reads 1.705 mb. The entries do not state a shared normalisation constant, and 1958 is not plotted as a second scale. M0047002 (Arkatov et al. 1976) is the same Kharkov linac and is the electric-dipole component, reaction code `,EP,SIG` with `POLAR = 1` (1.56 mb at 26 MeV), not a second total.
+
+**The honest range of central values in the 26-28 MeV window is 0.8 mb to 2.26 mb.** The low end is Shima, M0680003, at 26.5 MeV. The high end is Murata, K2755002, at the same energy. Both are TABLE data from a laser-Compton beam on an active target, and neither entry ties its scale to the other or to the deuteron calculation. Their ratio is 2.26 / 0.8 = 2.825. Berman's 1.00 mb at 26.3 MeV sits inside the range and is a neutron yield above 26.1 MeV. Malcom's 2.07 mb and Irish's 1.84 mb also sit inside it, on scales the entries say are borrowed. The 1.3 mb working value sits inside the range. It is the value [00-summary](00-summary.md) §5 multiplies into n·σ·L, and it is not attributed to any row above.
+
+Subentries that are ratios, differentials, multipole components or data outside this window were read and left off the plot: M0404003 is a (γ,p)/(γ,n) ratio, M0483002 is a differential, M0010002 is a bremsstrahlung (γ,n) total that starts at 40.0 MeV, M0034004 and M0047002 are electric-multipole components, and G4074, M0523002, M0579, M0591 and M0667 are asymmetries, ratios or differentials.
 
 ---
 
@@ -280,7 +346,7 @@ helium-4 at 26 MeV.
 |---|---|---|---|---|---|---|---|
 | **20.6-21 MeV** at threshold | open, 0.8-1.2 MeV excess | just open | closed | near zero, suppressed as (E-E_thr)^(3/2) | ~5 or worse | < 0.32 MeV | 1.06-1.07 GeV |
 | **22-24 MeV** intermediate | open | open, rising | closed below 23.847 | climbing, perhaps 0.3-0.7 mb, awaiting measurement | ~1.4-1.9 | 1.1-2.6 MeV | 1.09-1.14 GeV |
-| **26-28 MeV** near peak | open | open, at peak | open but weak, see §5.3 | ~1.3 mb | ~1.2 | 4.1-5.6 MeV | 1.19-1.23 GeV |
+| **26-28 MeV** near peak | open | open, at peak | open but weak, see §5.3 | 0.8 to 2.26 mb; working value 1.3 mb | ~1.2 | 4.1-5.6 MeV | 1.19-1.23 GeV |
 
 Neutron energies are the kinematic share, E_n ≈ (3/4)(E_γ - 20.578), the three quarters coming from
 the mass ratio of the neutron to the recoiling helium-3. Electron energies use the same inverse
@@ -309,8 +375,9 @@ any photon energy whatsoever.
 
 **Design point 26 MeV, operating band 25-27 MeV.** The reasoning, in order of weight:
 
-1. The (γ,n) cross-section is at or near its 1.3 mb peak. At threshold it is effectively zero, and
-   yield scales linearly with it.
+1. The (γ,n) central values in the 26-28 MeV band run from 0.8 mb to 2.26 mb (§4.3). The design
+   point sits in that band, and the rate tables use the 1.3 mb working value, which is inside the
+   range. At threshold the cross-section is effectively zero, and yield scales linearly with it.
 2. The tritium-to-helium-3 branching is at its best there, roughly 1.2 : 1, against roughly 5 : 1 at
    threshold. Selectivity improves with energy, not against it.
 3. The deuteron channel, though open, is isospin-suppressed and takes little flux (§5.3).
@@ -476,8 +543,12 @@ laser physics, is the argument of [11-alternative-routes](11-alternative-routes.
 
 ## Open questions
 
-- [ ] The ⁴He(γ,n)³He cross-section itself. A factor of two is unresolved between measurement
-      families, and every yield figure in this set scales linearly with it. Resolving it is both a
+- [ ] Which absolute scale is correct for ⁴He(γ,n)³He. §4.3 measures the spread. At 26.5 MeV the
+      two laser-Compton active-target tables differ by 2.26 / 0.8 = 2.825, and the 26-28 MeV central
+      values run from 0.8 mb to 2.26 mb. The residual is the scale itself: neutron efficiency, photon
+      flux, bremsstrahlung unfolding, the Partovi monitor, curve digitisation, and a pure (γ,n)
+      cross-section against the (γ,n)+(γ,np) neutron yield. Every yield figure in this set scales
+      linearly with the 1.3 mb working value until that scale is settled. Resolving it is both a
       programme need and the programme's most defensible scientific deliverable.
 - [ ] The measured ratio σ(γ,p)/σ(γ,n) as a function of photon energy across 20-30 MeV. §2.2 gives a
       phase-space estimate only; the real branching decides how much tritium the facility produces and

@@ -3,7 +3,10 @@
 This is the subsystem the originating concept note did not have. Everything downstream of the laser
 array depends on turning 1.03 µm infrared into photons above the 20.578 MeV (γ,n) threshold, and there
 is exactly one practical way to do that: collide the light with relativistic electrons and take the
-backscattered photons. That requires a GeV-class electron accelerator, which is the largest, most
+backscattered photons. Direct laser bremsstrahlung is costed in
+[12-intensity-limits](12-intensity-limits.md) §6 and is not a second route. [00-summary](00-summary.md)
+§11 does not carry it. It serves no mission in this section: the cross-section measurement needs the
+swept line derived below, and the production mission is already closed. That requires a GeV-class electron accelerator, which is the largest, most
 expensive and most heavily regulated part of the whole machine. This section derives the electron
 energy from the required photon energy, compares the two ways of producing the beam, makes the case
 for the laser-wakefield route in detail because it is where the programme's laser array becomes the

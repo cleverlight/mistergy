@@ -20,18 +20,21 @@ costs were realistic. Stages 3 and 4 do not survive, because the note costed the
 optical component and did not cost the facility at all. See
 [09-roadmap](09-roadmap.md) for what each stage delivers.
 
+The current proof of concept covers stage 0, including the simulator, synthetic training set,
+trained network and bill of materials. Stage 1 and the later hardware stages are costed as a
+reference path.
+
 | Stage | Hardware | Personnel | Other | **Total** | Status of the estimate |
 |---|---|---|---|---|---|
-| **0** Simulation and training | $0 | folded into stage 1 | $0 | **staff time only** | Concept note, retained. Open-source tooling throughout |
-| **1** Proof of concept, 10 beams | $16.7k | $150k (1 FTE × 6 mo) | $3k misc | **~$170k** | **Corrected.** Concept note said ~$12k; its rows sum to $12,200 and omit fine phase actuation. Itemised BOM in [08-proof-of-concept](08-proof-of-concept.md) §5 |
+| **0** Simulation, training and bill of materials | $0 | folded into the reference stage 1 estimate | $0 | **staff time only** | Concept note, retained. Open-source tooling throughout |
+| **1** Reference proof-of-concept bench, 10 beams | $16.7k | $150k (1 FTE × 6 mo) | $3k misc | **~$170k** | **Corrected.** Concept note said ~$12k; its rows sum to $12,200 and omit fine phase actuation. Itemised BOM in [08-proof-of-concept](08-proof-of-concept.md) §5 |
 | **2** 20-beam prototype | $25k | $300k (2 FTE × 6 mo) | - | **~$325k** | Concept note, retained |
 | **3** 100 beams + wakefield stage, hosted | $6-13M | $6-12M | licensing $2-6M | **$12-25M** | **Corrected.** Concept note said $3.075M |
 | **3** 100 beams + wakefield stage, standalone | $6-13M | $6-12M | facility $10-30M, licensing $2-6M | **$40-100M** | **Corrected.** Wide error bars |
 | **4** 500-beam production system | - | - | - | **$60-200M** | **Corrected.** Concept note said $1.5M per unit. Placeholder awaiting costing |
 
-**Cumulative through stage 2: roughly $495,000 over about a year.** That is the whole of the
-programme's cheap, high-confidence portion, and it delivers the alignment controller, the scaling
-law and two or three papers.
+**Reference cost through stage 2: roughly $495,000 over about a year.** That path would deliver
+the alignment controller, the scaling law and two or three papers.
 
 ### Why stage 3 moved by an order of magnitude
 
@@ -54,18 +57,16 @@ order. The other two are not.
   cryogenics are additional to the optical and software team, and they are continuing costs, not
   build costs.
 
-**And the channel count underneath all of it is not settled.** The $4-8M array line, and every stage 3
-and stage 4 total built on it, assumes the originating reference case of 100-500 channels at 0.10 J
-each. [04-laser-array](04-laser-array.md) §2.4 rejects that as a fibre architecture - 0.10 J in 100 fs
+**The array line and the stage 3 and stage 4 totals are cost floors.** They use the $4-8M array cost
+from the originating reference case of 100-500 channels at 0.10 J each.
+[04-laser-array](04-laser-array.md) §2.4 rejects that as a fibre architecture - 0.10 J in 100 fs
 is roughly 100× beyond fibre chirped-pulse amplification, with the B-integral and facet-damage limits
-landing near a ~0.6 mJ ceiling independently - and recommends of order **10⁴ channels at ~1 mJ**
+landing near a ~0.6 mJ ceiling independently - and recommends about **10,000-50,000 channels at ~1 mJ**
 instead, at the same 1-5 kW total average power. **Nothing in the helium-3 verdict moves**, because
 that rests on average power and average power is identical in both cases. What moves is capital, which
 is dominated by channel count: a hundredfold increase in channels is not contained anywhere inside the
-ranges below. Section 04 says so itself and says this section has to absorb it. The restaging has not
-been done and is recorded as the programme's largest open design decision in
-[00-summary](00-summary.md) §3; until it is taken, the stage 3 and stage 4 totals here should be read
-as a floor rather than an estimate.
+ranges below. [00-summary](00-summary.md) §3 records the decision to retain the reference case as the
+cost floor.
 
 The single largest cost lever in the whole programme is whether stage 3 is hosted at an existing
 accelerator facility (fit-out, $2-5M) or built standalone (new vault, $10-30M). That is worth
@@ -370,8 +371,8 @@ second**, or 1.35 × 10¹⁶ helium-3 atoms per year. That is comfortably detect
 and the co-produced 4.29 × 10⁸ n/s is detectable by neutron counting shot by shot. **It is
 an excellent signal for a cross-section measurement and a hopeless quantity of product**, and those
 two statements are the same number viewed from a physics bench and from a commodity market. The
-⁴He(γ,n)³He cross-section is currently uncertain by roughly a factor of two
-([02-nuclear-physics](02-nuclear-physics.md)), so measuring it properly is a genuine contribution and
+⁴He(γ,n)³He cross-section central values in the 26-28 MeV window run from 0.8 mb to 2.26 mb
+([02-nuclear-physics](02-nuclear-physics.md) §4.3), so measuring the scale properly is a genuine contribution and
 one the programme is unusually well placed to make.
 
 ---
@@ -383,10 +384,11 @@ from everything above because **its value does not depend on any nuclear claim b
 
 ### 5.1 Why the confidence is high
 
-- The demonstration costs **$16,700 of hardware and one FTE for six months**
-  ([08-proof-of-concept](08-proof-of-concept.md) §5). Nothing else in this document has that ratio of
-  cost to information.
-- The deliverable is software, so it has no manufacturing cost, no supply chain and no unit economics.
+- The current proof of concept covers the simulator, synthetic training set, trained network and bill
+  of materials. The controller itself is software, with no manufacturing cost, supply chain or unit
+  economics.
+- The reference bench demonstration is estimated at **$16,700 of hardware and one FTE for six months**
+  ([08-proof-of-concept](08-proof-of-concept.md) §5).
 - The applications exist and are funded today, independently of this programme.
 - Success is unambiguous and measurable: the criteria in [09-roadmap](09-roadmap.md) are numeric.
 
@@ -421,7 +423,7 @@ Which uncertainties actually move which conclusion. The striking feature of this
 | Parameter | Plausible range | Effect on the helium-3 verdict | Effect on the gamma-source case |
 |---|---|---|---|
 | Helium-3 market price | $5,000-15,000/g | **None.** The gap is 2,500-12,000× at the ceiling | None |
-| ⁴He(γ,n)³He cross-section | 0.65-2.6 mb (disputed by a factor of ~2) | Moves the ceiling by 2×; the gap remains >10³ | **This uncertainty is the reason to build the source** |
+| ⁴He(γ,n)³He cross-section | 0.8 to 2.26 mb, working value 1.3 mb | At 2.26 mb the canonical shortfall is 1.55 × 10¹¹ | **This uncertainty is the reason to build the source** |
 | Laser-to-gamma conversion | 10⁻⁴ to 10⁻² (a 100× improvement, not plausible) | Still 2.7 × 10⁹ short of the stated target | 100× on flux; decisive for the instrument |
 | Target reacting fraction | 3.14 × 10⁻⁶ gas to 2.83 × 10⁻³ liquid | Already assumes liquid; a 3.5 m path buys 3.5× more | Minor |
 | Array average power | 1-5 kW; 381 MW absorbed needed for 50 g/day | Linear, and the gap is 10⁵ at the ceiling | More power is more flux, linearly |
@@ -454,35 +456,35 @@ of 10¹⁰.
 
 | Metric | Value |
 |---|---|
-| Cost to a demonstrated 10-beam autonomous alignment | **~$170k** |
-| Cost to a demonstrated 20-beam scaling law | **~$495k cumulative** |
+| Reference cost to demonstrate 10-beam autonomous alignment | **~$170k** |
+| Reference cost to demonstrate a 20-beam scaling law | **~$495k cumulative** |
 | Cost to a characterised gamma beam above 20.578 MeV | **$12-100M**, siting-dependent |
 | Cost per gram of helium-3, at the physical ceiling | **$25-118M** |
 | Cost per gram of helium-3, realistic | **~10¹⁴ dollars** ($8.9 × 10¹³ to $4.2 × 10¹⁴) |
 | Reference market price of helium-3 | **~$10,000/g**, bracket $5,000-15,000, volatile |
 | Cost per gram by the lithium-6 route, single unit | **~$210k to $1.0M**, capture-dependent |
 | Cost per gram by the lithium-6 route, ten-unit fleet | **~$84k to $420k** |
-| Highest-confidence asset | the alignment controller, at $16,700 of hardware |
+| Highest-confidence asset | the alignment controller, with reference bench hardware estimated at $16,700 |
 | Honest commercial framing | a gamma-source instrument, sold as beam time and systems |
 
 The programme's economics invert the concept note's. In the note, the cheap early stages were a
 means to the expensive productive one. In fact **the cheap early stages are where nearly all the
 realisable value sits**, the expensive stage buys a scientific instrument rather than a product, and
 the production mission belongs to a different technology entirely. That is a better programme than
-the one originally described, and stage 1 costs about a five-hundredth of stage 4 to find out whether
-its central claim is true.
+the one originally described. The reference stage 1 bench would cost about a five-hundredth of stage
+4 and could test the central control claim in hardware.
 
 ---
 
 ## Open questions
 
-- **What does a supplier actually quote for a femtosecond fibre array with per-channel phase
-  control, and at which channel count?** The $4-8M figure in [section 1](#1-budget-by-stage) is scaled
-  from the concept note's per-channel implication, has never been tested against a vendor, and is
-  priced for 100 channels at 0.10 J - a case [04-laser-array](04-laser-array.md) §2.4 has rejected.
-  The question that needs asking is the route (a) one: what does 10⁴ channels at ~1 mJ cost, with the
-  volume and monolithic-integration discounts that are the core of the ICAN cost argument, and does a
-  staged 10³-channel machine at 1 J price as a useful instrument on the way there?
+- **What would the route (a) fibre array cost at volume?** Pricing for 10,000 and 50,000 channels
+  at ~1 mJ remains unknown, including the effect of volume and monolithic integration on the cost
+  of per-channel phase control. The cost of a 10³-channel machine at 1 J is also unknown. The
+  [section 1](#1-budget-by-stage) budget retains the $4-8M reference case as its cost floor.
+  That estimate is derived from the concept note and remains unverified by suppliers. The
+  programme dropped recosting when it closed the channel-count decision in
+  [00-summary](00-summary.md) §3.
 - **Hosted or standalone for stage 3?** Worth a factor of four on stage 3 capital and therefore the
   largest single lever on the gamma-source business case. Answerable in month 1 by asking.
 - **Is there an agency buyer with a fleet requirement for NRF assay?** This is condition 4 in
@@ -505,7 +507,7 @@ its central claim is true.
   the lithium route's 12-60 g/yr is small enough that segment matters.
 - **Would an open-source release of the controller foreclose the licensing route?** The recommendation
   in [section 5.3](#53-how-the-value-would-be-captured) assumes licence income is not worth
-  protecting. That assumption should be tested before the stage 1 code is published, because it is
+  protecting. That assumption should be tested before the controller code is published, because it is
   not reversible.
 
 ---

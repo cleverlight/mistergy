@@ -1,14 +1,18 @@
 # He-3 Programme - 09 Roadmap
 
-This section sets out the staged path from a ten-laser bench to a 500-element array, giving each
+This section sets out the reference path from a ten-laser bench to a 500-element array, giving each
 stage a goal, a deliverable list, a cost, a timeline and an explicit exit criterion. The staging
 itself is inherited from the originating concept note and survives intact: proof of concept, then
 20 beams, then 100, then 500. What changes is what each stage is *for*. The programme no longer
 advances towards helium-3 production, because [03-feasibility](03-feasibility.md) rules that
-endpoint out by nine to eleven orders of magnitude. It advances instead towards the two things it can
-actually deliver: an autonomous alignment controller for coherently combined laser arrays, and a
-compact high-flux gamma source built on a laser-wakefield stage. The hardware ladder is unchanged.
-The exit criteria are not.
+endpoint out by nine to eleven orders of magnitude. The reference stages describe development of an
+autonomous alignment controller for coherently combined laser arrays and a compact high-flux gamma
+source built on a laser-wakefield stage.
+
+**The current alignment proof of concept ends with the stage 0 simulator, synthetic training set,
+trained network and bill of materials.** Procurement, physical assembly, the manual alignment
+baseline and closed-loop bench measurements were dropped on 25 November 2026. Stage 1 and the later
+hardware stages below document the reference path.
 
 ---
 
@@ -16,7 +20,7 @@ The exit criteria are not.
 
 | Stage | What it is | Duration | Hardware | All-in cost | Exit criterion |
 |---|---|---|---|---|---|
-| **0** | Simulation and training | Months 1-2 | none | staff time only | CNN recovers phase on held-out synthetic data; BOM ordered |
+| **0** | Simulation and training | Months 1-2 | none | staff time only | CNN recovers phase on held-out synthetic data and the BOM is finalised |
 | **1** | Proof-of-concept bench, 10 beams | Months 2-6 | $16.7k | ~$170k | **autonomous phase-locking of 10 beams** |
 | **2** | 20-beam prototype | 3-6 months | ~$25k | ~$325k | coherence held autonomously for over an hour, and a measured scaling law |
 | **GATE** | **Decision gate** | - | - | - | **see [section 6](#6-the-decision-gate-after-stage-2)** |
@@ -44,9 +48,9 @@ also the part with the highest confidence of a useful outcome.
 
 ### Goal
 
-Build and validate the whole software stack before any hardware arrives, so that the four-to-six
-week procurement lead time is spent productively rather than waiting. Everything in this stage is
-open-source tooling and costs nothing but time.
+Use open-source tooling to validate the optical simulator and train and evaluate the phase
+prediction network on synthetic interference patterns. Finalise the bill of materials for the
+reference bench.
 
 ### Deliverables
 
@@ -57,20 +61,20 @@ open-source tooling and costs nothing but time.
   beam count (5 to 10), wavelength, phase error, pointing error, detector noise and background.
 - Trained CNN mapping a single camera frame to per-beam phase estimates. A ResNet-18 class backbone
   is the sensible starting point; inference must fit in the control loop budget.
-- Reinforcement learning environment wrapping the simulator, with the observation, action and reward
-  definitions fixed in code so the stage 1 and stage 2 agents are comparable.
-- Hardware bill of materials finalised, priced and ordered.
+- Hardware bill of materials finalised and priced.
 
 The simulator, the dataset and the trained weights are the stage's real product. See
 [07-ai-control](07-ai-control.md) for the three control approaches and why the supervised CNN comes
-first.
+first. The reference plan also described a reinforcement learning environment to compare controllers
+across hardware stages.
 
 ### Exit criterion
 
 The trained network recovers per-beam phase on a **held-out** synthetic set to better than 0.3 rad
 RMS across 5 to 10 beams, and the simulator reproduces the analytic two-beam fringe spacing and
-contrast to numerical tolerance. If the network cannot do this in simulation, where the labels are
-exact and the noise model is the one it was trained on, it will not do it on a bench.
+contrast to numerical tolerance. The bill of materials is ready for review. If the network cannot
+recover phases in simulation, where the labels are exact and the noise model is the one it was
+trained on, it will not do it on a bench.
 
 **Failure here is cheap and informative.** A simulator that cannot be inverted is a sign that the
 observation is under-determined, which is a design problem to fix in software before $16,700 of
@@ -79,6 +83,8 @@ optics is committed.
 ---
 
 ## 3. Stage 1 - the proof-of-concept bench
+
+Stage 1 is a reference experiment outside the current scope.
 
 **Months 2-6. Hardware $16,700, one FTE, roughly $170k all-in.**
 
@@ -124,7 +130,7 @@ drive electronics add $4,500. The itemised bill of materials is in
 [00-summary](00-summary.md) §9. **Shipping, spares and consumables stay a separate $3,000 line and are
 not hardware**, so the under-$20,000 metric below is met with $3,300 of margin, exactly as
 [08-proof-of-concept](08-proof-of-concept.md) §5 states. The cash actually committed before the bench
-runs is $19,700, which is the number to plan procurement against.
+runs would be $19,700 under that reference plan.
 
 ### Exit criterion
 
@@ -309,7 +315,7 @@ Two practical protections are worth building in from month 1:
 Produce and characterise a quasi-monochromatic photon beam above the 20.578 MeV ⁴He(γ,n)³He
 threshold, by using the array to drive a laser-wakefield electron accelerator and inverse-Compton
 scattering off the resulting beam. Then use that beam to measure the ⁴He(γ,n)³He cross-section,
-which is genuinely disputed at roughly a factor of two and is a legitimate contribution to nuclear
+which at 26.5 MeV differs by 2.26 / 0.8 = 2.825 between the two laser-Compton tables and is a legitimate contribution to nuclear
 data. See [05-gamma-source](05-gamma-source.md) and [02-nuclear-physics](02-nuclear-physics.md).
 
 **The goal is not helium-3 production, and stating a production target here would be dishonest.**
@@ -335,7 +341,7 @@ which the following all become true at once, and none of them appear in the conc
   3.14 × 10⁻⁶ for 10 bar gas over 10 cm against 2.83 × 10⁻³ for liquid helium-4 over a metre. The
   gas target is not worth building; the liquid one brings a cryoplant and a helium inventory.
 
-### The channel count this stage is staged on is not settled
+### The array cost floor
 
 **Every figure in this stage, and in [stage 4](#8-stage-4---500-beam-production-system) below, is
 built on the originating reference case of 100-500 channels at 0.10 J each.**
@@ -343,7 +349,7 @@ built on the originating reference case of 100-500 channels at 0.10 J each.**
 per element is roughly 100× more pulse energy than fibre chirped-pulse amplification delivers, the
 B-integral and facet-damage limits land near a ~0.6 mJ ceiling independently of one another, and
 lengthening the compressed pulse does not rescue it because the amplifier sees the stretched
-nanosecond pulse. Section 04's recommendation is route (a): **of order 10⁴ channels at ~1 mJ**, which
+nanosecond pulse. Section 04's recommendation is route (a): **about 10,000-50,000 channels at ~1 mJ**, which
 holds the array's total average power at the same 1-5 kW.
 
 Three consequences follow, and only the second is comfortable:
@@ -356,14 +362,10 @@ Three consequences follow, and only the second is comfortable:
   controller stated at its strongest.
 - **The capital cost rises substantially.** Capital here is dominated by channel count, and a
   hundredfold increase in channels is not absorbed anywhere inside the ranges below, wide as they
-  are. Section 04 §2.4 says so plainly and says this roadmap and [10-economics](10-economics.md) have
-  to absorb it.
+  are. The same limit applies to the ranges in [10-economics](10-economics.md).
 
-**The ladder below has deliberately not been restaged around route (a).** That is an open decision,
-recorded as the programme's largest open design question in [00-summary](00-summary.md) §3, and taking
-it silently inside a roadmap would hide a change of cost class behind a table. What follows is
-therefore the reference case, labelled as such, and its array cost line should be read as a floor
-rather than an estimate.
+**The ladder below retains the reference case and its array cost line is a floor.** The programme
+closed the restaging decision in [00-summary](00-summary.md) §3.
 
 ### Corrected cost estimate
 
@@ -426,9 +428,9 @@ This is the question the concept note answered with "50-100 grams of He-3 per da
 answering honestly, because it is the whole reason the stage exists in the original plan.
 
 At 500 elements the array reaches 5 kW average and 500 TW peak. That element count is the originating
-reference case, and [04-laser-array](04-laser-array.md) §2.4 recommends of order 10⁴ channels at ~1 mJ
-instead; the total average power is 5 kW either way, so every figure in the table below stands
-whichever case is adopted. See [section 7](#the-channel-count-this-stage-is-staged-on-is-not-settled)
+reference case, and [04-laser-array](04-laser-array.md) §2.4 requires about 50,000 channels at ~1 mJ
+for this 5 kW stage; the total average power is 5 kW either way, so every figure in the table below stands
+for either case. See [section 7](#the-array-cost-floor)
 and [00-summary](00-summary.md) §3. From [00-summary](00-summary.md):
 
 | Quantity | Value |
@@ -487,7 +489,7 @@ written up by the time it is reached.
 | 2 | How control effort scales with element count in coherently combined arrays | optics journal | The extrapolation to 100+ elements, with a measured basis |
 | 2 | Corrective note: why multi-photon photodisintegration of helium-4 does not work | short comment or preprint | Records the reasoning in [03-feasibility](03-feasibility.md) so the next person does not repeat it |
 | 3 | Characterisation of a fibre-array-driven laser-wakefield inverse Compton photon source | accelerator physics journal | The source itself, as an instrument |
-| 3 | Measurement of the ⁴He(γ,n)³He cross-section in the 20-30 MeV region | nuclear physics journal | The genuinely disputed nuclear datum, currently uncertain by roughly a factor of two |
+| 3 | Measurement of the ⁴He(γ,n)³He cross-section in the 20-30 MeV region | nuclear physics journal | The genuinely disputed nuclear datum. At 26.5 MeV the laser-Compton tables differ by 2.26 / 0.8 = 2.825 |
 | 4 | Facility description and user programme, plus user-generated results | facility or instrumentation journal | The source as a shared research capability |
 
 **One proposed paper is withdrawn.** The concept note listed *"Proof-of-Concept Multi-Photon
@@ -502,13 +504,12 @@ atoms, for a reason that does not carry over.
 
 ## 10. Immediate next steps, month 1
 
-These are preserved from the concept note and updated for the corrected mission. None of them costs
-anything but time and the procurement item, and all five can start on day one.
+The current work is simulation and training (§10.2) and finalising the bill of materials (§10.3).
+The other steps describe the reference hardware plan.
 
 ### 10.1 Finalise the laser source
 
-Choose between fibre lasers and diodes for the proof-of-concept bench. The trade is stability
-against cost:
+The reference bench's source choice trades stability against cost:
 
 | Option | Unit cost | Trade |
 |---|---|---|
@@ -525,10 +526,12 @@ where the failure modes are already understood. See [04-laser-array](04-laser-ar
 ### 10.2 Simulate first
 
 Build the Fresnel diffraction simulator, generate 50,000 synthetic training patterns, train the
-baseline CNN. Cost: $0, open-source tooling only. Timeline: 2-3 weeks. This is stage 0 and it runs
-during the procurement lead time rather than after it.
+baseline CNN. Cost: $0, open-source tooling only. Timeline: 2-3 weeks.
 
-### 10.3 Procurement
+### 10.3 Bill of materials and reference procurement
+
+Use this reference parts list to complete the stage 0 bill of materials. Ordering would
+apply only if the hardware stage resumed.
 
 | Item | Quantity |
 |---|---|
@@ -548,8 +551,8 @@ laser are allowed for. The under-$20,000 metric in
 [section 3](#3-stage-1---the-proof-of-concept-bench) is a hardware metric, so it is the $16,700 that
 is measured against it, with $3,300 of margin. The concept note's "~$12,000" omitted the fine
 phase actuators, which are the last two rows above and are not optional; see
-[08-proof-of-concept](08-proof-of-concept.md) §5. **Lead time 4-6 weeks**, which is the constraint
-that sets the whole month 1-2 schedule.
+[08-proof-of-concept](08-proof-of-concept.md) §5. The reference hardware schedule assumes a
+**4-6 week procurement lead time**, which sets its month 1-2 timing if hardware work resumes.
 
 ### 10.4 Form the team
 
@@ -566,7 +569,7 @@ physics, accelerator operations and cryogenics.
 
 ### 10.5 Establish the success criteria document
 
-Write down, before any hardware arrives, the numeric thresholds in
+For a future bench, record the numeric thresholds in
 [section 3](#3-stage-1---the-proof-of-concept-bench) and who decides whether they have been met.
 Weekly check-ins, a monthly written progress report, and a **go/no-go at the end of month 6**
 (moved from the concept note's month 4, for the reason in
@@ -576,7 +579,7 @@ is not a diagnosis.
 
 ### 10.6 Start the stage 3 siting question now
 
-This is an addition to the concept note's list, and it belongs in month 1 rather than at the gate.
+The reference hardware plan places this in month 1 rather than at the gate.
 Whether stage 3 is hosted at an existing accelerator facility or built standalone is worth roughly a
 factor of four on its capital cost, and a licence takes 12-24 months to obtain. Approaching
 candidate host facilities is free, costs a few conversations, and is the difference between a gate
@@ -587,9 +590,12 @@ decision that can be acted on and one that starts a two-year wait. See
 
 ## 11. Schedule summary
 
+The reference schedule shows the hardware work that would follow the software and bill of
+materials. The current scope is the first row.
+
 | Month | Activity |
 |---|---|
-| 1-2 | Stage 0: simulator, dataset, trained CNN, RL environment, BOM ordered |
+| 1-2 | Stage 0: simulator, synthetic dataset, trained CNN, BOM finalised |
 | 2-3 | Hardware arrives; bench assembly, collimation, motorised mounts, camera, control stack |
 | 3-4 | Manual alignment baseline; computer vision pipeline |
 | 4-5 | Controller deployed on live feed; closed-loop alignment |
@@ -629,14 +635,12 @@ hardware and no experiment, and it is not optional.
 - **Answered: 0.10 J per laser per pulse is not achievable from fibre.**
   [04-laser-array](04-laser-array.md) §2.4 works the B-integral and the facet-damage limit
   independently and both land near a ~0.6 mJ ceiling, roughly 100× below the reference case, and
-  lengthening the compressed pulse does not rescue it. The recommendation is route (a), of order 10⁴
-  channels at ~1 mJ, at the same total average power. The stage 2 to stage 3 hardware continuity is
+  lengthening the compressed pulse does not rescue it. The recommendation is route (a), about
+  10,000-50,000 channels at ~1 mJ for 1-5 kW. The stage 2 to stage 3 hardware continuity is
   **not** broken by this - the bench is 5-10 fibre channels either way - and the case for stages 0-2
   as control research is strengthened, because 10⁴ independent phases is the regime in which a
-  learned controller stops being a convenience. **The successor question is live and larger: should
-  the whole ladder be restaged around route (a)?** That is a cost-class decision rather than a
-  technical one, since capital is dominated by channel count, and it is recorded as the programme's
-  largest open design decision in [00-summary](00-summary.md) §3.
+  learned controller stops being a convenience. [00-summary](00-summary.md) §3 records the decision
+  to retain the reference case as the cost floor.
 - **What is the minimum publishable control result?** The gate recommendation in
   [section 6](#6-the-decision-gate-after-stage-2) assumes stage 2 stands alone as a publication. That
   assumption is worth testing against a real venue early, because it is load-bearing for the

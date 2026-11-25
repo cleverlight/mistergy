@@ -11,9 +11,11 @@ Two standing cautions apply to everything below.
 - **Every figure quoted anywhere in `he3/design/` should be traceable to
   [`design/00-summary.md`](design/00-summary.md), and checked against primary data before it is relied
   on.** Nothing in this set has been simulated, measured or built.
-- **The ⁴He(γ,n)³He cross-section is genuinely disputed**, at roughly a factor of two. Do not treat the
-  ~1.3 mb peak used throughout this set as settled. The nuclear data group below says where to see the
-  spread for yourself.
+- **The ⁴He(γ,n)³He cross-section is genuinely disputed.** At 26.5 MeV the two laser-Compton
+  active-target tables differ by 2.26 / 0.8 = 2.825, and the 26-28 MeV central values run from 0.8 mb
+  to 2.26 mb. The 1.3 mb figure used in the rate tables is a working value inside that range, not a
+  settled peak. [02-nuclear-physics](design/02-nuclear-physics.md) §4.3 names the EXFOR subentry
+  behind each end.
 
 ## Nuclear data and evaluated files
 
@@ -44,10 +46,11 @@ Anyone checking this work should start here and work outwards.
   University. Maintains photonuclear compilations and giant dipole resonance parameter systematics that
   are useful for cross-checking the IAEA library.
 
-**On the helium-4 disagreement specifically.** Several measurement campaigns from the 1960s onwards
-report ⁴He(γ,n)³He peak cross-sections that differ by about a factor of two, and a laser-Compton
-photon-beam measurement in the mid-2000s came in substantially below much of the earlier data. The
-disagreement has not been closed. Resolving it is item 3 in the rescoped programme's list of things
+**On the helium-4 disagreement specifically.** The angle-integrated central values read from
+IAEA-NDS/exfor_master commit 2efecedd on 2026-11-11 run from 0.8 mb (Shima et al. 2005, M0680003,
+at 26.5 MeV) to 2.26 mb (Murata et al. 2023, K2755002, at 26.5 MeV). The live EXFOR web retrieval
+returned HTTP 403, so the pull is that master snapshot. Which of those absolute scales is right
+has not been closed. Resolving it is item 3 in the rescoped programme's list of things
 worth doing, and it is one of the few contributions this programme could make that nobody has made
 already.
 

@@ -8,6 +8,14 @@ Three system sheets, hand-authored SVG, committed as source, no build step - the
 | B | [`two-arm-synchronisation.svg`](two-arm-synchronisation.svg) | The drive and scattering arms, and the ~10 fs budget for bringing them back together |
 | C | [`energy-flow.svg`](energy-flow.svg) | Where the energy goes, on a logarithmic axis, and the inversion that saves the machine |
 
+## Data figures
+
+Not system sheets, and not counted in the three above. A data figure carries no eight-cell headline strip and no `SHEET n OF 3` marker.
+
+| Figure | File | What it shows |
+|---|---|---|
+| ⁴He(γ,n) spread | [`he4-photoneutron-spread.svg`](he4-photoneutron-spread.svg) | Angle-integrated central values from the EXFOR subentries in [`../design/02-nuclear-physics.md`](../design/02-nuclear-physics.md) §4.3. Dashed traces use the external normalisations identified there |
+
 ## House style
 
 [`HOUSE-STYLE.md`](HOUSE-STYLE.md) is binding on all three. It is a companion to the VHTR house style

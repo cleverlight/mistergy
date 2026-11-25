@@ -80,9 +80,10 @@ Helium-4 is the worst possible nucleus to attempt this on, and not by a small ma
   7.07 MeV per nucleon. It is also self-conjugate (N = Z) with a good T = 0 ground state, and the E1
   operator for a self-conjugate nucleus is purely isovector, so dipole strength requires an isospin change
   and the whole giant dipole strength sits high in excitation energy, spread across the continuum rather
-  than concentrated in a strong narrow resonance. That is the same physics that makes the peak (γ,n)
-  cross-section approximately 1.3 mb rather than the 8 mb assumed in the concept note. See
-  [02-nuclear-physics](02-nuclear-physics.md).
+  than concentrated in a strong narrow resonance. That is the same physics that puts the measured
+  (γ,n) central values at 0.8 mb to 2.26 mb, with the rate tables using a 1.3 mb working value
+  inside that range, against the 8 mb assumed in the concept note. See
+  [02-nuclear-physics](02-nuclear-physics.md) §4.3.
 
 Reaching 20.578 MeV from 2.35 MeV photons requires nine photons (nine gives 21.15 MeV, which clears
 threshold; the note's ten gives 23.5 MeV). That is a ninth- or tenth-order perturbative amplitude with a
@@ -110,7 +111,7 @@ nine or ten of them. The rate goes as |amplitude|², so the scaling is ε^(2n):
   ε^18 ≈ (2.6 × 10⁻⁸)^18 ≈ 10⁻¹³⁷
 ```
 
-An effective cross-section of order 10⁻¹³⁷ times the single-photon value of 1.3 mb is not a small number,
+An effective cross-section of order 10⁻¹³⁷ times the single-photon working value of 1.3 mb is not a small number,
 it is zero for every operational purpose. This is an order-of-magnitude scaling argument and not a
 calculated cross-section, and it does not need to be right: **the conclusion is unchanged if the estimate
 is wrong by fifty orders of magnitude in the optimistic direction.** That insensitivity is the point. An
@@ -249,7 +250,7 @@ canonical figure because [00-summary](00-summary.md) §4.4 makes it the canonica
 because using the pessimistic figure would only deepen a verdict that is already decided.
 
 **Fraction of gammas that react in the target: 3.14 × 10⁻⁶ to 2.83 × 10⁻³.** Computed as n·σ·L at
-σ = 1.3 mb:
+the working value σ = 1.3 mb:
 
 | Configuration | Number density n | Path L | n·σ·L |
 |---|---|---|---|
@@ -337,10 +338,28 @@ change is forbidden or merely absurd. There are exactly four levers.
 Three of the four are physically bounded and one is merely ridiculous, which is what makes the combination
 decisive.
 
-**Cross-section.** 1.3 mb is a measurement, not a parameter. It is disputed at roughly a factor of two
-(see [02-nuclear-physics](02-nuclear-physics.md) and Open questions below), which is exactly why measuring
-it properly is on the list of things this programme could usefully do. A factor of two, or even a factor of
-ten, does not touch a shortfall of 10⁹ to 10¹¹.
+**Cross-section.** The canonical rate uses the working value 1.3 mb. The measured central values in
+the 26-28 MeV window run from 0.8 mb (EXFOR M0680003, Shima et al. 2005, at 26.5 MeV) to 2.26 mb
+(EXFOR K2755002, Murata et al. 2023, at 26.5 MeV). The rate scales linearly with σ. The labelled
+optimistic row is a conversion efficiency two orders of magnitude better than anything
+[05-gamma-source](05-gamma-source.md) believes is reachable. The 2.76 mb line adds Murata's
+statistical 0.25 mb and positive systematic 0.25 mb in a straight line as a sensitivity envelope,
+not a combined confidence interval. The last line is the factor from 2.26 mb up to the 1.3 b the lever table asks for.
+
+```
+  2.26 / 0.8 = 2.825
+  2.26 / 1.3 = 1.74
+  2.7 × 10¹¹ × 1.3 / 2.26 = 1.55 × 10¹¹
+  2.7 × 10⁹ × 1.3 / 2.26 = 1.55 × 10⁹
+  2.26 + 0.25 + 0.25 = 2.76
+  2.7 × 10¹¹ × 1.3 / 2.76 = 1.27 × 10¹¹
+  2.7 × 10⁹ × 1.3 / 2.76 = 1.27 × 10⁹
+  1.3 / 0.00226 = 575
+```
+
+None of these figures closes the gap. The verdict headline stays the shortfall at the working
+cross-section, **2.7 × 10¹¹**. Measuring the scale properly remains worth doing, and it does not
+change this verdict. [02-nuclear-physics](02-nuclear-physics.md) §4.3 is the survey.
 
 **Target density.** Solid helium-4 exists above roughly 25 bar at low temperature, but it is only about
 1.3 times denser than the liquid at the melting line, and even at GPa pressures it reaches a few times
@@ -387,9 +406,10 @@ delivers before nonlinearity and damage intervene. That is a design problem with
 a physics rejection. **[04-laser-array](04-laser-array.md) §2.4 has since answered it**: the B-integral
 and facet-damage limits both land near a ~0.6 mJ per-channel ceiling, so the recommendation is to hold
 total average power at 1-5 kW and let the channel count float to of order 10⁴ channels at ~1 mJ each.
-Nothing in this assessment moves, because the assessment depends on total average power and that is
-unchanged; what moves is capital cost, which is dominated by channel count. See
-[00-summary](00-summary.md) §3, which carries both cases and records the choice as open.
+The assessment depends on total average power, so it gives the same result in both cases. Channel
+count dominates the difference in capital cost.
+[00-summary](00-summary.md) §3 retains the 100-500-channel reference case as the cost floor and
+records the decision to drop restaging. The larger array remains a technical recommendation.
 
 ### The alignment problem is real, unsolved at scale, and a good target for learned control
 
@@ -406,12 +426,14 @@ fashionable ones:
   with pairwise sensing above roughly 30 to 100 channels), is a high-dimensional, nonlinear inverse
   problem with no closed-form solution, which is the class of problem where learned inverses do well.
 - The forward model is cheap and differentiable, so synthetic training data is effectively free and
-  model-based approaches are available. This is what makes the $16,700 bench in
-  [08-proof-of-concept](08-proof-of-concept.md) a credible way to attack it.
+  model-based approaches are available. The software proof of concept uses that model for training
+  and evaluation. [08-proof-of-concept](08-proof-of-concept.md) retains the $16,700 bench specification
+  and test criteria for reference.
 - The residual after the physics model is exactly the part that is hard to model analytically: thermal
   transients, mount hysteresis, vibration coupling. That residual is what a learned controller is for.
-- Success is measurable without ambiguity. Fringe contrast, encircled energy and phase error RMS are
-  directly observable, so the claim "the controller works" is falsifiable on the bench.
+- The software proof of concept tests phase recovery against known offsets in held-out synthetic
+  images. The reference bench criteria describe how fringe contrast, encircled energy and phase
+  error RMS could test the controller in hardware.
 
 **This work is valuable regardless of what the array is eventually pointed at**, which is the strongest
 argument for doing it first. See [07-ai-control](07-ai-control.md).
@@ -453,7 +475,8 @@ application fits *this* hardware:
 | 4 | **Medical isotope production**, e.g. ¹⁰⁰Mo(γ,n)⁹⁹Mo | 12-25 MeV | correct energy, wrong scale | production e-linacs run 10-40 kW of beam power; this system delivers watts of gamma power at 10⁻⁴ conversion, roughly five orders short |
 
 The first entry has a pleasing recursive quality that should be stated openly: **this assessment had to
-rely on a ⁴He(γ,n)³He cross-section that is disputed at roughly a factor of two, and the instrument the
+rely on the 1.3 mb working value, while the measured central values at 26.5 MeV differ by
+2.26 / 0.8 = 2.825, and the instrument the
 programme would build is the right instrument to measure it.** The gap in the data is real, the measurement
 is a legitimate contribution, and the facility is well suited to making it.
 
@@ -467,8 +490,8 @@ neutron handling has to be designed for in any case. See [06-target-and-capture]
 
 | Strand | Decision | Reasoning |
 |---|---|---|
-| **AI-driven coherent alignment, PoC** | **Go, unchanged** | It is cheap ($16,700 of hardware against a $20,000 cap, [00-summary](00-summary.md) §9), it is the programme's real technical risk, the problem is genuinely unsolved at 100+ elements, and the result is valuable to every laser array regardless of the nuclear endpoint. Nothing in this assessment touches it |
-| **Scaling to 20 and 100 beams** | **Go, gated on the PoC** | The scaling case in the concept note is sound. Retain the go/no-go structure and the success criteria; retarget the milestone from "photodisintegration signal detected" to beam quality and wakefield drive performance |
+| **AI-driven coherent alignment, PoC** | **Go for software and bill of materials** | The simulator, synthetic training set and trained network address a control problem genuinely unsolved at 100+ elements and relevant to every laser array. The $16,700 reference bench estimate and its $20,000 cap are recorded in [00-summary](00-summary.md) §9 |
+| **Scaling to 20 and 100 beams** | **Reference stages gated on PoC results** | The reference path retains the go/no-go structure and success criteria, with beam quality and wakefield drive performance as the 100-beam milestone |
 | **Gamma source design** | **Go** | Single-photon inverse Compton off a 1.06-1.21 GeV wakefield beam. This is the correct use of 100-500 TW at 100 Hz and it is what the programme should be about |
 | **Multi-photon absorption** | **No-go, permanently** | Rejected on nuclear structure in Part 1. Not an engineering difficulty, not addressable by intensity, not worth a line item |
 | **Helium-3 production by this route** | **Do not fund** | Short by 10⁹ to 10¹¹ for thermodynamic reasons. No combination of the four available levers reaches the target |
@@ -492,9 +515,10 @@ programme's most useful finding and it should be treated as a result, not as a c
 
 ### What this means for the roadmap and the budget
 
-The PoC phase and its budget survive intact. The 100-beam phase survives with its milestone rewritten. The
-500-beam "production system" phase, costed in the concept note at $1.5M per unit against a 50-100 g/day
-target, does not survive in that form and should be replaced by a user-facility case for the gamma source.
+The current PoC covers the simulator, synthetic training set, trained network and bill of materials.
+The bench budget belongs to the reference hardware stages. The reference 100-beam phase has a revised
+milestone. The 500-beam "production system" phase in the concept note, costed at $1.5M per unit against
+a 50-100 g/day target, gives way to a user-facility case for the gamma source.
 The cost-per-gram figure in the concept note's success metrics (< $100/g) is not achievable by this route
 at any scale and should be struck rather than revised. See [09-roadmap](09-roadmap.md) and
 [10-economics](10-economics.md).
@@ -506,12 +530,13 @@ at any scale and should be struck rather than revised. See [09-roadmap](09-roadm
 These are the things that could genuinely change some part of this verdict, stated honestly, including the
 ones that would not change it enough to matter.
 
-- [ ] **How large is the ⁴He(γ,n)³He cross-section discrepancy really?** The literature disagrees at
-      roughly a factor of two near the peak, and some older datasets differ by more. This is bounded and
-      would not close a 10⁹ gap even at a factor of ten, so it does not affect the production verdict at
-      all. It does change the instrument case: a real and unresolved disagreement in nuclear data is
-      exactly the kind of thing a new quasi-monochromatic source should be built to settle. Awaiting a
-      proper survey in [02-nuclear-physics](02-nuclear-physics.md).
+- [X] **How large is the ⁴He(γ,n)³He cross-section discrepancy really?** Surveyed in
+      [02-nuclear-physics](02-nuclear-physics.md) §4.3 from IAEA-NDS/exfor_master commit 2efecedd.
+      In the 26-28 MeV window the central values run from 0.8 mb to 2.26 mb, and the two laser-Compton
+      active-target tables at 26.5 MeV differ by 2.26 / 0.8 = 2.825. The canonical shortfall at 2.26 mb
+      is 1.55 × 10¹¹. The labelled optimistic row at the same cross-section is 1.55 × 10⁹. The
+      production verdict is unchanged. Which absolute scale is the right one stays open in section 02,
+      and that is the measurement a quasi-monochromatic source should be built to settle.
 - [ ] **Is there a resonant enhancement mechanism nobody has identified?** The honest answer is that none
       is known, and it is worth being specific about what one would have to look like: a narrow state at
       or near an integer multiple of the drive photon energy, or a nuclear analogue of a dressed-state
@@ -548,8 +573,8 @@ ones that would not change it enough to matter.
       recommendation is route (a): hold total average power at 1-5 kW and total pulse energy at
       10-50 J, and let the channel count float to of order 10⁴ at ~1 mJ each. The 100-500 TW peak power
       the wakefield case depends on is therefore still reached, which is what mattered for this
-      section. What remains open is the programme decision rather than the physics, since the roadmap
-      is still staged on 100-500 channels; it is carried in [00-summary](00-summary.md) §3.
+      section. The programme retained the 100-500-channel reference case as the cost floor and
+      dropped restaging. [00-summary](00-summary.md) §3 records both cases and the decision.
 
 ---
 

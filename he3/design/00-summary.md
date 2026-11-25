@@ -24,10 +24,13 @@ drive are what the programme is now for, and none of them are weakened by the fa
 
 Ranked by confidence that the work is worth doing:
 
-1. **AI-driven coherent beam alignment.** Real, unsolved at scale, demonstrable on a bench costing
-   under $20k, and valuable to any coherent array whatever it is pointed at.
+1. **AI-driven coherent beam alignment.** An unsolved problem at scale and valuable to any coherent
+   array. The current proof of concept covers the simulator, synthetic training set, trained network
+   and bill of materials. The bench hardware specification is retained for reference and comes in
+   under the $20k cap.
 2. **A high-flux quasi-monochromatic gamma source** driven by a fibre-laser-driven wakefield stage.
-3. **Measuring the ⁴He(γ,n)³He cross-section properly**, which is disputed by roughly a factor of two.
+3. **Measuring the ⁴He(γ,n)³He cross-section properly.** At 26.5 MeV the two laser-Compton
+   active-target tables differ by 2.26 / 0.8 = 2.825.
 4. **Helium-3 production.** Not by this route.
 
 ## 2. The reaction
@@ -39,16 +42,20 @@ Ranked by confidence that the work is worth doing:
 | (γ,p) threshold | 19.814 MeV | competing channel, gives **tritium** plus a proton, not helium-3 |
 | (γ,d) threshold | 23.847 MeV | second competing channel, two deuterons; isospin-forbidden for E1 |
 | Energy per reaction at threshold | 3.297 × 10⁻¹² J | 20.578 MeV |
-| Peak (γ,n) cross-section | ~1.3 mb near 26-28 MeV | experimentally disputed by ~2×, see [02](02-nuclear-physics.md) |
+| Measured (γ,n) central values, 26-28 MeV | **0.8 mb to 2.26 mb** | Shima et al., EXFOR M0680003, 0.8 mb at 26.5 MeV, and Murata et al., EXFOR K2755002, 2.26 mb at 26.5 MeV. 2.26 / 0.8 = 2.825. [02](02-nuclear-physics.md) §4.3 |
+| Working (γ,n) cross-section | **1.3 mb** | inside the measured range. Every rate table multiplies by this. It is not itself an EXFOR point |
+| Absolute photon-flux and spectrum precision requirement | **better than a factor of two** | [01-overview](01-overview.md) G-6. The measured discrepancy of 2.825 does not relax this requirement |
 | Recommended operating band | **25-27 MeV**, design point 26 MeV | [02-nuclear-physics](02-nuclear-physics.md) §5 |
 | Products | ³He (stable) + 1 neutron | the neutron is a shielding and activation problem, not a free good |
 
 **Two corrections to the originating concept note, both load-bearing.** It gave the threshold as
 19.8 MeV and the peak cross-section as 8 mb. 19.814 MeV is the *proton* channel, which produces
 tritium rather than helium-3; the helium-3 channel starts 0.76 MeV higher at 20.578 MeV. And helium-4
-is anomalously *weak* in the giant dipole resonance region - roughly 1.3 mb, not 8 mb - because it is
-the most tightly bound light nucleus there is. The 8 mb figure is representative of heavier nuclei.
-Both errors ran in the optimistic direction.
+is anomalously *weak* in the giant dipole resonance region. The measured central values there run
+from 0.8 mb to 2.26 mb, and the rate tables keep a working value of 1.3 mb inside that range. The
+concept note's 8 mb sits above it: 8 / 1.3 = 6.15 against the working value, and 8 / 2.26 = 3.54
+at the highest central value. Helium-4 is the most tightly bound light nucleus there is, and 8 mb
+is representative of heavier nuclei. Both of the concept note's errors ran in the optimistic direction.
 
 **There is no photon energy at which only the helium-3 channel is open.** The proton channel opens
 0.764 MeV lower and stays open everywhere above it, so tritium is always co-produced and the design
@@ -58,31 +65,39 @@ the main reason the recommended band sits high rather than at threshold.
 
 ## 3. Laser array specification
 
-**The array specification is unsettled, and this is the programme's largest open design decision.**
-Two cases are carried below. The reference case is the originating specification; the recommended
-case is what [04-laser-array](04-laser-array.md) concludes is actually buildable. Documents in this
-set still describe the reference case in places, because restaging the roadmap around the recommended
-case has not been done and is not a change to make silently.
+**The originating array reference case stands as the cost floor.** The roadmap and economics use
+that baseline. [04-laser-array](04-laser-array.md) records route (a) as an unadopted technical
+recommendation for fibre. The programme closed the channel-count decision on 25 November 2026
+and dropped the restaging work.
 
-| Parameter | Reference case (originating) | Recommended case ([04](04-laser-array.md) route (a)) |
+| Parameter | Reference case (cost floor) | Technical recommendation ([04](04-laser-array.md) route (a)) |
 |---|---|---|
-| Channel count | 100-500 | **~10⁴** |
+| Channel count | 100-500 | **~10,000-50,000** |
 | Per-channel pulse energy | 0.10 J | **~1 mJ** |
 | Per-channel average power | 10 W | ~0.1 W |
 | Total average power | 1-5 kW | 1-5 kW (unchanged) |
 | Repetition rate | 100 Hz | 100 Hz |
 | Pulse duration | 100 fs | 100 fs |
-| Array pulse energy | 10 J (100 ch) / 50 J (500 ch) | 10 J at 10⁴ channels |
-| Peak power | 100 TW / 500 TW | 100 TW |
-| Buildable as fibre? | **No** | Yes |
+| Array pulse energy | 10 J (100 ch) / 50 J (500 ch) | 10 J (10,000 ch) / 50 J (50,000 ch) |
+| Peak power | 100 TW / 500 TW | 100 TW / 500 TW |
+| Fibre feasibility | **Beyond per-channel limits** | Per-channel pulse energy is in the range assessed for fibre. Array arrangement and alignment remain unverified |
+
+The recommended range is the channel count [04](04-laser-array.md) §2.3 already gives for the two
+array energies. At the nominal ~1 mJ per channel and 100 Hz, 10,000 channels supply 1 kW, not 5 kW:
+
+```
+  10,000 × 0.001 J = 10 J
+  10 J × 100 Hz = 1,000 W
+  50,000 × 0.001 J = 50 J
+  50 J × 100 Hz = 5,000 W
+```
 
 **Why the reference case fails.** 0.10 J in 100 fs per element is roughly 100× more pulse energy than
 fibre chirped-pulse amplification delivers. Section 04 works the B-integral and facet-damage limits
 independently and both land near a ~0.6 mJ ceiling, so the mJ scale is a physical bound rather than an
-effort problem. The total average power is what the energy budget depends on, and it is the same in
-both cases - so **nothing in the feasibility assessment moves** whichever case is adopted. What moves
-is capital cost, which is dominated by channel count, and the alignment problem, which gets much
-harder at 10⁴ independent phases and therefore makes the control work more valuable, not less.
+effort problem. Both cases have the same total average power and give the same feasibility figures.
+Channel count dominates capital cost, and the alignment problem gets harder at 10⁴ independent
+phases, which makes the control work more valuable.
 
 Section 04 also records that the obvious escape - lengthening the compressed pulse - does not work:
 the amplifier sees the stretched nanosecond pulse, so it relieves only the compressor, and it hurts
@@ -140,6 +155,23 @@ The verdict does not move: the shortfall against the target is unchanged at 2.7 
 
 A 1-5 kW array is short of its own stated 50-100 g/day target by a factor of roughly 10⁵ **at the
 thermodynamic floor**, before any efficiency, and by **2.7 × 10¹¹** at the canonical realistic rate.
+That canonical shortfall is computed at the 1.3 mb working value. At the upper measured central
+value, 2.26 mb, the same shortfall and the labelled optimistic case (a conversion efficiency of
+10⁻² in [03-feasibility](03-feasibility.md)) are:
+
+```
+  8 / 1.3 = 6.15
+  8 / 2.26 = 3.54
+  2.26 / 0.8 = 2.825
+  2.7 × 10¹¹ × 1.3 / 2.26 = 1.55 × 10¹¹
+  2.7 × 10⁹ × 1.3 / 2.26 = 1.55 × 10⁹
+  2.26 + 0.25 + 0.25 = 2.76
+  2.7 × 10¹¹ × 1.3 / 2.76 = 1.27 × 10¹¹
+  2.7 × 10⁹ × 1.3 / 2.76 = 1.27 × 10⁹
+```
+
+The 2.76 mb line adds Murata's statistical 0.25 mb and positive systematic 0.25 mb in a straight
+line as a sensitivity envelope, not a combined confidence interval. The headline figure stays 2.7 × 10¹¹.
 
 ### 4.4 Conversion efficiency: which figure is canonical
 
@@ -159,7 +191,7 @@ retained only as an upper bound on the argument, not as a physical estimate.
 | **Liquid He-4 (He-II, ~2 K)** | **2.18 × 10²² /cm³** | 100 cm | **2.83 × 10⁻³** |
 | Liquid He-4 (He-I, 4.2 K, 1 atm) | 1.88 × 10²² /cm³ | 100 cm | 2.44 × 10⁻³ |
 
-Computed as n·σ·L at σ = 1.3 mb. Liquid helium-4 buys three orders of magnitude and is the only
+Computed as n·σ·L at the working value σ = 1.3 mb. Liquid helium-4 buys three orders of magnitude and is the only
 target configuration worth designing around.
 
 **The canonical target is superfluid He-II at about 2 K, not normal liquid at 4.2 K.** An earlier
@@ -247,7 +279,7 @@ One set of figures, so sections 10 and 11 cannot tell different stories.
 | He-3 market price | $1,000-2,000 per litre at STP | 0.135 g/litre, so **$7,400-14,900/g** |
 | He-3 working reference | **~$10,000/g** | approximate and volatile; does not change any verdict. **Quote this, or the band above it, and never a per-litre figure outside $1,000-2,000** |
 | Electricity price | **$50/MWh** sale price | the VHTR's ~$88/MWh LCOE is a **cost**, never a revenue |
-| Proof-of-concept bench | **$16,700** hardware | 08's itemised BOM including the piezo stage; cap $20,000 |
+| Reference proof-of-concept bench | **$16,700** hardware | 08's itemised BOM including the piezo stage; cap $20,000 |
 | Lunar regolith grade | 4-10 ppb by mass in mature mare | **100-250 t of regolith per gram** at full recovery |
 
 The concept note's "~$12,000" bench figure is superseded: its eight rows sum to $12,200 and omit fine
@@ -265,7 +297,7 @@ bar it is.
 | Bar | Value | Applies to |
 |---|---|---|
 | **Full-system combining requirement** | **λ/20 RMS** (51.5 nm at 1.03 µm), target λ/40 | the 100-500 or 10⁴ channel array; gives 0.91 combining efficiency |
-| **Proof-of-concept acceptance** | **< 1 rad RMS, target π/4 rad (λ/8)** | the 5-10 beam bench in [08](08-proof-of-concept.md) |
+| **Reference bench acceptance** | **< 1 rad RMS, target π/4 rad (λ/8)** | the 5-10 beam bench in [08](08-proof-of-concept.md) |
 | **Per-edge sensing requirement** | **0.222 rad RMS (λ/28)** | each pairwise interferogram in the two-tier sensing graph of [07](07-ai-control.md) §9.4 |
 
 The third bar is derived from the first, not independent of it. Measurement errors accumulate as √d
@@ -278,16 +310,36 @@ the per-edge bar above depends on, so they belong here rather than only in the s
 
 | Quantity | Value | Where |
 |---|---|---|
-| Photons per edge to reach 0.222 rad | **~20 detected**, a shot-noise bound | §9.1 |
+| Photons per edge to reach 0.222 rad | **20.3 detected**, a shot-noise bound at unit visibility | §9.1 |
+| Spectral elements across the 2 ps delay range | **17.6** | §9.7 |
+| Photons in one 0.10 J channel | **5.185 × 10¹⁷** | §9.7 |
+| Pick-off fraction for 20.3 photons in each of those elements at unit quantum efficiency | **6.89 × 10⁻¹⁶** | §9.7 |
+| Detected electrons in the unit-visibility shot-plus-read-noise model | **213.1**, 10.5 times the shot-noise floor, with 45 electrons RMS read noise | §9.7 |
+| Detector-input fraction at 0.75 quantum efficiency for that illustrative count in 1,024 pixels | **5.611 × 10⁻¹³**, before upstream transmission loss | §9.7 |
+| Candidate sensor format, 1280SCICAM | **1,280 × 1,024 InGaAs pixels** | §9.7; pinned v6 brochure below |
+| Candidate sensor full-frame rate | **93 frames/s** at 14 bits | §9.7; pinned v6 brochure below |
+| Candidate sensor minimum full well | **38,000 electrons** | §9.7; pinned v6 brochure below |
 | Advantage over a global metric at N = 500 | **1.5 x 10⁶** | §9.1 |
-| Recommended topology | **27 clusters of up to 19, graph depth 2**, top tier sees 27 super-channels | §9.4, §9.6 |
+| Recommended topology | **14 clusters of 19 and 13 of 18, graph depth 2**, 1,121 edges instrumented | §9.4, §9.6 |
 | Routed top-tier edges carrying non-common-path error | **26** | §9.6 |
+| All-neighbour edges on the compact 500-site aperture | **1,422** (923 closure loops) | §9.5 |
 
-**The ~3N nearest-neighbour edge count in §9.5 is the all-neighbour ceiling, not the recommended
-graph.** Instrumenting every neighbour pair on a flat lattice of 500 gives ~1,500 edges and ~1,001
-closure loops; the 27-cluster topology above instruments far fewer and has no top-tier closures. The
-twenty-photon figure ignores read noise, background and visibility loss, and the per-edge error a real
-bench achieves is unmeasured, so both are bounds rather than expectations.
+**The 3N nearest-neighbour count in §9.5 is the interior formula, not the recommended graph.** It is
+exactly 1,500. The compact 500-site aperture has 1,422 edges and 923 closure loops. The 27-cluster
+topology instruments 1,121 edges and has no top-tier closures. The 20.3-photon figure is the
+shot-noise bound: using the 1280SCICAM v6 brochure's maximum read noise of 45 electrons at 20 °C,
+the unit-visibility shot-plus-read-noise model gives 213.1 detected electrons per sample. That model
+omits dark-current noise, background and estimator losses. Visibility loss at the worked points in
+§9.7 stays in the tens of photons, and the per-edge error a real bench achieves is unmeasured.
+The phase bars in the table above do not move. Pixel count alone does not validate the one-row-per-edge
+optical layout, and edge count alone does not establish the least-squares noise improvement.
+
+The candidate sensor specifications are published values from Princeton Infrared Technologies'
+[1280SCICAM brochure, 3110-0006 v6, 30 January
+2020](https://s3.amazonaws.com/jo.www.bucket/princetonirtech/ckeditor_assets/data/76/3110-0006_1280scicam_v6.pdf),
+not measured performance of an acquired camera. The format covers 1,121 edges only under the
+one-row-per-edge assumption; cross-talk, row separation, bad pixels and the optical layout remain
+unverified. The 93 frames/s rate does not guarantee a frame for every 100 Hz shot.
 
 ### 10.2 Delay
 
@@ -321,10 +373,11 @@ fringe order you are in, not that the envelopes have been brought together.
 | Operating band | 25-27 MeV, design point 26 MeV |
 | Tritium co-production | Unavoidable; managed as a branching ratio, never eliminated |
 | Gamma generation | Inverse Compton scattering off a laser-wakefield electron beam |
+| Bremsstrahlung route | **Not carried.** It does not replace inverse Compton |
 | Electron energy | 1.06-1.21 GeV ideal; specify the accelerator to 1.25 GeV |
 | Target | Superfluid He-II at ~2 K (2.18 × 10²² /cm³); gas targets are three orders of magnitude worse |
 | Array architecture | Coherently combined, tiled aperture, actively phase-locked |
-| **Channel count** | **Unsettled.** 04 recommends ~10⁴ × 1 mJ; the roadmap is still staged on 100-500 × 0.10 J |
+| **Channel count** | **Cost floor:** 100-500 × 0.10 J. The roadmap retains this reference case. [04](04-laser-array.md) retains route (a) as a technical recommendation |
 | Alignment control | Learned controller. Camera feedback and no wavefront sensor at PoC scale; **pairwise pick-off sensing on a two-tier graph at full scale**, because a global metric carries only a 1/N share of the information about any one channel. [07](07-ai-control.md) §9 |
 
 ## 12. Intensity, temperature and the commercial ceiling
@@ -367,17 +420,26 @@ threshold and the 500-channel case clears it outright, so the originating therma
 vindicated. The shortfall is entirely in rate, which is fixed by average power, which is the one
 quantity coherent combination cannot increase.
 
-**Direct bremsstrahlung, costed for the first time.** Laser to hot electrons (0.30) to thick-target
-bremsstrahlung (0.50), of which the fraction of energy above threshold is exp(-E_th / T_hot).
+**Direct bremsstrahlung, costed, and not carried.** Laser to hot electrons (0.30) to thick-target
+bremsstrahlung (0.50), of which the fraction of energy above threshold is exp(-E_th / T_hot). That
+chain, using the working photon-energy and constant-cross-section approximations and letting every
+above-threshold photon traverse 1 m of liquid, is about 260x the canonical inverse Compton rate.
+[12](12-intensity-limits.md) §6.4 derives an illustrative isotropic point source at the entrance
+of the 1 m, 20 mm bore, with path-weighted collection 7.83 x 10⁻³. The actual converter's
+energy-resolved collection and delivered rate are awaiting calculation; a broad source is not
+necessarily isotropic.
 
 | Route, at 5 kW average power | Reactions/s | He-3 per year | Shortfall vs 50 g/day |
 |---|---|---|---|
 | Inverse Compton, canonical (§4.2) | 4.29 x 10⁸ | 6.78 x 10⁻⁸ g | 2.7 x 10¹¹ |
-| **Bremsstrahlung** | **1.12 x 10¹¹** | **1.78 x 10⁻⁵ g** | **1.0 x 10⁹** |
+| Bremsstrahlung, isotropic point-source reference in that cell | 8.77 x 10⁸ | 1.39 x 10⁻⁷ g | 1.28 x 10¹¹ |
 
-**About 260x more efficient than inverse Compton at equal average power, and the verdict is
-unchanged.** It also produces a continuum rather than a quasi-monochromatic beam, which disqualifies it
-for the cross-section measurement that is the programme's best surviving justification.
+**About 2x the canonical rate under the isotropic reference, with the production verdict
+unchanged.** The continuum requires spectral unfolding rather than a directly swept line, which is
+why §11 does not carry the route. The p-wave model with equal channel normalisations and a shared
+dipole envelope gives a continuum tritium-to-helium-3 ratio of 1.15, against about 1.2 on the
+26 MeV line (§6.5 of that section). Neither is a measured branching ratio; the continuum result
+also omits energy-dependent collection.
 
 ## 13. Neutron-free routes and array electrical supply
 
@@ -401,7 +463,7 @@ window in either neutron or tritium.
 ⁶Li(γ,n)⁵Li 5.665 MeV, ⁶Li(p,n)⁶Be 5.920 MeV lab, **⁷Li(p,n)⁷Be 1.880 MeV lab**,
 ⁶Li(n,α)³H Q = +4.783 MeV.
 
-**⁶Li(p,α)³He rate.** σ ≈ 200 to 250 mb from S(0) = 3.52 MeV·b, about 180x the 1.3 mb of the current
+**⁶Li(p,α)³He rate.** σ ≈ 200 to 250 mb from S(0) = 3.52 MeV·b, about 180x the 1.3 mb working value of the current
 route. Thick-target yield 3.0 x 10⁻⁴ per 3 MeV proton in enriched ⁶Li metal.
 
 | Configuration | TNSA η | Reactions/s | He-3 per year | Shortfall vs 50 g/day |
@@ -563,8 +625,8 @@ beaten by a fission reactor doing the same job.
 | 05 | [Gamma Source](05-gamma-source.md) | Wakefield acceleration and inverse Compton scattering |
 | 06 | [Target and Capture](06-target-and-capture.md) | Helium-4 target, product separation, neutron handling |
 | 07 | [AI Control](07-ai-control.md) | Alignment as a learning problem; pairwise sampling at full scale |
-| 08 | [Proof of Concept](08-proof-of-concept.md) | The bench, phases, success criteria |
-| 09 | [Roadmap](09-roadmap.md) | Staged path and the decision gate |
+| 08 | [Proof of Concept](08-proof-of-concept.md) | Simulator, synthetic training set, trained network and bill of materials. The bench specification and test criteria are retained for reference. |
+| 09 | [Roadmap](09-roadmap.md) | Reference staged path and the decision gate |
 | 10 | [Economics](10-economics.md) | Budget, cost per gram, the gamma-source framing |
 | 11 | [Alternative Routes](11-alternative-routes.md) | Li-6 breeding, VHTR coupling, spallation, lunar regolith |
 | 12 | [Intensity Limits](12-intensity-limits.md) | What superposition buys, the focusing ceiling, the commercial laser survey, the temperature question |
@@ -577,6 +639,7 @@ beaten by a fission reactor doing the same job.
 ---
 
 **Document status:** living document, updated as assessment progresses.
-**Every value on this page is an estimate awaiting calculation**, apart from the reaction thresholds,
-which are nuclear data. Derivations are in the sections; the arithmetic behind the rate and
-accelerator figures is reproducible from the inputs given here.
+**Design performance and cost figures on this page are estimates awaiting validation.** Nuclear
+data, including the reaction thresholds and measured cross-section range, and published equipment
+specifications are identified above. Derivations are in the sections; the arithmetic behind the rate
+and accelerator figures is reproducible from the inputs given here.

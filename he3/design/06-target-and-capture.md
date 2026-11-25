@@ -41,7 +41,7 @@ The fraction of an incident beam that reacts over a path length L is
 ```
 
 where n is the number density of helium-4 nuclei and σ is the ⁴He(γ,n)³He cross-section. Taking the
-peak value σ = 1.3 mb = 1.3 × 10⁻²⁷ cm²:
+working value σ = 1.3 mb = 1.3 × 10⁻²⁷ cm²:
 
 | Configuration | n (cm⁻³) | L (cm) | n·σ·L arithmetic | Reacting fraction |
 |---|---|---|---|---|
@@ -191,7 +191,7 @@ therefore more photo-reactive than the thing the window contains.**
 
 | Material | (γ,n) threshold | Peak (γ,n) σ, order | n (cm⁻³) | n·σ per cm |
 |---|---|---|---|---|
-| **He-4 (the target)** | **20.578 MeV** | **1.3 mb** | 2.18 × 10²² | **2.8 × 10⁻⁵** |
+| **He-4 (the target)** | **20.578 MeV** | **1.3 mb, working value** | 2.18 × 10²² | **2.8 × 10⁻⁵** |
 | Beryllium | 1.665 MeV | ~1 mb, but open from 1.7 MeV | 1.24 × 10²³ | ~1.2 × 10⁻⁴ |
 | Carbon (C-12) | 18.72 MeV | ~10 mb | ~1.0 × 10²³ | ~1.0 × 10⁻³ |
 | Aluminium (Al-27) | 13.06 MeV | ~25 mb | 6.03 × 10²² | ~1.5 × 10⁻³ |
@@ -433,8 +433,8 @@ apart by energy or timing. Two subtractions work:
   threshold at 19 MeV and contributes a smooth, slowly varying background. Sweeping the inverse
   Compton photon energy from 19 to 23 MeV and looking for a step at 20.578 MeV isolates the helium
   signal by its threshold rather than by subtraction. It is also, not coincidentally, exactly the
-  measurement needed to settle the ⁴He(γ,n)³He cross-section, which is disputed at roughly a factor of
-  two ([02-nuclear-physics](02-nuclear-physics.md)). **The right first experiment for this apparatus
+  measurement needed to settle the ⁴He(γ,n)³He scale. At 26.5 MeV the laser-Compton tables differ by
+  2.26 / 0.8 = 2.825 ([02-nuclear-physics](02-nuclear-physics.md) §4.3). **The right first experiment for this apparatus
   is a threshold scan, and it produces a publishable physics result whether or not any helium-3 is
   ever recovered.**
 

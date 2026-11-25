@@ -146,7 +146,7 @@ literature. Converting through σ(E) = (S/E) exp(-2πη) with a Sommerfeld param
 | 2.0 MeV | 2.34 MeV | 250 mb |
 | 3.0 MeV | 3.50 MeV | 239 mb |
 
-**Of order 200 to 250 mb, against 1.3 mb for ⁴He(γ,n)³He: about 180 times larger.** This is an
+**Of order 200 to 250 mb, against the 1.3 mb working value for ⁴He(γ,n)³He: about 180 times larger.** This is an
 extrapolation of a threshold S-factor to MeV energies and is an order-of-magnitude device rather than
 a measurement; the measured excitation function exists and belongs in the Open questions below.
 
@@ -368,7 +368,7 @@ What does change:
       uncertainty in this section.
 - [ ] **The ⁷Li(γ,t)⁴He cross-section in the 2.468 to 7.251 MeV window is not established here at
       all.** It sits below the giant dipole resonance so it is expected to be small, possibly below
-      the 1.3 mb of the helium-4 route, which would cost the window most of its attraction. Nothing in
+      the 1.3 mb working value of the helium-4 route, which would cost the window most of its attraction. Nothing in
       §2 should be relied on until this number exists.
 - [ ] **TNSA conversion efficiency at 1 kHz is assumed from single-shot literature.** Every quoted
       TNSA efficiency comes from low-repetition-rate experiments with individually mounted foils. A

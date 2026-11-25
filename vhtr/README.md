@@ -13,6 +13,21 @@ A helium-cooled, graphite-moderated reactor using TRISO fuel particles, targetin
 
 The same helium that cools the core drives the turbine directly — no intermediate heat exchanger, no secondary loop. Hard problems are solved with better materials and manufacturing, not more components.
 
+## Drawings
+
+A thumbnail of every sheet in [`diagrams/`](diagrams/). Each image links to the full drawing. The four master plates come first, in sheet order, with the portrait of each plate beside the landscape. The five schematics follow in the order the design sections introduce them.
+
+| Sheet | Landscape | Portrait |
+|---|---|---|
+| 1. [Annotated cutaway](diagrams/master-cutaway-section.svg) | [<img src="diagrams/master-cutaway-section.svg" alt="Sheet 1 of 4, annotated cutaway, landscape" width="260">](diagrams/master-cutaway-section.svg) | [<img src="diagrams/master-cutaway-section-portrait.svg" alt="Sheet 1 of 4, annotated cutaway, portrait" width="150">](diagrams/master-cutaway-section-portrait.svg) |
+| 2. [Scale cascade](diagrams/master-scale-cascade.svg) | [<img src="diagrams/master-scale-cascade.svg" alt="Sheet 2 of 4, scale cascade, landscape" width="260">](diagrams/master-scale-cascade.svg) | [<img src="diagrams/master-scale-cascade-portrait.svg" alt="Sheet 2 of 4, scale cascade, portrait" width="150">](diagrams/master-scale-cascade-portrait.svg) |
+| 3. [Systems board](diagrams/master-systems-board.svg) | [<img src="diagrams/master-systems-board.svg" alt="Sheet 3 of 4, systems board, landscape" width="260">](diagrams/master-systems-board.svg) | [<img src="diagrams/master-systems-board-portrait.svg" alt="Sheet 3 of 4, systems board, portrait" width="150">](diagrams/master-systems-board-portrait.svg) |
+| 4. [Exploded isometric](diagrams/master-isometric-explode.svg) | [<img src="diagrams/master-isometric-explode.svg" alt="Sheet 4 of 4, exploded isometric, landscape" width="260">](diagrams/master-isometric-explode.svg) | [<img src="diagrams/master-isometric-explode-portrait.svg" alt="Sheet 4 of 4, exploded isometric, portrait" width="150">](diagrams/master-isometric-explode-portrait.svg) |
+
+| [Envelope](diagrams/envelope-elevation.svg) | [TRISO particle](diagrams/triso-particle.svg) | [Core cross-section](diagrams/core-cross-section.svg) | [Defence in depth](diagrams/defence-in-depth.svg) | [Brayton cycle](diagrams/brayton-cycle.svg) |
+|---|---|---|---|---|
+| [<img src="diagrams/envelope-elevation.svg" alt="20 m envelope elevation" width="140">](diagrams/envelope-elevation.svg) | [<img src="diagrams/triso-particle.svg" alt="TRISO coated fuel particle" width="140">](diagrams/triso-particle.svg) | [<img src="diagrams/core-cross-section.svg" alt="Annular prismatic core cross-section" width="140">](diagrams/core-cross-section.svg) | [<img src="diagrams/defence-in-depth.svg" alt="Defence in depth, five barriers" width="140">](diagrams/defence-in-depth.svg) | [<img src="diagrams/brayton-cycle.svg" alt="Direct helium Brayton cycle" width="140">](diagrams/brayton-cycle.svg) |
+
 ## Design Documents
 
 | # | Section | Status | Summary |

@@ -156,7 +156,7 @@
     <text class="callbody" x="580" y="866">length and so resolves the fringe order.</text>
     <text class="callbody muted" x="580" y="898">That is a proposal, not a specification. It says which fringe you are</text>
     <text class="callbody muted" x="580" y="914">in, not that the envelopes have been brought together.</text>
-    <text class="callbody muted" x="580" y="940">The photon budget and the fringe visibility are both uncomputed.</text>
+    <text class="callbody muted" x="580" y="940">Photon-budget and fringe-visibility bounds are illustrative, with bench performance unverified.</text>
   </g>
 
   <g>

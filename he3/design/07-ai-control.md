@@ -70,10 +70,10 @@ exactly as hard for a 30 µm spot as for a 1 µm one.
 
 ### 1.3 The disturbance spectrum spans eight decades
 
-Order-of-magnitude figures typical of an optical bench. **None of these has been measured here**;
-measuring the actual spectrum of the proof-of-concept bench is the first Phase 1 deliverable in
-[08-proof-of-concept](08-proof-of-concept.md), because every control bandwidth argument below rests
-on it.
+The control bandwidth estimates below use typical optical bench disturbance levels. Measuring the
+actual spectrum is the first Phase 1 objective for the reference bench in
+[08-proof-of-concept](08-proof-of-concept.md). The current proof of concept is scoped to software
+and the bill of materials, so the spectrum remains unmeasured.
 
 | Disturbance | Band | Typical OPD amplitude | Unity-gain bandwidth needed to suppress it |
 |---|---|---|---|
@@ -88,14 +88,14 @@ is roughly ten times the disturbance frequency. Two consequences follow immediat
 
 - **A 10 Hz camera loop is a thermal-drift controller.** With one sample of latency it can reach a
   unity-gain crossover of perhaps 0.5-1 Hz. It rejects thermal drift and slow convection completely
-  and does essentially nothing to the acoustic band. This is not a defect of the proof of concept, it
-  is a statement of what the proof of concept is testing: the *learning and scaling* hypothesis, not
-  the bandwidth. The bandwidth problem is solved separately and conventionally, by a fast inner loop.
+  and does essentially nothing to the acoustic band. The reference camera loop is for testing the
+  *learning and scaling* hypothesis. The design calls for a separate fast inner loop to handle the
+  higher frequencies.
 - **The last row is fatal to any architecture built on independent lasers.** Two free-running
   single-frequency lasers have a mutual phase that random-walks at their combined linewidth, typically
-  1-2 MHz for DFB diodes and far worse for multimode devices. No camera loop can track that. Every
-  serious coherent array, and the proof of concept, must therefore use one seed split N ways, with
-  per-channel phase actuation. See [08-proof-of-concept](08-proof-of-concept.md) section 2.
+  1-2 MHz for DFB diodes and far worse for multimode devices. No camera loop can track that. The
+  reference bench and the full array therefore both use one seed split N ways and per-channel phase
+  actuation. See [08-proof-of-concept](08-proof-of-concept.md) section 2.
 
 ### 1.4 Human alignment does not scale, and the argument is arithmetic
 
@@ -423,10 +423,9 @@ def generate_interference_pattern(phases, amplitudes, beam_positions_m,
     wave with transverse wavevector k_perp = (2*pi/lambda) * r / f. The complex fields
     are summed and the intensity taken once, at the end.
 
-    Defaults correspond to the proof-of-concept bench in 08-proof-of-concept: a 512 px
-    crop at 3.9 um per pixel, a 750 mm combining lens, and sub-apertures on a ring of
-    40 mm diameter, which puts the finest fringe period at lambda*f/D = 19.3 um, or
-    about 4.9 pixels.
+    The defaults model the reference bench in 08-proof-of-concept. A 512 px crop at
+    3.9 um per pixel, a 750 mm combining lens, and sub-apertures on a ring of 40 mm
+    diameter put the finest fringe period at lambda*f/D = 19.3 um, or about 4.9 pixels.
 
     Args:
         phases: (N,) piston phase of each beam, radians.
@@ -1294,9 +1293,9 @@ firmly into the solved-problem column. What remains:
 Note what has left the list: regressing N phases from one far-field image, which is approach A in §3.1
 and what the originating concept note proposed. That formulation is correct at proof-of-concept scale,
 where §8.3 puts the crossover between 30 and 100 channels, and **it should not be carried into the
-full-array design**. The proof of concept in [08-proof-of-concept](08-proof-of-concept.md) tests the
-learning hypothesis on a camera-only bench, which remains the right experiment; this section is about
-what replaces the camera afterwards.
+full-array design**. The current proof of concept in [08-proof-of-concept](08-proof-of-concept.md)
+covers software and the bill of materials. Section 08 retains the camera-only bench as a reference
+design for testing the learning hypothesis. The pairwise architecture here is for the full array.
 
 ---
 

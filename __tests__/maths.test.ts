@@ -81,18 +81,24 @@ describe('detection', () => {
 });
 
 describe('the design documents', () => {
-    const sections = PROGRAMMES.flatMap((programme) => [
-        ...designSections(programme),
-        `${programme}/design/00-summary.md`,
-    ]);
+    const sections = [
+        ...PROGRAMMES.flatMap((programme) => [
+            ...designSections(programme),
+            `${programme}/design/00-summary.md`,
+        ]),
+        'landscape/timeline.md',
+    ];
 
     const failures: string[] = [];
     let totalChecked = 0;
+    const sectionCoverage = new Map<string, number>();
 
     for (const section of sections) {
+        let checkedInSection = 0;
         for (const line of readLines(section)) {
             const result = checkLine(line.text);
             totalChecked += result.checked.length;
+            checkedInSection += result.checked.length;
             for (const failure of result.failures) {
                 failures.push(
                     `${section}:${line.number}  ${failure.left} = ${failure.right}\n` +
@@ -102,6 +108,7 @@ describe('the design documents', () => {
                 );
             }
         }
+        sectionCoverage.set(section, checkedInSection);
     }
 
     it('state arithmetic that checks out', () => {
@@ -113,5 +120,10 @@ describe('the design documents', () => {
             totalChecked >= MINIMUM_EXPRESSIONS_CHECKED,
             `only ${totalChecked} expressions checked, floor is ${MINIMUM_EXPRESSIONS_CHECKED}`,
         );
+    });
+
+    it('reports arithmetic coverage for every section, including sections with zero matches', (t) => {
+        for (const [section, count] of sectionCoverage) t.diagnostic(`${section}: ${count}`);
+        assert.equal(sectionCoverage.size, sections.length);
     });
 });

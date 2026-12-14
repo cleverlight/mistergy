@@ -151,7 +151,7 @@
 <line x1="20" y1="142" x2="1246" y2="142" stroke="#c8d2d8" stroke-width="1"/>
 <rect x="20" y="116" width="4" height="26" fill="#cf3722"/>
 <text x="36" y="134" font-size="11" font-weight="bold" letter-spacing="1.5" fill="#263238">01 &#8195; PRIMARY CIRCUIT &#8212; DIRECT HELIUM BRAYTON</text>
-<text x="486" y="134" font-size="10" fill="#78909c">One fluid, one loop. No intermediate heat exchanger &#183; no secondary working fluid &#183; no water anywhere in the cycle.</text>
+<text x="486" y="134" font-size="10" fill="#78909c">One fluid, one loop. Dry-cooled heat rejection; no cooling-water circuit in the cycle.</text>
 <text x="1236" y="134" text-anchor="end" font-size="10" font-weight="bold" fill="#78909c">100 MW(th) &#183; 52 kg/s He</text>
 
 <!-- = REACTOR VESSEL + ANNULAR PRISMATIC CORE = -->
@@ -237,7 +237,7 @@
   <line x1="840" y1="652" x2="840" y2="720"/><line x1="870" y1="652" x2="870" y2="720"/><line x1="900" y1="652" x2="900" y2="720"/><line x1="930" y1="652" x2="930" y2="720"/>
 </g>
 <text x="830" y="678" text-anchor="middle" font-size="12" font-weight="bold" fill="#ffffff">PRECOOLER</text>
-<text x="830" y="694" text-anchor="middle" font-size="9" fill="#bcd6ef">air-cooled &#183; 215 &#8594; 35 &#176;C &#183; no water, no cooling tower</text>
+<text x="830" y="694" text-anchor="middle" font-size="9" fill="#bcd6ef">air-cooled &#183; 215 &#8594; 35 &#176;C &#183; dry cooling</text>
 <g stroke="#90a4ae" stroke-width="1.3" marker-end="url(#ahDim)">
   <line x1="740" y1="736" x2="740" y2="728"/><line x1="800" y1="736" x2="800" y2="728"/><line x1="860" y1="736" x2="860" y2="728"/><line x1="920" y1="736" x2="920" y2="728"/>
   <line x1="740" y1="644" x2="740" y2="633"/><line x1="800" y1="644" x2="800" y2="633"/><line x1="860" y1="644" x2="860" y2="633"/><line x1="920" y1="644" x2="920" y2="633"/>
@@ -372,8 +372,8 @@
   <text x="60" y="546">&#10007;&#8194;steam generators</text><text x="248" y="546">&#10007;&#8194;emergency core cooling</text>
   <text x="60" y="560">&#10007;&#8194;secondary circulators</text><text x="248" y="560">&#10007;&#8194;emergency diesel generators</text>
 </g>
-<text x="60" y="578" font-size="8.8" fill="#7a4a44">A PWR&#8217;s secondary side and safety systems are 30&#8211;40% of plant cost. Here they</text>
-<text x="60" y="589" font-size="8.8" fill="#7a4a44">do not exist in any form. That is both the cost argument and the safety argument.</text>
+<text x="60" y="578" font-size="8.8" fill="#7a4a44">This concept omits a secondary loop and its equipment; no cost or safety benefit</text>
+<text x="60" y="589" font-size="8.8" fill="#7a4a44">is established until the plant design and accident analyses are complete.</text>
 
 <!-- = LEGEND = -->
 <rect x="46" y="606" width="374" height="124" rx="3" fill="#fbfcfd" stroke="#cfd8dc" stroke-width="1"/>
@@ -468,9 +468,10 @@
 <rect x="1262" y="434" width="398" height="26" fill="url(#panelHead)"/>
 <line x1="1262" y1="460" x2="1660" y2="460" stroke="#c8d2d8" stroke-width="1"/>
 <rect x="1262" y="434" width="4" height="26" fill="#cf3722"/>
-<text x="1278" y="452" font-size="11" font-weight="bold" letter-spacing="1.2" fill="#263238">03&#8195;TEMPERATURE MARGIN</text>
-<text x="1650" y="452" text-anchor="end" font-size="9.5" fill="#78909c">to the TRISO limit</text>
-<text x="1272" y="474" font-size="9.5" fill="#546e7a">Peak fuel T is a first-principles resistance sum (&#167;05); design target is &lt; 1,200 &#176;C.</text>
+<text x="1278" y="452" font-size="11" font-weight="bold" letter-spacing="1.2" fill="#263238">03&#8195;TEMPERATURE COMPARISON</text>
+<text x="1650" y="452" text-anchor="end" font-size="9.5" fill="#78909c">AGR-2 test condition</text>
+<text x="1272" y="474" font-size="9.5" fill="#546e7a">Normal-operation peak estimate: 1,240 °C.</text>
+<text x="1272" y="485" font-size="9.5" fill="#546e7a">AGR-2 UO2 test: 1,600 °C; not a plant prediction.</text>
 
 <!-- scale column -->
 <rect x="1300" y="490" width="34" height="210" fill="url(#rampVert)" stroke="#90a4ae" stroke-width="0.8"/>
@@ -486,13 +487,13 @@
 
 <!-- 1600 C limit -->
 <line x1="1300" y1="490" x2="1650" y2="490" stroke="#8e1b12" stroke-width="2" stroke-dasharray="7,3"/>
-<text x="1650" y="484" text-anchor="end" font-size="9.5" font-weight="bold" fill="#8e1b12">TRISO COATING FAILURE LIMIT &#8212; 1,600 &#176;C</text>
+<text x="1650" y="484" text-anchor="end" font-size="9.5" font-weight="bold" fill="#8e1b12">AGR-2 TEST CONDITION: 1,600 &#176;C</text>
 
 <!-- target stack -->
 <rect x="1370" y="538.3" width="52" height="161.7" fill="#cf3722" opacity="0.88"/>
 <rect x="1370" y="490" width="52" height="48.3" fill="#fdeceb" stroke="#cf3722" stroke-width="1" stroke-dasharray="3,2"/>
 <text x="1396" y="510" text-anchor="middle" font-size="11" font-weight="bold" fill="#8e1b12">360 &#176;C</text>
-<text x="1396" y="522" text-anchor="middle" font-size="8.5" fill="#a3453b">margin</text>
+<text x="1396" y="522" text-anchor="middle" font-size="8.5" fill="#a3453b">difference</text>
 <text x="1396" y="552" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">1,240 &#176;C</text>
 <text x="1396" y="564" text-anchor="middle" font-size="8.5" fill="#f6cdc8">peak fuel</text>
 <line x1="1370" y1="577.2" x2="1422" y2="577.2" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="4,2"/>
@@ -503,7 +504,7 @@
 <rect x="1450" y="551.7" width="52" height="148.3" fill="#8b98a0" opacity="0.55"/>
 <rect x="1450" y="490" width="52" height="61.7" fill="#f2f4f5" stroke="#78909c" stroke-width="1" stroke-dasharray="3,2"/>
 <text x="1476" y="514" text-anchor="middle" font-size="11" font-weight="bold" fill="#4a5b64">460 &#176;C</text>
-<text x="1476" y="526" text-anchor="middle" font-size="8.5" fill="#78909c">margin</text>
+<text x="1476" y="526" text-anchor="middle" font-size="8.5" fill="#78909c">difference</text>
 <text x="1476" y="566" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#ffffff">1,140 &#176;C</text>
 <text x="1476" y="578" text-anchor="middle" font-size="8.5" fill="#ffffff">peak fuel</text>
 <line x1="1450" y1="590.6" x2="1502" y2="590.6" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="4,2"/>
@@ -520,10 +521,10 @@
 <text x="1516" y="630" font-size="9" fill="#78909c">core inlet 580 &#176;C</text>
 <line x1="1334" y1="700" x2="1512" y2="700" stroke="#e0e5e8" stroke-width="0.8"/>
 <text x="1516" y="703" font-size="9" fill="#78909c">compressor inlet 35 &#176;C</text>
-<text x="1516" y="652" font-size="9" fill="#455a64">Trading 100 &#176;C of core</text>
-<text x="1516" y="664" font-size="9" fill="#455a64">outlet buys 100 &#176;C of</text>
-<text x="1516" y="676" font-size="9" fill="#455a64">margin and costs 4</text>
-<text x="1516" y="688" font-size="9" fill="#455a64">points of efficiency.</text>
+<text x="1516" y="652" font-size="9" fill="#455a64">At 850 &#176;C outlet, modelled</text>
+<text x="1516" y="664" font-size="9" fill="#455a64">peak fuel is 100 &#176;C lower,</text>
+<text x="1516" y="676" font-size="9" fill="#455a64">while cycle efficiency falls</text>
+<text x="1516" y="688" font-size="9" fill="#455a64">by 4 percentage points.</text>
 
 <!-- ============================================================ -->
 <!--  PANEL 04 : DECAY HEAT vs RCCS                               -->
@@ -532,9 +533,9 @@
 <rect x="20" y="752" width="398" height="26" fill="url(#panelHead)"/>
 <line x1="20" y1="778" x2="418" y2="778" stroke="#c8d2d8" stroke-width="1"/>
 <rect x="20" y="752" width="4" height="26" fill="#0f7a6c"/>
-<text x="36" y="770" font-size="11" font-weight="bold" letter-spacing="1.2" fill="#263238">04&#8195;DECAY HEAT vs PASSIVE REMOVAL</text>
-<text x="408" y="770" text-anchor="end" font-size="9.5" fill="#78909c">DLOFC</text>
-<text x="30" y="792" font-size="9" fill="#546e7a">Fit P = 1.8 t<tspan font-size="7" dy="-3">&#8722;0.346</tspan><tspan dy="3"> MW (t in hours) through the &#167;05 values, clamped to 6.5 MW at shutdown.</tspan></text>
+<text x="36" y="770" font-size="11" font-weight="bold" letter-spacing="1.2" fill="#263238">04&#8195;DECAY-HEAT ESTIMATE vs RCCS TARGET</text>
+<text x="408" y="770" text-anchor="end" font-size="9.5" fill="#78909c">illustrative DLOFC case</text>
+<text x="30" y="792" font-size="9" fill="#546e7a">Illustrative fit through preliminary &#167;05 values; not a validated accident analysis.</text>
 
 <g stroke="#eceff1" stroke-width="1">
   <line x1="66" y1="916.9" x2="392" y2="916.9"/><line x1="66" y1="897.7" x2="392" y2="897.7"/><line x1="66" y1="878.6" x2="392" y2="878.6"/>
@@ -556,7 +557,7 @@
 <text x="72" y="808" font-size="9.5" font-weight="bold" fill="#cf3722">6.5 MW at shutdown (6.5%)</text>
 <text x="100" y="857" font-size="8.5" font-weight="bold" fill="#7a4a1f">energy buffered</text>
 <text x="100" y="867" font-size="8.5" font-weight="bold" fill="#7a4a1f">by the graphite</text>
-<text x="390" y="886" text-anchor="end" font-size="8.5" font-weight="bold" fill="#0f7a6c">RCCS passive removal &#8776; 2.4 MW (radiative)</text>
+<text x="390" y="886" text-anchor="end" font-size="8.5" font-weight="bold" fill="#0f7a6c">illustrative RCCS heat-removal target ~2.4 MW</text>
 <text x="236" y="814" font-size="8.5" fill="#7a5a4a">1.5 h &#8212; 200 t graphite +100 &#176;C</text>
 <text x="236" y="824" font-size="8.5" fill="#7a5a4a">at the initial 6.5 MW</text>
 <line x1="66" y1="936" x2="392" y2="936" stroke="#607d8b" stroke-width="1.2"/>
@@ -578,8 +579,8 @@
 </g>
 <text x="229" y="959" text-anchor="middle" font-size="9.5" fill="#455a64">time after shutdown &#8212; hours, log scale &#160;(0.01 h = 36 s; 168 h = 1 week)</text>
 <text x="36" y="869" text-anchor="middle" font-size="9.5" fill="#455a64" transform="rotate(-90,36,869)">decay heat, MW(th)</text>
-<text x="30" y="972" font-size="8.5" fill="#78909c">By the time decay heat falls below what the RCCS removes unaided, the graphite has</text>
-<text x="30" y="981" font-size="8.5" fill="#78909c">absorbed the difference &#8212; and nothing at all was asked of an operator.</text>
+<text x="30" y="972" font-size="8.5" fill="#78909c">The crossover and transient fuel temperatures depend on design-specific analysis,</text>
+<text x="30" y="981" font-size="8.5" fill="#78909c">including RCCS capacity, heat transfer and fuel-retention behaviour.</text>
 
 <!-- ============================================================ -->
 <!--  PANEL 05 : PASSIVE SAFETY STACK                             -->
@@ -588,8 +589,8 @@
 <rect x="434" y="752" width="812" height="26" fill="url(#panelHead)"/>
 <line x1="434" y1="778" x2="1246" y2="778" stroke="#c8d2d8" stroke-width="1"/>
 <rect x="434" y="752" width="4" height="26" fill="#4c3a91"/>
-<text x="450" y="770" font-size="11" font-weight="bold" letter-spacing="1.2" fill="#263238">05&#8195;PASSIVE SAFETY &#8212; THREE INDEPENDENT MECHANISMS, EACH ON ITS OWN TIMESCALE</text>
-<text x="1236" y="770" text-anchor="end" font-size="9.5" fill="#78909c">log time, 0.1 s &#8594; 1 year</text>
+<text x="450" y="770" font-size="11" font-weight="bold" letter-spacing="1.2" fill="#263238">05&#8195;PASSIVE RESPONSE DESIGN TARGETS</text>
+<text x="1236" y="770" text-anchor="end" font-size="9.5" fill="#78909c">illustrative mechanisms; analysis remains open</text>
 
 <g stroke="#eceff1" stroke-width="1">
   <line x1="636.5" y1="800" x2="636.5" y2="932"/><line x1="772.4" y1="800" x2="772.4" y2="932"/><line x1="908.4" y1="800" x2="908.4" y2="932"/>
@@ -597,21 +598,21 @@
 </g>
 
 <rect x="560" y="806" width="152.9" height="32" rx="2" fill="#cf3722"/>
-<text x="566" y="820" font-size="9.5" font-weight="bold" fill="#ffffff">instant, unstoppable</text>
+<text x="566" y="820" font-size="9.5" font-weight="bold" fill="#ffffff">prompt feedback to be modelled</text>
 <text x="566" y="832" font-size="8.5" fill="#f7cfc9">&#8722;2 to &#8722;5 &#215;10&#8315;&#8309; &#916;k/k per &#176;C</text>
 <text x="444" y="820" font-size="10.5" font-weight="bold" fill="#cf3722">1 &#183; DOPPLER</text>
 <text x="444" y="832" font-size="8.5" fill="#78909c">nuclear physics</text>
 
 <rect x="712.9" y="850" width="325.4" height="32" rx="2" fill="#a9702f"/>
-<text x="719" y="864" font-size="9.5" font-weight="bold" fill="#ffffff">hours of buffering &#8212; 3.6 &#215; 10&#8312; J/&#176;C over 150&#8211;250 t of graphite</text>
-<text x="719" y="876" font-size="8.5" fill="#f3ddc4">36 GJ per 100 &#176;C; the core cannot heat quickly even with zero cooling</text>
+<text x="719" y="864" font-size="9.5" font-weight="bold" fill="#ffffff">graphite heat capacity estimate: 3.6 &#215; 10&#8312; J/&#176;C</text>
+<text x="719" y="876" font-size="8.5" fill="#f3ddc4">transient temperatures require design-specific accident analysis</text>
 <text x="444" y="864" font-size="10.5" font-weight="bold" fill="#a9702f">2 &#183; GRAPHITE</text>
 <text x="444" y="876" font-size="8.5" fill="#78909c">thermal capacitance</text>
 
 <rect x="908.4" y="894" width="301.6" height="32" rx="2" fill="#0f7a6c"/>
 <polygon points="1210,894 1236,910 1210,926" fill="#0f7a6c"/>
-<text x="914" y="908" font-size="9.5" font-weight="bold" fill="#ffffff">indefinite &#8212; natural draft, 20 m chimney</text>
-<text x="914" y="920" font-size="8.5" fill="#b8e0d8">no pumps, no valves, no power; air is always available</text>
+<text x="914" y="908" font-size="9.5" font-weight="bold" fill="#ffffff">proposed natural-draught RCCS, 20 m chimney</text>
+<text x="914" y="920" font-size="8.5" fill="#b8e0d8">heat-removal capacity and failure modes need analysis</text>
 <text x="444" y="908" font-size="10.5" font-weight="bold" fill="#0f7a6c">3 &#183; AIR RCCS</text>
 <text x="444" y="920" font-size="8.5" fill="#78909c">buoyancy</text>
 
@@ -628,8 +629,8 @@
 </g>
 <text x="444" y="953" font-size="9" fill="#90a4ae">time after event &#8594;</text>
 <g>
-  <text x="444" y="966" font-size="9.5"><tspan font-weight="bold" fill="#b7271a">No operator action.</tspan>&#8195;<tspan font-weight="bold" fill="#b7271a">No AC power.</tspan>&#8195;<tspan font-weight="bold" fill="#b7271a">No water.</tspan>&#8195;<tspan font-weight="bold" fill="#b7271a">No valves.</tspan></text>
-  <text x="444" y="978" font-size="9.5" fill="#455a64">The three mechanisms overlap in time and none of them can be switched off &#8212; each is a material property or a geometry, not a system.</text>
+  <text x="444" y="966" font-size="9.5" fill="#b7271a" font-weight="bold">This concept sheet does not establish accident response or operator action.</text>
+  <text x="444" y="978" font-size="9.5" fill="#455a64">Transient, fuel-retention and heat-removal analyses remain open.</text>
 </g>
 
 <!-- ============================================================ -->
@@ -658,12 +659,12 @@
 <g font-size="8.5" fill="#ffffff" text-anchor="middle" opacity="0.95">
   <text x="1358.5" y="853">$326M</text><text x="1439.5" y="855">$349M</text><text x="1520.5" y="893">$218M</text><text x="1601.5" y="906">$180M</text>
 </g>
-<polyline points="1358.5,820.9 1439.5,824.6 1520.5,860.6 1601.5,877.9" fill="none" stroke="#0f7a6c" stroke-width="2.4"/>
+<polyline points="1358.5,821.386 1439.5,825.282 1520.5,857.303 1601.5,868.298" fill="none" stroke="#0f7a6c" stroke-width="2.4"/>
 <g fill="#ffffff" stroke="#0f7a6c" stroke-width="2.2">
-  <circle cx="1358.5" cy="820.9" r="4.5"/><circle cx="1439.5" cy="824.6" r="4.5"/><circle cx="1520.5" cy="860.6" r="4.5"/><circle cx="1601.5" cy="877.9" r="4.5"/>
+  <circle cx="1358.5" cy="821.386" r="4.5"/><circle cx="1439.5" cy="825.282" r="4.5"/><circle cx="1520.5" cy="857.303" r="4.5"/><circle cx="1601.5" cy="868.298" r="4.5"/>
 </g>
 <g font-size="9" font-weight="bold" fill="#0f7a6c" text-anchor="middle">
-  <text x="1358.5" y="812">$88</text><text x="1439.5" y="816">$85</text><text x="1520.5" y="852">$56</text><text x="1601.5" y="869">$42</text>
+  <text x="1358.5" y="813.386">$87.59</text><text x="1439.5" y="817.282">$84.45</text><text x="1520.5" y="849.303">$58.63</text><text x="1601.5" y="860.298">$49.76</text>
 </g>
 <line x1="1318" y1="930" x2="1642" y2="930" stroke="#607d8b" stroke-width="1.2"/>
 <line x1="1318" y1="806" x2="1318" y2="930" stroke="#607d8b" stroke-width="1.2"/>
@@ -777,7 +778,7 @@
   <rect x="838" y="1040" width="90" height="46" rx="3" fill="#e8f4f1" stroke="#0f7a6c" stroke-width="1.2"/>
   <text x="883" y="1056" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0b6155">DRY BAY</text>
   <text x="883" y="1068" text-anchor="middle" font-size="8.5" fill="#0b6155">2 years&#8217; buffer</text>
-  <text x="883" y="1080" text-anchor="middle" font-size="8.5" fill="#0b6155">no water pool</text>
+  <text x="883" y="1080" text-anchor="middle" font-size="8.5" fill="#0b6155">dry-cask buffer</text>
 
   <rect x="942" y="1040" width="86" height="46" rx="3" fill="#eceff1" stroke="#607d8b" stroke-width="1.2"/>
   <text x="985" y="1056" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#455a64">REPOSITORY</text>
@@ -836,7 +837,7 @@
 <rect x="1258" y="1044" width="212" height="30" fill="#8fa8bd"/>
 <text x="1164" y="1063" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#ffffff">47 MW(e) &#183; 47%</text>
 <text x="1364" y="1059" text-anchor="middle" font-size="9.5" fill="#ffffff">53 MW rejected to air</text>
-<text x="1364" y="1070" text-anchor="middle" font-size="8.5" fill="#e7edf2">precooler, 215 &#8594; 35 &#176;C, no water</text>
+<text x="1364" y="1070" text-anchor="middle" font-size="8.5" fill="#e7edf2">precooler, dry-cooled 215 &#8594; 35 &#176;C</text>
 <g stroke="#607d8b" stroke-width="1"><line x1="1070" y1="1074" x2="1070" y2="1079"/><line x1="1170" y1="1074" x2="1170" y2="1079"/><line x1="1270" y1="1074" x2="1270" y2="1079"/><line x1="1370" y1="1074" x2="1370" y2="1079"/><line x1="1470" y1="1074" x2="1470" y2="1079"/></g>
 <g font-size="9" fill="#607d8b" text-anchor="middle"><text x="1420" y="1099">MW(th)</text><text x="1070" y="1089">0</text><text x="1170" y="1089">25</text><text x="1270" y="1089">50</text><text x="1370" y="1089">75</text><text x="1470" y="1089">100</text></g>
 <text x="1070" y="1039" font-size="9" fill="#546e7a">100 MW(th) core, drawn to scale &#8212; the whole plate is one bar wide</text>
@@ -906,5 +907,5 @@
   <text x="1460" y="1216" font-size="8.5" font-weight="bold" letter-spacing="1" fill="#78909c">CIVIL</text>
   <text x="1460" y="1228" font-size="9.5" font-weight="bold" fill="#eceff1">below-grade pre-cast cavity</text>
 </g>
-<text x="20" y="1250" font-size="8.5" fill="#90a4ae">All values from design/00-summary.md and the linked sections (&#167;03 core, &#167;04 neutronics, &#167;05 thermal-hydraulics, &#167;07 safety, &#167;08 power conversion, &#167;09 hydrogen, &#167;10 fuel cycle, &#167;11 siting, &#167;12 economics). Preliminary design &#8212; every number is an estimate awaiting calculation.</text>
+<text x="20" y="1250" font-size="8.5" fill="#90a4ae">Preliminary concept. Model inputs and operating targets need validation; accident response and fuel retention are not established.</text>
 </svg>

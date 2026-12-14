@@ -16,9 +16,9 @@ TRISO (TRi-structural ISOtropic) is a coated fuel particle: a uranium oxide kern
 | SiC | β-SiC (CVD) | 35 μm | 850 μm |
 | OPyC | Dense PyC | 40 μm | 930 μm |
 
-**Kernel diameter: 500 μm.** Larger than the 425 μm kernel used in HALEU designs, specifically to compensate for the lower enrichment of LEU. A larger kernel provides more uranium and more U-235 per particle at the same enrichment. This is the correct direction of adjustment for LEU fuel.
+**Kernel diameter assumption, 500 μm.** The proposed kernel and coating combination needs its own irradiation and performance evidence.
 
-**Enrichment: 4.8% ²³⁵U.** Approaching the 5% LEU limit to maximise fissile loading while maintaining the non-proliferation constraint. This is a deliberate choice — every fraction of a percent of enrichment below the limit is useful fissile material left on the table.
+**Enrichment assumption, 4.8% ²³⁵U.** The project selected a ceiling below 5%. This design choice alone establishes neither fuel availability nor a safeguards assessment.
 
 **Buffer layer: 100 μm.** Slightly thicker than some heritage designs to accommodate the increased fission gas production from the larger kernel over the target burnup of 80–100 GWd/tHM. The buffer absorbs fission gases (Kr, Xe) released from the kernel and accommodates kernel swelling without stressing the SiC layer.
 
@@ -26,12 +26,12 @@ TRISO (TRi-structural ISOtropic) is a coated fuel particle: a uranium oxide kern
 
 ### Why TRISO Works at These Conditions
 
-At 80–100 GWd/tHM and peak fuel temperatures well below 1600 °C (the design maintains substantial margin):
-- SiC layer retains structural integrity and contains fission products
-- Fission gas pressure in the buffer remains within SiC pressure vessel limits
-- PyC layers remain well-bonded
+At the proposed 80-100 GWd/tHM discharge burnup and calculated normal-operation temperatures, performance would depend on the selected kernel, coating process, irradiation history and exposure conditions. These outcomes have not been demonstrated for the proposed fuel specification:
+- SiC layer integrity and fission-product release require qualification tests
+- Buffer gas pressure and kernel swelling require fuel-performance analysis
+- PyC layer integrity requires manufacturing and irradiation evidence
 
-The US NRC-qualified TRISO programme (BWXT) has demonstrated coating integrity to ~170 GWd/tHM in irradiation tests — our target burnup has significant margin below this demonstrated limit.
+AGR-1 irradiation results are relevant fuel-performance evidence, but do not establish an NRC-qualified status or a transferable 170 GWd/tHM limit for this specification. The proposed burnup remains a target pending a defined fuel design and qualification basis. See the [AGR-1 irradiation paper](https://inl.elsevierpure.com/en/publications/irradiation-performance-of-agr-1-high-temperature-reactor-fuel/) and the [EPRI fuel qualification report](https://restservice.epri.com/publicdownload/000000003002015750/0/Product) for programme-specific scope.
 
 ## Fuel Compact
 
@@ -41,9 +41,9 @@ TRISO particles are embedded in a **cylindrical graphite matrix compact**. The c
 
 | Parameter | Value | Notes |
 |---|---|---|
-| Diameter | 12.5 mm | GT-MHR heritage; compatible with standard handling |
-| Length | 49 mm | GT-MHR heritage; ~3.9:1 aspect ratio |
-| TRISO packing fraction | 35% by volume | Well within fabrication limits; ~40% is practical max |
+| Diameter | 12.5 mm | Scenario dimension, handling compatibility unverified |
+| Length | 49 mm | Scenario dimension, ~3.9:1 aspect ratio |
+| TRISO packing fraction | 35% by volume | Assumed, fabrication limits unverified |
 | Matrix material | Nuclear-grade graphite | IG-110 equivalent; same low-Li spec as moderator |
 
 At 35% packing fraction with 500 μm kernels at 4.8% enrichment:
@@ -81,7 +81,7 @@ The compact positions provide geometric regularity for neutronics (uniform moder
 
 **Manufacturing route:** Additive graphite block (binder jetting of IG-110 grade powder, sintered) with the TPMS coolant void and compact seat geometry defined in the print. Compact insertion at fuel fabrication.
 
-This is manufacturable with advancing but near-term additive graphite capability. It captures most of the heat transfer benefit of TPMS while using a proven fuel compact form.
+Manufacturability, graphite properties after printing and compatibility with fuel compact insertion remain to be demonstrated. No heat-transfer benefit for this block has yet been measured.
 
 ### Generation 2: Distributed TRISO in TPMS Solid Domain
 
@@ -111,9 +111,9 @@ Peak fuel temperature in Gen 2 is lower than Gen 1 for the same thermal power, b
 
 ## Fission Product Retention
 
-Under normal operating conditions (peak fuel temperature ~1,140–1,240 °C depending on core outlet temperature — well below the 1,600 °C limit), TRISO coatings retain essentially all fission products within the particle. The SiC layer is the primary barrier for metallic fission products (Cs, Sr, Ag); the PyC layers contain fission gases.
+The current thermal model estimates peak fuel temperatures of ~1,140-1,240 °C, but its inputs and coupled core analysis remain preliminary. AGR-2 tests show that retention at 1,600 °C varies by fuel kernel and isotope: two UO₂ compacts exhibited caesium release from particles with failed SiC during the test, while the tested UCO compacts did not show failed SiC. This evidence does not establish a universal failure threshold or retention fraction for the proposed fuel. See the [AGR-2 safety-test results](https://doi.org/10.1016/j.nucengdes.2017.08.006).
 
-The design margin — ~1,240 °C peak fuel temperature (at 950 °C outlet) vs. 1,600 °C failure threshold — gives 360 °C of headroom; at the FOAK 850 °C outlet the margin is 460 °C. This is the margin that justifies the walk-away safety case: even in a depressurised loss-of-forced-cooling accident, the graphite thermal mass and RCCS ensure peak temperatures never approach the failure threshold (§07).
+Subtracting the preliminary normal-operation estimate from 1,600 °C gives a nominal temperature difference of 360 °C at 950 °C outlet and 460 °C at 850 °C outlet. The 1,600 °C value is a test condition, not a general failure threshold. These arithmetic differences do not demonstrate accident margin; the design-specific transient and release analyses are outstanding (§07).
 
 ## Fabrication
 
@@ -126,7 +126,7 @@ Gen 1 compacts: TRISO particles overcoated with graphite matrix powder, pressed 
 
 Gen 2 blocks: development ongoing — slurry infiltration or doped-feedstock printing routes under investigation.
 
-Qualified TRISO fabricators: BWXT (USA), INET/Tsinghua (China), NFI (Japan). The kernel and coating process is not classified or proliferation-sensitive.
+No supplier qualification for this fuel specification has been established. A manufacturer's experience with other coated particles cannot establish that qualification.
 
 ## Open Questions
 

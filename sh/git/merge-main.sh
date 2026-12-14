@@ -17,6 +17,33 @@ set -euo pipefail
 
 SOURCE_ENV="staging"
 TARGET_ENV="main"
+USAGE="merge-main: usage: merge-main.sh [--help|-h] [--dry-run]"
+
+# validate every argument before acting on any option
+HELP=0
+DRY_RUN=0
+for ARG in "$@"; do
+    case "$ARG" in
+        --help|-h) HELP=1 ;;
+        --dry-run) DRY_RUN=1 ;;
+        *)
+            printf '%s\n' "merge-main: unknown argument: $ARG" "$USAGE" >&2
+            exit 1
+            ;;
+    esac
+done
+
+if [ "$HELP" = 1 ]; then
+    printf '%s\n' "$USAGE" "  --dry-run  print the branch operations without running git"
+    exit 0
+fi
+
+if [ "$DRY_RUN" = 1 ]; then
+    printf 'dry run: would fetch all remotes, fast-forward local %s to local %s, and push %s to origin.\n' \
+        "$TARGET_ENV" "$SOURCE_ENV" "$TARGET_ENV"
+    exit 0
+fi
+
 # resolve the repo from the script's own location so the git commands work from any cwd - invoked via
 # ssh or `/push-prod`, the process cwd is often not this repo, and bare `git` then fails "not a git
 # repository"

@@ -1,5 +1,7 @@
 # 01 · Design Overview
 
+This document records targets and working assumptions for an unvalidated concept. Values and operating strategies below are not demonstrated plant performance.
+
 ## Mission
 
 Deliver **grid-connected AC electricity** from a self-contained, factory-built nuclear power unit no larger than **20 m × 20 m × 20 m**. The entire reactor and power conversion system ships as a unit with minimal site preparation.
@@ -13,22 +15,22 @@ Deliver **grid-connected AC electricity** from a self-contained, factory-built n
 | Primary output | AC electricity to grid | Core mission |
 | Physical envelope | 20 m × 20 m × 20 m | Factory-fabricable, shippable as a unit |
 | Thermal power | ~100–150 MW(th) | Sized to fit envelope; see §03 |
-| Net electrical output | ~43–70 MW(e) | ~43% (FOAK 850 °C) to ~47% (target 950 °C) × thermal power |
-| Core outlet temperature | 850 °C (FOAK) / 950 °C (target) | FOAK: metallic turbine, de-risked; target: ceramic blisk, ~47% Brayton efficiency |
+| Net electrical output assumption | ~43-70 MW(e) | Preliminary cycle efficiency assumptions applied to 100-150 MW(th); net output unvalidated |
+| Core outlet temperature target | 850 °C (first-unit case) / 950 °C (long-term case) | Turbine concepts and cycle efficiency require design and qualification |
 | Core inlet temperature | ~520 °C (FOAK) / ~580 °C (target) | Set by recuperator effectiveness and cycle temperatures |
 | Coolant | Helium | Chemically inert, single-phase, direct Brayton working fluid |
 | Moderator | Nuclear-grade graphite | Excellent high-T properties, neutron economy |
-| Fuel form | TRISO particles in graphite matrix | Coated-particle safety, high burnup tolerance |
-| Core geometry | Annular prismatic block | Passive safety, uniform outlet T, simple operation |
+| Fuel form | TRISO particles in graphite matrix | Proposed fuel form; performance and qualification basis are unspecified |
+| Core geometry | Annular prismatic block | Proposed geometry; decay-heat path and outlet distribution require analysis |
 | Power conversion | Direct Brayton — helium drives turbine | No IHX, no secondary loop |
-| Primary pressure | 4 MPa | Thinner vessel walls, lower stored energy, reduced tritium permeation vs. 7 MPa |
-| Graphite specification | Low-lithium nuclear grade (Li < 0.1 ppm) | Reduces tritium generation at source |
-| Fuel enrichment | < 5% ²³⁵U (LEU) | Proliferation resistance; standard supply chain |
+| Primary pressure | 4 MPa | Proposed operating point; vessel design, stored energy and tritium transport require analysis |
+| Graphite specification | Low-lithium nuclear grade (Li < 0.1 ppm) | Proposed procurement target; source-term reduction is unquantified |
+| Fuel enrichment | < 5% ²³⁵U (LEU) | Proposed specification; safeguards and supply assumptions require assessment |
 | Target discharge burnup | 80–100 GWd/tHM | Maximise energy extracted per fuel load |
-| Refuelling interval | 12 months | Annual site visit; spent fuel removed each visit |
-| Precooler | Air-cooled | No water supply dependency; works anywhere |
-| RCCS | Air-cooled, passive natural convection | No water; works anywhere; below-grade preferred |
-| Passive decay heat removal | Yes — no active systems required | Walk-away safety |
+| Refuelling interval | 12 months | Proposed interval; fuel-cycle and handling analyses are outstanding |
+| Precooler | Air-cooled concept | Avoids a cooling-water circuit; output depends on ambient conditions and heat-exchanger sizing |
+| RCCS | Air-cooled natural-convection concept | Intended to remove decay heat without a water supply; performance is unverified |
+| Passive decay heat removal | Design objective | Accident analyses and component qualification are outstanding |
 
 ## Key Design Philosophy
 
@@ -38,43 +40,43 @@ Deliver **grid-connected AC electricity** from a self-contained, factory-built n
 
 3. **Use computational optimisation to find geometries that intuition cannot.** Stellarator fusion devices find coil geometries using adjoint-based shape optimisation that outperform anything a human designer would produce. The same approach applies to coolant channel geometry in the fuel blocks — optimise the shape against conjugate heat transfer physics, prototype in graphite, validate with air-flow testing, iterate. Manufacture what the physics demands.
 
-4. **Sweat the fuel.** Extract maximum energy from every fuel load. Multi-batch fuel management and high target burnup minimise fuel throughput, reduce spent fuel volume, and reduce cost per kWh. The TRISO form is itself a robust waste form — the design should exploit this.
+4. **Fuel utilisation is a design objective.** Multi-batch management and high burnup could reduce fuel throughput, but discharge burnup, spent-fuel volume and cost require neutronics and fuel-performance analysis. TRISO's role as a waste form depends on the fuel and disposal case.
 
-5. **Fuel as the first barrier.** TRISO coatings retain fission products up to ~1600 °C, well above any credible accident temperature. The reactor is designed so that peak fuel temperature *never* approaches this limit.
+5. **Fuel as a barrier.** TRISO coatings are intended to retain fission products, but retention depends on fuel specification, isotope, temperature, exposure duration, irradiation history and manufacturing quality. The proposed peak temperatures and accident response have not been calculated for this design.
 
-6. **Graphite as a thermal flywheel.** The large graphite heat capacity and negative temperature coefficient provide inherent self-regulation.
+6. **Graphite as thermal storage.** The graphite mass could slow some temperature transients. Core feedback coefficients, stored heat and transient response require calculation.
 
 7. **Helium does one job.** The same helium that cools the core drives the turbine directly. No intermediate heat exchanger, no secondary loop, no steam generators.
 
-8. **Helium purity is safety-critical.** Moisture and CO₂ attack graphite at high temperature; the helium purification system is a first-class design concern.
+8. **Helium chemistry requires control.** Moisture and carbon dioxide can react with graphite at high temperature; impurity limits, purification performance and the safety significance require analysis.
 
 9. **Modularity.** The 20 m envelope is a hard constraint, not an aspiration. A site can host multiple units; scale by replication, not by building bigger reactors.
 
 ## Physical Layout Concept
 
-The 20 m × 20 m × 20 m envelope spans **below and above grade**. Approximately 12 m is below grade (reactor vessel, lower turbomachine, cross-vessel); ~8 m is above grade (upper turbomachine, building, RCCS exhaust stack). The full 20 m vertical dimension acts as the RCCS chimney height.
+The preliminary 20 m × 20 m × 20 m envelope spans below and above grade. Approximately 12 m is below grade and ~8 m above grade. The resulting nominal 20 m vertical span is not a calculated RCCS chimney height; see [§11 · Siting](11-siting.md).
 
 ![20m envelope elevation cross-section](../diagrams/envelope-elevation.svg)
 
-The below-grade depth is not wasted envelope — it contributes chimney height to the air RCCS, seismic isolation, radiation shielding mass, and physical security. The above-grade surface expression is a compact industrial building. See [§11 · Siting](11-siting.md) for full civil layout.
+The below-grade depth is a layout assumption. Its effects on RCCS draft, seismic response, shielding, security and civil works are unanalysed. See [§11 · Siting](11-siting.md).
 
 ## Open Design Decisions
 
 - [x] **Core geometry: annular prismatic block**
 - [x] **Power conversion: direct Brayton cycle** — helium from core drives turbine directly; no IHX
-- [x] **Fuel enrichment: LEU (< 5% ²³⁵U)** — proliferation resistance non-negotiable
-- [x] **Turbine rotor: phased strategy** — FOAK: Ni superalloy turbine at 850 °C (proven, off-the-shelf); target: SiC/SiC CMC ceramic blisk at 950 °C (additive manufacturing)
+- [x] **Fuel enrichment: LEU (< 5% ²³⁵U)** — proposed fuel specification; safeguards assessment remains to be done
+- [x] **Turbine rotor: proposed phased strategy** — first unit: nickel-alloy turbine at 850 °C; later target: SiC/SiC CMC rotor at 950 °C, subject to design, qualification and manufacturing demonstration
 - [x] **Physical envelope: 20 m × 20 m × 20 m**
 - [ ] Thermal power rating: optimise for engineering margins within envelope — scaling is a later concern
 - [x] **Hydrogen: HTE (SOEC) as electrical secondary** — reactor unchanged; electrolyzer modules consume generator output; S–I rejected (requires IHX, contradicts simplicity)
-- [x] **Precooler: air-cooled** — no water supply dependency; unit works anywhere
-- [x] **Refuelling interval: 12 months** — annual site visit; fresh fuel in, spent fuel out; limits on-site spent fuel inventory
+- [x] **Precooler: air-cooled concept** — avoids a cooling-water supply; hot-weather performance and site conditions remain to be assessed
+- [x] **Refuelling interval: 12 months** — proposed interval, subject to fuel-cycle analysis and a licensed handling and storage design
 - [x] **Below-grade installation** — reactor vessel sited ~12 m below grade; 20 m envelope spans total depth + above-grade height
 
 ## Relationship to Prior Designs
 
 ```
-HTTR (Japan, prismatic, 950 °C demonstrated)
+HTTR (Japan, prismatic, 950 °C outlet at full power in 2004 under HTTR test conditions)
   └── Outlet temperature feasibility; helium purification requirements
 
 GT-MHR (General Atomics)

@@ -1,5 +1,7 @@
 # 05 · Thermal-Hydraulics
 
+Flow rates, temperatures, pressure losses and cycle efficiencies in this section are preliminary design assumptions. They are not outputs from a validated integrated plant model.
+
 ## Helium Coolant Properties at Operating Conditions
 
 Helium's thermal properties are unusual and largely constant with temperature — an advantage for analysis and design.
@@ -14,7 +16,7 @@ Helium's thermal properties are unusual and largely constant with temperature �
 | Dynamic viscosity at 700°C | ~4.1 × 10⁻⁵ Pa·s | Increases with temperature (kinetic theory) |
 | Thermal conductivity at 700°C | ~0.37 W/(m·K) | High for a gas; aids convective heat transfer |
 
-The Prandtl similarity with air (Pr_He ≈ 0.66 vs Pr_air ≈ 0.71) means heat transfer measurements from air-flow test rigs translate directly to helium service with a correction factor of (0.66/0.71)^0.4 ≈ 0.97 — essentially unity. This is the physical basis for air-loop validation of core thermal-hydraulic designs (§03).
+The listed Prandtl values are preliminary estimates and do not establish dynamic or thermal similarity for a test rig. An air test can measure pressure loss and heat transfer for its tested geometry and conditions. Transferring those results to pressurised helium requires a justified similarity analysis and validation against relevant helium data.
 
 ## Primary Flow Circuit and Temperatures
 
@@ -33,7 +35,7 @@ Working backwards from the cycle parameters established in §08:
 
 **Core temperature rise: 950 − 580 = 370 °C**
 
-This is set by the thermodynamic cycle, not by an independent choice. It feeds directly into the mass flow rate calculation.
+This temperature rise follows from the preliminary cycle assumptions and is used in the mass flow estimate.
 
 ### FOAK Variant: 850 °C Core Outlet
 
@@ -58,7 +60,7 @@ At the lower ΔT, mass flow rates are slightly higher for the same thermal power
 | 125 MW(th) | 65 kg/s | 73 kg/s |
 | 150 MW(th) | 78 kg/s | 87 kg/s |
 
-The higher mass flow at 850 °C increases Reynolds number and heat transfer coefficient, partially offsetting the narrower temperature margin. Peak fuel temperature at 850 °C outlet is ~1,140 °C, giving a margin of ~460 °C to the TRISO 1,600 °C limit — substantially more comfortable than the 360 °C margin at 950 °C.
+The higher assumed mass flow at 850 °C changes the channel Reynolds number, but its effect on heat transfer has not been established for the proposed geometry. Preliminary normal-operation fuel-temperature estimates are ~1,140 °C at 850 °C outlet and ~1,240 °C at 950 °C outlet. Comparing them with 1,600 °C gives arithmetic differences of 460 °C and 360 °C; 1,600 °C is a test condition, not a universal fuel failure threshold.
 
 ### Mass Flow Rate
 
@@ -74,11 +76,11 @@ For thermal power Q and core ΔT:
 | 125 MW(th) | 65 kg/s |
 | 150 MW(th) | 78 kg/s |
 
-These are moderate, well-engineered mass flow rates for a helium system of this scale.
+These are energy-balance estimates, not a detailed flow or turbomachinery design.
 
 ### Flow Direction in Core
 
-Cool helium (580 °C) enters the **top plenum**, flows **downward** through the fuel channels, and exits via the **bottom hot plenum** at 950 °C. This keeps the vessel top head (and its penetrations, instrumentation, and control rod drive mechanisms) at the cooler inlet temperature — a significant engineering advantage for sealing and materials. The same flow configuration is used in the HTTR and GT-MHR.
+In the proposed flow arrangement, helium at 580 °C enters the top plenum, flows downward through the fuel channels, and exits via the bottom hot plenum at 950 °C. This could reduce top-head temperature relative to the hot outlet, but the layout, temperatures and sealing implications require design analysis. HTTR and GT-MHR are precedents for particular flow arrangements, not validation of this one.
 
 ```
   TOP HEAD (cool, ~580°C)  ← helium inlet
@@ -115,18 +117,18 @@ At the same mass flux and channel geometry, lower density → **1.75× higher pr
 1. Accept larger channel hydraulic diameter (lower velocity, lower ΔP), or
 2. Use a geometry with intrinsically better Nusselt/friction performance
 
-The TPMS approach addresses this directly. It is not cosmetic — it is the mechanism that makes 4 MPa operation thermally and hydraulically viable within the 20 m envelope.
+The proposed TPMS geometry is one candidate for addressing heat transfer and pressure drop. Its performance has not been measured for this fuel block, and 4 MPa operation has not been shown to close within the envelope.
 
 ### TPMS Gyroid Heat Transfer
 
-Published experimental and computational data on gyroid TPMS channels in turbulent flow (Re = 10,000–100,000) consistently show:
+Published TPMS studies report geometry-specific results, which cannot be transferred directly to this fuel block. The design has not established the following proposed comparison:
 
-- **Nusselt number 20–40% higher** than a circular tube at the same Reynolds number
-- **Colburn j-factor / friction factor ratio (j/f) 15–30% better** than circular tubes — meaning more heat transfer per unit pumping power
+- Nusselt number 20–40% higher than a circular tube at the same Reynolds number
+- Colburn j-factor / friction factor ratio 15–30% better than circular tubes
 
-The physical mechanism: the gyroid surface continuously redirects the flow, disrupting boundary layer development and promoting mixing without the sharp direction changes (and associated pressure losses) of conventional fin or baffle geometries.
+Flow redirection and mixing are proposed mechanisms. The resulting heat transfer and pressure loss depend on the exact geometry, surface condition, Reynolds number and fluid properties.
 
-**The net effect at 4 MPa:** the TPMS geometry recovers the pressure-drop penalty of lower density, and delivers better heat transfer per unit core volume than conventional circular channels would at 7 MPa. The 4 MPa + TPMS combination is thermally superior to 7 MPa + circular channels.
+No net comparison between 4 MPa TPMS and 7 MPa circular channels has been calculated or tested. The 4 MPa pressure, channel geometry and pressure-drop targets remain coupled design assumptions.
 
 ### Channel Sizing
 
@@ -137,7 +139,7 @@ For the gyroid TPMS in our fuel block:
 | TPMS unit cell size L | 15–20 mm | Sets hydraulic scale; must fit ≥ 3 TRISO diameters across solid walls |
 | Hydraulic diameter D_h | ~6–8 mm | Approximately 0.4L for gyroid at 50% void fraction |
 | Void fraction (helium domain) | ~50% | Balanced against fuel loading requirement |
-| Reynolds number at design flow | ~30,000–80,000 | Turbulent; Dittus-Boelter / TPMS correlation applies |
+| Reynolds number at design flow | ~30,000-80,000 | Screening range only. No correlation validated for this geometry. |
 | Core pressure drop (target) | < 0.15 MPa | < 4% of circuit pressure; minimises pumping loss |
 
 The unit cell size of 15–20 mm is set by the TRISO particle size constraint from §02: minimum solid wall thickness must accommodate at least 3 particle diameters (~3 mm) with adequate graphite coverage around each particle. A unit cell of 15 mm gives wall thickness ~7.5 mm — comfortable margin.
@@ -163,26 +165,22 @@ At the axial and radial hot spot (core mid-plane, outer face of fuel annulus), w
 | Thermal resistance | ΔT estimate | Basis |
 |---|---|---|
 | Bulk helium at hot spot | 910 °C | Helium outlet 950°C, hot spot near outlet |
-| Helium film (TPMS surface to bulk) | ~80 °C | From TPMS Nu correlation at design Re |
+| Helium film (TPMS surface to bulk) | ~80 °C | Illustrative allowance pending a validated correlation |
 | TPMS graphite wall to compact surface | ~60 °C | k_graphite ~15 W/(m·K), wall thickness ~7 mm |
 | Matrix graphite (compact) | ~60 °C | k_matrix ~10 W/(m·K), path to nearest TRISO |
 | TRISO coatings (OPyC + SiC + IPyC) | ~20 °C | Thin layers, reasonable conductivity |
 | Buffer + UO₂ kernel | ~110 °C | Buffer is porous PyC, lower conductivity |
 | **Total — peak fuel temperature** | **~1,240 °C** | Sum of above |
 
-**Margin to TRISO failure limit: 1600 − 1,240 = 360 °C**
-
-This is a substantial margin. The first-principles estimate of ~1,240 °C is conservative — the design target is to push peak fuel temperature below **1,200 °C** through TPMS geometry optimisation that reduces the film and wall ΔT terms. Even at the pre-optimisation estimate, the 360°C residual margin provides confidence for the accident analysis.
-
-Note: these are first-principles estimates. The full conjugate CFD calculation will refine each term, particularly the TPMS film resistance which is geometry-dependent.
+The difference between the [fuel test reference](02-fuel.md) and the estimated peak in normal operation is 1,600 − 1,240 = 360 °C. This subtraction gives no accident margin. The temperature increments are preliminary assumptions, and the calculation does not bound the peak under transient conditions.
 
 ### Effect of TPMS Optimisation
 
-Reducing the helium film ΔT from ~80°C to ~50°C (achievable with better TPMS geometry) reduces peak fuel temperature by 30°C. Reducing graphite wall thickness (finer TPMS unit cell) reduces the wall conduction ΔT. Both improvements are within reach of the computational optimisation programme, pushing the normal-operation peak below 1,200°C with margin.
+The design target is a normal-operation peak below 1,200 °C. Assessing it requires evidence for the heat-transfer and pressure-loss assumptions together.
 
 ## Depressurised Loss of Forced Cooling (DLOFC)
 
-The DLOFC is the worst credible accident scenario: primary pressure drops to atmospheric (full helium blowdown) and forced circulation stops simultaneously. All decay heat removal is by passive RCCS only.
+The DLOFC is an accident scenario for analysis in which primary pressure is lost and forced circulation is unavailable. The sequence, break size, boundary conditions and heat-removal paths require definition; this document does not establish it as the worst credible accident.
 
 ### Decay Heat Profile
 
@@ -208,7 +206,7 @@ To raise this mass by 100 °C requires 3.6 × 10¹⁰ J = 36 GJ. At the initial 
   t = 36 × 10⁹ / 6.5 × 10⁶ = ~5,500 s ≈ 1.5 hours
 ```
 
-The graphite mass buys **hours of time** before temperatures rise significantly. By the time the core has heated by 200–300°C, the decay heat has dropped to ~1–2 MW — well within the passive RCCS removal capacity.
+This constant-input, graphite-only estimate is not a transient calculation. It neglects decay-heat reduction, heat removal, other core materials and spatial temperature gradients, so it cannot establish response time or RCCS capacity.
 
 ### RCCS Heat Removal in DLOFC
 
@@ -218,25 +216,23 @@ The passive RCCS removes heat by three mechanisms operating simultaneously:
    ```
    Q_rad = σ × ε_eff × A_vessel × (T_vessel⁴ − T_liner⁴)
    ```
-   With vessel outer wall at ~500°C (773K) and liner at ~200°C (473K), emissivity 0.85:
-   Q_rad ≈ 5.67×10⁻⁸ × 0.85 × A × (773⁴ − 473⁴) ≈ 12,000 × A W/m²
-   For a vessel outer surface area of ~200 m²: Q_rad ≈ 2.4 MW
+   With vessel outer wall at ~500°C (773K) and liner at ~200°C (473K), emissivity 0.85: Q_rad ≈ 5.67×10⁻⁸ × 0.85 × A × (773⁴ − 473⁴) ≈ 12,000 × A W/m² For a vessel outer surface area of ~200 m²: Q_rad ≈ 2.4 MW
 
 2. **Natural convection** in the RCCS air annulus — rises with temperature difference and chimney height (20 m effective chimney, see §07 and §11)
 
 3. **Conduction** through the vessel wall — limited by graphite thermal resistance
 
-The combination is sufficient to limit peak fuel temperature below 1,600°C. Quantitative confirmation requires a transient thermal-hydraulic simulation (RELAP5, THERMIX, or equivalent). The HTTR has demonstrated this experimentally: DLOFC tests confirmed no TRISO failures with the passive cooling system operating.
+These order-of-magnitude terms do not establish RCCS capacity or peak fuel temperature. A design-specific coupled transient and radionuclide-release analysis is required. In 2025, JAEA reported an HTTR loss-of-forced-cooling test at 30 MW in which power stabilised after recriticality at about 1.2% under the test conditions. It was not a depressurised loss-of-forced-cooling test and does not validate this design. See the [JAEA test report](https://jopss.jaea.go.jp/pdfdata/JAEA-Research-2025-005.pdf).
 
-### Walk-Away Safety Confirmation
+### Safety Objectives and Unresolved Analysis
 
-The walk-away safety case rests on three physical facts:
+The concept proposes three effects for safety analysis:
 
-1. **Large graphite thermal mass** — slows temperature rise to hours, not seconds
-2. **Strongly negative Doppler coefficient** — reactor shuts down immediately on temperature rise; no additional neutron power after scram
-3. **RCCS removes long-term decay heat** — steady-state temperatures reach a plateau well below TRISO failure limit
+1. Graphite heat capacity may slow some temperature transients
+2. Fuel-temperature feedback may reduce reactivity; sign and magnitude require a core calculation
+3. A natural-convection RCCS is intended to remove decay heat; capacity and long-term behaviour are uncalculated
 
-No active systems, no operator action, no external power, no cooling water are required at any point. This is the architecture the annular geometry and the passive RCCS were specifically designed to deliver.
+The required operator actions, electrical loads, support systems, water dependencies and long-term response have not been determined. The concept does not yet demonstrate a walk-away safety case.
 
 ## Pumping Power and Cycle Efficiency
 
@@ -246,10 +242,9 @@ The helium circulator (compressor in the Brayton cycle) must overcome:
 - Recuperator pressure drop: ~0.05 MPa (each side)
 - Precooler pressure drop: ~0.03 MPa
 
-Total circuit pressure drop (excluding turbomachine): ~0.30 MPa
-This represents ~7.5% of the 4 MPa circuit pressure — acceptable but should be minimised. Each 0.01 MPa of unnecessary pressure drop reduces net electrical output slightly.
+Total circuit pressure drop (excluding turbomachine): ~0.30 MPa This represents ~7.5% of the 4 MPa circuit pressure — acceptable but should be minimised. Each 0.01 MPa of unnecessary pressure drop reduces net electrical output slightly.
 
-The TPMS channel optimisation (§03) specifically targets minimising pressure drop while maximising heat transfer — this is the j/f ratio optimisation that makes the 4 MPa design work.
+The TPMS channel study (§03) would evaluate pressure drop and heat transfer. The target circuit pressure loss and cycle penalty have not been validated.
 
 ## Air-Loop Test Programme
 

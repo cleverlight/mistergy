@@ -1,0 +1,14 @@
+# VHTR 02 - Fuel design
+
+Reviewed [fuel design](../../../../vhtr/design/02-fuel.md) at `ed841d42f778`. Percentage differences are relative to the design's quoted values. Geometry arithmetic uses design inputs. Irradiation results are separate experimental comparisons.
+
+| Claim | Re-derivation or independent evidence | Disposition |
+|---|---|---|
+| 0.93 mm coated particle outside diameter | The radial coatings sum to 215 µm, so the diametric addition is 430 µm. Adding to the stated inner diameter gives 930 µm. | **Agree**, 0%. Concentric nominal dimensions only. |
+| 12.5 mm by 49 mm compact, ~3.9:1, attributed to GT-MHR lineage | 49 / 12.5 = 3.92, +0.51% versus 3.9. A published GT-MHR reference table gives 12.45 mm and 49.3 mm, giving 3.960, +1.54% versus 3.9. [IAEA-TECDOC-1674, table 2.6](https://www-pub.iaea.org/MTCD/Publications/PDF/TE_1674_CD_web.pdf) | **Agree** at design precision. Heritage dimensions do not establish fit, fabrication yield or irradiation performance. |
+| 460 °C FOAK and 360 °C later normal-operation headroom | Difference to the stated 1,600 °C criterion is 1,600 - 1,140 = 460 °C and 1,600 - 1,240 = 360 °C. Temperature intervals have the same magnitude in kelvin and degrees Celsius. [BIPM SI Brochure, section 2.3.1](https://www.bipm.org/en/publications/si-brochure/) | **Agree**, 0% for both subtractions. **Cannot derive** the two base temperatures from this section. The normal-operation headroom does not quantify the temperature during an accident. |
+| Essentially all fission products remain within particles, and 1,600 °C acts as a single failure threshold | AGR-1 post-irradiation heating held samples for 300 h at 1,600 °C. Intact SiC retained cesium at a reported release fraction below 5 × 10⁻⁶, equivalent to less than 0.0005%, but prior transport through intact coatings contributed to some silver, europium and strontium inventories outside the particles. Release varied by species and coating condition. The tested kernels were uranium oxide/uranium carbide, while the design specifies UO₂. [Morris et al., AGR-1 heating tests](https://www.osti.gov/servlets/purl/1325505) | **Disagree** with universal retention and failure-threshold wording. **Cannot derive** project-specific failure probability, release fraction or accident margin. |
+
+The 80 to 100 GWd/tHM discharge value is a target that depends on the project fuel form, irradiation envelope and calculated operating history. The AGR-1 as-run report records peak irradiation burnup in percent FIMA, and the heating-study specimen set spans a different, explicitly stated range. Neither establishes that this design's UO₂ particle qualifies at its proposed discharge burnup. [INL AGR-1 final as-run report](https://inldigitallibrary.inl.gov/content/uploads/50/2026/04/Sort_7191.pdf)
+
+The audit is limited to dimensional closure and public fuel-performance experiments. Fuel loading, fabrication and nuclear-core optimisation are outside its coverage.

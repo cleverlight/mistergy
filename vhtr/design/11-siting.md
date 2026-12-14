@@ -2,7 +2,7 @@
 
 ## Below-Grade Installation
 
-The reactor is installed in a below-grade excavated cavity. This is not merely a preference — it is the configuration that makes several other design choices work together cleanly.
+Below-grade installation is a layout concept, not a selected or validated configuration. Geotechnical, flooding, seismic, shielding, construction and access analyses are outstanding.
 
 ### The 20 m Envelope Interpreted
 
@@ -17,15 +17,15 @@ The cavity floor sits ~12 m below grade. The tallest above-grade element (RCCS e
 
 ### What Below-Grade Gives for Free
 
-**RCCS chimney height.** The passive air cooling system depends on natural draft — hot air rising through the annular gap around the reactor vessel and exiting at the top. The driving force is proportional to the total height between the cavity floor air inlet and the above-grade exhaust outlet. With ~20 m of effective chimney height, natural draft airflow at peak decay heat (~6–7 MW) is sufficient to keep peak fuel temperature well below 1600 °C — without any active assistance.
+**RCCS geometry.** The nominal 20 m vertical span could contribute to natural draft. It is not a calculated effective stack height, and no analysis shows sufficient airflow or acceptable fuel temperature at the proposed decay-heat load.
 
-**Seismic isolation.** Soil and rock surrounding the below-grade cavity damp horizontal ground motion. The reactor vessel is effectively embedded in a mass that moves with it rather than shaking it. This reduces the seismic demand on the vessel and internals compared to an above-grade installation.
+**Seismic response.** Soil-structure interaction may affect ground motion and structural loads. No site model or seismic analysis establishes isolation or reduced demand.
 
-**Shielding mass.** The surrounding earth and concrete provide neutron and gamma shielding without dedicated shield structures. The above-grade building requires far less biological shielding than it would for an above-grade reactor.
+**Shielding.** Soil and concrete may contribute shielding, but thickness, streaming paths and dose rates require source-term and shielding calculations.
 
-**Physical security.** The reactor vessel is not accessible from grade level without deliberate construction. The above-grade surface presents a modest industrial building — not a recognisable reactor structure.
+**Security.** Access control and physical protection require a threat-informed site and facility design. A below-grade layout does not establish a security benefit.
 
-**Flood resilience.** With appropriate civil design (drainage, waterproofing, sealed penetrations), the below-grade cavity is isolated from surface flooding. The reactor does not need elevated levees or berms.
+**Flood protection.** A below-grade cavity can be exposed to groundwater, surface flooding and drainage failure. Site-specific flood and water-ingress analyses are required.
 
 ### Cavity Construction: Modular Pre-Cast Segments
 
@@ -40,22 +40,22 @@ The below-grade cavity is constructed from **factory-produced pre-cast concrete 
 5. Backfill and compact around the external cavity wall
 6. Install RCCS air ducts in the annular gap between liner and vessel
 
-Each ring segment is factory-cast to tight tolerances, with embedded rebar, lifting points, and alignment keys. A complete cavity can be assembled in **2–3 weeks** on site — compared to 2–3 months for conventional in-situ concrete construction.
+Each ring segment is assumed to be factory-cast with embedded rebar, lifting points and alignment keys. Assembly time and any comparison with cast-in-place construction have no project-specific basis and are withdrawn pending civil design and supplier quotations.
 
-**Cost impact:** modular cavity construction reduces the below-grade civil cost by ~$5–7M per unit (see §12). The saving increases with fleet size as the pre-cast mould tooling is amortised across more units.
+No cost saving has been established for the precast cavity. Geotechnical work, groundwater control, liner, fire protection, seismic design and construction sequence are not costed.
 
 ## Above-Grade Surface Expression
 
-The above-grade building is compact — roughly 15 m × 12 m in plan, 8 m tall. It houses:
+The preliminary above-grade building allowance is roughly 15 m × 12 m in plan and 8 m tall. The layout and equipment clearances are not validated. Proposed functions include:
 
 - Maintenance access hatch and crane over the reactor vessel and turbomachine
 - RCCS exhaust stack (perforated or louvred to allow hot air discharge)
 - Electrical switchgear and grid connection equipment
-- Control room (or control cabinet — the reactor is designed to operate autonomously; full control room optional)
+- Control room or control cabinet, subject to operating and licensing requirements
 - Helium inventory storage (high-pressure gas cylinders)
 - Spent fuel interim storage bay (see below)
 
-The building is unremarkable from the outside. No cooling towers, no large exhaust stacks, no visible steam plumes.
+The building appearance and exhaust arrangement are concept illustrations. The proposed air-cooled plant does not imply that all operating conditions or other plant services have no visible emissions.
 
 ## RCCS Air Circuit
 
@@ -72,9 +72,9 @@ The building is unremarkable from the outside. No cooling towers, no large exhau
   ATMOSPHERE
 ```
 
-Air inlets are distributed around the perimeter at grade level, screened against debris and weather. The inlet area is sized to provide airflow at peak decay heat without choking. The exhaust is at roof level or a short stack above the building — high enough to ensure the chimney effect drives flow even in still-air conditions.
+The diagram is schematic. Inlet and outlet area, screens, duct losses, wind effects, blockage protection and required airflow have not been sized or analysed.
 
-The air path is entirely open to atmosphere — no valves, no dampers, no active components anywhere in the circuit. It cannot be accidentally isolated.
+The intended air path is passive, but component placement, dampers, isolation requirements and failure modes remain undefined. Blockage or environmental effects have not been assessed.
 
 ## Spent Fuel Interim Storage
 
@@ -84,9 +84,9 @@ Each annual refuelling visit discharges approximately one batch of spent fuel bl
 2. Transferred to a shielded transfer container
 3. Stored in the above-grade spent fuel bay pending collection
 
-The spent fuel bay is sized for **two years' discharge** — providing a buffer if a collection visit is delayed. The TRISO blocks are air-cooled (decay heat is low enough at this point) in shielded dry storage. No water pool required.
+The proposed above-grade spent-fuel bay has no capacity, shielding, heat-removal or licensing design. A two-year inventory and dry air cooling have not been shown to meet safety and regulatory requirements.
 
-At the next annual visit, the previously discharged batch is loaded into the transport container and removed from site to a central storage or disposal facility.
+The transport package, receiving facility, storage route and annual removal schedule are unresolved.
 
 ## Refuelling Access
 
@@ -101,35 +101,35 @@ The reactor vessel top head is accessed from above via the maintenance hatch and
 7. Helium re-pressurised from inventory
 8. Reactor restart
 
-The entire operation is designed to be completed within a planned annual site visit. Fuel handling machinery is integral to the reactor vessel top closure — it is not brought to site each time.
+Annual refuelling and an integrated fuel-handling machine are design assumptions. The sequence, dose rates, equipment, outage duration and spent-fuel logistics require engineering and licensing review.
 
 ## Hot-Climate Bolt-On
 
 For sites with sustained high ambient temperatures, an extended air-cooled precooler module attaches to the side of the above-grade building. It is a conventional finned-tube air heat exchanger with increased face area. The helium piping connection is at the above-grade level — no excavation required for the bolt-on.
 
-The bolt-on is sized for the specific site's worst-case ambient temperature. The nuclear island is unmodified.
+The bolt-on is a concept only. Site heat-rejection capacity, output, footprint, auxiliaries and effects on the reactor and licence require analysis.
 
 ## Multi-Unit Sites
 
-A site can host multiple units in adjacent below-grade cavities. Units share:
+Multi-unit sites are an unanalysed option. Potentially shared items could include:
 
 - Grid connection infrastructure
 - Site perimeter security
 - Control room (one control room can monitor multiple units)
 - Annual service team visit (all units refuelled in sequence)
 
-Units are otherwise independent — no shared safety systems, no shared primary helium circuits. A fault in one unit does not affect adjacent units.
+Unit separation, shared services, common-cause hazards, safety-system dependencies and accident interactions have not been assessed.
 
 ## Minimum Site Requirements
 
 | Requirement | Value | Notes |
 |---|---|---|
-| Plot area (per unit) | ~30 m × 30 m | Nuclear island + exclusion zone |
+| Plot area (per unit) | ~30 m × 30 m | Layout assumption only. Exclusion zone undetermined. |
 | Excavation depth | ~12–14 m | Rock or firm soil preferred |
 | Grid connection | HV cable or overhead line | Standard industrial connection |
-| Water supply | None required | Air-cooled throughout |
+| Water supply | Site dependent | Air cooling is proposed for power conversion; hydrogen feedwater, fire protection and site services are not included |
 | Road access | Standard heavy industrial | For component delivery and fuel logistics |
-| Exclusion zone | TBD — regulatory dependent | Expected to be very small given passive safety |
+| Exclusion zone | TBD | Requires source-term and consequence analysis plus regulatory review |
 
 ## Open Questions
 

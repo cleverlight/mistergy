@@ -1,19 +1,10 @@
 > **Superseded. Retained for provenance only.**
 >
-> This is the originating concept note for the He-3 programme, as written before the feasibility
-> assessment. It is kept because the design set repeatedly says "the concept note claimed X", and those
-> corrections should be checkable against the actual source rather than against a paraphrase of it.
+> This is the originating concept note for the He-3 programme, as written before the feasibility assessment. It is kept because the design set repeatedly says "the concept note claimed X", and those corrections should be checkable against the actual source rather than against a paraphrase of it.
 >
-> **Do not treat anything below as current.** Three of its figures are wrong and are corrected in
-> [`design/00-summary.md`](design/00-summary.md): the photodisintegration threshold (19.8 MeV is the
-> proton channel, which makes tritium; the helium-3 channel is 20.578 MeV), the peak cross-section
-> (~1.3 mb, not 8 mb), and the focal intensity (1.3 × 10²² W/cm², not 10²⁴). Its central mechanism,
-> multi-photon absorption of ten 2.35 MeV photons, does not work at all, for the reasons set out in
-> [`design/03-feasibility.md`](design/03-feasibility.md).
+> **Do not treat anything below as current.** Three of its figures are wrong and are corrected in [`design/00-summary.md`](design/00-summary.md): the photodisintegration threshold (19.8 MeV is the proton channel, which makes tritium; the helium-3 channel is 20.578 MeV), the peak cross-section (~1.3 mb, not 8 mb), and the focal intensity (1.3 × 10²² W/cm², not 10²⁴). Its central mechanism, multi-photon absorption of ten 2.35 MeV photons, does not work at all, for the reasons set out in [`design/03-feasibility.md`](design/03-feasibility.md).
 >
-> Its live content - the array architecture, the AI alignment approach, the proof-of-concept bench, the
-> budgets and the roadmap - has been restructured into [`design/`](design/) and is maintained there.
-> Edit those, never this.
+> Its live content - the array architecture, the AI alignment approach, the proof-of-concept bench, the budgets and the roadmap - has been restructured into [`design/`](design/) and is maintained there. Edit those, never this.
 
 ---
 
@@ -770,7 +761,4 @@ void loop() {
 
 ---
 
-**Document Status:** Living document — update as PoC progresses.
-**Last Updated:** September 2026
-**Owner:** [Your Name]
-**Collaborators:** [Team members]
+**Document Status:** Living document — update as PoC progresses. **Last Updated:** September 2026 **Owner:** [Your Name] **Collaborators:** [Team members]

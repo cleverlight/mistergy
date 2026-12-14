@@ -1,19 +1,14 @@
 # VHTR Master Set — House Style
 
-Binding on all four master sheets. The four are used **together as a set**, so anything
-in this file must be identical across sheets, byte-for-byte where it is a colour or a string.
+Binding on all four master sheets. The four are used **together as a set**, so anything in this file must be identical across sheets, byte-for-byte where it is a colour or a string.
 
-Sheet D is a **deliberate register break**: it alone sits on a dark ground. Everything in
-this document still applies to D, but D uses the dark-ground colour column where one is given.
+Sheet D is a **deliberate register break**: it alone sits on a dark ground. Everything in this document still applies to D, but D uses the dark-ground colour column where one is given.
 
 ---
 
 ## 1. Temperature colour language
 
-One ramp. Every helium tag, pipe stroke, plenum fill, thermometer and legend bar on every
-sheet takes its colour from these anchors. Do not invent intermediate colours by eye — a bar
-must be built by interpolating **between exactly these anchors**, at each anchor's true linear
-position across whatever temperature domain that bar spans.
+One ramp. Every helium tag, pipe stroke, plenum fill, thermometer and legend bar on every sheet takes its colour from these anchors. Do not invent intermediate colours by eye — a bar must be built by interpolating **between exactly these anchors**, at each anchor's true linear position across whatever temperature domain that bar spans.
 
 | Temperature | Role | Light ground (A, B, C) | Dark ground (D) |
 |---|---|---|---|
@@ -24,18 +19,13 @@ position across whatever temperature domain that bar spans.
 | 600 °C | turbine outlet / recuperator hot in | `#EF8B1F` | `#FF9A33` |
 | 950 °C | core outlet / turbine inlet | `#D9481A` | `#F2582A` |
 | 1,240 °C | peak fuel, normal operation | `#A81D0E` | `#D13A22` |
-| 1,600 °C | TRISO coating failure limit | `#5E0B07` | `#9C2418` |
+| 1,600 °C | AGR-2 test condition; failed SiC released caesium | `#5E0B07` | `#9C2418` |
 
-The dark column is the same hue sequence lightened for contrast on the dark ground. Hue
-order and relative warmth must read identically to a viewer comparing sheets side by side.
+The dark column is the same hue sequence lightened for contrast on the dark ground. Hue order and relative warmth must read identically to a viewer comparing sheets side by side.
 
-**Two domains, one language.** Legend bars showing the *working fluid* span 0–1,000 °C.
-Bars showing *fuel* temperature span 0–1,600 °C. Both interpolate the same anchors; only the
-domain differs. Label the domain on the bar.
+**Two domains, one language.** Legend bars showing the *working fluid* span 0–1,000 °C. Bars showing *fuel* temperature span 0–1,600 °C. Both interpolate the same anchors; only the domain differs. Label the domain on the bar.
 
-**The bar must agree with the tags.** If a sheet draws a 950 °C tag, its colour must be the
-same value the sheet's own legend bar shows at 950 °C. This is currently the single most
-visible inconsistency in the set — check it explicitly.
+**The bar must agree with the tags.** If a sheet draws a 950 °C tag, its colour must be the same value the sheet's own legend bar shows at 950 °C. This is currently the single most visible inconsistency in the set — check it explicitly.
 
 ## 2. Non-temperature colours
 
@@ -55,17 +45,11 @@ visible inconsistency in the set — check it explicitly.
 | RCCS air (cool, passive) | `#2FA88C` | `#3FD8B0` |
 | Electrical / generator | `#5B4EA8` | `#8E82D8` |
 
-**Area fills vs line work.** The values above are specified at full strength for *line work,
-arrows, tags and legend swatches*. Where the same system is expressed as a large *area* fill,
-use the same hue at low saturation — roughly 12–18% opacity over the sheet ground, or an
-equivalent pre-computed light tint. Large areas must recede. **The primary helium circuit is
-always the dominant read**; no secondary system may out-weigh it.
+**Area fills vs line work.** The values above are specified at full strength for *line work, arrows, tags and legend swatches*. Where the same system is expressed as a large *area* fill, use the same hue at low saturation — roughly 12–18% opacity over the sheet ground, or an equivalent pre-computed light tint. Large areas must recede. **The primary helium circuit is always the dominant read**; no secondary system may out-weigh it.
 
 ## 2b. Recurring objects — drawn identically on every sheet
 
-Some objects appear on more than one sheet. A reader comparing sheets side by side must see
-the *same object*, not three interpretations of it. These palettes are material colours, not
-temperature colours, and do not come from the ramp.
+Some objects appear on more than one sheet. A reader comparing sheets side by side must see the *same object*, not three interpretations of it. These palettes are material colours, not temperature colours, and do not come from the ramp.
 
 ### TRISO particle (appears on A, B and D)
 
@@ -81,16 +65,11 @@ Canonical, taken from sheet B, whose layer-stack panel is the most developed:
 
 Kernel gradient, where a sheet shades it: `#DC501B → #D24218 → #BE3013 → #A81D0E`.
 
-D may raise lightness on any of these by up to ~12% for contrast on the dark ground, but must
-not change hue. The SiC ring carries the ★ mark and the "primary fission-product barrier"
-callout on every sheet that draws it.
+D may raise lightness on any of these by up to ~12% for contrast on the dark ground, but must not change hue. The SiC ring carries the ★ mark and the "primary fission-product barrier" callout on every sheet that draws it.
 
 ### Hexagonal fuel block and gyroid (appears on A, B and D)
 
-The solid domain is graphite `#5C6670`; the void domain is helium. Draw the void neutral
-(`#E3E9EC` light / `#2A3441` dark) unless the sheet is specifically annotating the helium
-*temperature* inside the block, in which case use the ramp anchor for the stated temperature
-and label it. Do not colour the void warm without saying what temperature it represents.
+The solid domain is graphite `#5C6670`; the void domain is helium. Draw the void neutral (`#E3E9EC` light / `#2A3441` dark) unless the sheet is specifically annotating the helium *temperature* inside the block, in which case use the ramp anchor for the stated temperature and label it. Do not colour the void warm without saying what temperature it represents.
 
 ## 3. Typography
 
@@ -100,8 +79,7 @@ Single stack, on every text element of every sheet:
 font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif"
 ```
 
-Do not use `system-ui` or `-apple-system` — they resolve to different faces on different
-machines, which is unacceptable in a drawing set where sheets are compared side by side.
+Do not use `system-ui` or `-apple-system` — they resolve to different faces on different machines, which is unacceptable in a drawing set where sheets are compared side by side.
 
 | Role | Size | Weight | Tracking |
 |---|---|---|---|
@@ -140,26 +118,21 @@ Use exactly these. They are what the design documents use.
 | IG-110 nuclear graphite | IG-110 graphite |
 | below grade | below-grade *(adjectival use only: "below-grade cavity")* |
 
-D may use **power-conversion module** as the name of its exploded assembly *layer*, since that
-is a group of components rather than the vessel itself. The vessel inside it is still the
-turbomachine vessel.
+D may use **power-conversion module** as the name of its exploded assembly *layer*, since that is a group of components rather than the vessel itself. The vessel inside it is still the turbomachine vessel.
 
 ## 5. Sheet identity
 
 Every sheet carries, in this form:
 
 - **Top-left**: sheet title, then a one-line subtitle in muted ink.
-- **Top-right of the title band**: `VHTR DESIGN PROJECT · MASTER SET · SHEET n OF 4`
-  in 9.5/700, tracking 1.1, uppercase, muted ink. n is A=1, B=2, C=3, D=4.
-- **Bottom rule**, full width, hairline, with this disclaimer at 8.5 in faint ink:
-  `Preliminary design — every value is an estimate awaiting calculation. All values traced to design/00-summary.md and the linked sections.`
+- **Top-right of the title band**: `VHTR DESIGN PROJECT · MASTER SET · SHEET n OF 4` in 9.5/700, tracking 1.1, uppercase, muted ink. n is A=1, B=2, C=3, D=4.
+- **Bottom rule**, full width, hairline, with this disclaimer at 8.5 in faint ink: `Preliminary design — every value is an estimate awaiting calculation. All values traced to design/00-summary.md and the linked sections.`
 
 Panel frames: 1.4 stroke, 3 corner radius, panel header band 22 high. Same on all sheets.
 
 ## 6. Headline statistic strip
 
-Every sheet carries this strip, same eight cells, same order, same labels, same wording.
-Value on top (18–22, weight 700), label beneath (8.5, faint, uppercase, tracking 0.6).
+Every sheet carries this strip, same eight cells, same order, same labels, same wording. Value on top (18–22, weight 700), label beneath (8.5, faint, uppercase, tracking 0.6).
 
 | # | Value | Label |
 |---|---|---|
@@ -170,7 +143,7 @@ Value on top (18–22, weight 700), label beneath (8.5, faint, uppercase, tracki
 | 5 | 4.8 % ²³⁵U | LEU ENRICHMENT |
 | 6 | 80–100 | GWd/tHM DISCHARGE BURNUP |
 | 7 | 20 × 20 × 20 m | ENVELOPE, 12 m BELOW GRADE |
-| 8 | 1,240 / 1,600 °C | PEAK FUEL vs TRISO LIMIT |
+| 8 | 1,240 / 1,600 °C | NORMAL PEAK / AGR-2 TEST CONDITION |
 
 Position is free — top band, bottom band, or a column — whatever suits the sheet. Content is not.
 
@@ -191,6 +164,4 @@ Position is free — top band, bottom band, or a column — whatever suits the s
 
 ## 8. Facts — do not change
 
-The number audit found **no contradictions** between the four sheets. Do not alter any value,
-range, unit or derived figure while conforming to this style. If conforming appears to require
-changing a number, stop and report it instead.
+The number audit found **no contradictions** between the four sheets. Do not alter any value, range, unit or derived figure while conforming to this style. If conforming appears to require changing a number, stop and report it instead.

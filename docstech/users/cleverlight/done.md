@@ -3,8 +3,7 @@
 
 ### Draw the He-3 system diagrams [](?id=he3-diagrams)
 
-`he3/diagrams/` is empty. The corrected architecture is the thing most likely to be misunderstood from
-prose alone, particularly that the gamma conversion stage is a GeV accelerator rather than an optic.
+`he3/diagrams/` is empty. The corrected architecture is the thing most likely to be misunderstood from prose alone, particularly that the gamma conversion stage is a GeV accelerator rather than an optic.
 
 + [X] system block diagram: array, combining, wakefield stage, ICS, target, separation
 + [X] the two-arm split and the femtosecond synchronisation requirement between drive and scattering pulses
@@ -113,3 +112,24 @@ The operator proposed using the He-3 array's lasers to charge hafnium-178m2, the
 + note: the source check corrected one figure from the original discussion, the isomer line width, to 4.66 × 10⁻²⁵ eV; the JASON report number and the SIER end date could not be verified and are left out
 + note: added Institute for Defense Analyses to the spelling check's proper-noun list in `__tests__/formatting.test.ts`
 + review 2026-11-03: overseer ok with 3 shortfalls; added the 0.23 N/kg radioisotope thermal rocket thrust to `he3/design/00-summary.md` §16 so the section introduces no headline figure of its own, kept 0.23 since 0.23475 is 0.23 at two significant figures, and the staging and commit-message items were already met by `6d10cfa`
+
+
+### Settle the He-3 array channel count
+
+`he3/design/04-laser-array.md` §2.4 concludes the originating 100-500 channels at 0.10 J each is not buildable as fibre: the B-integral and facet-damage limits independently land near a 0.6 mJ ceiling, about 100x short. It recommends route (a), roughly 10,000-50,000 channels at ~1 mJ for 1-5 kW. The roadmap and economics are still staged on the reference case, and `he3/design/00-summary.md` §3 carries both side by side.
+
+#### Tasks
+
++ [X] Record the small array as the reference case for the roadmap budget.
+
+#### Background
+
++ **CLOSED 2026-11-25 by operator decision.** The reference case remains the illustrative budget basis.
++ decision 2026-11-13 (operator): defer adoption to the backlog; retain the reference case as the labelled cost floor.
++ decision 2026-11-13 (operator): physical layout and alignment make a 50,000-channel system doubtful. Keep 500 channels as the reference limit for the study.
++ decision 2026-11-13 (operator): propose revisions to section 04 section 2.4 and summary section 3 in the review report; wait for go before editing either document.
++ decision 2026-11-24 (operator): drop supplier quotations for route (b). The architecture decision remains open.
++ decision 2026-11-25 (operator): Close the channel-count story with the reference case retained. Drop the dependent restaging work.
++ review 2026-12-14: The publication review supersedes the earlier cost-floor wording. The small-array estimate does not establish a minimum cost for the larger architecture.
++ note: route (a) remains a technical recommendation. The contingent roadmap restaging, economics recosting and summary consolidation were dropped.
++ note: the earlier review synchronised the recommended range in summary §3 with `04-laser-array.md` §2.3.

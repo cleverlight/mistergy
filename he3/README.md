@@ -2,39 +2,19 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-A theoretical programme to produce **helium-3** by photodisintegrating helium-4, using a coherently
-combined array of phase-locked fibre lasers whose alignment is maintained by a learned
-controller rather than a human on an optical bench.
+A research and design programme for a coherently combined laser array, learned beam alignment and a proposed gamma-ray photonuclear instrument. Its originating objective was to produce **helium-3** by photodisintegrating helium-4; the assessed production route does not meet its target.
 
-One of the two programmes in this repository - see the [repository index](../README.md) for the other,
-a Very High Temperature Reactor design, and for how the two connect.
+One of the two programmes in this repository - see the [repository index](../README.md) for the other, a Very High Temperature Reactor design, and for how the two connect.
 
 ## Status: read this before the rest
 
-> **The laser array is sound. The helium-3 production claim attached to it is not.**
+> The array and gamma-source concepts are research proposals, not demonstrated systems. Relevant prior art does not establish that this programme's proposed array, controller or wakefield source will meet its targets. The originating 100-500 channel case is an illustrative roadmap budget basis, not an established cost floor; no priced, validated full-scale design is available. See [the array summary](design/00-summary.md#3-laser-array-specification).
 >
-> The array itself - coherently combined fibre lasers, actively phase-locked, aligned by a learned
-> controller - is a real and worthwhile engineering programme. So is the gamma source it can drive.
-> The originating 100-500 channel reference case stands as the cost floor, as recorded in
-> [the array summary](design/00-summary.md#3-laser-array-specification).
+> The production claim is a different matter. The 20.578 MeV value is the reaction separation energy; a stationary helium-4 target requires a photon near 20.635 MeV after recoil. On the canonical separation-energy basis, the 5 kW case has a lower-target shortfall of **2.7 × 10¹¹** under the conditional 10⁻⁴ conversion, 1.3 mb and liquid-target assumptions. The separate deliberately optimistic 10⁻² conversion case gives **2.7 × 10⁹**. At the 26 MeV design point, the photon-count sensitivity is 53.7 ng/yr and about 3.4 × 10¹¹ below the lower target. These are calculated scenarios, not measured production rates or a combined range. The production gap is thermodynamic under the stated assumptions.
 >
-> The production claim is a different matter. Photodisintegrating helium-4 at 20.578 MeV to make
-> helium-3 works as physics, but the energy balance does not close: a 1-5 kW array falls short of the
-> originating 50-100 g/day target by a factor of roughly 10⁵ **before** any efficiency is applied, and
-> by 10⁹ to 10¹¹ once the real inverse-Compton conversion efficiency and target reacting fraction are
-> chained in. That is a thermodynamic shortfall, not an engineering one, so no amount of better
-> hardware closes it.
+> The programme is therefore rescoped as a gamma-ray source and photonuclear instrument proposal. The production mission was reassigned to the lithium-6 breeding scenario in [11-alternative-routes](design/11-alternative-routes.md) and then closed on 2026-09-11. That route is a conditional estimate, not a demonstrated supply solution. See [14-surviving-mission](design/14-surviving-mission.md).
 >
-> The programme is therefore **rescoped, not abandoned**: it is now a gamma-ray source and photonuclear
-> instrument. The production mission was handed to the lithium-6 breeding route in
-> [11-alternative-routes](design/11-alternative-routes.md) and then **closed outright on 2026-09-11**.
-> That route is kept as a recorded finding and is the right answer for anyone who wants helium-3; it is
-> simply not what this programme builds. See [14-surviving-mission](design/14-surviving-mission.md).
->
-> **If you want to test whether the rest of this set is trustworthy, read
-> [03-feasibility](design/03-feasibility.md) first.** It is the document that makes the negative case,
-> in full, against the programme it belongs to. Everything else in the set is written on the
-> assumption that you have.
+> **If you want to test whether the rest of this set is trustworthy, read [03-feasibility](design/03-feasibility.md) first.** It is the document that makes the negative case, in full, against the programme it belongs to. Everything else in the set is written on the assumption that you have.
 
 ## Drawings
 
@@ -50,24 +30,11 @@ A thumbnail of every drawing in [`diagrams/`](diagrams/README.md). The system sh
 
 ## Concept
 
-Helium-4 absorbs a single photon above 20.578 MeV and splits into helium-3 plus a free neutron. To make
-photons of that energy from a 1.03 µm infrared laser you scatter the laser light off a relativistic
-electron beam, which needs electrons at **1.06 GeV** for threshold and 1.21 GeV to reach the
-cross-section peak near 27 MeV.
+Helium-4 can absorb a single photon above the stationary-target ⁴He(γ,n)³He threshold of about 20.635 MeV, including recoil, and split into helium-3 plus a free neutron. To make photons in this band from a 1.03 µm infrared laser, inverse Compton scattering uses a relativistic electron beam: the idealised energy is about **1.06 GeV** near threshold and 1.21 GeV near 27 MeV, before the separate Compton recoil correction.
 
-The array's 100-500 TW peak power is squarely in laser-wakefield-acceleration territory, so the beam
-can be produced in centimetres of plasma rather than tens of metres of conventional linac. That makes
-the coherently combined fibre array not an incidental power source but the correct driver for the
-accelerator, which is exactly the argument the ICAN and XCAN programmes make. The nuclear endpoint is
-wrong; the architecture underneath it is not.
+The array's 100-500 TW peak power is squarely in laser-wakefield-acceleration territory, so the beam can be produced in centimetres of plasma rather than tens of metres of conventional linac. That makes the coherently combined fibre array not an incidental power source but the correct driver for the accelerator, which is exactly the argument the ICAN and XCAN programmes make. The nuclear endpoint is wrong; the architecture underneath it is not.
 
-Three corrections to the originating concept note run through the whole set. The helium-3 threshold is
-20.578 MeV, not 19.814 MeV - that lower figure is the proton channel, which gives **tritium**. The measured
-(γ,n) central values run from 0.8 mb to 2.26 mb, and the rate tables keep a 1.3 mb working value inside
-that range; the concept note's 8 mb sits above it, because helium-4 is the most tightly bound light nucleus and is
-anomalously weak in the giant dipole resonance region. And the focal intensity is 1.3 × 10²² W/cm², not
-10²⁴: coherent combination multiplies peak intensity by N² relative to a single beam filling the same
-aperture, but multiplies available power only by N, and only the second constrains an energy budget.
+Three corrections to the originating concept note run through the whole set. The (γ,n) separation energy is 20.578 MeV and its stationary-target photon threshold is about 20.635 MeV including recoil; 19.814 MeV is the (γ,p) separation energy, whose products are **tritium and a proton**. The reported (γ,n) central values run from 0.8 mb to 2.26 mb, while 1.3 mb is a working assumption rather than a measured point. The concept note's 8 mb sits above those reported values. The stated 100-channel reference case gives 1.3 × 10²² W/cm² at a 1 µm spot under its ideal focusing assumptions, not 10²⁴. The N² comparison is against one beamlet at one sub-aperture; against one ideal beam filling the same full aperture at equal total power, the ideal gain is unity.
 
 ## Design Documents
 
@@ -91,20 +58,21 @@ aperture, but multiplies available power only by N, and only the second constrai
 | 15 | [Kilogram-Scale Closure](design/15-kilogram-scale-closure.md) | Draft | The 3-30 kg/yr mission, the four origins of a helium-3 nucleus, and why none of them reaches it |
 | 16 | [Hafnium Isomer Propulsion](design/16-hafnium-isomer-propulsion.md) | **Disproved** | A considered idea: why a laser-triggered hafnium-178m2 gamma rocket fails three times over |
 | - | [References](references.md) | Draft | Nuclear data, coherent combining, wakefield sources |
+| - | [Literature frontier](../docstech/reports/literature-frontier/summary.md) | Research report | Recent literature review and its scope |
 | - | [Origin Note](origin-note.md) | **Superseded** | The concept note this set restructures, kept only so its corrections stay checkable |
 
 ## Key Decisions Made
 
 | Topic | Decision |
 |---|---|
-| Reaction channel | ⁴He(γ,n)³He at 20.578 MeV, single-photon, not multi-photon. **Under review**, see [13-neutron-free-routes](design/13-neutron-free-routes.md) |
+| Reaction channel | ⁴He(γ,n)³He by single-photon absorption. The separation energy is 20.578 MeV; the stationary-target photon threshold is about 20.635 MeV including recoil. **Under review**, see [13-neutron-free-routes](design/13-neutron-free-routes.md) |
 | Multi-photon absorption | **Rejected.** He-4 has no bound excited state below breakup; there is no ladder to climb |
 | Gamma generation | Inverse Compton scattering off a laser-wakefield electron beam |
 | Bremsstrahlung route | **Not carried.** It does not replace inverse Compton |
 | Electron energy | 1.06-1.21 GeV |
-| Target | Superfluid He-II at ~2 K (2.18 × 10²² /cm³); gas targets are three orders of magnitude worse |
+| Target | He-II at ~2 K reference case; the modelled reacting fraction is about 900 times the stated 10 bar, 10 cm gas case |
 | Array architecture | Coherently combined, tiled aperture, actively phase-locked |
-| Channel count | The originating 100-500 channel reference case is the cost floor. [00](design/00-summary.md#3-laser-array-specification) §3 records the decision |
+| Channel count | The originating 100-500 channel case is the roadmap reference-budget basis, not an established cost floor. [00](design/00-summary.md#3-laser-array-specification) §3 records the decision |
 | Alignment control | Learned controller. Camera feedback and no wavefront sensor at PoC scale; **pairwise pick-off sensing on a two-tier graph at full scale**, because a global metric carries only a 1/N share of the information about any one channel. [07](design/07-ai-control.md) §9 |
 | Primary mission | Gamma-ray source and photonuclear instrument |
 | Production mission | **Closed** (operator decision 2026-09-11). The Li-6 breeding route in [11](design/11-alternative-routes.md) is a recorded finding, not work this programme takes on |
@@ -113,57 +81,29 @@ aperture, but multiplies available power only by N, and only the second constrai
 
 Ranked by confidence that the work is worth doing:
 
-1. **AI-driven coherent beam alignment.** An unsolved control problem with applications across
-   coherent laser arrays. The current proof of concept covers the simulator, synthetic training set,
-   trained network and bill of materials. The $16,700 bench hardware specification is retained for
-   reference.
-2. **A high-flux quasi-monochromatic gamma source** driven by a fibre-laser-driven wakefield stage,
-   for photonuclear cross-section measurement, isotope work and nuclear resonance fluorescence assay.
-3. **Measuring the ⁴He(γ,n)³He cross-section properly.** At 26.5 MeV the two laser-Compton
-   active-target tables differ by 2.26 / 0.8 = 2.825, and settling the scale is a legitimate
-   contribution in its own right.
+1. **AI-driven coherent beam alignment.** An unsolved control problem with applications across coherent laser arrays. The current proof of concept covers the simulator, synthetic training set, trained network and bill of materials. The $16,700 bench hardware specification is retained for reference.
+2. **A high-flux quasi-monochromatic gamma source** driven by a fibre-laser-driven wakefield stage, for photonuclear cross-section measurement, isotope work and nuclear resonance fluorescence assay.
+3. **Independently checking the published ⁴He(γ,n)³He cross-section spread.** At 26.5 MeV the cited laser-Compton active-target central values differ by 2.26 / 0.8 = 2.825; a proposed repeat measurement needs to state how it checks the existing data.
 4. **Helium-3 production.** Not by this route.
 
 ## Relationship to the VHTR programme
 
-The [VHTR programme](../vhtr/README.md) in this repository is a 100 MW(th) helium-cooled reactor, and it
-is the natural host for the route that actually produces helium-3: lithium-6 targets irradiated in the
-core breed tritium by Li-6(n,α)T, and that tritium beta-decays to helium-3 with a 12.32 year half-life.
-At 1-5% neutron capture in the targets the estimate is **12-60 g/yr** of helium-3, which is two to three
-orders of magnitude above the optimistic ceiling of the laser route and **eight to nine orders** above
-its realistic figure of 6.78 × 10⁻⁸ g/yr.
+The [VHTR programme](../vhtr/README.md) is a proposed 100 MW(th) helium-cooled reactor. In the proposed lithium-6 route, target irradiation breeds tritium, which beta-decays to helium-3 with a 12.32 year half-life. The 12-60 g/yr estimate depends on assumed target capture and an unvalidated reactor and target model. It is a distinct comparison with the laser route's canonical conditional scenario, not the laser feasibility verdict.
 
-This is a live tension with the reactor design rather than a settled feature of it. VHTR section 06
-currently specifies **low-lithium graphite** precisely to suppress tritium generation, on the grounds
-that tritium is a permeation and contamination problem in a helium circuit. Breeding helium-3 on purpose
-means putting lithium back - in a separable irradiation target rather than in the moderator - and
-accepting the tritium handling that follows. Nothing in the VHTR set has been changed to accommodate it.
-The estimate, the neutron budget it would consume and the argument for keeping the moderator
-lithium-free are in [11-alternative-routes](design/11-alternative-routes.md).
+This is a live tension with the reactor design rather than a settled feature of it. VHTR section 06 currently specifies **low-lithium graphite** precisely to suppress tritium generation, on the grounds that tritium is a permeation and contamination problem in a helium circuit. Breeding helium-3 on purpose means putting lithium back - in a separable irradiation target rather than in the moderator - and accepting the tritium handling that follows. Nothing in the VHTR set has been changed to accommodate it. The estimate, the neutron budget it would consume and the argument for keeping the moderator lithium-free are in [11-alternative-routes](design/11-alternative-routes.md).
 
 ## Design Heritage
 
 This programme draws on the following, none of which it has built on or been validated against:
 
-- **ICAN** and its successor **XCAN** (Ecole Polytechnique) - coherently combined fibre laser arrays
-  proposed and prototyped specifically as drivers for laser-plasma accelerators. This is the closest
-  prior art to the array architecture here, and the reason the array is worth building even though the
-  nuclear endpoint attached to it is not.
-- **HIgS** (High Intensity Gamma-ray Source, Duke University) - a Compton gamma source, and the working
-  demonstration that quasi-monochromatic MeV-class photons for photonuclear physics are produced this
-  way rather than by piling up infrared photons.
-- **ELI-NP** (Extreme Light Infrastructure - Nuclear Physics, Romania) - a gamma beam system built on
-  inverse Compton scattering off a conventional accelerator; the reference point for what a serious
-  photonuclear facility costs and contains.
-- **BELLA** (Berkeley Lab Laser Accelerator) - GeV-class laser-wakefield acceleration in centimetre-scale
-  plasma, which is the step this programme needs between its array and its gamma source.
-- **Helion Energy** and **TAE Technologies** - the fusion companies whose fuel cycles create the demand
-  for helium-3 in the first place, and therefore the reason the production question is being asked at all.
+- **ICAN** and its successor **XCAN** (Ecole Polytechnique) - coherently combined fibre laser arrays proposed and prototyped specifically as drivers for laser-plasma accelerators. This is the closest prior art to the array architecture here, and the reason the array is worth building even though the nuclear endpoint attached to it is not.
+- **HIgS** (High Intensity Gamma-ray Source, Duke University) - a Compton gamma source, and the working demonstration that quasi-monochromatic MeV-class photons for photonuclear physics are produced this way rather than by piling up infrared photons.
+- **ELI-NP** (Extreme Light Infrastructure - Nuclear Physics, Romania) - VEGA is a storage-ring design specified up to 19.5 MeV. The earlier EuroGammaS linac design is distinct. See the [VEGA design contribution](https://indico.jlab.org/event/722/contributions/13769/).
+- **BELLA** (Berkeley Lab Laser Accelerator) - GeV-class laser-wakefield acceleration in centimetre-scale plasma, which is the step this programme needs between its array and its gamma source.
+- **Helion Energy** and **TAE Technologies** - companies whose public statements describe deuterium-helium-3 fuel-cycle plans. Those statements are not evidence of realised helium-3 demand or a market forecast.
 
-## Standing warning
+## Evidence status
 
-Every number in this set is an estimate awaiting calculation, apart from the reaction thresholds, which
-are nuclear data. Nothing here has been simulated, measured or built. Figures are given with their
-derivation so a reader can check them; they have not yet been checked by anyone competent to do it.
+This set distinguishes evaluated data, published measurements, calculations, assumptions, targets and forecasts. No full system has been simulated, measured or built. Calculations and model results remain subject to their stated inputs and limitations; the measured helium-4 cross-section central values span 0.8 to 2.26 mb at 26.5 MeV. The [citation audit and dispositions](../docstech/reports/citation-audit/dispositions.md), [citation register](../docstech/reports/citation-audit/citation-audit.md), [rederivation audit](../docstech/reports/rederivation-audit/audit.md) and [literature frontier](../docstech/reports/literature-frontier/summary.md) document additional evidence review and limits.
 
 Licensed CC BY 4.0. See [LICENSE](../LICENSE).

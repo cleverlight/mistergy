@@ -2,45 +2,36 @@
 
 ## Helium Chemistry and Purification
 
-### Why Helium Does Not Activate
+### Helium Activation
 
-Helium-4 has a neutron capture cross-section of approximately **0.007 barns** — orders of magnitude smaller than any structural metal or competing coolant. A helium atom passing through the reactor core does not become radioactive. This is a fundamental advantage, not an incidental one:
-
-| Coolant | Primary activation product | Half-life | Consequence |
-|---|---|---|---|
-| Helium-4 | None (He-4 → He-5 unstable, immediate decay) | — | Coolant itself is non-radioactive |
-| Sodium | Na-24 | 15 hr | Strong gamma source; circuit highly radioactive |
-| CO₂ | Various; CO₂ also becomes corrosive | — | Activated and chemically aggressive |
-| Water | O-16 → N-16 (in coolant) | 7.1 s | Short-lived but high-energy gamma |
-
-Helium was selected partly for this reason. The primary helium circuit in this design — including the turbomachine, recuperator, and precooler — does not become a major radiation source from coolant activation.
+At a neutron speed of 2,200 m/s, [NIST tabulates](https://www.ncnr.nist.gov/resources/n-lengths/list.html) a thermal absorption cross-section of zero for helium-4 and 0.00747 barn for natural helium. The isotope composition and neutron spectrum matter; these tabulated values do not establish total activation of the coolant circuit. A source-term and shielding analysis must include impurities, activated materials and operating conditions.
 
 ### What Does Activate: Impurities
 
-The activation products that do arise come not from helium but from trace impurity gases carried in it. Keeping these impurities low is therefore both a **radiological** and a **chemical** protection requirement.
+Activation products can arise from impurities and materials in the circuit. Their contribution and required impurity controls need a design-specific source-term analysis.
 
-**Radioactive species from impurities:**
+**Examples of radioactive species.** Half-lives in this screening table are approximate working values. Release fractions, transport and activity in the circuit have yet to be calculated.
 
 | Impurity | Reaction | Product | Half-life | Concern |
 |---|---|---|---|---|
-| Oxygen (trace) | O-16(n,p) | N-16 | 7.1 s | High-energy gamma during operation; gone in seconds after shutdown |
+| Oxygen (trace) | O-16(n,p) | N-16 | 7.1 s | Short-lived gamma activity |
 | Argon (trace) | Ar-40(n,γ) | Ar-41 | 1.83 hr | Circulates in helium; shielding needed around turbomachine |
 | Lithium in graphite | Li-6(n,α) | Tritium (H-3) | 12.3 yr | Enters helium; long-lived contamination management concern |
-| TRISO failure (fission gas) | — | Kr-85, Xe-133 | Days–years | Early warning signal; normal TRISO integrity keeps this near zero |
+| Fuel defects (fission gas) | Various | Kr-85, Xe-133 | Days to years | Possible indicators of release |
 
 **Chemical impurities (not radioactive, but material-attack risks):**
 
-| Impurity | Attack mechanism | Threshold |
-|---|---|---|
-| Moisture (H₂O) | C + H₂O → CO + H₂ | Significant above ~700 °C |
-| Carbon dioxide (CO₂) | C + CO₂ → 2CO (Boudouard) | Significant above ~700 °C |
-| Oxygen (O₂) | Direct graphite oxidation | Significant above ~400 °C |
+| Impurity | Reaction of interest |
+|---|---|
+| Moisture (H₂O) | C + H₂O → CO + H₂ |
+| Carbon dioxide (CO₂) | C + CO₂ → 2CO (Boudouard) |
+| Oxygen (O₂) | Direct graphite oxidation |
 
-At 950 °C core outlet, even trace moisture will attack graphite. The purification system is therefore a **primary safety system**, not a secondary utility.
+Moisture, oxygen and carbon dioxide can react with hot graphite. Reaction rates and acceptable impurity levels depend on temperature, concentration, exposure time and graphite grade. The proposed purification system is an important design function, but its safety classification and required performance have not been established.
 
 ### Helium Purification System
 
-A continuous **slip-stream purification loop** processes ~1–5% of the main helium flow at all times. It operates at reduced temperature and pressure, treating the helium before returning it to the primary circuit.
+The design assumes a continuous slip-stream purification loop processing ~1–5% of the primary helium flow. Required flow, operating pressure, regeneration and return conditions need a mass-balance and component design.
 
 ```
   PRIMARY CIRCUIT (4 MPa, up to 950 °C)
@@ -52,32 +43,32 @@ A continuous **slip-stream purification loop** processes ~1–5% of the main hel
 
 **Purification train stages, in order:**
 
-1. **Cooler** — brings slip-stream from circuit temperature to ~40 °C; most moisture condenses
+1. **Cooler** — reduces slip-stream temperature; condensation depends on pressure, impurity partial pressure and outlet temperature
 2. **Catalytic oxidiser** — converts CO, H₂, and hydrocarbons to CO₂ and H₂O over a Pd/Al₂O₃ catalyst
 3. **Molecular sieve dryer** — adsorbs H₂O and CO₂ (regenerable)
 4. **Activated charcoal trap (ambient)** — removes heavy hydrocarbons
-5. **Cryogenic charcoal trap (~−180 °C)** — adsorbs Ar, Kr, Xe, N₂; this is where Ar-41 and fission gases are captured
+5. **Cryogenic charcoal trap** — candidate capture stage for specified impurities; capture fractions and breakthrough capacity are unverified
 6. **Return to circuit** — purified helium at circuit pressure
 
-The cryogenic trap is periodically regenerated (warmed, impurities vented to a hold-up tank for decay). Ar-41 decays to stable K-41 (potassium) within ~24 hours of being held.
+Regeneration, off-gas handling, shielding, hold-up and release controls require a design basis. Ar-41 activity decreases by decay, but storage time and release criteria have not been specified.
 
-**Tritium management** requires a layered approach because tritium passes through standard molecular sieves and ambient charcoal traps without being captured:
+**Tritium management** requires a source-term and permeation analysis. Candidate controls include:
 
-1. **Reduce generation at source — graphite specification.** Tritium in this reactor is produced primarily by the reaction Li-6(n,α)T, where Li-6 is a trace impurity in the graphite moderator. Li-6 is 7.6% of natural lithium. By specifying graphite with lithium content below 0.1 ppm, tritium generation is reduced to a very small fraction of what standard graphite would produce. This is the primary control — addressed in the graphite section below.
+1. **Reduce generation at source.** Lithium isotope composition and tritium production from graphite, fuel and other materials require a neutron-transport and activation model. The proposed low-lithium graphite limit is not tied to a quantified source-term reduction.
 
-2. **Lower operating pressure.** At 4 MPa (vs. a higher-pressure alternative), tritium partial pressure in the circuit is lower, reducing the driving force for permeation through metal walls by ~√(4/7) ≈ 24% compared to 7 MPa. Additionally, the smaller total helium inventory means less total tritium dissolved in the circuit.
+2. **Operating pressure.** The effect of a 4 MPa pressure on tritium inventory and permeation cannot be inferred from total pressure alone. Partial pressures, materials, temperature and diffusion coefficients are needed.
 
-3. **Cold trap (cryogenic charcoal, ~−180 °C).** Tritium as HT or T₂ adsorbs onto activated charcoal at liquid nitrogen temperatures. The purification system cryogenic stage captures a fraction of the tritium on each pass through the slip-stream.
+3. **Possible capture stage.** Tritium capture on a selected medium and operating temperature requires experimental evidence and a capture-efficiency model.
 
 4. **Periodic monitored purge.** A small fraction of the helium inventory is periodically purged to a tritium hold-up and decay tank. Given the 12.3-year half-life, purged inventory is managed by dilution and decay rather than treatment.
 
 5. **Continuous monitoring.** Tritium-specific sensors (ionisation chambers or liquid scintillation sampling) at the purification outlet and in the building atmosphere provide ongoing measurement and early warning of elevated levels.
 
-Tritium remains the most operationally demanding impurity. The design manages it primarily through graphite specification (reducing generation) rather than through circuit design, which is the correct order of priority.
+The relative contribution of fuel, graphite, coolant and materials to the tritium source term is unknown. Source reduction and circuit controls require a quantified inventory model.
 
 ### Helium Specification
 
-Primary circuit helium is specified at ultra-high purity, with particular attention to argon content:
+The following are provisional impurity targets, not a validated helium specification:
 
 | Impurity | Maximum allowable | Rationale |
 |---|---|---|
@@ -88,31 +79,31 @@ Primary circuit helium is specified at ultra-high purity, with particular attent
 | Ar | < 0.1 ppm | Ar-41 activation limitation |
 | Hydrocarbons (total) | < 0.1 ppm | Pyrolysis deposit prevention |
 
-Ultra-pure helium meeting these specifications is commercially available from major industrial gas suppliers. The argon specification in particular — standard commercial helium contains ~5 ppm Ar — requires specifying a purified grade, which is available.
+Supply availability and achievable impurity levels require dated supplier quotations and a defined procurement specification.
 
 ### Helium Purity and the Turbomachine
 
 Because the turbomachine is inside the primary helium circuit (direct Brayton), every component wetted by helium must be compatible with the purity requirements:
 
-- **Magnetic bearings** — mandatory. Oil-lubricated bearings would contaminate the helium with hydrocarbons, which pyrolyse at high temperatures and deposit carbon on turbine blades and heat exchanger surfaces. This is not optional.
+- **Bearing system** — selection depends on turbomachine layout, loads, contamination controls and safety analysis; no bearing type is established as mandatory.
 - **Shaft seals** — labyrinth seals with a purified helium buffer gas seal prevent leakage both inward (air) and outward (radioactive helium) without introducing a seal fluid.
 - **Ceramic blisk surface** — SiC has negligible outgassing at operating temperatures in helium. No surface treatment or coating required.
 - **No lubricants, adhesives, or polymers** in the primary circuit — all materials are metals, ceramics, or carbon-based materials specifically qualified for helium service.
 
 ### Fission Gas Monitoring: Early Warning System
 
-Even with intact TRISO coatings, a small statistical fraction of fuel particles (typically < 10⁻⁵ of all particles) may have coating defects or fail at high burnup. Fission gases (primarily Kr-85 and Xe-133) released from these particles appear in the helium circuit.
+Fuel defects may release fission gases into the helium circuit. The failure fraction and background activity for this fuel have yet to be established.
 
 Continuous **on-line gas sampling and gamma spectrometry** at the purification slip-stream outlet monitors for:
 - Rising Kr-85 or Xe-133 activity → indicates increasing TRISO failure fraction
 - Sudden step-change → potential fuel block damage or handling accident
 - Isotopic ratios → can indicate whether release is from fresh or aged failures
 
-This monitoring system provides early warning of fuel integrity issues well before any safety threshold is approached, and informs the fuel management strategy at refuelling.
+Monitoring capability, detection limits, sample representativeness, response time and links to operating decisions require an instrumentation design and analysis.
 
 ### Helium Inventory Management
 
-At 4 MPa, the primary circuit helium inventory is approximately 57% of what it would be at 7 MPa for the same circuit volume — a direct consequence of the lower operating pressure. This reduces the cost of the initial helium charge, the volume of high-pressure storage required, and the total tritium inventory dissolved in the circuit at any time.
+At the same temperature and volume, ideal-gas helium inventory at 4 MPa would be about 57% of that at 7 MPa. This comparison does not establish actual circuit inventory, storage requirements, cost or tritium inventory.
 
 During refuelling, the circuit is depressurised — helium must be recovered rather than vented (both economic and radiological reasons).
 
@@ -122,7 +113,7 @@ The **helium inventory system** consists of:
 - Re-pressurisation path back to primary circuit at restart
 - Make-up supply for topping-up losses and providing fresh helium after purging
 
-This system is located above grade in the main building. The helium in storage is cool and has had time for Ar-41 to decay before personnel access is required.
+The storage system is proposed for the main building above grade. Conditions for personnel access require a site-specific radiological assessment.
 
 ## Graphite
 
@@ -132,28 +123,22 @@ Nuclear-grade graphite performs four functions simultaneously in this design:
 
 1. **Neutron moderator** — thermalises fast fission neutrons to the thermal energies where U-235 fissions efficiently
 2. **Structural material** — fuel blocks, reflector blocks, and core support are all graphite
-3. **Thermal flywheel** — the large graphite heat capacity slows temperature transients and gives passive safety margin
-4. **Primary tritium control point** — lithium impurity content governs tritium generation rate
+3. **Heat storage.** The graphite heat capacity affects the rate of temperature change during transients.
+4. **Impurity control.** Lithium in graphite is one potential source of tritium.
 
 ### Specification: Low-Lithium Nuclear Grade
 
 **Lithium content: < 0.1 ppm (by mass)**
 
-This is the primary tritium control measure. Tritium generation in the core is dominated by the Li-6(n,α)T reaction:
+This target is intended to limit one contribution to tritium production. Its share of the total source term is unknown.
 
 ```
   Li-6  +  n  →  He-4  +  T        (thermal cross-section: 940 barns)
 ```
 
-Li-6 is 7.6% of natural lithium. Reducing graphite lithium content from a typical ~0.5 ppm to < 0.1 ppm reduces tritium generation by a factor of ~5. Commercially available nuclear graphite grades can meet this specification:
+At fixed isotope composition and flux, reducing an assumed 0.5 ppm lithium content to 0.1 ppm would reduce that contribution by a factor of five. This comparison applies only to lithium in the graphite.
 
-| Grade | Manufacturer | Li content | Notes |
-|---|---|---|---|
-| IG-110 | Toyo Tanso (Japan) | < 0.1 ppm | Used in HTTR and HTR-10; well-characterised |
-| IG-430 | Toyo Tanso | < 0.1 ppm | Higher strength variant |
-| NBG-18 | SGL Carbon (Germany) | ~0.1–0.2 ppm | Large-grain, good isotropy |
-
-IG-110 is the baseline candidate — it has the most extensive irradiation database from HTTR and HTR-10 operation, directly applicable to this design.
+IG-110 is a candidate material. A grade name alone does not establish lithium content or irradiation performance. The proposal requires batch-specific measurements and evidence under the intended service conditions.
 
 ### Other Impurity Concerns
 
@@ -173,7 +158,7 @@ Graphite undergoes dimensional changes under fast neutron irradiation — initia
 - Stress analysis of restrained components
 - Reflector replacement schedule (outer reflector blocks see lower flux and change slowly; inner reflector blocks see higher flux)
 
-Detailed irradiation behaviour data for IG-110 up to high fluence is available from HTTR operation — a key reason it is the preferred grade.
+The exposure history, temperature and grade-specific measurements needed to assess this candidate have yet to be established.
 
 ### Wigner Energy
 

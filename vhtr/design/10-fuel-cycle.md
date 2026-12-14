@@ -2,31 +2,30 @@
 
 ## Enrichment Decision: LEU (< 5% ²³⁵U)
 
-This design uses **low-enriched uranium** — below the 5% threshold that can be handled by the existing global enrichment and fuel fabrication infrastructure. The rationale is explicit: if this reactor type is to become widespread, it cannot depend on a material that creates proliferation risk or requires special-access supply chains.
+This concept specifies **low-enriched uranium** below 5% U-235. Enrichment and fabrication availability depend on fuel form, jurisdiction, safeguards, supplier qualification and capacity. The choice does not by itself establish a proliferation assessment or an available supply chain for the proposed fuel.
 
 This is a binding constraint that shapes core and fuel design, not an optimization variable.
 
 ### What LEU Costs Us
 
-Compared to HALEU (5–20%), LEU means:
+The following trade-offs assume a comparison with fuel of higher enrichment within the low-enriched category. The 5% boundary is a project constraint.
 
 - **Lower reactivity** per unit fuel mass — requires more fuel or a larger core for equivalent power and cycle length
 - **Shorter burnup** per fuel cycle — LEU TRISO reaches criticality limits sooner
 - **More frequent refuelling** (prismatic) or higher fuel throughput (pebble bed)
 - **Larger core volume** to achieve the same k-effective with adequate shutdown margin
 
-These are real engineering penalties. They are accepted because the non-proliferation goal is not negotiable.
+These are expected trade-offs that require a neutronics model for the specified core. Safeguards and proliferation implications need a separate assessment.
 
 ### What LEU Gives Us
 
-- Standard enrichment services available worldwide from multiple suppliers
-- No special material controls or export license complications for international deployment
-- Directly comparable to LWR fuel from a regulatory and safeguards perspective
-- Lower enrichment means lower ²³⁵U inventory per unit volume → lower material attractiveness of fresh fuel
+- Potential access to established enrichment services, subject to jurisdiction, contract and fuel qualification
+- Regulatory, safeguards and export requirements depend on the material, facility and jurisdiction
+- Enrichment alone does not determine material attractiveness or proliferation risk
 
 ## Fuel Form
 
-TRISO particles in a graphite matrix. The SiC coating layer in TRISO is the primary pressure vessel for fission products — the same material chosen for the turbine blades (see §08), reflecting a consistent materials strategy across the design.
+TRISO particles in a graphite matrix are the proposed fuel form. The SiC coating is intended as a fission-product barrier in qualified fuel designs; it does not establish this design's fuel performance or qualify a SiC turbine component (see §08).
 
 ## Sweating the Fuel: High Burnup Strategy
 
@@ -34,15 +33,14 @@ The goal is to extract maximum energy from every fuel load — minimising fuel t
 
 ### Target Burnup
 
-TRISO fuel has demonstrated structural integrity at burnups well beyond conventional LWR fuel:
+Irradiation and safety-test results exist for specific TRISO fuel designs. They do not qualify the proposed kernel, coating, compact, graphite, burnup or operating conditions.
 
-| Programme | Demonstrated burnup |
+| Evidence | Scope |
 |---|---|
-| AVR / THTR (Germany) | ~80–100 GWd/tHM |
-| HTR-10 (China) | ~80 GWd/tHM |
-| NRC-qualified US TRISO (BWXT) | ~170 GWd/tHM (irradiation test) |
+| US AGR irradiation and post-irradiation tests | UCO and UO₂ fuel variants, with specified irradiation and heating conditions; not a qualification of this concept |
+| Historical HTGR fuel experience | Different fuel designs, materials and operating conditions; not transferable without analysis |
 
-**Target discharge burnup: 80–100 GWd/tHM.** This is achievable with LEU at < 5% enrichment and proven TRISO coating performance. It represents roughly 2× the discharge burnup of a typical LWR fuel assembly.
+**Target discharge burnup: 80-100 GWd/tHM.** This is an unverified target. The required fissile loading, cycle length, power distribution, coating performance and fuel qualification have not been demonstrated for LEU at < 5% enrichment. No comparative claim about LWR fuel is made.
 
 ### Multi-Batch Fuel Management
 
@@ -68,84 +66,56 @@ A 6–10 batch scheme is the baseline (see §04 neutronics). More batches push a
 
 ### Cycle Length
 
-**Refuelling interval: 12 months** — fixed by the annual site visit model. Each visit inserts a fresh batch and removes the discharged batch. The reactor does not accumulate spent fuel on site beyond the current discharge batch.
+**Refuelling interval: 12 months** is an operating assumption. Fuel handling, outages, discharge criteria and on-site inventory depend on a fuel-cycle and facility design.
 
-With a 12-month interval and 6–10 batch management, each fuel batch spends 6–10 years in the core before discharge. The exact discharge burnup achieved depends on the fissile loading and power density — this requires a full neutronics calculation (§04) to confirm. Preliminary estimate: **80–100 GWd/tHM** is achievable at reasonable power density with LEU at 4.8% enrichment.
+With a 12-month interval and 6–10 batches, each batch would nominally remain in-core for 6–10 years. Achievable burnup depends on fissile loading, power density, fuel performance and operating history. A full neutronics and fuel-performance analysis is required; feasibility is unknown.
 
-Refuelling outages double as scheduled turbomachine maintenance windows. The outage is productive, not dead time.
+The proposed refuelling schedule has not been reconciled with turbine maintenance, fuel handling, inspection or outage duration.
 
 ## Spent Fuel: A Manageable Waste Form
 
 ### Spent Fuel Isotopic Composition
 
-At 80–100 GWd/tHM discharge burnup in a thermal graphite-moderated spectrum, the spent fuel contains:
+Spent-fuel composition depends on fuel loading, irradiation history and discharge burnup. The following draft composition estimates are not supported by a depletion calculation and are withdrawn pending one.
 
-**Residual uranium**
-- U-238: largely intact (~99% remains — only a small fraction is transmuted)
-- U-235: mostly burned; a small residual remains (~5–10% of original loading)
-- U-236: minor activation product, not fissile
-
-**Plutonium** — inevitable in any uranium reactor; U-238 neutron capture always produces Pu-239. Net inventory at discharge is approximately 4–8 kg per tonne of heavy metal. High burnup fissions much of the early-cycle Pu in-situ, reducing the net inventory compared to a lightly-irradiated core.
-
-Approximate isotopic split at 80–100 GWd/tHM:
-
-| Isotope | Fraction | Notes |
-|---|---|---|
-| Pu-239 | ~45–50% | Fissile; the weapons-relevant fraction |
-| Pu-240 | ~30–35% | Spontaneous fission source — the proliferation barrier |
-| Pu-241 | ~10–15% | Fissile; decays to Am-241 (t½ = 14.4 yr) |
-| Pu-242 | ~5–10% | Non-fissile, long-lived |
-
-This is firmly **reactor-grade plutonium**. The IAEA classification requires >93% Pu-239 for weapons-grade material. Pu-240 emits spontaneous fission neutrons that cause pre-initiation (fizzle) in simple weapon designs — the reason reactor-grade plutonium is considered essentially unusable for first-generation weapons without sophisticated implosion engineering beyond most actors' reach.
-
-**Minor actinides** — the long-term radiotoxicity concern:
-- Np-237, Am-241, Am-243, Cm-244: produced by successive neutron captures
-- These dominate repository dose after ~1,000 years
-- In a thermal spectrum, they cannot be efficiently transmuted in-situ; they go to disposal with the spent fuel
-- Quantities are small but not zero — this is a known characteristic of thermal-spectrum reactors
-
-**Fission products** — retained within TRISO coatings under normal burnup conditions: Cs-137, Sr-90 (30-yr half-lives, dominant short-to-medium term heat source), Kr-85, I-129, Tc-99.
+Residual uranium, plutonium, minor actinides and fission-product inventories are unknown for this concept. They require a depletion calculation with a specified fuel loading, neutron spectrum, power history and discharge point. Release to the compact and coolant also requires fuel-specific modelling and tests.
 
 ### Proliferation Assessment of Spent TRISO Fuel
 
-Two independent barriers make the spent fuel highly resistant to diversion for weapons use:
+The safeguards and proliferation properties of spent fuel require a material-flow and facility-specific assessment. The following points are design considerations, not a conclusion:
 
-1. **Isotopic quality:** The Pu-240 content (~30–35%) makes the material unsuitable for reliable weapons without sophisticated implosion designs. The IAEA classifies material of this composition as requiring substantial further processing before it is of direct weapons concern.
+1. **Isotopic composition:** Plutonium isotope fractions have not been calculated for this fuel cycle. No material classification or weapon-usability conclusion is made.
 
-2. **Physical form:** Extracting plutonium from TRISO spent fuel requires breaking the SiC coating layer on millions of sub-millimetre particles, dissolving the UO₂ kernels, and running a chemical separation. The SiC layer is specifically designed to resist chemical attack. This is far more difficult than reprocessing LWR spent fuel rods, which can be dissolved directly. The IAEA formally recognises TRISO spent fuel as having high intrinsic proliferation resistance.
+2. **Physical form:** Coating and compact geometry may affect material access and processing, but the design has no process-resistance analysis. No IAEA classification of this spent fuel is asserted.
 
-The combination of reactor-grade isotopics and a physically resistant form means the spent fuel presents a lower proliferation risk than LWR spent fuel of equivalent energy content.
+No comparative proliferation-risk conclusion is supported.
 
 ### Annual Removal Model
 
-Spent fuel is removed at every 12-month refuelling visit — it does not accumulate on site. This limits the at-any-time on-site inventory to approximately one batch, keeps safeguards accounting straightforward, and allows central facility storage and monitoring. The annual service model is a natural fit with international safeguards frameworks.
+The annual removal proposal is not established. On-site inventory, safeguards accounting, transport and receiving-facility arrangements require a licensed fuel-handling and storage design.
 
 ### TRISO Spent Fuel as a Waste Form
 
-- Fission products remain encapsulated in SiC/PyC coatings — the fuel particle is its own primary waste containment
-- Lower decay heat density per unit volume than LWR spent fuel → dry storage manageable from day one
-- Cannot be readily reprocessed (a proliferation feature, not a bug)
-- No liquid chemistry — solid, compact, mechanically stable particles
+- Some fission products may remain in intact coatings; release depends on isotope and conditions
+- Decay heat, waste classification and storage configuration require analysis
+- Reprocessing and waste-form claims require a process-specific assessment
+- Conditioning, packaging and disposal requirements are undetermined
 
-The disposal pathway is direct: interim dry storage, then geological repository. The TRISO form requires no additional conditioning before disposal, unlike LWR spent fuel.
+No disposal route has been selected. Interim storage, conditioning, transport and repository acceptance remain open.
 
-At 80–100 GWd/tHM discharge burnup, the spent fuel volume per unit energy generated is substantially lower than LEU LWR fuel at ~45–55 GWd/tHM.
+Spent-fuel volume per unit energy has not been calculated or compared on a common system boundary.
 
 ### The Graphite Waste Stream
 
-The graphite moderator blocks are an additional waste stream not present in LWR designs. After irradiation, graphite is:
+The graphite moderator is a potential additional waste stream. Its activation and waste properties depend on graphite composition, fluence, operating history and jurisdiction:
 
-- **Activated:** primarily ¹⁴C (t½ = 5,730 yr) from ¹⁴N(n,p)¹⁴C and ¹⁷O(n,α)¹⁴C reactions, and ³H (tritium, t½ = 12.3 yr)
-- **Classified as intermediate-level waste (ILW)** in most regulatory frameworks — not high-level waste, but not trivial
-- **Wigner energy bearing:** fast neutron irradiation displaces carbon atoms in the graphite lattice, storing energy that releases on annealing (relevant for accident scenarios and for disposal)
+- **Activation products:** may include ¹⁴C from nitrogen and oxygen reactions and ³H; inventories require a neutron activation calculation
+- Waste classification is jurisdiction-specific and requires an activity and waste-acceptance assessment
+- **Irradiation damage:** neutron displacement can change graphite properties; stored energy and its relevance require material-specific assessment
 
-To keep this waste stream manageable:
-- The annular core uses less graphite per unit power than a solid core
-- Graphite blocks are dimensionally standard — they can be stored in a defined container format
-- Fuel blocks (graphite + TRISO) are classified as high-level waste and managed with the TRISO spent fuel
-- Reflector blocks (no fuel) are ILW — lower activity, simpler disposal pathway
+Waste quantities, packaging, classification and any separation of fuel and reflector blocks are unresolved. No comparison of graphite mass per unit power or disposal burden has been calculated.
 
-Separating spent fuel blocks from reflector blocks at refuelling is operationally straightforward and significantly simplifies the waste classification picture.
+Waste classification and any separation during refuelling depend on handling, activation and disposal requirements and are unresolved.
 
 ## Fresh Fuel Supply Chain
 
@@ -154,7 +124,7 @@ LEU TRISO fabrication requires:
 2. Fluidized-bed chemical vapour deposition (FBCVD) of PyC and SiC coatings
 3. Overcoating and compaction into fuel compacts (prismatic) or graphite matrix pebbles
 
-The kernel and coating deposition process is specialized but not classified or proliferation-sensitive. Several vendors have demonstrated production-scale TRISO fabrication (BWXT in the US, INET in China, NFI in Japan).
+TRISO fabrication has been demonstrated in specific programmes. Supplier capacity, licensing, safeguards, fuel specification compatibility and production scale for this design have not been established.
 
 ## Open Questions
 

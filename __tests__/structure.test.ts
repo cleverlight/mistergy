@@ -97,39 +97,39 @@ describe('the he3 alignment decision', () => {
     });
 });
 
-/*
- * The He-3 price is quoted in three places and drifted in two more. 00-summary.md section 9 sets the
- * canonical band at $1,000-2,000 per litre at STP, and two sections had acquired a $3,000 per litre
- * figure that put every derived value 1.5x out, in the flattering direction. Per-litre is the form
- * that drifted, so per-litre is what this asserts; per-gram figures are left alone because the
- * documents legitimately quote costs, targets and criticised concept-note goals in that unit.
- */
+/* require current price references to retain their date, unit, geography and source. */
 describe('the he3 price', () => {
-    const MIN_PER_LITRE = 1000;
-    const MAX_PER_LITRE = 2000;
+    const CURRENT_PRICE_REFERENCES = [
+        'he3/design/00-summary.md',
+        'he3/design/10-economics.md',
+        'he3/design/11-alternative-routes.md',
+    ];
 
-    // only amounts bound to the unit: a conversion to $/g on the same line is not a per-litre claim
-    const PER_LITRE = /\$([\d,]+)(?:\s*(?:-|to)\s*\$?([\d,]+))?\s+per litre/gi;
-
-    it('quotes no per-litre figure outside the canonical band', () => {
+    it('identifies the dated US price and GAO source in each current summary chapter', () => {
         const offenders: string[] = [];
-        let seen = 0;
-        for (const file of markdownFiles().filter((f) => f.startsWith('he3/'))) {
-            for (const line of readLines(file)) {
-                for (const match of line.text.matchAll(PER_LITRE)) {
-                    for (const raw of [match[1], match[2]]) {
-                        if (raw === undefined) continue;
-                        seen += 1;
-                        const amount = parseInt(raw.replace(/,/g, ''), 10);
-                        if (amount < MIN_PER_LITRE || amount > MAX_PER_LITRE) {
-                            offenders.push(`${file}:${line.number} -> $${raw}`);
-                        }
-                    }
-                }
+        for (const file of CURRENT_PRICE_REFERENCES) {
+            const source = readFile(file);
+            const requirements = [
+                ['date', /2011/],
+                ['US basis', /\bUS\b/],
+                ['allocation basis', /allocation/i],
+                ['GAO source', /https:\/\/www\.gao\.gov\/assets\/gao-11-472\.pdf/],
+            ] as const;
+            if (!/\$1,000\s*(?:\/\s*L|per litre)/i.test(source)) {
+                offenders.push(`${file}: missing the $1,000/L historical allocation amount`);
+            }
+            for (const [name, pattern] of requirements) {
+                if (!pattern.test(source)) offenders.push(`${file}: missing ${name}`);
             }
         }
         assert.deepEqual(offenders, []);
-        // a regex that matches nothing would pass vacuously, which is the failure this guards against
-        assert.ok(seen >= 4, `only ${seen} per-litre figures matched`);
+    });
+
+    it('does not carry the unsupported $1,000-2,000 per-litre range into current chapters', () => {
+        const unsupportedRange = /\$1,000\s*(?:-|to)\s*\$?2,000\s*(?:\/\s*L|per litre)/i;
+        const offenders = markdownFiles()
+            .filter((file) => file.startsWith('he3/') && file !== 'he3/origin-note.md')
+            .filter((file) => unsupportedRange.test(readFile(file)));
+        assert.deepEqual(offenders, []);
     });
 });

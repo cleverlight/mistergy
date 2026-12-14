@@ -6,11 +6,11 @@ The core is an **annular arrangement of hexagonal graphite fuel block columns**,
 
 ![Annular prismatic core cross-section](../diagrams/core-cross-section.svg)
 
-The annular geometry is the key passive safety enabler: decay heat conducted outward through the outer reflector to the reactor cavity cooling system (RCCS) is sufficient to keep peak fuel temperature below the TRISO failure limit with no active systems. A solid-core design at the same power level cannot guarantee this.
+The annular geometry is proposed to provide a radial heat-transfer path through the outer reflector toward a reactor cavity cooling system (RCCS). No transient analysis shows that it limits fuel temperature, and this comparison does not establish that a solid-core alternative cannot meet the same objective.
 
 ## Fuel Block Design
 
-Each fuel block is a **hexagonal graphite prism**, approximately 793 mm tall and 360 mm across flats — dimensions close to the GT-MHR standard, which have good operational heritage.
+The layout assumes a **hexagonal graphite prism** approximately 793 mm tall and 360 mm across flats. These are provisional design dimensions.
 
 Each block contains two types of axial channels drilled through it:
 
@@ -23,7 +23,7 @@ The ratio of fuel channels to coolant channels per block, and their diameters, s
 
 Traditional prismatic blocks use circular drilled holes — a manufacturing constraint, not a physics requirement. The coolant channel profile is a pure drilling artifact. This design treats channel geometry as a free variable to be optimised, then asks what manufacturing process can realise the optimum.
 
-**The objective:** minimise peak fuel temperature (and therefore maximise margin to the 1600 °C TRISO limit) for a given thermal power and pumping power budget. This is a conjugate heat transfer optimisation — the solid graphite temperature field and the helium flow field are coupled and must be optimised together.
+**The objective** is to minimise peak fuel temperature for a given thermal power and pumping power budget. The graphite temperature field and helium flow field are coupled. Fuel performance would have to be evaluated for the resulting temperature history.
 
 **The precedent: stellarator coil optimisation**
 
@@ -44,7 +44,7 @@ Key properties that make TPMS compelling here:
 | Mathematically defined | Exactly reproducible; parameterisable for computational optimisation |
 | Additive-manufacture-native | Cannot be drilled or conventionally machined; requires additive fabrication — which we already need for this design |
 
-The **gyroid** is the leading candidate TPMS geometry. It has no self-intersections, excellent flow connectivity, and has been demonstrated in metal additive manufacturing for compact heat exchangers with performance exceeding conventional designs by 30–50% in surface area density.
+The **gyroid** is a candidate TPMS geometry. Its mathematical connectivity does not establish manufacturability in nuclear graphite or performance in this fuel block. Published heat-exchanger results are geometry-specific; the proposed 30–50% surface-area comparison is not verified for this design and is withdrawn.
 
 ```
   Conventional prismatic block:     TPMS gyroid block:
@@ -61,11 +61,11 @@ The TPMS geometry is not a single fixed shape — it has tunable parameters (uni
 
 **Axially graded TPMS** — varying the unit cell parameters along the fuel block height — allows the geometry to follow the axial neutron flux profile. Where flux is high (core mid-plane), denser surface structure; where flux is low (top and bottom), coarser structure. Every element of the geometry earns its place.
 
-**Manufacturing route:** Additive graphite fabrication — specifically binder jetting of nuclear-grade graphite powder followed by densification sintering. Several industrial suppliers (Schunk Carbon, Toyo Tanso) are developing additive graphite processes. TPMS graphite blocks represent a significant but technically credible step beyond current capability, on a clear development trajectory.
+**Manufacturing proposal.** The block concept assumes additive fabrication of nuclear graphite. There is no verified supplier process or qualification evidence for this geometry.
 
 **What conventional optimisation still covers:**
 
-- **Axially varying cross-section** — a simpler but manufacturable-today approach for early prototypes before full TPMS fabrication is qualified
+- **Axially varying cross-section** as a candidate for early prototypes, subject to manufacturing trials
 - **Integrated fuel compact seating** — co-manufactured tight-tolerance seats that locate fuel compacts precisely, improving thermal contact regardless of the surrounding channel geometry
 
 **The optimisation loop:**
@@ -90,15 +90,15 @@ The TPMS geometry is not a single fixed shape — it has tunable parameters (uni
 
 **Physical testing with air:**
 
-Before committing a geometry to helium service, it is validated experimentally using air. This is standard HTGR practice and is physically justified: helium and air have similar Prandtl numbers (~0.66 vs ~0.71), so heat transfer correlations from air experiments scale directly to helium service via the Reynolds and Nusselt number similarity. Air is cheap, safe to handle at scale, and allows high-iteration physical testing at a fraction of the cost of helium testing.
+An air test rig can measure flow and heat-transfer behaviour for a tested geometry and condition. Similar Prandtl numbers alone do not establish dynamic or thermal similarity to pressurised helium. Scaling results to the core requires a justified similarity analysis, validated model and supporting data.
 
-The sequence: optimise computationally → prototype channel geometry in test graphite blocks → validate heat transfer and pressure drop in an air flow rig → refine → iterate. The air rig is a low-cost, high-throughput development tool.
+The proposed sequence is to optimise computationally, prototype channel geometry, measure heat transfer and pressure drop in a test rig, then refine the model. No such test or validated optimisation has yet been completed.
 
 **At 4 MPa, this optimisation matters more**
 
-The decision to run at 4 MPa rather than 7 MPa reduces helium density by ~43%. For the same thermal power, the channels must work harder per unit of driving pressure. An optimised channel geometry compensates for the lower density by improving the heat transfer coefficient — achieving equivalent or better thermal performance with a physically simpler (lower pressure) primary circuit. The optimisation is not just desirable; it is part of how the 4 MPa design closes.
+At the same temperature, reducing helium pressure from 7 MPa to 4 MPa would reduce ideal-gas density by about 43%. The resulting heat-transfer, pressure-loss, vessel and cycle trade-offs require an integrated calculation. No optimised channel geometry has shown that the 4 MPa design closes.
 
-The principle: use manufacturing capability and computational optimisation to do what higher pressure would otherwise do. Better geometry replaces a more demanding engineering specification.
+The working hypothesis is that channel geometry and manufacturing may offset some disadvantages of lower pressure. This has not been demonstrated.
 
 ## Reflector Design
 
@@ -129,9 +129,9 @@ Having control rods entirely in the inner reflector (not in the fuel annulus) is
 
 ### Reserve Shutdown System
 
-A passive backup to control rods: small boron carbide spheres (absorber balls) stored above the core that flow by gravity into dedicated channels in the outer reflector on demand. No mechanical actuation required beyond opening a valve. This is a demonstrated feature of the HTTR design.
+A proposed backup to control rods uses boron carbide absorber balls stored above the core and released into channels in the outer reflector. HTTR has a reserve shutdown concept, but that precedent does not validate this design's geometry, actuation, worth, reliability or performance.
 
-Two diverse, passive shutdown mechanisms with no shared failure modes. No active pumps or power required for either.
+The independence, shutdown worth, failure modes and actuation requirements of these proposed systems have not been assessed.
 
 ## Fuel Loading and Enrichment
 
@@ -143,7 +143,7 @@ With LEU (< 5% ²³⁵U), a single enrichment level across the core is the simpl
 
 Core dimensions are driven by two constraints working together:
 
-1. **Passive safety** sets the fuel annulus thickness at ~1 m, independent of power. This ensures decay heat can conduct to the outer vessel wall and radiate to the RCCS without active cooling.
+1. **Thermal-hydraulic objective** uses a provisional ~1 m fuel annulus. No calculation establishes that this thickness ensures adequate decay-heat transfer.
 2. **The 20 m × 20 m × 20 m physical envelope** sets the maximum reactor vessel size, which in turn caps thermal power.
 
 ### Sizing Estimate
@@ -155,8 +155,7 @@ Assumed geometry:
 - Reactor vessel outer diameter: ~5.5 m (vessel wall + insulation)
 - Vessel total height: active height + ~8 m (top/bottom reflectors, plenums, control rod drives above)
 
-Fuel annulus cross-sectional area:
-π × (1.8² − 0.8²) = π × 2.6 ≈ **8.2 m²**
+Fuel annulus cross-sectional area: π × (1.8² − 0.8²) = π × 2.6 ≈ **8.2 m²**
 
 At a conservative power density of 4 MW(th)/m³:
 
@@ -166,9 +165,9 @@ At a conservative power density of 4 MW(th)/m³:
 | 125 MW(th) | 3.8 m | ~12 m |
 | 150 MW(th) | 4.6 m | ~13 m |
 
-All three fit within the 20 m height envelope, with room for the cross-vessel connection to the turbomachine at the top. The turbomachine vessel (vertical, ~2.5 m dia, ~6 m tall) sits alongside within the 20 m footprint.
+These cylindrical sizing estimates are within the nominal 20 m dimensions, but do not include a detailed layout, shielding, penetrations, construction tolerances or maintainability review. Fit of the integrated plant has not been demonstrated.
 
-**Working assumption: 100–150 MW(th)**, to be fixed once a full sizing study is done. At ~43–47% cycle efficiency (depending on turbine inlet temperature; see §08 phased strategy) this delivers **~43–70 MW(e)** net to the grid.
+**Working assumption: 100-150 MW(th).** Applying the preliminary 43-47% cycle-efficiency assumptions gives a gross range of ~43-70 MW(e) before a validated balance-of-plant and auxiliary-load calculation. Net output has not been established.
 
 ## Open Questions
 

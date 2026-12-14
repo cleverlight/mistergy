@@ -78,7 +78,7 @@
 <rect x="1715.9" y="32" width="158.1" height="46" rx="3" fill="#161C24" stroke="#2A3441" stroke-width="1.4"/>
 <rect x="1715.9" y="32" width="3" height="46" rx="1.5" fill="#FF9A33" opacity="0.75"/>
 <text x="1794.95" y="56" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#E8EFF7" text-anchor="middle">1,240 / 1,600 °C</text>
-<text x="1794.95" y="70" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="400" fill="#6E8296" text-anchor="middle" letter-spacing="0.6">PEAK FUEL vs TRISO LIMIT</text>
+<text x="1794.95" y="70" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="400" fill="#6E8296" text-anchor="middle" letter-spacing="0.6">NORMAL PEAK / AGR-2 TEST TEMPERATURE</text>
 <line x1="46" y1="102" x2="1874" y2="102" stroke="#26303B" stroke-width="1"/>
 </g>
 <g id="L1-building" transform="translate(190,340)">
@@ -893,7 +893,7 @@
 <text x="579" y="910" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#E8EFF7" text-anchor="start" letter-spacing="0.2">OPyC</text>
 <text x="579" y="923" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">40 µm · 930 µm OD</text>
 <text x="470" y="954" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#E8EFF7" text-anchor="middle" letter-spacing="0.2">TRISO PARTICLE · 930 µm OD</text>
-<text x="470" y="969" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#FFAE5C" text-anchor="middle">coatings intact to 1,600 °C — the first barrier</text>
+<text x="470" y="969" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#FFAE5C" text-anchor="middle">AGR-2 test at 1,600 °C; failed SiC released caesium</text>
 </g>
 <g id="detail-turbo">
 <rect x="754" y="716" width="334" height="316" rx="3" fill="#161C24" stroke="#2A3441" stroke-width="1.4"/>
@@ -1257,8 +1257,8 @@
 <text x="1664" y="606.2" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#97D0E6" text-anchor="middle">19</text>
 <text x="1680" y="606.2" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#E8EFF7" text-anchor="start" letter-spacing="0.2">Air-cooled precooler</text>
 <text x="1680" y="620.2" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Returns helium to 35 °C at compressor</text>
-<text x="1680" y="632" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">inlet. Zero water: no pool, no tower,</text>
-<text x="1680" y="643.8" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">no river.</text>
+<text x="1680" y="632" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">inlet. Dry cooling; no cooling-water circuit.</text>
+<text x="1680" y="643.8" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Other site water uses are not assessed.</text>
 <circle cx="1664" cy="665.6" r="9" fill="#151A22" stroke="#5D6873" stroke-width="1"/>
 <text x="1664" y="669.6" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#97D0E6" text-anchor="middle">20</text>
 <text x="1680" y="669.6" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#E8EFF7" text-anchor="start" letter-spacing="0.2">Modular pre-cast cavity rings</text>
@@ -1343,14 +1343,14 @@
 <text x="1100" y="974" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">Ambient air in at grade, up the annulus between vessel and</text>
 <text x="1100" y="986" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">liner, out through the roof louvres. No valves, no dampers,</text>
 <text x="1100" y="998" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">no pumps — nothing can isolate it, and it never touches the</text>
-<text x="1100" y="1010" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">helium. Plot ~30 × 30 m. Water required: none.</text>
+<text x="1100" y="1010" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">helium. Plot ~30 × 30 m. Dry cooling; no cooling-water circuit.</text>
 </g>
 <g id="footer">
 <line x1="30" y1="1032" x2="1386" y2="1032" stroke="#26303B" stroke-width="1"/>
-<text x="30" y="1050" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#FF9A33" text-anchor="start" letter-spacing="0.2">WALK-AWAY SAFE</text>
-<text x="190" y="1044" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">Doppler shuts the core down, 150–250 t of graphite buys hours, and the air RCCS carries the rest away indefinitely.</text>
-<text x="190" y="1057" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">Peak fuel ~1,240 °C in normal operation against a 1,600 °C TRISO limit — 360 °C of margin, with no operator action, no power and no water.</text>
+<text x="30" y="1050" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#FF9A33" text-anchor="start" letter-spacing="0.2">SAFETY DESIGN TARGETS</text>
+<text x="190" y="1044" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">Doppler feedback, graphite heat capacity and natural-draught RCCS are proposed mechanisms; transient analysis remains open.</text>
+<text x="190" y="1057" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">Normal peak ~1,240 °C vs AGR-2 test at 1,600 °C; 360 °C difference, not a safety margin.</text>
 <line x1="30" y1="1063" x2="1890" y2="1063" stroke="#26303B" stroke-width="1"/>
-<text x="30" y="1074" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="400" fill="#6E8296" text-anchor="start">Preliminary design — every value is an estimate awaiting calculation. All values traced to design/00-summary.md and the linked sections.</text>
+<text x="30" y="1074" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="400" fill="#6E8296" text-anchor="start">Preliminary concept. Model inputs and operating targets need validation; accident response and fuel retention are not established.</text>
 </g>
 </svg>

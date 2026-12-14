@@ -2,37 +2,37 @@
 
 ## Defence in Depth
 
-Safety is achieved by multiple independent barriers, each capable of limiting consequences on its own:
+The concept identifies several potential barriers. Their independence, performance and contribution to release limitation have not been demonstrated for this design:
 
 ![Defence in depth — five independent barriers](../diagrams/defence-in-depth.svg)
 
 The five barriers, from innermost to outermost:
 
-1. **UO₂ fuel kernel** — retains most fission products within the ceramic matrix
-2. **TRISO coatings** — the SiC layer is the primary pressure vessel for fission products, intact to 1,600 °C
-3. **Graphite fuel element matrix** — absorbs and delays diffusion of any fission products that escape the coatings
-4. **Helium pressure boundary** — the reactor vessel and primary piping contain the coolant and any circulating activity
-5. **Confinement building** — low-leakage structure that delays and filters any release to the environment
+1. **UO₂ fuel kernel** — may retain some fission products, depending on species and conditions
+2. **TRISO coatings** — intended fission-product barriers; release depends on fuel design, isotope, irradiation and heating conditions
+3. **Graphite fuel element matrix** — may retain or delay transport of some released species
+4. **Helium pressure boundary** — proposed pressure boundary for the primary circuit
+5. **Confinement building** — proposed outer structure; leakage, filtration and pressure functions are not specified
 
-This is the NRC functional containment model (SECY-18-0096): the first three barriers — all within the fuel itself — retain >99.99% of fission products under normal and accident conditions. No single barrier failure leads to a public radiological consequence. The design is tolerant of any one barrier failing.
+This is not yet a safety case or a demonstration of NRC functional containment. No release fraction, barrier independence, accident source term or public consequence analysis is available for this design. AGR-2 safety tests reported isotope- and kernel-dependent release, including caesium release from UO₂ particles with SiC failure at 1,600 °C; the result cannot be reduced to a universal retention percentage. See the [AGR-2 test report](https://doi.org/10.1016/j.nucengdes.2017.08.006).
 
 ## Walk-Away Safety Criterion
 
-**The peak fuel temperature must remain below 1600 °C under any credible accident scenario, with no operator action, no active systems, and no external power — indefinitely.**
+**Design objective:** analyse defined accident scenarios, calculate fuel temperatures and radionuclide releases, and identify required operator actions, active systems, external power and mission time. No acceptance limit or no-action safety case has been established.
 
-1600 °C is the demonstrated limit for TRISO coating integrity. Below this temperature, fission products are retained within the fuel particles regardless of what happens to the rest of the reactor. The safety case does not rely on any active cooling system — it relies only on the physics of heat conduction and radiation.
+The 1,600 °C value is a test condition used for specified fuel specimens and durations, not a universal failure threshold. Release depends on fuel kernel, isotope, irradiation history and time at temperature. The balance between passive heat transfer and any required active or operator response remains to be analysed.
 
-This criterion is the governing constraint on core geometry. It is why the fuel annulus is limited to ~1 m thickness (see §03): beyond this width, the conduction path to the vessel wall becomes too long and peak fuel temperature in a fully depressurised, no-flow accident exceeds the limit.
+The proposed 1 m fuel annulus is a geometry assumption. Its effect on accident temperatures has not been calculated, and no threshold width has been established.
 
 ## Passive Decay Heat Removal: Air-Cooled RCCS
 
 ### Why Air
 
-No water supply is required. The unit works anywhere — desert, arctic, remote industrial site, island. There are no water pipes in the reactor cavity, no water inventory to maintain, no steam generation risk if a panel fails. The cooling medium is ambient air, which is always available.
+The proposed RCCS uses ambient air and does not specify a cooling-water circuit. This does not establish site independence: ambient temperature, wind, blockage, air quality, weather hazards, building effects and long-term availability can affect performance. The hydrogen concept also requires process feedwater.
 
 ### Operating Principle
 
-Heat flows from the fuel by four successive passive mechanisms — no pumps, no valves, no power required at any step:
+The proposed heat path uses conduction, radiation and natural convection. Its capacity, reliance on components and response to failures remain to be determined:
 
 ```
   FUEL
@@ -54,11 +54,11 @@ Ambient air enters the RCCS at low-level inlets around the base of the reactor c
 
 ### Chimney Height and Siting
 
-The strength of the natural draft is proportional to the total height between the lowest air inlet (at cavity floor level) and the exhaust outlet at the top of the above-grade building.
+The natural-draft driving head depends on the system height, temperature difference, flow resistance and boundary conditions.
 
-The reactor is installed below grade (see §11), with the cavity floor ~12 m below grade and the RCCS exhaust at ~+8 m above grade. **Effective chimney height: ~20 m** — the full vertical span of the 20 m envelope. This is an inherent benefit of the below-grade layout; no additional stack structure is required to achieve good RCCS performance.
+The proposed geometry places the cavity floor about 12 m below grade and the exhaust about 8 m above grade, for a nominal 20 m vertical span. This is not a calculated effective stack height or evidence of adequate RCCS performance.
 
-Below-grade installation also provides seismic isolation, shielding mass, and physical security as co-benefits.
+Seismic response, shielding and security benefits depend on the site and civil design; they have not been assessed.
 
 ### Decay Heat Load
 
@@ -72,7 +72,7 @@ Decay heat from a ~100 MW(th) core follows approximately:
 | 1 week | ~0.2–0.3 MW |
 | Long-term | Declining slowly |
 
-The RCCS must be sized to remove the **peak ~6–7 MW** while keeping peak fuel temperature below 1600 °C. This is the governing design case. Because the graphite core has enormous thermal mass, the temperature rise after shutdown is slow — the system has hours, not seconds, to respond, which a passive air system handles comfortably.
+The listed decay-heat values are approximate estimates for a 100 MW(th) core, not a specified source term. The RCCS duty, allowable fuel temperature, response time and required mission duration must be derived in a coupled transient analysis. The graphite-only energy estimate in §05 cannot show that a passive air system handles the duty.
 
 ### Sizing Principles
 
@@ -81,22 +81,22 @@ The RCCS must be sized to remove the **peak ~6–7 MW** while keeping peak fuel 
 - Riser duct cross-section and height: must support the natural draft flow rate at peak decay heat without excessive pressure drop
 - Inlet area: sized to match riser flow without choking
 
-Detailed sizing requires a coupled thermal-hydraulic and neutronics analysis (§04, §05). The PBMR programme produced extensive air-cooled RCCS modelling that provides a starting point.
+Detailed sizing requires coupled thermal-hydraulic, neutronics and structural analyses (§04, §05). Results from other reactor layouts may inform methods but do not establish performance for this geometry.
 
 ## Loss-of-Coolant Accident (LOCA)
 
-If the helium pressure boundary is breached, the primary circuit depressurises. Helium (being a noble gas) escapes to the confinement building without chemical reaction. There is no steam explosion, no hydrogen generation, no zircaloy oxidation — mechanisms that dominate LWR LOCAs simply do not exist here.
+If the helium pressure boundary is breached, the primary circuit may depressurise and release helium and circulating activity into the building. The consequences depend on break location, pressure, inventory, isolation and confinement design. Water-steam and zirconium oxidation mechanisms differ from those in a light-water reactor, but this alone does not establish accident consequences.
 
-After depressurisation, heat removal relies entirely on the RCCS. This is the **depressurised loss-of-forced-cooling (DLOFC)** scenario — the worst credible accident.
+The DLOFC combines depressurisation with loss of forced cooling. Its sequence and heat-removal paths require analysis. It is not established as the limiting accident.
 
 In the DLOFC:
 - Helium circulation stops
 - Primary pressure drops to atmospheric
 - Heat removal is by conduction through graphite → radiation across the vessel gap → natural convection of RCCS air
-- Peak fuel temperature rises slowly, reaches a maximum some hours after the event, then declines
-- The peak must remain below 1600 °C
+- Fuel and graphite temperatures evolve according to the transient and boundary conditions
+- Temperature acceptance criteria and radionuclide release limits require a fuel-specific safety basis
 
-The annular core geometry is sized specifically so that this criterion is met with margin.
+No calculation shows that the proposed annular geometry meets a temperature or release criterion.
 
 ## Air / Water Ingress
 
@@ -109,32 +109,28 @@ C + O₂ → CO₂     (above ~400 °C)
 C + CO₂ → 2CO    (Boudouard reaction, above ~700 °C)
 ```
 
-Graphite oxidation is exothermic and self-sustaining above a threshold temperature. This is a more serious concern than the LOCA itself in some scenarios.
+Graphite oxidation kinetics and heat release depend on temperature, gas composition, pressure, flow and graphite grade. The relative significance of ingress scenarios requires analysis.
 
-Mitigations:
-- The helium confinement building limits air access after a primary breach
-- Reactor trip and natural shutdown on any depressurisation signal
-- Below-grade installation limits the driving pressure differential for air ingress
-- The graphite mass is large — oxidation of a small fraction does not immediately threaten structural integrity
+Potential measures to assess include confinement leakage control, shutdown and isolation functions, ingress paths, and graphite oxidation and structural analyses. None is specified or credited here as an effective mitigation.
 
 ### Water Ingress
 
-Water ingress is more reactive than air above ~900 °C:
+Steam can react with graphite at elevated temperatures:
 
 ```
 C + H₂O → CO + H₂   (steam-carbon reaction)
 ```
 
-This produces combustible hydrogen, which is a secondary hazard. The helium purification system monitors moisture continuously; any significant water ingress triggers an alarm and shutdown. The design avoids water-cooled systems in proximity to the primary circuit (hence air-cooled RCCS and air-cooled precooler).
+This reaction can produce carbon monoxide and hydrogen. The proposed purification system and water-inventory controls have no specified detector, setpoint, trip response or demonstrated response time. Water-ingress analysis and hydrogen management remain open. Air cooling is a concept choice, not proof that nearby water hazards are eliminated.
 
 ## Confinement Approach
 
-This design uses **confinement** rather than full pressure-capable **containment**. The distinction:
+The concept proposes **confinement** rather than a pressure-capable **containment** structure. The required building function and licensing basis have not been established:
 
-- **Containment** (LWR approach): a pressure-capable building designed to retain steam/hydrogen in a high-energy accident. Expensive, large, complex.
-- **Confinement** (HTGR approach): a low-leakage building that delays and filters any release. Acceptable because the source term (activity available for release) is very low — fission products are retained in TRISO coatings, and helium activation products are short-lived or noble-gas.
+- **Containment:** a pressure-retaining structure may be required for some plant designs and accident conditions.
+- **Confinement:** a structure with specified leakage and release-control functions may be used where supported by the safety analysis and regulator.
 
-The confinement building forms the fifth and outermost barrier. It does not need to withstand high internal pressure. This significantly reduces structural costs and is consistent with the overall simplicity principle.
+The building's barrier role, pressure capability, leakage limit, filtration and cost cannot be selected until the source term and accident analysis are available.
 
 ## Open Questions
 

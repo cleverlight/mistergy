@@ -19,11 +19,11 @@ The neutron life cycle in one generation:
        └── Leakage from core                → controlled by reflector
 ```
 
-The graphite reflector (inner and outer) reflects leaking neutrons back into the fuel region, substantially improving neutron economy relative to a bare core.
+The graphite reflectors are intended to reduce neutron leakage. Their effect on neutron economy requires calculation in the specified core geometry.
 
 ## The C/U Ratio: Critical Design Parameter
 
-The **carbon-to-uranium atomic ratio** (C/U) is the single most important neutronics parameter for a graphite-moderated reactor. It sets the neutron spectrum, the achievable k-effective, and the safety coefficients.
+The **carbon-to-uranium atomic ratio** (C/U) is one important neutronics input for this graphite-moderated concept. The neutron spectrum, multiplication factor and reactivity coefficients require a model of the complete fuel and core geometry.
 
 - **Too low (undermoderated):** insufficient thermalisation → harder spectrum → lower fission probability → reduced k-effective
 - **Too high (overmoderated):** too many neutrons absorbed in graphite → reduced k-effective
@@ -41,7 +41,7 @@ HALEU designs (19.9% enrichment) typically achieve C/U ≈ 250–300 and sit nea
 | Fuel block (compacts + graphite land + coolant channels) | ~100–150 | Block geometry estimate |
 | Fuel block + inter-block graphite + reflector contribution | ~180–250 | Core-average, reflector-augmented |
 
-The core-average C/U of ~180–250 puts this design in the **thermal-to-epithermal boundary** — harder spectrum than a deeply thermal HALEU HTGR, but well within the operating envelope of demonstrated LEU HTGR designs. The HTTR operates successfully in this regime at LEU enrichments of 2–10%.
+The estimated core-average C/U of ~180-250 is a geometric approximation, not a transport result. It does not determine the spectrum or demonstrate criticality. HTTR uses a different design and its operating history does not establish this core's operating envelope.
 
 **Key consequence: the fuel block geometry must be tuned.** Packing fraction and compact-to-graphite ratio within the block need to be optimised to land in the right C/U range. This is the primary task of the lattice neutronics calculation. If the C/U is too low (undermoderated), reducing packing fraction or increasing graphite land width brings it into range. The TPMS geometry, by changing the ratio of solid graphite to coolant void, is a direct handle on this parameter.
 
@@ -49,11 +49,11 @@ The core-average C/U of ~180–250 puts this design in the **thermal-to-epitherm
 
 ### Doppler Coefficient (Fuel Temperature Coefficient)
 
-**Strongly negative. This is the primary passive safety mechanism.**
+**Expected sign and magnitude require calculation.** The Doppler coefficient is a proposed reactivity feedback mechanism, not an established safety function for this core.
 
 As fuel temperature rises, the U-238 neutron absorption resonances broaden (Doppler broadening). More neutrons are captured parasitically in U-238, reducing the fission rate and decreasing reactivity. This effect acts immediately as fuel temperature changes — no time delay, no moving parts.
 
-For our somewhat undermoderated LEU core, the harder epithermal spectrum means more neutrons are in the resonance energy range where Doppler broadening has maximum effect. **The Doppler coefficient is likely stronger (more negative) than in a HALEU HTGR** — an inherent safety benefit of the LEU design choice.
+The effect of the proposed fuel loading and spectrum on Doppler feedback cannot be ranked against HALEU designs without a validated lattice calculation and comparable reference cases.
 
 Typical range for HTGR designs: −2 to −5 × 10⁻⁵ Δk/k per °C.
 
@@ -61,7 +61,7 @@ Typical range for HTGR designs: −2 to −5 × 10⁻⁵ Δk/k per °C.
 
 **Small and slightly positive for graphite at operating temperatures.** As graphite heats up, the average thermal neutron energy shifts slightly higher (hardening), reducing parasitic capture in graphite and marginally increasing fission probability. This effect is small compared to Doppler.
 
-The combined fuel + moderator temperature coefficient is **net negative**, dominated by Doppler. This is the fundamental basis for walk-away safety — the reactor self-limits on temperature rise without any active intervention.
+The combined fuel and moderator temperature coefficient is unknown until calculated across relevant states. No walk-away safety conclusion follows from an assumed coefficient sign.
 
 ### Helium Void Coefficient
 
@@ -78,7 +78,7 @@ The dominant response to loss of cooling is temperature rise → Doppler feedbac
 
 ### Contrast with Historic Graphite-Moderated Reactors
 
-This design shares graphite moderation with a class of historic reactors — most notoriously the Soviet **RBMK**, the reactor type involved in the 1986 Chernobyl accident. The comparison is instructive because the RBMK also had graphite as its moderator, yet had a strongly *positive* void coefficient. Understanding why reveals why this design architecture is fundamentally different.
+This design shares graphite moderation with the Soviet **RBMK**, involved in the 1986 Chernobyl accident. A comparison of the reactor types can illustrate differences in coolant and moderator roles, but does not establish the reactivity or safety behaviour of this concept.
 
 **Why the RBMK had a positive void coefficient:**
 
@@ -91,32 +91,30 @@ More steam → less neutron absorption by water → more neutrons available for 
 
 The graphite continued moderating throughout; losing the water only removed its absorbing function. The result was a positive feedback loop — the reactor accelerated when it should have shut down.
 
-**Why this cannot happen here:**
+**Why the coolant comparison does not establish this core's response:**
 
-Helium plays no absorbing or moderating role in this reactor. At 4 MPa and operating temperature, helium density is ~2.3 kg/m³; its thermal neutron absorption cross-section is ~0.007 barns. For comparison, water at PWR conditions has a cross-section of ~0.66 barns at roughly 300× higher density — roughly 28,000× more neutron absorption per unit volume.
+Helium has low neutron absorption compared with many coolant materials, but its effect in this core depends on isotope composition, spectrum, density and geometry. NIST tabulates a thermal absorption cross-section of 0.00747 barn for natural helium and zero for helium-4 at 2,200 m/s. This does not establish that helium has no meaningful reactivity effect in the proposed core.
 
-Losing helium — whether by depressurisation, loss of flow, or complete blowdown — removes nothing meaningful from the neutron balance. The graphite moderates in the same way with or without helium present.
+The reactivity response to loss of helium cooling or pressure requires a neutronics calculation coupled to the changing thermal-hydraulic state.
 
-The actual response to loss of helium cooling is:
+The proposed feedback sequence is:
 
 ```
 Coolant flow stops → fuel temperature rises → Doppler broadening of U-238 resonances
-                  → negative reactivity → fission rate falls → reactor self-shuts down
+                  → reactivity response requires calculation
 ```
 
-This is the inverse of the RBMK sequence. The shutdown mechanism is *thermally driven and instantaneous*; it requires no active systems and no operator action. It cannot be defeated by the progression of the accident, because the hotter the fuel gets, the harder the reactor shuts down.
+The feedback sequence proposed for this concept has not been calculated. The direction, timing and extent of reactivity changes during an accident, including shutdown-system response, must be established by neutronics analysis.
 
 **The architectural lesson:**
 
-The RBMK's positive void coefficient was a consequence of using a neutron-absorbing coolant in a graphite-moderated core. Any reactor where the coolant doubles as a neutron absorber or moderator will have a coupled void/reactivity response — potentially positive if the geometry is unfavourable. This design eliminates the coupling entirely: helium is neutronically inert, so the neutron physics and the thermal-hydraulic accident progression are decoupled. The safety case rests solely on the Doppler coefficient and the graphite thermal mass, both of which are negative feedbacks.
+The use of helium avoids the water-density change mechanism found in the RBMK, but reactivity remains coupled to temperature, geometry, leakage and material changes. Helium's low absorption does not make this core's neutronics independent of thermal-hydraulic accident progression. The feedbacks and safety case remain to be calculated.
 
 ### Xenon and Samarium Poisoning
 
-**Xe-135** (t½ = 9.2 hr) is produced both directly as a fission product (~0.3% yield) and from decay of I-135 (from Te-135 fission product chain, t½ = 6.6 hr). Xe-135 has an enormous thermal neutron absorption cross-section (~2.6 × 10⁶ barns). At full power, xenon builds to equilibrium in ~40–50 hours and represents a significant negative reactivity worth (~3–5% Δk/k for thermal reactors).
+The [DOE reactor theory handbook](https://www.energy.gov/documents/doe-hdbk-1019-93vol2) describes how iodine decay and neutron absorption affect xenon inventories. The time and magnitude of a xenon peak after shutdown depend on the initial state and power history. Neither those quantities nor the restart conditions have been calculated for this core.
 
-**Xenon peak (post-shutdown):** After shutdown, I-135 continues decaying to Xe-135 while Xe burnup stops. Xenon concentration peaks ~6–8 hours after shutdown, then decays away over ~2 days. This "xenon precluded" period means the reactor cannot restart for several hours after shutdown without sufficient excess reactivity. This is managed by the control rod design — sufficient worth must be available to overcome the xenon peak.
-
-**Sm-149** builds to equilibrium more slowly (~100 hours) and represents a smaller reactivity worth (~0.6% Δk/k). Relevant for startup physics after extended shutdown.
+The summary uses a provisional xenon worth of about 3-5% Δk/k for screening. The contributions of Xe-135 and Sm-149 require a time-dependent calculation.
 
 ## k-effective and Criticality
 
@@ -125,7 +123,7 @@ The RBMK's positive void coefficient was a consequence of using a neutron-absorb
 - Accommodate burnup reactivity swing over the cycle (~3–6% Δk/k; see batch analysis below)
 - Maintain shutdown margin with all rods inserted and maximum stuck rod
 
-A full Monte Carlo calculation (OpenMC or Serpent 2) is required to confirm k-effective for our specific geometry. The calculation inputs are now fully defined:
+A full Monte Carlo calculation is required to evaluate the proposed geometry. The following inputs are preliminary.
 - TRISO particle geometry: 500 μm kernel, standard coating stack (§02)
 - Packing fraction: 35% (starting point; may be adjusted based on C/U result)
 - Block geometry: hexagonal prism, compact and TPMS coolant arrangement (§03)
@@ -133,7 +131,7 @@ A full Monte Carlo calculation (OpenMC or Serpent 2) is required to confirm k-ef
 - Graphite: IG-110 properties (density, scattering cross-sections)
 - Annular core geometry with inner and outer reflectors (§03)
 
-**Expected result based on heritage:** LEU HTGR designs in this enrichment range have been demonstrated critical at reasonable packing fractions. The HTTR at 2–10% LEU is the closest reference. No fundamental barrier to criticality is anticipated; the calculation confirms the specific geometry.
+LEU HTGRs provide design context, but they do not establish that this proposed geometry can reach or maintain criticality. A lattice and full-core calculation is required; feasibility is unresolved until then.
 
 ## Burnup and Reactivity Management
 
@@ -200,7 +198,7 @@ The **axially graded TPMS unit cell** (§03) — denser surface structure at the
 - **Axial peak-to-average:** ~1.2–1.4 (cosine profile, perturbed by control rods)
 - **Combined peak-to-average:** target < 1.6 overall
 
-These peaking factors multiply directly into peak fuel temperature. Keeping them low is key to maintaining temperature margin below the 1600 °C TRISO limit.
+Power peaking affects local heat generation. Translating it into a peak temperature requires a thermal model and local coolant conditions.
 
 ## Control Rod System
 
@@ -213,7 +211,7 @@ Control rods are located in the inner reflector (§03), keeping them out of the 
 
 Control rods use B₄C absorber sections on SiC composite spine assemblies (consistent with the design's materials strategy). B₄C is highly effective: thermal neutron capture cross-section ~760 barns for natural boron, ~3840 barns for B-10.
 
-The **reserve shutdown system** (gravity-fed B₄C balls into the outer reflector) provides a diverse, passive backup with independent worth sufficient for cold shutdown on its own.
+The proposed reserve shutdown system uses gravity-fed B₄C balls in the outer reflector. Its independent worth, cold-shutdown capability, actuation and failure modes have not been calculated.
 
 ## Calculation Requirements
 
@@ -236,7 +234,7 @@ All calculations use established nuclear data libraries (ENDF/B-VIII.0 or JEFF-3
 - [ ] Burnup calculation — confirm discharge burnup and required number of batches for 12-month cycle
 - [ ] Optimal enrichment zoning (radial/axial) — uniform enrichment starting point, refine if peaking factors exceed targets
 - [ ] Xenon worth calculation — confirm control rod system can override xenon peak at shutdown
-- [ ] Doppler coefficient magnitude — confirm strongly negative; expected to be better than HALEU heritage
+- [ ] Fuel and moderator temperature coefficients — calculate sign and magnitude over relevant operating and accident states
 
 ---
 

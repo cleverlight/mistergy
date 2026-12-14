@@ -18,9 +18,9 @@ interface Link {
     target: string;
 }
 
-function collectLinks(): Link[] {
+function collectLinks(files: string[]): Link[] {
     const links: Link[] = [];
-    for (const file of markdownFiles()) {
+    for (const file of files) {
         for (const line of readLines(file)) {
             for (const match of line.text.matchAll(LINK_PATTERN)) {
                 links.push({ file, line: line.number, target: match[1] });
@@ -36,7 +36,7 @@ function slug(heading: string): string {
         .trim()
         .toLowerCase()
         .replace(/[^\w\s-]/g, '')
-        .replace(/\s+/g, '-');
+        .replace(/ /g, '-');
 }
 
 function headingSlugs(absolutePath: string): Set<string> {
@@ -48,61 +48,71 @@ function headingSlugs(absolutePath: string): Set<string> {
     return slugs;
 }
 
-describe('relative links', () => {
-    const links = collectLinks().filter((l) => !/^(https?:|mailto:|#)/.test(l.target));
+const reports = path.join(REPO_ROOT, 'docstech', 'reports');
 
-    it('are present in the document set at all', () => {
-        assert.ok(links.length > 30, `only ${links.length} relative links found`);
+function resolveMarkdownTarget(source: string, target: string): string | null {
+    const fileTarget = target.split(/[?#]/)[0];
+    const resolved = path.resolve(
+        REPO_ROOT,
+        path.dirname(source),
+        fileTarget || path.basename(source),
+    );
+    const relative = path.relative(REPO_ROOT, resolved);
+    return relative === '' || (!relative.startsWith(`..${path.sep}`) && relative !== '..' && !path.isAbsolute(relative))
+        ? resolved
+        : null;
+}
+
+function checkLinks(files: string[], minimum: number): void {
+    const links = collectLinks(files).filter((link) => !/^(https?:|mailto:)/i.test(link.target));
+    const location = (link: Link) => `${link.file}:${link.line} -> ${link.target}`;
+
+    it('discovers the expected document set', () => {
+        assert.ok(links.length > minimum, `only ${links.length} local links found`);
     });
 
-    it('point at files that exist', () => {
-        const broken = links
-            .filter((link) => {
-                const target = link.target.split('#')[0];
-                if (target === '') return false;
-                const resolved = path.resolve(REPO_ROOT, path.dirname(link.file), target);
-                return !fs.existsSync(resolved);
-            })
-            .map((link) => `${link.file}:${link.line} -> ${link.target}`);
-        assert.deepEqual(broken, []);
+    it('uses relative paths', () => {
+        assert.deepEqual(links.filter((link) => path.isAbsolute(link.target)).map(location), []);
     });
 
-    it('point at headings that exist, where they name one', () => {
-        const broken: string[] = [];
-        for (const link of links) {
-            const [target, fragment] = link.target.split('#');
-            if (!fragment) continue;
-            const resolved = path.resolve(
-                REPO_ROOT,
-                path.dirname(link.file),
-                target === '' ? path.basename(link.file) : target,
-            );
-            if (!fs.existsSync(resolved) || !resolved.endsWith('.md')) continue;
-            if (!headingSlugs(resolved).has(fragment.toLowerCase())) {
-                broken.push(`${link.file}:${link.line} -> ${link.target}`);
-            }
-        }
-        assert.deepEqual(broken, []);
+    it('resolves files inside this checkout', () => {
+        const broken = links.filter((link) => {
+            const resolved = resolveMarkdownTarget(link.file, link.target);
+            return resolved === null || !fs.existsSync(resolved);
+        });
+        assert.deepEqual(broken.map(location), []);
     });
 
-    it('are relative, never absolute filesystem paths', () => {
-        const absolute = links
-            .filter((link) => link.target.startsWith('/'))
-            .map((link) => `${link.file}:${link.line} -> ${link.target}`);
-        assert.deepEqual(absolute, []);
+    it('resolves cross-document and in-page heading anchors', () => {
+        const broken = links.filter((link) => {
+            const fragment = link.target.split('#')[1];
+            if (!fragment) return false;
+            const resolved = resolveMarkdownTarget(link.file, link.target);
+            return resolved === null || !fs.existsSync(resolved) ||
+                (resolved.endsWith('.md') && !headingSlugs(resolved).has(decodeURIComponent(fragment).toLowerCase()));
+        });
+        assert.deepEqual(broken.map(location), []);
     });
-});
+}
 
-describe('in-page anchors', () => {
-    const anchors = collectLinks().filter((l) => l.target.startsWith('#'));
+describe('relative links', () => checkLinks(markdownFiles(), 30));
+describe('report links', () => checkLinks(markdownFiles(reports), 100));
 
-    it('point at headings in their own file', () => {
-        const broken = anchors
-            .filter((link) => {
-                const resolved = path.join(REPO_ROOT, link.file);
-                return !headingSlugs(resolved).has(link.target.slice(1).toLowerCase());
-            })
-            .map((link) => `${link.file}:${link.line} -> ${link.target}`);
-        assert.deepEqual(broken, []);
+describe('link resolution', () => {
+    const source = 'docstech/reports/citation-audit/README.md';
+
+    it('preserves repeated hyphens in GitHub heading slugs', () => {
+        assert.equal(slug('4. Stage 2 - the 20-beam prototype'), '4-stage-2---the-20-beam-prototype');
+    });
+
+    it('distinguishes the repository policy from a sibling file', () => {
+        assert.equal(resolveMarkdownTarget(source, '../../../AGENTS.md'), path.join(REPO_ROOT, 'AGENTS.md'));
+        assert.equal(resolveMarkdownTarget(source, '../../../../AGENTS.md'), null);
+    });
+
+    it('uses the current file for fragment-only links', () => {
+        const sourcePath = path.join(REPO_ROOT, source);
+        assert.equal(resolveMarkdownTarget(source, '#missing-heading'), sourcePath);
+        assert.equal(headingSlugs(sourcePath).has('missing-heading'), false);
     });
 });

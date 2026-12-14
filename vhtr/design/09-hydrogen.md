@@ -14,7 +14,7 @@ Solid oxide electrolyzer cells (SOECs) split steam into hydrogen and oxygen elec
 H₂O  →  H₂  +  ½O₂        (at 700–900 °C, electrically driven)
 ```
 
-At high temperature, some of the dissociation energy is supplied as heat rather than electricity, improving electrical efficiency relative to room-temperature electrolysis. A conventional alkaline or PEM electrolyzer requires ~50 kWh/kg H₂. SOEC at operating temperature targets ~35–40 kWh/kg H₂ — a ~25–30% improvement in electrical efficiency.
+DOE's 2022 status values for high-temperature electrolyzer systems are 38 kWh/kg H₂ electrical input and 47 kWh/kg H₂ total energy input, including heat. The 2026 targets are 36 kWh/kg electrical and 44 kWh/kg total. These are technology status and targets, not guaranteed plant performance. This concept has no selected electrolyzer or heat integration design. See [DOE technical targets](https://www.energy.gov/cmei/fuels/technical-targets-high-temperature-electrolysis).
 
 ## Integration with the Brayton Cycle
 
@@ -32,15 +32,15 @@ The nuclear island requires **no modification** for hydrogen mode. The integrati
 
 ### Waste Heat Recovery (Optional Enhancement)
 
-The Brayton cycle precooler rejects heat to the environment — helium enters the precooler at ~210–215 °C (see §05 temperature chain). In electricity-only mode this heat is wasted. In hydrogen mode, this heat can preheat the electrolyzer feedwater — reducing the electrical energy needed to raise steam to SOEC operating temperature.
+The Brayton cycle precooler is modelled with helium entering at ~210–215 °C (see §05). The amount and temperature of recoverable heat are unverified. A heat exchanger could be assessed for feedwater preheating, subject to a heat balance and materials design.
 
-This requires only a water-side heat exchanger between the precooler coolant loop and the electrolyzer feedwater supply — conventional technology, completely outside the high-pressure helium circuit. No changes to the nuclear island or Brayton cycle.
+The required heat exchanger, process loop and effect on cycle output are not designed. Integration could affect the power conversion system and requires analysis.
 
 ```
   PRECOOLER  ──(He, ~210°C)──►  [water-side HX]  ──►  preheated feedwater to SOEC
 ```
 
-Estimated benefit: preheating feedwater from ambient to ~150–180 °C recovers heat that would otherwise be rejected, modestly improving overall hydrogen production efficiency. The gain is incremental but costs essentially nothing in design complexity.
+No efficiency benefit or cost has been estimated. Heat supply, feedwater conditions, parasitic power and the electrolyzer's thermal duty remain open.
 
 ## Operating Modes
 
@@ -54,30 +54,31 @@ SOEC stacks are inherently modular — electrolyzer capacity is sized independen
 
 ## Hydrogen Output Estimate
 
-At ~55–60 MW(e) net generation (depending on variant; see §08) and ~38 kWh/kg H₂ (SOEC with preheated feedwater):
+For arithmetic only, applying DOE's 2022 system status of 38 kWh/kg H₂ electrical input to the preliminary 55 and 60 MW(e) net-output assumptions gives:
 
-- Full hydrogen mode (FOAK 850 °C, ~55 MWe): **~35,000 kg H₂/day** (~48 MW(th) equivalent chemical energy, LHV)
-- Full hydrogen mode (target 950 °C, ~60 MWe): **~38,000 kg H₂/day** (~53 MW(th) equivalent chemical energy, LHV)
-- This is comparable to a large steam methane reformer — but carbon-free
+- 55 MW(e): 55,000 kW × 24 h ÷ 38 kWh/kg = 34,737 kg/day, rounded to **~35,000 kg/day**
+- 60 MW(e): 60,000 kW × 24 h ÷ 38 kWh/kg = 37,895 kg/day, rounded to **~38,000 kg/day**
+- At the rounded rates, ideal stoichiometric feedwater is about 9 kg/kg H₂, or **315 t/day** and **342 t/day** respectively. Actual treated feedwater demand would be higher.
+
+These are upper-bound arithmetic scenarios using all net generation for electrolysis. They exclude availability, balance-of-plant loads, degradation, compression, water treatment and any change in reactor output. DOE's 47 kWh/kg system status includes thermal energy as well as electricity; the thermal input and source temperature for this concept have not been modelled. No comparison with a steam methane reformer is made.
 
 ## Technology Readiness
 
 SOEC technology is maturing rapidly. Key comparison:
 
-| | SOEC (HTE) | S–I thermochemical |
+| Topic | SOEC concept | S–I concept |
 |---|---|---|
-| TRL (2025) | 5–7 (pilot to pre-commercial) | 3–4 (laboratory) |
-| Minimum heat temp needed | None (electricity only) | ~850 °C (IHX required) |
-| Corrosive chemistry | No | Yes (H₂SO₄, HI) |
-| Nuclear island changes | None | Requires IHX in primary |
-| Maturity path | Clear (SOEC is commercial at small scale) | Long — material and process challenges remain |
+| Evidence basis | DOE system status and targets; no vendor or plant selected | No process design or heat-integration study |
+| Energy input | Electricity and heat; temperature and split require a selected system | High-temperature process heat and electricity; integration unspecified |
+| Nuclear island interface | Generator output and possible heat recovery require design | High-temperature heat exchanger and process interface would require design |
+| Readiness for this plant | Not assessed | Not assessed |
 
 ## Safety Considerations
 
-- Hydrogen is produced and stored outside the nuclear island — the nuclear safety boundary is unaffected
-- Hydrogen inventory management follows industrial gas plant codes (NFPA 2, ISO standards)
+- Hydrogen is proposed outside the nuclear island; separation distances, interfaces and safety boundary require design
+- Hydrogen inventory management and applicable codes require a site-specific process design
 - Oxygen co-product is a secondary hazard — separation and venting in open air or utilisation as a product
-- No hydrogen is present in the helium circuit
+- No hydrogen is intended in the helium circuit; leakage paths and monitoring require design
 
 ## Open Questions
 

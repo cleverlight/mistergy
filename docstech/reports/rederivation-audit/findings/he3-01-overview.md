@@ -1,0 +1,13 @@
+# He-3 01 - Overview
+
+Baseline [design overview](../../../../he3/design/01-overview.md), §§1.4, 2 and 7.2. [Audit method](../README.md).
+
+| Design claim | Independent check | Result |
+|---|---|---|
+| 89.8 kg/yr burned for 1 GW electric (§1.4) | Using the section's stated 18.353 MeV per reaction and 60% conversion, the delivered energy per helium-3 atom consumed is 0.60 × 18.353 × 10⁶ × 1.602176634 × 10⁻¹⁹ J. Divide 1 GW-year (31,557,600 s) by that number and multiply by 3.0160293201 g/mol divided by Avogadro's constant. | **Agree**, 89.58 kg/yr, -0.24%. This is ideal steady-state fuel consumed. It excludes recirculating power, depletion inventory, losses and availability. [NIST SI constants](https://www.nist.gov/pml/special-publication-330/sp-330-section-2). [NIST isotopic masses](https://physics.nist.gov/cgi-bin/Compositions/stand_alone.pl?all=all&ascii=ascii&ele=&isotype=all). |
+| Daily target corresponds to 18-37 kg/yr (§1.4) | 50-100 g/day × 365.25 days / 1,000 gives 18.2625-36.525 kg/yr. Against 89.58 kg/yr this is 20.4-40.8%. | **Agree** at the precision of the quoted range and fractions. |
+| One gram of atmospheric helium-3 corresponds to roughly 10⁹ m³ of air (§2.1) | At 273.15 K and 101,325 Pa the gas model yields 134.56 g/m³ for pure helium-3. The design's stated two abundance fractions multiply to 7.25216 × 10⁻¹². Divide 1 g by the resulting 9.7585 × 10⁻¹⁰ g/m³. | **Agree** as an inventory identity, 1.025 × 10⁹ m³ (+2.5%). This does not validate the nominal atmospheric abundance everywhere or give an extraction design. [CIAAW helium isotope evaluation](https://ciaaw.org/helium.htm). |
+| Current world helium-3 supply is a few kilograms per year (§1.4) | DOE reports distributing thousands of litres each year in its programme. Its page supplies neither a precise recent annual volume nor a global total. | **Cannot derive** the global annual quantity or independently confirm its current date basis. [DOE National Isotope Development Center](https://www.isotopes.gov/Supply-and-Demand-of-Helium-3). |
+| Production requirements appear in the closed mission table (§7.2) | The target-to-output ratio can be checked at programme level. The P-series table is historical, and the earlier §7.2 paragraph contains a duplicated article and a broken sentence at the transition into the decision text. | **Agree** on the order of magnitude of the negative verdict. The table does not represent live requirements. See [summary](he3-00-summary.md). |
+
+Sections 3-5 and 7 quote device and nuclear-process estimates. This review does not rederive operational radiation-source, target or isotope-production parameters.

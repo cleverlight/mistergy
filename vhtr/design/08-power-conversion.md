@@ -6,7 +6,7 @@ The same helium that cools the reactor core flows directly through the turbomach
 
 ![Direct helium Brayton cycle schematic](../diagrams/brayton-cycle.svg)
 
-The recuperator is essential: it transfers heat from the turbine exhaust back into the helium stream returning to the core, dramatically improving cycle efficiency without adding a second fluid.
+The recuperator is intended to transfer heat from turbine exhaust to helium returning to the core. Its effectiveness, pressure losses, material limits and contribution to net efficiency are preliminary design assumptions.
 
 ## Key Cycle Parameters (Preliminary)
 
@@ -15,22 +15,22 @@ The recuperator is essential: it transfers heat from the turbine exhaust back in
 | Turbine inlet temperature | 850 °C | 950 °C | Matches core outlet; see phased strategy below |
 | Compressor inlet temperature | 35 °C | 35 °C | After air-cooled precooler |
 | Primary pressure (high side) | 4 MPa | 4 MPa | |
-| Pressure ratio | ~2.5 | ~2.5 | Optimal for He at this temperature ratio |
+| Pressure ratio | ~2.5 | ~2.5 | Preliminary assumption |
 | Recuperator effectiveness | ~95% | ~95% | Target |
-| Net cycle efficiency | ~43% | ~47% | vs. ~33% for LWR steam Rankine |
+| Net cycle efficiency assumption | ~43% | ~47% | Subject to a full cycle calculation |
 | Working fluid | He | He | γ = 1.667, Cp = 5.19 kJ/kg·K |
 
-Helium's high γ (1.667 vs 1.4 for air) makes it thermodynamically favorable for Brayton cycles. A pressure ratio of only ~2.5 achieves efficiencies that would require much higher ratios in air or CO₂.
+Helium's heat-capacity ratio affects Brayton-cycle calculations. The selected pressure ratio and net efficiency require a complete cycle model with component maps, pressure losses, heat-exchanger limits and auxiliary loads.
 
-*The cycle schematic above shows the target (950 °C) configuration. The 850 °C FOAK variant uses identical components with a lower core outlet temperature; see temperature chain comparison in §05.*
+*The schematic shows the 950 °C concept. Section 05 compares the assumed temperatures for both variants.*
 
 ## Phased Turbine Strategy
 
-The turbine is the only component that changes between FOAK and target configurations. The nuclear island — core, fuel, graphite, vessel, RCCS, confinement building — is identical at both temperatures. The core is capable of 950 °C outlet from day one; the FOAK variant simply does not exploit the full temperature capability.
+The proposed phased strategy changes the turbine inlet-temperature target. Other components may also change after detailed thermal, structural, safety and licensing analyses. The core has not been shown capable of sustained 950 °C outlet operation.
 
 ### FOAK: Metallic Turbine at 850 °C
 
-The first units use a **conventional nickel superalloy turbine** (IN-738 or CM-247) operating at 850 °C inlet. At this temperature, Ni superalloys are well within their proven operating envelope — no film cooling, no thermal barrier coatings, no novel materials. The turbomachine is a known quantity with an established supply chain.
+The first-unit concept assumes a nickel-alloy turbine at 850 °C inlet. Alloy selection, helium compatibility, blade metal temperature, creep life, rotor design, sealing, component maps and qualification have not been established for this service.
 
 | Parameter | 850 °C FOAK | 950 °C Target |
 |---|---|---|
@@ -41,28 +41,28 @@ The first units use a **conventional nickel superalloy turbine** (IN-738 or CM-2
 | Electrical output (150 MW(th)) | ~65 MWe | ~70 MWe |
 | Recuperator material | 316H stainless steel | Alloy 617 or equivalent |
 | Peak fuel temperature | ~1,140 °C | ~1,240 °C |
-| Margin to TRISO limit | ~460 °C | ~360 °C |
+| Nominal difference from the 1,600 °C fuel test temperature | ~460 °C | ~360 °C |
 
-The 850 °C variant delivers ~8% less electrical output at the same thermal power. In exchange:
+The preliminary cycle assumptions give about 8% less electrical output at 850 °C than at 950 °C for the same thermal power. This comparison is not a validated performance result:
 
-- **Zero turbine development risk** — off-the-shelf gas turbine technology
-- **Lower recuperator cost** — 316H stainless steel at ~540 °C hot-side temperature vs. Alloy 617 at ~600 °C
-- **Larger safety margin** — ~460 °C to the TRISO 1,600 °C limit instead of ~360 °C
-- **Faster time to market** — no ceramic blisk development dependency
+- **Potentially reduced material development scope** — the complete turbine remains a new design for this helium service
+- Recuperator materials and costs require design analysis and supplier quotations
+- The nominal difference to a 1,600 °C test condition is ~460 °C versus ~360 °C, not a validated accident margin
+- Schedule impact has not been estimated
 
-The value of the FOAK metallic turbine is not lower LCOE — the reduced output slightly increases cost per MWh. The value is **de-risking**: getting the first unit built, proving the nuclear island works, and generating operational data while the ceramic blisk matures.
+The proposed first-unit configuration is intended to avoid making a CMC rotor a prerequisite. It does not establish lower development risk, buildability or a schedule advantage.
 
 ### Target: Ceramic Blisk at 950 °C
 
-Once the SiC/SiC CMC blisk is industrialised (see manufacturing trajectory below), subsequent units upgrade to 950 °C operation. The upgrade is a **turbomachine swap** — the reactor vessel is never opened. The nuclear island, fuel qualification, safety case, and operating licence are unaffected.
+The 950 °C CMC rotor is a long-term concept. Any temperature upgrade could affect the reactor, fuel, materials, safety analysis and licence; no turbomachine-only upgrade has been established.
 
-This phased approach means the ceramic blisk is not on the critical path for first deployment. It becomes an efficiency upgrade applied to later units as the supply chain matures.
+The two-stage proposal is not a deployment schedule. The CMC rotor's development, qualification and effect on the integrated plant are unknown.
 
 ## Turbomachine Design
 
 ### Single-Shaft Layout
 
-All rotating components — turbine, compressor, and generator — sit on a single vertical shaft. This eliminates gearboxes and shaft couplings, consistent with the simplicity goal. The GT-MHR program validated this configuration at the design level.
+The turbine, compressor and generator would share a vertical shaft. The proposed layout needs a rotordynamic assessment.
 
 ```
    ┌─────────────┐
@@ -86,60 +86,60 @@ Preliminary estimate: 4–6 turbine stages and 4–6 compressor stages. Exact co
 
 ## Turbine Blade Materials
 
-### Why Nickel Superalloys Work at 850 °C but Not 950 °C
+### Nickel-Alloy Temperature Assessment
 
-At 850 °C turbine inlet, blade metal temperatures of ~820–840 °C are within the proven envelope of high-performance Ni superalloys (IN-738, CM-247). Creep life is adequate, no film cooling is required, and helium's inert chemistry eliminates hot corrosion. This is why the FOAK variant uses a metallic turbine.
+At 850 °C turbine inlet, blade metal temperatures and creep life depend on the turbomachine design and heat transfer. Evidence for these alloys in other service does not qualify a rotor for this helium cycle; component-specific material limits and life analysis are needed.
 
-At 950 °C, blade metal temperatures approach 900–930 °C. Nickel superalloys are at their absolute limit here, and the standard mitigation — internal film cooling — is not available because the working fluid *is* helium. There is no separate cooling stream to bleed through blade passages. Creep life at sustained 930 °C with no cooling margin is the fundamental objection to Ni alloys at the target temperature.
+At 950 °C, blade metal temperature, cooling options, creep life and material suitability require a design-specific analysis. This document has not established a universal temperature limit for nickel alloys or a qualified CMC alternative.
 
-### Selected Material: SiC/SiC Ceramic Matrix Composite (CMC)
+### Candidate Material: SiC/SiC Ceramic Matrix Composite (CMC)
 
 SiC fibres in a SiC matrix, typically manufactured by chemical vapour infiltration (CVI) of the SiC matrix around woven SiC fibre preforms.
 
-**Why CMC is a stronger choice here than in air-breathing turbines:**
+**Service-environment comparison:**
 
-In jet engines, SiC/SiC faces a serious degradation mechanism: water vapour in the combustion gas reacts with SiO₂ (the native oxide on SiC surfaces) to form volatile Si(OH)₄, causing progressive material recession. Environmental barrier coatings (EBCs) are required to protect CMC hardware in aircraft engines.
+Aircraft CMC applications experience combustion products and environmental conditions that differ from a helium cycle. Those differences do not establish the degradation mechanisms, coating needs or service life of a reactor component.
 
-In pure helium, this mechanism does not exist. There is no water vapour, no oxygen, no sulfur. The degradation modes that make CMC challenging in air — oxidation, hot corrosion, EBC spallation — are simply absent. The material can operate at its intrinsic temperature and creep limits without protective coatings.
+The primary fluid is intended to be helium, but impurities and ingress conditions have not been specified. Oxidation, corrosion, irradiation, creep, fatigue, joining and coating requirements need evaluation for the actual fluid chemistry and component. Jet-engine experience does not establish a coating-free service life in this reactor.
 
 **Relevant properties of SiC/SiC:**
 
 | Property | SiC/SiC CMC | Ni superalloy (CMSX-4) |
 |---|---|---|
-| Max service temperature | ~1350 °C | ~950 °C (uncooled) |
-| Density | ~2.7 g/cm³ | ~8.9 g/cm³ |
-| Creep rate at 950 °C | Negligible | Significant — limiting factor |
-| Oxidation in He | None | None |
-| Fracture toughness | ~15–25 MPa√m | ~80+ MPa√m |
+| Design allowable at proposed service condition | Not established | Not established |
+| Density | Material-specific; not a rotor stress analysis | Alloy and product-form dependent |
+| Creep and fatigue at proposed condition | Require component-specific data | Require component-specific data |
+| Helium compatibility | Requires impurity and exposure specification | Requires impurity and exposure specification |
+| Fracture and damage tolerance | Requires a component qualification basis | Requires a component qualification basis |
 
-The density advantage is significant: CMC blades are ~70% lighter than equivalent Ni blades, reducing centrifugal stress on the rotor disk and enabling higher tip speeds if needed.
+Density alone does not establish rotor mass, centrifugal stress, stage count or allowable tip speed; these depend on geometry and component design.
 
 **The TRISO connection:**
 
-SiC is already the pressure-retaining fission product barrier in TRISO fuel particles. This design uses the same material class as both the fuel's pressure vessel and the turbine blades. The high-temperature nuclear behaviour of SiC is therefore already central to the design's safety case, and the material knowledge base applies across both applications.
+SiC is used as a coating in some TRISO fuel designs. That use does not qualify a SiC/SiC rotating turbine component, which has different architecture, loads, manufacturing and failure criteria.
 
 ### Rotor Architecture: Full Ceramic Blisk
 
 The blade root attachment problem is eliminated entirely by co-manufacturing blades and disk as a single integrated ceramic component — a **blisk** (bladed disk). There are no attachment interfaces, no stress concentration at a root joint, no differential thermal expansion between blade and disk material.
 
-This is the correct application of the design principle: solve the problem with manufacturing, not with a mechanical solution that adds complexity.
+An integral ceramic rotor is one concept. Manufacturability, inspection, defect tolerance, attachment, repair and rotor-dynamics performance are unverified.
 
 ```
   Traditional:  [blade] ──fir-tree root──► [disk]   ← two parts, joint is the failure mode
   Blisk:        [blade + disk]                       ← one part, no joint
 ```
 
-**Mechanical advantage of an all-ceramic blisk:**
+**Potential mechanical effect of an all-ceramic blisk:**
 
-The low density of SiC (~2.7 g/cm³ vs ~8.9 for Ni superalloy) means centrifugal stress on the rotor at a given tip speed is approximately 3× lower than an equivalent metal blisk. This creates design margin that can be used in two ways:
-- Accept the same tip speed with greatly reduced stress → longer fatigue life
-- Run at higher tip speed → fewer stages required for the same pressure ratio
+The lower density of SiC-based composites could reduce centrifugal loading in a geometrically comparable rotor. The magnitude and design benefit require stress and rotor-dynamics analyses:
+- Lower loading at the same tip speed could affect fatigue life
+- Higher tip speed could affect stage count and pressure ratio
 
 A smaller stage count simplifies the turbomachine and reduces its axial length — consistent with fitting inside the 20 m envelope.
 
 **Shaft interface:**
 
-The ceramic blisk attaches to a metallic shaft. This ceramic-to-metal interface is the one remaining mechanical joint that requires careful design: SiC has a coefficient of thermal expansion (CTE) of ~4 × 10⁻⁶ /°C, while typical shaft steels are ~11–13 × 10⁻⁶ /°C. The joint design must accommodate this differential without generating damaging stresses on heat-up and cool-down. Options include a metallic hub insert with controlled interference fit, or a compliant coupling layer. This is a well-understood problem in ceramic engineering — it does not require novel solutions.
+If a ceramic rotor is selected, the shaft interface, thermal expansion mismatch, joining method and transient stresses require design and qualification. Candidate coupling concepts are not assessed here.
 
 **Containment:**
 
@@ -149,7 +149,7 @@ A ceramic blade liberation event produces different fragment characteristics tha
 
 The blisk geometry — complex 3D airfoil surfaces, internal structure, precise dimensional tolerances — is ideally suited to additive manufacturing rather than traditional subtractive processes.
 
-**Current capability (2025):**
+**Manufacturing routes to assess:**
 - High-resolution ceramic stereolithography (SLA/DLP): systems such as Lithoz CeraFab produce dense, complex alumina and zirconia parts at sub-100 µm resolution. SiC variants are in active development.
 - Binder jetting of SiC: near-net-shape parts, post-process sintering. Suitable for complex geometry; surface finish and density improving rapidly.
 - Both routes produce **monolithic SiC** or **short-fibre reinforced SiC** — not continuous-fibre CMC.
@@ -158,11 +158,11 @@ The blisk geometry — complex 3D airfoil surfaces, internal structure, precise 
 
 **Medium-term route:** Continuous-fibre SiC/SiC blisk by additive lay-up of SiC fibre tows with ceramic matrix infiltration. Several research programmes are pursuing fibre-reinforced ceramic additive manufacturing. This route recovers the full toughness of CMC in an additively manufactured form.
 
-The design targets the medium-term route as its baseline. The near-term monolithic route provides a credible path to early prototyping and proof-of-concept testing while the continuous-fibre capability matures.
+Continuous-fibre additive manufacture is not established as a production route for this blisk. Prototype feasibility, inspection and qualification remain open.
 
-### No Thermal Barrier Coating Required
+### Coating Requirements
 
-TBCs (typically yttria-stabilized zirconia in gas turbines) serve two purposes: thermal insulation and oxidation protection. In helium service, neither is needed. The CMC surface is the functional surface. This simplifies blade manufacturing and eliminates a spallation failure mode.
+Coating requirements depend on the selected material, fluid chemistry, temperature, manufacturing route and lifetime. No coating decision has been validated for this concept.
 
 ## Radioactivity of the Helium Circuit
 
@@ -185,15 +185,15 @@ Compared to an indirect cycle with an IHX:
 
 ## Precooler
 
-**Selected: air-cooled.** No water supply required; the unit works anywhere.
+**Proposed: air-cooled.** This avoids a power-cycle cooling-water circuit. It does not establish performance at all ambient conditions or eliminate water use for other plant functions.
 
 The precooler rejects heat from the helium stream before it enters the compressor. Compressor inlet temperature is the primary variable — the colder the inlet, the lower the compression work and the higher the net cycle efficiency.
 
-**Baseline design assumption:** ISO standard conditions, ~15 °C ambient air temperature. The standard 20 m × 20 m × 20 m envelope is designed around this baseline.
+**Baseline model assumption:** 15 °C ambient air. A site envelope, hot-weather rating and plant output curve have not been calculated.
 
-**Hot-climate variant:** In high-ambient-temperature environments (Middle East, arid Africa, inland Australia), the air-cooled precooler becomes less effective and compressor inlet temperature rises — reducing cycle efficiency. Rather than over-engineering the baseline unit for worst-case conditions, the hot-climate variant is handled as a **bolt-on module**: an extended precooler section that attaches outside the standard envelope. The nuclear island and turbomachine are unchanged. The bolt-on is a conventional air-cooled heat exchanger with increased face area; no nuclear engineering is required.
+**Hot-climate variant:** Higher ambient temperature can constrain air-cooled heat rejection and affect compressor inlet conditions. A larger precooler is one option to study; its footprint, output, auxiliary load and effect on the integrated plant are unknown.
 
-This preserves the simplicity of the standard unit while providing a defined upgrade path for hot-climate sites.
+The hot-climate module is an uncosted option. Its effect on footprint, output, parasitic power and plant integration remains to be assessed.
 
 ## Open Questions
 

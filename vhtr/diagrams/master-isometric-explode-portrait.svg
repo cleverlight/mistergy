@@ -84,7 +84,7 @@
 <rect x="919" y="118" width="178.4" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="919" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
 <text x="1009.7" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">1,240 / 1,600 °C</text>
-<text x="1009.7" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">peak fuel vs TRISO limit</text>
+<text x="1009.7" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">normal peak / AGR-2 test temperature</text>
 </g>
 <g id="L1-building" transform="translate(460,430)">
 <path d="M -20.8 -108 L 187.1 12 L 20.8 108 L -187.1 -12 Z" fill="#141d27" stroke="#33475a" stroke-width="1.1"/>
@@ -896,7 +896,7 @@
 <text x="1035" y="1041" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">OPyC</text>
 <text x="1035" y="1054" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">40 µm · 930 µm OD</text>
 <text x="930" y="1075" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e8eff7" text-anchor="middle" letter-spacing="0.7">TRISO PARTICLE · 930 µm OD</text>
-<text x="930" y="1090" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#ffb85c" text-anchor="middle">coatings intact to 1,600 °C — the first barrier</text>
+<text x="930" y="1090" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#ffb85c" text-anchor="middle">AGR-2: failed SiC released caesium at 1,600 °C</text>
 </g>
 <g id="detail-turbo">
 <rect x="686.0" y="1428.0" width="264.0" height="328.0" rx="5" fill="#0b131b" fill-opacity="0.75" stroke="#243645" stroke-width="1"/>
@@ -1068,7 +1068,7 @@
 <text x="70" y="1709" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">Ambient air in at grade, up the annulus between vessel</text>
 <text x="70" y="1722" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">and liner, out through the roof louvres. No valves, no</text>
 <text x="70" y="1735" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">dampers, no pumps — nothing can isolate it, and it never</text>
-<text x="70" y="1748" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">touches the helium. Plot ~30 × 30 m. Water required: none.</text>
+<text x="70" y="1748" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">touches the helium. Plot ~30 × 30 m. Dry cooling only.</text>
 </g>
 <g id="callout-markers">
 <line x1="236" y1="300" x2="274" y2="316" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
@@ -1256,7 +1256,7 @@
 <circle cx="1174" cy="1230" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
 <text x="1174" y="1234" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">19</text>
 <text x="1192" y="1234" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Air-cooled precooler</text>
-<text x="1192" y="1249" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Returns helium to 35 °C at compressor inlet. Zero water: no</text>
+<text x="1192" y="1249" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Returns helium to 35 °C at compressor inlet. Dry cooling;</text>
 <text x="1192" y="1262" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">pool, no tower, no river.</text>
 <circle cx="1174" cy="1285" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
 <text x="1174" y="1289" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">20</text>
@@ -1329,8 +1329,8 @@
 </g>
 <g id="footer">
 <line x1="356" y1="1772" x2="1096" y2="1772" stroke="#26333f" stroke-width="1"/>
-<text x="356" y="1794" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffb85c" text-anchor="start" letter-spacing="1.4">WALK-AWAY SAFE</text>
-<text x="356" y="1812" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Doppler shuts the core down, 150–250 t of graphite buys hours, and the air RCCS carries the rest away indefinitely.</text>
-<text x="356" y="1826" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Peak fuel ~1,240 °C in normal operation against a 1,600 °C TRISO limit — 360 °C of margin, with no operator action, no power and no water.</text>
+<text x="356" y="1794" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffb85c" text-anchor="start" letter-spacing="1.4">SAFETY DESIGN TARGETS</text>
+<text x="356" y="1812" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Doppler feedback, graphite heat capacity and natural-draught RCCS are proposed; transient analysis remains open.</text>
+<text x="356" y="1826" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">normal peak ~1,240 °C vs AGR-2 test at 1,600 °C; difference 360 °C, not a safety margin.</text>
 </g>
 </svg>

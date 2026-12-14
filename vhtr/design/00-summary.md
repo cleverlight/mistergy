@@ -1,12 +1,12 @@
 # Design Summary
 
-A single-page reference for all key numbers, decisions, and parameters. Every value here has a derivation in the linked section.
+This summary groups the concept's assumptions, targets and calculated scenarios. The linked sections give the basis and outstanding checks for each topic.
 
 ---
 
 ## What This Is
 
-A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated, TRISO-fuelled — sized to fit inside a 20 m × 20 m × 20 m envelope, installed below grade, and connected directly to the grid. The same helium that cools the core drives the turbine. No intermediate heat exchanger; no secondary loop; no cooling water.
+A proposed **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated and TRISO-fuelled — with a 20 m × 20 m × 20 m target envelope and below-grade installation. The concept uses the primary helium in a direct Brayton cycle, avoiding an intermediate heat exchanger and steam-water power cycle. The integrated design, site layout and performance are unvalidated. Air cooling would avoid a cooling-water circuit, subject to site conditions and heat-exchanger performance.
 
 ---
 
@@ -18,8 +18,9 @@ A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated
 |---|---|---|---|
 | Thermal power | ~100–150 MW(th) | ~100–150 MW(th) | [§03](03-core.md) |
 | Net electrical output | ~43–65 MW(e) | ~47–70 MW(e) | [§08](08-power-conversion.md) |
-| Cycle efficiency (Brayton) | ~43% | ~47% | [§08](08-power-conversion.md) |
-| Hydrogen output (full H₂ mode, at ~130 MW(th)) | ~35,000 kg/day | ~38,000 kg/day | [§09](09-hydrogen.md) |
+| Net cycle efficiency assumption | ~43% | ~47% | Model targets, not measured performance; [§08](08-power-conversion.md) |
+| Hydrogen output scenario (electrical input only) | ~35,000 kg/day | ~38,000 kg/day | Idealised use of all net electricity at 38 kWh/kg; excludes plant availability and balance-of-plant losses; [§09](09-hydrogen.md) |
+| Ideal stoichiometric feedwater at rounded hydrogen output | ~315 t/day | ~342 t/day | 9 kg feedwater/kg H₂; excludes treatment and process losses; [§09](09-hydrogen.md) |
 
 ### Temperatures
 
@@ -33,8 +34,8 @@ A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated
 | Recuperator hot outlet (precooler inlet) | ~210 °C | ~215 °C | [§05](05-thermal-hydraulics.md) |
 | **Core temperature rise (ΔT)** | **330 °C** | **370 °C** | [§05](05-thermal-hydraulics.md) |
 | Peak fuel temperature (normal operation) | ~1,140 °C | ~1,240 °C | [§05](05-thermal-hydraulics.md) |
-| TRISO failure limit | 1,600 °C | 1,600 °C | [§02](02-fuel.md) |
-| Temperature margin (normal operation) | 460 °C | 360 °C | [§05](05-thermal-hydraulics.md) |
+| TRISO accident-test temperature reference | 1,600 °C | 1,600 °C | Not a universal failure threshold or validated limit for this fuel; [§02](02-fuel.md) |
+| Difference from test temperature in normal operation | 460 °C | 360 °C | [§05](05-thermal-hydraulics.md) |
 
 ### Flow Circuit
 
@@ -104,7 +105,7 @@ A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated
 
 | Parameter | Value |
 |---|---|
-| Enrichment limit | < 5% ²³⁵U (LEU) |
+| Project enrichment ceiling | < 5% ²³⁵U |
 | Target discharge burnup | 80–100 GWd/tHM |
 | Refuelling interval | 12 months |
 | Batch management | 6–10 batches |
@@ -153,17 +154,17 @@ A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated
 
 | Parameter | Value | Source |
 |---|---|---|
-| Safety criterion | Peak fuel T < 1,600 °C, no operator action | [§07](07-safety.md) |
-| Mechanism 1 | Doppler coefficient → immediate shutdown on temperature rise | [§04](04-neutronics.md) |
-| Mechanism 2 | Graphite thermal mass → hours of buffering time | [§05](05-thermal-hydraulics.md) |
-| Mechanism 3 | Air-cooled RCCS → removes long-term decay heat passively | [§07](07-safety.md) |
-| RCCS type | Passive natural convection, air-cooled | [§07](07-safety.md) |
-| Effective chimney height | ~20 m (below-grade installation) | [§11](11-siting.md) |
+| Safety objective | Calculate fuel temperature and radionuclide release for defined accidents; operator actions and support systems TBD | [§07](07-safety.md) |
+| Mechanism 1 | Temperature feedback and shutdown response require neutronics analysis | [§04](04-neutronics.md) |
+| Mechanism 2 | Graphite thermal storage and transient response require calculation | [§05](05-thermal-hydraulics.md) |
+| Mechanism 3 | Air-cooled RCCS is a proposed decay-heat-removal system; capacity unverified | [§07](07-safety.md) |
+| RCCS type | Natural-convection air cooling concept | [§07](07-safety.md) |
+| Nominal vertical span | ~20 m (below-grade installation) | [§11](11-siting.md) |
 | Decay heat at shutdown (t = 0) | 6.5 MW (6.5% of rated) | [§05](05-thermal-hydraulics.md) |
 | Decay heat at t = 1 hour | ~1.8 MW | [§05](05-thermal-hydraulics.md) |
 | Decay heat at t = 24 hours | ~0.6 MW | [§05](05-thermal-hydraulics.md) |
 | Graphite thermal capacitance | ~3.6 × 10⁸ J/°C | [§05](05-thermal-hydraulics.md) |
-| Time to heat graphite mass 100 °C (initial decay heat) | ~1.5 hours | [§05](05-thermal-hydraulics.md) |
+| Illustrative graphite-only time for a 100 °C rise at initial decay heat | ~1.5 hours | Constant initial heat input and no heat removal; not a transient prediction; [§05](05-thermal-hydraulics.md) |
 
 ---
 
@@ -171,11 +172,11 @@ A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated
 
 | Component | Material | Rationale |
 |---|---|---|
-| Moderator / reflector | IG-110 nuclear graphite, Li < 0.1 ppm | Low neutron absorption; low tritium generation |
-| TRISO SiC layer | β-SiC, CVD deposited, 35 μm | Primary fission product barrier; 1600 °C rated |
-| Turbine rotor (FOAK) | Ni superalloy (IN-738 / CM-247) | Proven at 850 °C; off-the-shelf supply chain |
-| Turbine rotor (target) | Full ceramic blisk, SiC/SiC CMC | No blade cooling required at 950 °C inlet; additive manufacture |
-| Vessel | High-temperature ferritic / austenitic steel | Standard nuclear vessel code |
+| Moderator / reflector | IG-110 candidate, Li target < 0.1 ppm | Batch assay and irradiation evidence required |
+| TRISO SiC layer | β-SiC, CVD deposited, 35 μm | Intended fission-product barrier; retention is fuel- and condition-specific |
+| Turbine rotor (FOAK) | Nickel-alloy turbine concept | Alloy, rotor and helium-service qualification remain to be established |
+| Turbine rotor (target) | SiC/SiC CMC rotor concept | 950 °C inlet and uncooled operation require design and qualification |
+| Vessel | High-temperature ferritic / austenitic steel candidate | Applicable code and material qualification remain open |
 | Recuperator (FOAK) | PCHE, 316H stainless steel | Hot side ~540 °C; lower cost |
 | Recuperator (target) | PCHE, Alloy 617 or equivalent | Hot side ~600 °C; compact, high-effectiveness |
 
@@ -190,7 +191,7 @@ A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated
 | Above-grade height | ~8 m | [§11](11-siting.md) |
 | Reactor vessel OD | ~5.5 m | [§03](03-core.md) |
 | Turbomachine vessel OD | ~2.5 m | [§08](08-power-conversion.md) |
-| Site water supply required | None | [§11](11-siting.md) |
+| Cooling-water supply for power conversion | None in the air-cooled concept | Does not include hydrogen-process feedwater, fire protection or site services; [§11](11-siting.md) |
 
 ---
 
@@ -200,17 +201,17 @@ A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated
 |---|---|---|
 | Coolant | Helium, direct Brayton | Inert, single-phase, no IHX needed |
 | Primary pressure | 4 MPa | Thinner vessel, lower tritium permeation vs 7 MPa |
-| Core geometry | Annular prismatic | Passive safety — decay heat path to RCCS always open |
-| Coolant channel geometry | TPMS gyroid | 20–40% higher Nu; recovers 4 MPa pressure drop penalty |
-| Fuel form | TRISO in graphite | 1600 °C rated; robust waste form |
-| Fuel enrichment | LEU < 5% U-235 | Non-proliferation; standard supply chain |
-| Turbine rotor | Phased: Ni superalloy FOAK / ceramic blisk target | De-risk with proven 850 °C turbine; upgrade to 950 °C CMC blisk |
+| Core geometry | Annular prismatic concept | Intended to provide a radial decay-heat path; thermal performance unverified |
+| Coolant channel geometry | TPMS gyroid candidate | Potential heat-transfer geometry; no validated improvement or pressure-drop recovery for this core |
+| Fuel form | TRISO in graphite | Coated-particle retention depends on fuel and exposure conditions |
+| Fuel enrichment | Project ceiling below 5% U-235 | Supply and safeguards require separate assessment |
+| Turbine rotor | Proposed phases: nickel-alloy first unit / CMC later target | Requires integrated turbomachine design and qualification |
 | Fuel management | 6–10 batch, 12-month cycle | High burnup with annual site visits |
-| Precooler | Air-cooled | No water dependency; works anywhere |
-| RCCS | Air-cooled passive | No water; below-grade chimney; walk-away safe |
+| Precooler | Air-cooled concept | Avoids cooling-water use for power conversion; output depends on ambient conditions |
+| RCCS | Natural-convection air-cooling concept | Decay-heat capacity and accident performance remain to be demonstrated analytically and experimentally |
 | Installation | Below-grade, modular pre-cast cavity | RCCS chimney height; seismic; security; factory segments |
 | Hydrogen | HTE/SOEC electrical secondary | Nuclear island unchanged; S-I rejected (requires IHX) |
-| Graphite specification | Li < 0.1 ppm | Tritium source term reduction ~5× |
+| Graphite specification | Li < 0.1 ppm target | Limits the graphite lithium contribution only, see [§06](06-materials.md) |
 
 ---
 
@@ -218,11 +219,11 @@ A **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated
 
 | Metric | FOAK 850 °C | FOAK 950 °C | NOAK | Mature Fleet |
 |---|---|---|---|---|
-| Capital cost | ~$326M | ~$349M | ~$218M | ~$180M |
-| $/kW(e) | ~5,900 | ~5,800 | ~3,600 | ~3,000 |
-| LCOE ($/MWh) | ~88 | ~85 | ~56 | ~42 |
+| Capital cost assumption | ~$326M | ~$349M | ~$218M | ~$180M |
+| $/kW(e) assumption | ~5,900 | ~5,800 | ~3,600 | ~3,000 |
+| LCOE scenario ($/MWh) | ~$87.59 | ~$84.45 | ~$58.63 | ~$49.76 |
 
-The 850 °C FOAK has similar $/kW(e) to the 950 °C FOAK despite lower output — the turbine and recuperator savings roughly offset the output penalty. The real advantage is risk: the metallic turbine is off-the-shelf, and total capital is $23M less. Full analysis in [§12 · Economics](12-economics.md).
+The capital figures are unvalidated scenario inputs, not vendor quotations or a cost estimate for a buildable plant. The scenarios use an 8% discount rate, 40 years, 92% capacity factor and $2/MWh decommissioning provision. FOAK 850 °C uses $326 million capital, $4.1 million annual fuel and $6.5 million annual O&M; FOAK 950 °C uses $349 million, $4.1 million and $6.5 million. NOAK uses $218 million, $4.1 million and $5 million; mature fleet uses $180 million, $3.5 million and $4.5 million. See [§12 · Economics](12-economics.md) for the arithmetic and exclusions.
 
 ---
 

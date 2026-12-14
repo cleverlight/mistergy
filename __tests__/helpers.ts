@@ -35,14 +35,14 @@ function walk(dir: string, extension: string, found: string[]): void {
 }
 
 /** List every tracked file with the given extension, as paths relative to the repository root. */
-function filesWithExtension(extension: string): string[] {
+function filesWithExtension(extension: string, directory = REPO_ROOT): string[] {
     const found: string[] = [];
-    walk(REPO_ROOT, extension, found);
+    walk(directory, extension, found);
     return found.map((f) => path.relative(REPO_ROOT, f)).sort();
 }
 
-export function markdownFiles(): string[] {
-    return filesWithExtension('.md');
+export function markdownFiles(directory = REPO_ROOT): string[] {
+    return filesWithExtension('.md', directory);
 }
 
 export function svgFiles(): string[] {

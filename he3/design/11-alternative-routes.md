@@ -67,7 +67,7 @@ Every step, so a reader can check it:
 | 1% | 3.97 mol/yr | **12.0 g/yr** | 70.6 mol = 213 g ≈ 2.1 × 10⁶ Ci |
 | 5% | 19.9 mol/yr | **59.9 g/yr** | 353 mol = 1.07 kg ≈ 1.0 × 10⁷ Ci |
 
-The equilibrium inventory is the production rate divided by the decay constant, λ = ln2/12.32 yr = 0.0563 /yr, and it is not a footnote. **At the 5% end the plant holds of order a kilogram of tritium at all times.** That is a licensing item in its own right, comparable to the site inventory a fusion research facility is licensed for, sitting on a 100 MW(th) power reactor that was designed to have essentially none.
+The equilibrium inventory is the production rate divided by the decay constant, λ = ln2/12.32 yr = 0.0563 /yr. At 5% capture the model gives an equilibrium inventory of order a kilogram of tritium. The baseline tritium inventory of the 100 MW(th) reactor remains unknown.
 
 ### 2.3 The 12.32 year problem: a decades-scale asset, not a tap
 
@@ -151,35 +151,22 @@ Natural-lithium loading is considered as a scenario because it avoids a dedicate
 
 Sizing roughly 20 litres of free volume across the target set keeps end-of-cycle internal pressure below the 4 MPa primary circuit pressure, so the pins sit in external compression rather than internal tension for their whole life. That is structurally the favourable direction and it is a direct benefit of the VHTR's decision to run at 4 MPa rather than 7.
 
-### 2.6 The tension with the VHTR design, stated honestly
+### 2.6 Tritium management in the VHTR
 
-The VHTR does not merely happen to have low tritium generation. It **designed for it, deliberately, and named it the primary control.** [06-materials](../../vhtr/design/06-materials.md) is explicit:
+The [VHTR materials chapter](../../vhtr/design/06-materials.md#specification-low-lithium-nuclear-grade) proposes a lithium target of < 0.1 ppm by mass in graphite to limit one source of tritium. The share of total tritium production attributable to that impurity is unknown. The chapter lists source reduction and circuit controls as candidates. Ranking them requires a quantified inventory.
 
-> "Reduce generation at source - graphite specification. Tritium in this reactor is produced primarily by the reaction Li-6(n,α)T, where Li-6 is a trace impurity in the graphite moderator. [...] By specifying graphite with lithium content below 0.1 ppm, tritium generation is reduced to a very small fraction of what standard graphite would produce. This is the primary control."
-
-and again:
-
-> "Tritium remains the most operationally demanding impurity. The design manages it primarily through graphite specification (reducing generation) rather than through circuit design, which is the correct order of priority."
-
-The reason is stated in the same section: tritium passes straight through the molecular sieves and ambient charcoal traps that catch everything else, permeates readily through hot metals into the primary helium, and has a 12.3 year half-life, so it becomes a long-lived contamination management problem in a circuit whose whole selling point is that the coolant does not activate.
-
-**Deliberate breeding reverses that decision.** It is worth being precise about which part is reversed and which part is not.
-
-| VHTR decision | Under deliberate breeding |
+| VHTR design question | Effect of the breeding scenario |
 |---|---|
-| Keep lithium out of the graphite moderator (< 0.1 ppm) | **Unchanged.** The moderator specification stands. |
-| Minimise the total tritium source term | **Reversed.** The source term rises by roughly two orders of magnitude. |
-| Manage tritium by not making it, rather than by circuit design | **Reversed.** Containment becomes the primary control, not generation. |
-| No tritium handling facility on site | **Reversed.** Sealed-pin handling, assay and shipping are added. |
+| Graphite specification | The proposed limit stays the same. The scenario puts lithium in separate targets. |
+| Tritium production | The targets add a source. The increase relative to the whole reactor cannot yet be calculated. |
+| Circuit controls | The assessment must include tritium that escapes the targets into the helium. |
+| Target handling | The scenario adds sealed-pin handling, assay and shipping. |
 
-**How big is the reversal.** The VHTR's baseline lithium inventory is whatever the graphite carries. For a core of order 150 tonnes of graphite at 0.1 ppm, that is about 15 g of natural lithium, of which 7.6% is lithium-6: about 1.1 g, or 0.19 mol of lithium-6 in the entire core, for its entire life. Deliberate breeding at 1% capture consumes 3.97 mol of lithium-6 per year. **The annual deliberate production exceeds the total lifetime tritium yield of the graphite impurity by a factor of about twenty, and the annual rate by roughly two orders of magnitude.** The purification train described in [06-materials](../../vhtr/design/06-materials.md), which is sized against a source term chosen to be negligible, is not sized for that.
+**What the graphite inventory tells us.** For an illustrative 150 tonnes of graphite at 0.1 ppm, the inventory is about 15 g of natural lithium. Assuming a lithium-6 mass fraction of 7.6%, the estimate is about 1.1 g, or 0.19 mol of lithium-6. At 1% capture the model consumes 3.97 mol of lithium-6 in the targets in one year, about twenty times the assumed graphite inventory. This compares a year's consumption with a stock. It gives no annual tritium production rate for the graphite or estimate of the load on the purification system.
 
 **Containment during irradiation is the hard part.** Cladding candidates are SiC, which is consistent with the design's materials strategy (TRISO coatings, turbine blisks), or a nickel alloy with an alumina permeation barrier, which is the TPBAR approach. But TPBARs work at PWR cladding temperatures near 300 °C, and permeation is Arrhenius: a VHTR reflector runs hundreds of degrees hotter, and the permeability rises by orders of magnitude across that gap. **No cladding is a perfect tritium barrier at these temperatures, and the design must assume a leak fraction rather than zero.** Whatever escapes enters the primary helium and lands on the purification system. Sizing that leak fraction is the single question on which the whole proposal turns, and it is not answerable from this repository.
 
-Two things work in the design's favour and should be recorded alongside the objection:
-
-- **There is no steam generator.** The VHTR is a direct Brayton cycle, so tritium in the primary helium never meets a water circuit. Its escape routes are permeation through the recuperator and the air-cooled precooler into the atmosphere, which is a controlled and monitorable release path rather than a contaminated secondary inventory.
-- **A purification train would need to be assessed.** The VHTR materials discussion describes a cryogenic charcoal stage, but its capture efficiency, tritium capacity, isotope separation and compatibility with this proposed source term are not demonstrated here.
+**Circuit controls remain open.** The direct Brayton cycle has no steam generator. The extent of tritium permeation and the resulting releases still need assessment. The [materials chapter](../../vhtr/design/06-materials.md) describes a candidate cryogenic charcoal stage. Its tritium capture efficiency and capacity have yet to be established.
 
 ### 2.7 Is this compatible with the VHTR's mission?
 
@@ -303,7 +290,7 @@ This section is a route comparison, not an implementation recommendation for the
 - [ ] **Monte Carlo capture fraction for reflector-sited lithium targets.** The 1 to 5% range is an assumption, and the difference between its ends is the difference between a defensible proposal and an unaffordable one. This is the calculation that decides the route.
 - [ ] **Reflector thermal flux.** The 10¹³ n/cm²/s used to size the lithium inventory in §2.5 is a placeholder. It sets the target mass, the pin count and the lithium-6 burnout rate.
 - [ ] **Tritium permeation rate through candidate cladding at outer-reflector temperature.** The single question the whole proposal turns on. SiC against nickel alloy with an alumina barrier, measured rather than extrapolated from PWR-temperature TPBAR data.
-- [ ] **Purification train capacity against a source term two orders of magnitude larger.** Does the existing cryogenic charcoal stage and purge cadence in [06-materials](../../vhtr/design/06-materials.md) scale, or does it need a dedicated tritium removal system?
+- [ ] **Purification train capacity.** How much tritium would reach the helium from all sources, and could the controls proposed in [06-materials](../../vhtr/design/06-materials.md) manage that load?
 - [ ] **Control rod worth and shutdown margin with a strong thermal absorber in the outer reflector.** A safety-case quantity, not an optimisation.
 - [ ] **Sealed pin plenum sizing and end-of-life internal pressure**, including how much of the bred tritium stays chemically bound in the ceramic rather than entering the gas phase.
 - [ ] **Does the plant's hydrogen production route (see [09-hydrogen](../../vhtr/design/09-hydrogen.md)) create a tritium pathway into the product stream?** Hydrogen isotope exchange is efficient, and a tritium-contaminated hydrogen product would be a serious problem. Flagged rather than assessed; this section has not evaluated that section.

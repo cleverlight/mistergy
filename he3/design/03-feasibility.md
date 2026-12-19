@@ -241,9 +241,9 @@ Coherently combining a large number of fibre amplifiers requires holding relativ
 The problem is unusually well suited to a learned controller, for structural reasons rather than fashionable ones:
 
 - The map from a far-field intensity image to per-element phase, which is the proof-of-concept formulation rather than the full-scale one ([07-ai-control](07-ai-control.md) §9 replaces the camera with pairwise sensing above roughly 30 to 100 channels), is a high-dimensional, nonlinear inverse problem with no closed-form solution, which is the class of problem where learned inverses do well.
-- The forward model is cheap and differentiable, so synthetic training data is effectively free and model-based approaches are available. The software proof of concept uses that model for training and evaluation. [08-proof-of-concept](08-proof-of-concept.md) retains the $16,700 bench specification and test criteria for reference.
+- The forward model is cheap and differentiable, so synthetic training data is effectively free and model-based approaches are available. The proposed software study would use that model for training and evaluation. [08-proof-of-concept](08-proof-of-concept.md) retains the $16,700 bench specification and test criteria for reference.
 - The residual after the physics model is exactly the part that is hard to model analytically: thermal transients, mount hysteresis, vibration coupling. That residual is what a learned controller is for.
-- The software proof of concept tests phase recovery against known offsets in held-out synthetic images. The reference bench criteria describe how fringe contrast, encircled energy and phase error RMS could test the controller in hardware.
+- The proposed test would compare recovered phases with known offsets in held-out synthetic images. The reference bench criteria describe how fringe contrast, encircled energy and phase error RMS could test the controller in hardware.
 
 **This work is valuable regardless of what the array is eventually pointed at**, which is the strongest argument for doing it first. See [07-ai-control](07-ai-control.md).
 
@@ -276,7 +276,7 @@ A minor additional product: any (γ,n) target is also a photoneutron source. The
 
 | Strand | Decision | Reasoning |
 |---|---|---|
-| **AI-driven coherent alignment, PoC** | **Go for software and bill of materials** | The simulator, synthetic training set and trained network address a control problem genuinely unsolved at 100+ elements and relevant to every laser array. The $16,700 reference bench estimate and its $20,000 cap are recorded in [00-summary](00-summary.md) §9 |
+| **AI-driven coherent alignment, PoC** | **Go for software and bill of materials** | The planned simulation and training address a control problem genuinely unsolved at 100+ elements and relevant to every laser array. The $16,700 reference bench estimate falls below the $20,000 cap. See [00-summary](00-summary.md) §9 for the estimate |
 | **Scaling to 20 and 100 beams** | **Reference stages gated on PoC results** | The reference path retains the go/no-go structure and success criteria, with beam quality and wakefield drive performance as the 100-beam milestone |
 | **Gamma source design** | **Go** | Single-photon inverse Compton off a 1.06-1.21 GeV wakefield beam. This is the correct use of 100-500 TW at 100 Hz and it is what the programme should be about |
 | **Multi-photon absorption** | **No-go, permanently** | Rejected on nuclear structure in Part 1. Not an engineering difficulty, not addressable by intensity, not worth a line item |
@@ -297,7 +297,9 @@ The lithium route is established physics with an engineering problem attached, i
 
 ### What this means for the roadmap and the budget
 
-The current PoC covers the simulator, synthetic training set, trained network and bill of materials. The bench budget belongs to the reference hardware stages. The reference 100-beam phase has a revised milestone. The 500-beam "production system" phase in the concept note, costed at $1.5M per unit against a 50-100 g/day target, gives way to a user-facility case for the gamma source. The cost-per-gram figure in the concept note's success metrics (< $100/g) is not achievable by this route at any scale and should be struck rather than revised. See [09-roadmap](09-roadmap.md) and [10-economics](10-economics.md).
+The proposed PoC calls for building a simulator, generating a synthetic training set and training a network to estimate beam phases. The bill of materials still needs finalising. The bench budget belongs to the reference hardware stages.
+
+The reference 100-beam phase has a revised milestone. The 500-beam "production system" phase in the concept note, costed at $1.5M per unit against a 50-100 g/day target, gives way to a user-facility case for the gamma source. The cost-per-gram figure in the concept note's success metrics (< $100/g) is not achievable by this route at any scale and should be struck rather than revised. See [09-roadmap](09-roadmap.md) and [10-economics](10-economics.md).
 
 ---
 

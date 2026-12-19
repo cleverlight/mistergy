@@ -48,7 +48,7 @@ Three corrections to the originating concept note run through the whole set. The
 | 05 | [Gamma Source](design/05-gamma-source.md) | Draft | Wakefield acceleration and inverse Compton scattering |
 | 06 | [Target and Capture](design/06-target-and-capture.md) | Draft | Helium-4 target, product separation, neutron handling |
 | 07 | [AI Control](design/07-ai-control.md) | Draft | Alignment as a learning problem; pairwise sampling at full scale |
-| 08 | [Proof of Concept](design/08-proof-of-concept.md) | Draft | Simulator, synthetic training set, trained network and bill of materials. The $16,700 bench specification and test criteria are retained for reference. |
+| 08 | [Proof of Concept](design/08-proof-of-concept.md) | Draft | Planned simulation and training, unfinished bill of materials. The $16,700 bench specification and test criteria are retained for reference. |
 | 09 | [Roadmap](design/09-roadmap.md) | Draft | Reference staged path and the decision gate |
 | 10 | [Economics](design/10-economics.md) | Draft | Budget, cost per gram, why the gamma-source framing changes it |
 | 11 | [Alternative Routes](design/11-alternative-routes.md) | Draft | Li-6 breeding, VHTR coupling, spallation, lunar regolith |
@@ -81,7 +81,7 @@ Three corrections to the originating concept note run through the whole set. The
 
 Ranked by confidence that the work is worth doing:
 
-1. **AI-driven coherent beam alignment.** An unsolved control problem with applications across coherent laser arrays. The current proof of concept covers the simulator, synthetic training set, trained network and bill of materials. The $16,700 bench hardware specification is retained for reference.
+1. **AI-driven coherent beam alignment.** An unsolved control problem with applications across coherent laser arrays. The plan is to build a simulator, generate a synthetic training set and train a network to estimate beam phases. The bill of materials still needs finalising. The $16,700 bench hardware specification is retained for reference.
 2. **A high-flux quasi-monochromatic gamma source** driven by a fibre-laser-driven wakefield stage, for photonuclear cross-section measurement, isotope work and nuclear resonance fluorescence assay.
 3. **Independently checking the published ⁴He(γ,n)³He cross-section spread.** At 26.5 MeV the cited laser-Compton active-target central values differ by 2.26 / 0.8 = 2.825; a proposed repeat measurement needs to state how it checks the existing data.
 4. **Helium-3 production.** Not by this route.
@@ -90,7 +90,7 @@ Ranked by confidence that the work is worth doing:
 
 The [VHTR programme](../vhtr/README.md) is a proposed 100 MW(th) helium-cooled reactor. In the proposed lithium-6 route, target irradiation breeds tritium, which beta-decays to helium-3 with a 12.32 year half-life. The 12-60 g/yr estimate depends on assumed target capture and an unvalidated reactor and target model. It is a distinct comparison with the laser route's canonical conditional scenario, not the laser feasibility verdict.
 
-This is a live tension with the reactor design rather than a settled feature of it. VHTR section 06 currently specifies **low-lithium graphite** precisely to suppress tritium generation, on the grounds that tritium is a permeation and contamination problem in a helium circuit. Breeding helium-3 on purpose means putting lithium back - in a separable irradiation target rather than in the moderator - and accepting the tritium handling that follows. Nothing in the VHTR set has been changed to accommodate it. The estimate, the neutron budget it would consume and the argument for keeping the moderator lithium-free are in [11-alternative-routes](design/11-alternative-routes.md).
+The [VHTR materials chapter](../vhtr/design/06-materials.md#specification-low-lithium-nuclear-grade) proposes low-lithium graphite to limit one source of tritium. Its contribution to total production is unknown. [Section 11](design/11-alternative-routes.md) keeps that target for the moderator and considers separate lithium targets. It examines the neutron budget and the additional tritium handling this would require. The VHTR design does not include these targets.
 
 ## Design Heritage
 
@@ -100,7 +100,7 @@ This programme draws on the following, none of which it has built on or been val
 - **HIgS** (High Intensity Gamma-ray Source, Duke University) - a Compton gamma source, and the working demonstration that quasi-monochromatic MeV-class photons for photonuclear physics are produced this way rather than by piling up infrared photons.
 - **ELI-NP** (Extreme Light Infrastructure - Nuclear Physics, Romania) - VEGA is a storage-ring design specified up to 19.5 MeV. The earlier EuroGammaS linac design is distinct. See the [VEGA design contribution](https://indico.jlab.org/event/722/contributions/13769/).
 - **BELLA** (Berkeley Lab Laser Accelerator) - GeV-class laser-wakefield acceleration in centimetre-scale plasma, which is the step this programme needs between its array and its gamma source.
-- **Helion Energy** and **TAE Technologies** - companies whose public statements describe deuterium-helium-3 fuel-cycle plans. Those statements are not evidence of realised helium-3 demand or a market forecast.
+- **Helion Energy** proposes a deuterium-helium-3 fuel cycle with its own helium-3 supply. **TAE Technologies** targets proton-boron-11 and lists deuterium-helium-3 as a possible fuel. The [company statements](references.md#helium-3-supply-demand-and-the-fusion-fuel-cycle) establish neither a helium-3 market nor a fuel choice for TAE's first plant.
 
 ## Evidence status
 

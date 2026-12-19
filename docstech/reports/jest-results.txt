@@ -1,67 +1,70 @@
 # Jest Test Results
-# Version: 0.0.17
-# Date: 2026-12-14T19:07:53Z
-# Command: pnpm -C . run test-jest
-# Exit status: 0 (reused green run at 2026-12-14T19:07:53Z)
-# Tree: ed841d4 plus 149 reviewed paths before board status advances
+# Version: 0.0.18
+# Date: 2026-12-19T02:23:44Z
+# Command: pnpm run test-jest
+# Exit status: 0
+# Tree: 95f2d209f1b3 plus __tests__/{fixtures/dash-baseline.json,links.test.ts,structure.test.ts}, he3/{references.md,design/00,09,15,16}, landscape/timeline.md, vhtr/{README.md,design/00,01,03-10,diagrams/master-cutaway-section-portrait.svg}, docstech/users/cleverlight/todo.md (audit only) and docstech/reports/{jest-results,prod-ready-results}.txt
 # ---
+$ bash sh/run-checked.sh test-jest 'bash sh/test-jest.sh'
 ▶ dash glyphs
-  ✔ appear in no file that did not already carry them (1.29991ms)
-  ✔ have not increased in any file that already carried them (0.176361ms)
-  ✔ match the recorded baseline exactly, so it cannot go stale (0.188401ms)
-✔ dash glyphs (2.955697ms)
+  ✔ appear in no file that did not already carry them (0.866042ms)
+  ✔ have not increased in any file that already carried them (0.137076ms)
+  ✔ match the recorded baseline exactly, so it cannot go stale (0.187952ms)
+✔ dash glyphs (2.12695ms)
 ▶ British spelling
-  ✔ is used throughout the design documents (0.114282ms)
-✔ British spelling (0.228056ms)
+  ✔ is used throughout the design documents (0.129625ms)
+✔ British spelling (0.248718ms)
 ▶ design sections
-  ✔ exist in both programmes (0.211656ms)
-  ✔ close with an open-questions list (2.115256ms)
-  ✔ do not carry a stale entry in the open-questions exemption list (0.254496ms)
-  ✔ open with a level-one heading naming the section (2.625551ms)
-✔ design sections (5.494331ms)
+  ✔ exist in both programmes (0.211552ms)
+  ✔ close with an open-questions list (2.191685ms)
+  ✔ do not carry a stale entry in the open-questions exemption list (0.24756ms)
+  ✔ open with a level-one heading naming the section (2.502531ms)
+✔ design sections (5.412144ms)
 ▶ SVG diagrams
-  ✔ are well-formed XML (4.587463ms)
-  ✔ are committed as source with no generated companion (0.266259ms)
-✔ SVG diagrams (4.961838ms)
+  ✔ are well-formed XML (4.804723ms)
+  ✔ are committed as source with no generated companion (0.324561ms)
+✔ SVG diagrams (5.251823ms)
 ▶ relative links
-  ✔ discovers the expected document set (0.857787ms)
-  ✔ uses relative paths (0.990516ms)
-  ✔ resolves files inside this checkout (10.725712ms)
-  ✔ resolves cross-document and in-page heading anchors (12.459613ms)
-✔ relative links (26.634226ms)
+  ✔ discovers the expected document set (0.57256ms)
+  ✔ uses relative paths (0.736801ms)
+  ✔ resolves files inside this checkout (7.058273ms)
+  ✔ resolves cross-document and in-page heading anchors (10.516563ms)
+✔ relative links (19.917525ms)
 ▶ report links
-  ✔ discovers the expected document set (0.170164ms)
-  ✔ uses relative paths (0.238559ms)
-  ✔ resolves files inside this checkout (11.077499ms)
-  ✔ resolves cross-document and in-page heading anchors (41.852334ms)
-✔ report links (53.741573ms)
+  ✔ discovers the expected document set (0.118728ms)
+  ✔ uses relative paths (0.180154ms)
+  ✔ resolves files inside this checkout (9.023893ms)
+  ✔ resolves cross-document and in-page heading anchors (36.418409ms)
+✔ report links (46.132562ms)
 ▶ link resolution
-  ✔ preserves repeated hyphens in GitHub heading slugs (0.202076ms)
-  ✔ distinguishes the repository policy from a sibling file (0.191492ms)
-  ✔ uses the current file for fragment-only links (0.172615ms)
-✔ link resolution (0.745195ms)
+  ✔ preserves repeated hyphens in GitHub heading slugs (0.220501ms)
+  ✔ distinguishes the repository policy from a sibling file (0.161498ms)
+  ✔ uses the current file for fragment-only links (0.172959ms)
+  ✔ accepts encoded heading anchors in the current file and across documents (0.15144ms)
+  ✔ reports each malformed heading escape with its location and continues checking (0.233547ms)
+✔ link resolution (1.143765ms)
 ▶ number parsing
-  ✔ reads a scientific literal as one value rather than a multiplication (0.75936ms)
-  ✔ binds the exponent tighter than a preceding division (0.251006ms)
-  ✔ reads thousands separators (0.136135ms)
-  ✔ reads a plain exponent (0.14249ms)
-  ✔ derives tolerance from the last quoted significant digit (0.126025ms)
-✔ number parsing (2.705651ms)
+  ✔ reads a scientific literal as one value rather than a multiplication (0.963336ms)
+  ✔ binds the exponent tighter than a preceding division (0.236225ms)
+  ✔ reads thousands separators (0.137723ms)
+  ✔ reads a plain exponent (0.142799ms)
+  ✔ derives tolerance from the last quoted significant digit (0.160954ms)
+✔ number parsing (3.383466ms)
 ▶ unit handling
-  ✔ does not read the solidus in a unit as division (0.185776ms)
-  ✔ checks a product carrying units between its factors (0.147852ms)
-  ✔ strips bold markers around a stated result (0.169307ms)
-✔ unit handling (0.75602ms)
+  ✔ does not read the solidus in a unit as division (0.206188ms)
+  ✔ checks a product carrying units between its factors (0.163626ms)
+  ✔ strips bold markers around a stated result (0.181422ms)
+✔ unit handling (0.863236ms)
 ▶ detection
-  ✔ fails an arithmetic claim that is actually wrong (0.165357ms)
-  ✔ accepts a result rounded to the quoted precision (0.182948ms)
-  ✔ skips a symbolic line rather than guessing at it (0.089405ms)
-  ✔ skips a square root rather than reading half of it (0.093542ms)
-✔ detection (0.788874ms)
+  ✔ fails an arithmetic claim that is actually wrong (0.216243ms)
+  ✔ accepts a result rounded to the quoted precision (0.205247ms)
+  ✔ skips a symbolic line rather than guessing at it (0.106456ms)
+  ✔ skips a square root rather than reading half of it (0.066577ms)
+✔ detection (0.871915ms)
 ▶ the design documents
-  ✔ state arithmetic that checks out (0.097982ms)
-  ✔ are actually being read, so a parser regression cannot pass silently (0.076513ms)
-  ✔ reports arithmetic coverage for every section, including sections with zero matches (0.18717ms)
+  ✔ state arithmetic that checks out (0.085272ms)
+  ✔ are actually being read, so a parser regression cannot pass silently (0.065601ms)
+  ✔ reports arithmetic coverage for every section, including sections with zero matches (0.15991ms)
   ℹ vhtr/design/01-overview.md: 0
   ℹ vhtr/design/02-fuel.md: 0
   ℹ vhtr/design/03-core.md: 0
@@ -92,51 +95,51 @@
   ℹ he3/design/15-kilogram-scale-closure.md: 6
   ℹ he3/design/16-hafnium-isomer-propulsion.md: 11
   ℹ he3/design/00-summary.md: 12
-  ℹ landscape/timeline.md: 32
-✔ the design documents (0.676774ms)
-✔ prints usage for both help flags before calling git (9.063849ms)
-✔ refuses unknown arguments even after a recognised option, before calling git (9.751498ms)
-✔ prints the fast-forward and push in a dry run without calling git (3.139858ms)
-✔ fetches remotes, fast-forwards main and pushes main in order on a bare invocation (8.565141ms)
+  ℹ landscape/timeline.md: 51
+✔ the design documents (0.592868ms)
+✔ prints usage for both help flags before calling git (8.024678ms)
+✔ refuses unknown arguments even after a recognised option, before calling git (10.837626ms)
+✔ prints the fast-forward and push in a dry run without calling git (3.288247ms)
+✔ fetches remotes, fast-forwards main and pushes main in order on a bare invocation (8.68975ms)
 ▶ publication arithmetic
-  ✔ recomputes all VHTR LCOE scenarios from the economic summary inputs (3.067662ms)
-  ✔ reconciles hosted and standalone stage 3 component sums to both tables (1.62461ms)
-  ✔ keeps the optics comparison distinct for a beamlet, incoherent array and equal aperture (0.571034ms)
-  ✔ derives the canonical conditional shortfall from the target and annual rate (0.556733ms)
-  ✔ places every power bar endpoint and tick on the stated logarithmic SVG scale (0.452522ms)
-✔ publication arithmetic (7.553695ms)
+  ✔ recomputes all VHTR LCOE scenarios from the economic summary inputs (2.518303ms)
+  ✔ reconciles hosted and standalone stage 3 component sums to both tables (1.570048ms)
+  ✔ keeps the optics comparison distinct for a beamlet, incoherent array and equal aperture (0.449077ms)
+  ✔ derives the canonical conditional shortfall from the target and annual rate (0.514447ms)
+  ✔ places every power bar endpoint and tick on the stated logarithmic SVG scale (0.480622ms)
+✔ publication arithmetic (6.682915ms)
 ▶ the vhtr programme
-  ✔ has the four documents the structure requires (1.198732ms)
-  ✔ has a diagrams directory (0.247773ms)
-  ✔ numbers its design sections contiguously from 01 (2.509369ms)
-  ✔ indexes every design section in its README (1.732369ms)
-  ✔ records the decisions that have been taken (0.38738ms)
-  ✔ names its summary as the canonical source of numbers (0.312084ms)
-✔ the vhtr programme (7.919756ms)
+  ✔ has the four documents the structure requires (1.739144ms)
+  ✔ has a diagrams directory (0.178439ms)
+  ✔ numbers its design sections contiguously from 01 (1.252032ms)
+  ✔ indexes every design section in its README (1.715521ms)
+  ✔ records the decisions that have been taken (0.382887ms)
+  ✔ names its summary as the canonical source of numbers (0.2808ms)
+✔ the vhtr programme (6.78865ms)
 ▶ the he3 programme
-  ✔ has the four documents the structure requires (0.25209ms)
-  ✔ has a diagrams directory (0.141302ms)
-  ✔ numbers its design sections contiguously from 01 (0.79328ms)
-  ✔ indexes every design section in its README (0.82364ms)
-  ✔ records the decisions that have been taken (0.139061ms)
-  ✔ names its summary as the canonical source of numbers (0.241454ms)
-✔ the he3 programme (2.777062ms)
+  ✔ has the four documents the structure requires (0.233616ms)
+  ✔ has a diagrams directory (0.138732ms)
+  ✔ numbers its design sections contiguously from 01 (0.910965ms)
+  ✔ indexes every design section in its README (0.864307ms)
+  ✔ records the decisions that have been taken (0.131982ms)
+  ✔ names its summary as the canonical source of numbers (0.237137ms)
+✔ the he3 programme (2.906962ms)
 ▶ the repository
-  ✔ documents both programmes in the root README (0.134849ms)
-  ✔ keeps the merge script the only executable it ships (2.947554ms)
-✔ the repository (3.210327ms)
+  ✔ documents both programmes in the root README (0.132676ms)
+  ✔ keeps the merge script the only executable it ships (2.876556ms)
+✔ the repository (3.121832ms)
 ▶ the he3 alignment decision
-  ✔ names the full-scale sensing architecture in every key-decision table (0.824066ms)
-✔ the he3 alignment decision (0.907077ms)
+  ✔ names the full-scale sensing architecture in every key-decision table (0.649981ms)
+✔ the he3 alignment decision (0.732592ms)
 ▶ the he3 price
-  ✔ identifies the dated US price and GAO source in each current summary chapter (0.57161ms)
-  ✔ does not carry the unsupported $1,000-2,000 per-litre range into current chapters (3.334855ms)
-✔ the he3 price (4.036566ms)
-ℹ tests 62
+  ✔ identifies the dated US price and GAO source in each current summary chapter (0.548106ms)
+  ✔ does not carry the unsupported $1,000-2,000 per-litre range into current chapters (3.337098ms)
+✔ the he3 price (4.003828ms)
+ℹ tests 64
 ℹ suites 17
-ℹ pass 62
+ℹ pass 64
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 209.536256
+ℹ duration_ms 202.473602

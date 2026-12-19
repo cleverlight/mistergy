@@ -141,8 +141,8 @@ So photons give 3.34 × 10⁻⁹ N per watt, which is 3.34 mN per megawatt. Matt
 |---|---|---|
 | Hydrogen-oxygen chemical | No common rating basis | A comparison requires a specified engine and test conditions |
 | **Hafnium isomer, ideal directed photon exhaust** | **451 s** | 1.476 × 10⁻⁵ of rest mass, carried away as photons |
-| Solid-core nuclear thermal, NERVA XE-Prime | 710 s overall at rated conditions | NASA test history; specific to the XE-Prime test configuration |
-| Project Orion, 1958-1965 study | not stated here | historical study; a comparable specific-impulse range has not been verified |
+| Solid-core nuclear thermal, NERVA XE-Prime | 710 s overall at rated conditions | [NASA test history, PDF page 123](https://ntrs.nasa.gov/api/citations/19920005899/downloads/19920005899.pdf#page=123) for the ground-test engine |
+| Project Orion | No common rating basis | The [General Dynamics study](https://ntrs.nasa.gov/citations/19760065935) provides historical context only |
 
 The canonical gamma source of this programme shows the same point at laboratory scale. At its assumed 0.5 W of gamma output ([00-summary](00-summary.md) §14), used as a thruster, it would push with:
 
@@ -204,7 +204,7 @@ The result is a radioisotope thermal rocket concept. Its exhaust speed would dep
 | Can the stored energy be triggered out? | No credible evidence after independent repetition | §4.1 |
 | Can the release be made directed and self-amplifying? | No | the graser dilemma; a 4.66 × 10⁻²⁵ eV line width |
 | If all of that worked, how good is the engine? | 451 s in the idealised case | photons carry momentum E/c |
-| Is there a hafnium rocket that works in principle? | Yes: gammas heating hydrogen, from spontaneous decay | not worth building; a fission reactor does it better |
+| Is there a hafnium rocket that works in principle? | Yes, gammas from spontaneous decay could heat hydrogen | Fission heating remains preferable because the isomer is unavailable in quantity |
 
 ---
 
@@ -213,4 +213,4 @@ The result is a radioisotope thermal rocket concept. Its exhaust speed would dep
 - [ ] **The line broadening in §4.2 is argued qualitatively.** A figure for the narrowest nuclear line width achievable in a hafnium host, from Mössbauer practice, would turn "many orders of magnitude" into a number, though no plausible value changes the verdict.
 - [ ] **The energy cost of producing the isomer in §3 is not calculated.** The best published production route, its isomer yield per incident particle and its accelerator efficiency would give an energy payback ratio, which this section asserts is far below one without deriving it.
 - [ ] **The radioisotope thermal rocket figures in §7 use an assumed 8 km/s exhaust speed** rather than one derived from an absorber temperature limit, and ignore the shielding mass a kilogram-scale gamma source would need, which would lower the thrust per kilogram of vehicle further.
-- [ ] **The NERVA comparison in §5.1 now uses NASA's primary report for XE-Prime at rated conditions.** The Orion study is linked, but no comparable specific-impulse range is asserted because the range previously quoted was not verified on a common basis.
+- [ ] **Which Orion configuration, if any, has a documented specific impulse comparable to the engine ratings in §5.1?** A comparison would need the operating conditions and the mass counted as propellant.

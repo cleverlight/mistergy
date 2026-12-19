@@ -41,50 +41,50 @@
 <line x1="460" y1="1218" x2="460" y2="1250" stroke="#5a7085" stroke-width="1.1" stroke-dasharray="5 4"/>
 <path d="M 456.5 1242 L 463.5 1242 L 460 1250 Z" fill="#5a7085"/>
 <line x1="770" y1="1200" x2="770" y2="1250" stroke="#5a7085" stroke-width="1" stroke-dasharray="5 4" opacity="0.7"/>
-<text x="468" y="192" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#54687c" text-anchor="start">assembly axis</text>
+<text x="468" y="192" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#54687c" text-anchor="start">assembly axis</text>
 </g>
 <g id="header">
-<text x="58" y="62" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="700" fill="#e8eff7" text-anchor="start" letter-spacing="1">VHTR</text>
-<text x="180" y="62" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#ff9a2e" text-anchor="start">·</text>
-<text x="204" y="62" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="200" fill="#e8eff7" text-anchor="start" letter-spacing="3">20 m UNIT</text>
-<text x="58" y="88" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="13.5" font-weight="400" fill="#a2b5c8" text-anchor="start">Helium-cooled · graphite-moderated · TRISO-fuelled · direct Brayton — exploded isometric cutaway</text>
+<text x="58" y="62" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="38" font-weight="700" fill="#e8eff7" text-anchor="start" letter-spacing="1">VHTR</text>
+<text x="180" y="62" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="34" font-weight="700" fill="#ff9a2e" text-anchor="start">·</text>
+<text x="204" y="62" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="38" font-weight="200" fill="#e8eff7" text-anchor="start" letter-spacing="3">20 m UNIT</text>
+<text x="58" y="88" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="13.5" font-weight="400" fill="#a2b5c8" text-anchor="start">Helium-cooled · graphite-moderated · TRISO-fuelled · direct Brayton — exploded isometric cutaway</text>
 <line x1="58" y1="104" x2="1580" y2="104" stroke="#26333f" stroke-width="1"/>
 <rect x="58" y="118" width="93.8" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="58" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="106.4" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">100–150</text>
-<text x="106.4" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">MW(th)</text>
+<text x="106.4" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">100–150</text>
+<text x="106.4" y="155" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">MW(th)</text>
 <rect x="160.8" y="118" width="75" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="160.8" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="199.8" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">43–70</text>
-<text x="199.8" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">MW(e)</text>
+<text x="199.8" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">43–70</text>
+<text x="199.8" y="155" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">MW(e)</text>
 <rect x="244.8" y="118" width="71.4" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="244.8" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="282" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">~47%</text>
-<text x="282" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">cycle η</text>
+<text x="282" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">~47%</text>
+<text x="282" y="155" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">cycle η</text>
 <rect x="325.2" y="118" width="96.2" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="325.2" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="374.8" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">950 °C</text>
-<text x="374.8" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">core outlet</text>
+<text x="374.8" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">950 °C</text>
+<text x="374.8" y="155" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">core outlet</text>
 <rect x="430.4" y="118" width="75" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="430.4" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="469.4" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">4 MPa</text>
-<text x="469.4" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">primary</text>
+<text x="469.4" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">4 MPa</text>
+<text x="469.4" y="155" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">primary</text>
 <rect x="514.4" y="118" width="114.8" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="514.4" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="573.3" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">2.5</text>
-<text x="573.3" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">pressure ratio</text>
+<text x="573.3" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">2.5</text>
+<text x="573.3" y="155" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">pressure ratio</text>
 <rect x="638.2" y="118" width="159.6" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="638.2" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="719.5" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">20 × 20 × 20 m</text>
-<text x="719.5" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">envelope</text>
+<text x="719.5" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">20 × 20 × 20 m</text>
+<text x="719.5" y="155" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">envelope</text>
 <rect x="806.8" y="118" width="103.2" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="806.8" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="859.9" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">0 litres</text>
-<text x="859.9" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">of water</text>
+<text x="859.9" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">0 litres</text>
+<text x="859.9" y="155" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">of water</text>
 <rect x="919" y="118" width="178.4" height="46" rx="4" fill="#101a25" stroke="#22323f" stroke-width="1"/>
 <rect x="919" y="118" width="3" height="46" rx="1.5" fill="#ff9a2e" opacity="0.75"/>
-<text x="1009.7" y="139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">1,240 / 1,600 °C</text>
-<text x="1009.7" y="155" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle" letter-spacing="0.3">normal peak / AGR-2 test temperature</text>
+<text x="1009.7" y="139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="15.5" font-weight="600" fill="#e8eff7" text-anchor="middle">1,240 / 1,600 °C</text>
+<text transform="translate(1009.7,155) scale(0.76,1)" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="400" fill="#6E8296" text-anchor="middle" letter-spacing="0.6">NORMAL PEAK / AGR-2 TEST CONDITION</text>
 </g>
 <g id="L1-building" transform="translate(460,430)">
 <path d="M -20.8 -108 L 187.1 12 L 20.8 108 L -187.1 -12 Z" fill="#141d27" stroke="#33475a" stroke-width="1.1"/>
@@ -95,7 +95,7 @@
 <line x1="-57.2" y1="63" x2="-62.2" y2="68" stroke="#4a6178" stroke-width="1"/>
 <line x1="-31.2" y1="78" x2="-36.2" y2="83" stroke="#4a6178" stroke-width="1"/>
 <line x1="-5.2" y1="93" x2="-10.2" y2="98" stroke="#4a6178" stroke-width="1"/>
-<text x="30.8" y="132" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6b8299" text-anchor="start" letter-spacing="0.6">ground floor · EL. 0.0 m</text>
+<text x="30.8" y="132" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6b8299" text-anchor="start" letter-spacing="0.6">ground floor · EL. 0.0 m</text>
 <path d="M -126.1 -37.6 L -63.7 -1.6 L -108.1 24 L -170.4 -12 Z" fill="#1a242f" stroke="#3d5568" stroke-width="1"/>
 <path d="M -139.6 -67.2 A 12.1 7 0 0 0 -115.3 -67.2 L -115.3 -24 A 12.1 7 0 0 1 -139.6 -24 Z" fill="url(#cylSteelD)" stroke="#8ea3b6" stroke-width="0.8"/><ellipse cx="-127.5" cy="-67.2" rx="12.1" ry="7" fill="#8ba0b4" stroke="#c1d4e3" stroke-width="0.8"/>
 <path d="M -118.8 -55.2 A 12.1 7 0 0 0 -94.5 -55.2 L -94.5 -12 A 12.1 7 0 0 1 -118.8 -12 Z" fill="url(#cylSteelD)" stroke="#8ea3b6" stroke-width="0.8"/><ellipse cx="-106.7" cy="-55.2" rx="12.1" ry="7" fill="#8ba0b4" stroke="#c1d4e3" stroke-width="0.8"/>
@@ -139,8 +139,8 @@
 <line x1="187.1" y1="12" x2="187.1" y2="-116" stroke="#8fadc6" stroke-width="1.4" opacity="0.85"/>
 <line x1="20.8" y1="108" x2="20.8" y2="-20" stroke="#8fadc6" stroke-width="1.4" opacity="0.85"/>
 <line x1="-187.1" y1="-12" x2="-187.1" y2="-140" stroke="#8fadc6" stroke-width="1.4" opacity="0.85"/>
-<text x="203.1" y="18" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">15 × 12 m plan</text>
-<text x="203.1" y="32" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">8 m to roof</text>
+<text x="203.1" y="18" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">15 × 12 m plan</text>
+<text x="203.1" y="32" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">8 m to roof</text>
 </g>
 <g id="rccs">
 <path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 306 384 282 447 264" fill="none" stroke="#6fe0d2" stroke-width="22" opacity="0.05" stroke-linecap="round"/>
@@ -155,8 +155,8 @@
 <path d="M 210 686 L 210 667" stroke="#6fe0d2" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 213.2 667 L 206.8 667 L 210 660 Z" fill="#6fe0d2" opacity="0.85"/>
 <path d="M 268 548 L 274.9 502.9" stroke="#6fe0d2" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 278 503.4 L 271.8 502.4 L 276 496 Z" fill="#6fe0d2" opacity="0.85"/>
 <path d="M 300 330 L 342.5 296.3" stroke="#6fe0d2" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 344.5 298.8 L 340.6 293.9 L 348 292 Z" fill="#6fe0d2" opacity="0.85"/>
-<text x="238" y="962" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#6fe0d2" text-anchor="start" letter-spacing="0.6">RCCS air</text>
-<text x="238" y="977" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#7fa9ae" text-anchor="start">passive natural draught</text>
+<text x="238" y="962" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#6fe0d2" text-anchor="start" letter-spacing="0.6">RCCS air</text>
+<text x="238" y="977" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#7fa9ae" text-anchor="start">proposed air path</text>
 </g>
 <g id="L2-head" transform="translate(460,660)">
 <path d="M -53.9 0 A 53.9 31.1 0 0 0 53.9 0 L 53.9 10.4 A 53.9 31.1 0 0 1 -53.9 10.4 Z" fill="url(#cylSteel)" stroke="#9db2c5" stroke-width="1.2"/>
@@ -209,7 +209,7 @@
 <line x1="25.6" y1="-18" x2="25.6" y2="-55.6" stroke="#d3e2ef" stroke-width="0.9" stroke-linecap="round"/>
 <path d="M -34.6 -30.2 L -25.6 -35.2 L -16.6 -30.2 L -16.6 -20.2 L -25.6 -15.2 L -34.6 -20.2 Z" fill="#6a5238" stroke="#d8a86a" stroke-width="1"/>
 <path d="M -55.6 2.8 L -42.1 -13.9" stroke="#d8a86a" stroke-width="1.3" fill="none" opacity="0.9" stroke-linecap="round"/><path d="M -40.2 -12.4 L -44 -15.5 L -38.6 -18.2 Z" fill="#d8a86a" opacity="0.9"/>
-<text x="-59.6" y="12.8" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#c79a63" text-anchor="end">block out / in</text>
+<text x="-59.6" y="12.8" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#c79a63" text-anchor="end">block out / in</text>
 </g>
 <g id="L3-vessel" transform="translate(460,760)">
 <ellipse cx="0" cy="83.2" rx="196" ry="152" fill="url(#coreGlow)"/>
@@ -449,8 +449,8 @@
 <line x1="61.1" y1="41.6" x2="61.1" y2="115.2" stroke="#7f95aa" stroke-width="0.9"/>
 <line x1="56.1" y1="41.6" x2="66.1" y2="41.6" stroke="#7f95aa" stroke-width="0.9"/>
 <line x1="56.1" y1="115.2" x2="66.1" y2="115.2" stroke="#7f95aa" stroke-width="0.9"/>
-<text x="69.1" y="70.4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">active height</text>
-<text x="69.1" y="82.4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">3.0–4.6 m</text>
+<text x="69.1" y="70.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">active height</text>
+<text x="69.1" y="82.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">3.0–4.6 m</text>
 </g>
 <g id="L4-pcu" transform="translate(460,1075)">
 <path d="M 285.5 0 A 24.5 14.1 0 0 1 334.5 0 L 334.5 105.6 A 24.5 14.1 0 0 1 285.5 105.6 Z" fill="#0b1219" stroke="none"/>
@@ -551,8 +551,8 @@
 <path d="M 0 225.6 L 74.1 268.4 A 104.8 60.5 0 1 0 -74.1 268.4 Z" fill="url(#top2)" stroke="#b9c7d4" stroke-width="1"/>
 <path d="M 0 225.6 L 74.1 268.4 L 74.1 282.8 L 0 240 Z" fill="url(#concHatch)" stroke="#c9d7e3" stroke-width="1"/>
 <path d="M 0 225.6 L -74.1 268.4 L -74.1 282.8 L 0 240 Z" fill="url(#concHatchD)" stroke="#c9d7e3" stroke-width="1"/>
-<text x="0" y="191.6" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#2b333d" text-anchor="middle" letter-spacing="0.6">base slab</text>
-<text x="0" y="204.6" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#39424d" text-anchor="middle">services + drainage cast in</text>
+<text x="0" y="191.6" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#2b333d" text-anchor="middle" letter-spacing="0.6">base slab</text>
+<text x="0" y="204.6" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#39424d" text-anchor="middle">services + drainage cast in</text>
 <path d="M -85.9 225.6 A 121.5 70.1 0 0 1 -121.5 176 L -121.5 240 A 121.5 70.1 0 0 0 -85.9 289.6 Z" fill="url(#cylConc)" stroke="#96a1b0" stroke-width="1.3"/>
 <path d="M 121.5 176 A 121.5 70.1 0 0 1 85.9 225.6 L 85.9 289.6 A 121.5 70.1 0 0 0 121.5 240 Z" fill="url(#cylConc)" stroke="#96a1b0" stroke-width="1.3"/>
 <line x1="-97" y1="218.2" x2="-97" y2="282.2" stroke="#78859a" stroke-width="1" opacity="0.9"/>
@@ -577,8 +577,8 @@
 <line x1="104.7" y1="172.8" x2="121.3" y2="172.3" stroke="#66748a" stroke-width="1"/>
 <line x1="95.8" y1="200.6" x2="111" y2="204.5" stroke="#66748a" stroke-width="1"/>
 <path d="M -53.9 51.2 A 53.9 31.1 0 0 1 53.9 51.2 L 53.9 121.6 A 53.9 31.1 0 0 1 -53.9 121.6 Z" fill="#16222e" fill-opacity="0.62" stroke="#9ab6cc" stroke-width="1.1" stroke-dasharray="6 4"/>
-<text x="0" y="86.4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#a3b8cb" text-anchor="middle">reactor vessel</text>
-<text x="0" y="98.4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#7a8fa4" text-anchor="middle">shown in place</text>
+<text x="0" y="86.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a3b8cb" text-anchor="middle">reactor vessel</text>
+<text x="0" y="98.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#7a8fa4" text-anchor="middle">shown in place</text>
 <path d="M -48.5 109.6 L -48.5 53.2" stroke="#6fe0d2" stroke-width="1.4" fill="none" opacity="0.8" stroke-linecap="round"/><path d="M -45.8 53.2 L -51.2 53.2 L -48.5 47.2 Z" fill="#6fe0d2" opacity="0.8"/>
 <path d="M -63.7 109.6 L -63.7 53.2" stroke="#6fe0d2" stroke-width="1.4" fill="none" opacity="0.8" stroke-linecap="round"/><path d="M -61 53.2 L -66.4 53.2 L -63.7 47.2 Z" fill="#6fe0d2" opacity="0.8"/>
 <path d="M 48.5 109.6 L 48.5 53.2" stroke="#6fe0d2" stroke-width="1.4" fill="none" opacity="0.8" stroke-linecap="round"/><path d="M 51.2 53.2 L 45.8 53.2 L 48.5 47.2 Z" fill="#6fe0d2" opacity="0.8"/>
@@ -616,7 +616,7 @@
 <path d="M -85.9 49.6 L -99.8 57.6 L -99.8 92.8 L -85.9 84.8 Z" fill="url(#soilHatchD)" stroke="#95795a" stroke-width="1"/>
 <path d="M 85.9 49.6 L 99.8 57.6 L 99.8 92.8 L 85.9 84.8 Z" fill="url(#cutHatch)" opacity="0.30"/>
 <path d="M -85.9 49.6 L -99.8 57.6 L -99.8 92.8 L -85.9 84.8 Z" fill="url(#cutHatch)" opacity="0.30"/>
-<text x="211.5" y="4" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#9c8465" text-anchor="start" letter-spacing="0.8">GRADE  EL. 0.0 m</text>
+<text x="211.5" y="4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#9c8465" text-anchor="start" letter-spacing="0.8">GRADE  EL. 0.0 m</text>
 <path d="M -113.5 41.8 L -93.5 41.8 L -93.5 27.4 L -113.5 27.4 Z" fill="#152430" stroke="#7fb3c6" stroke-width="1"/>
 <line x1="-112.5" y1="31" x2="-94.5" y2="31" stroke="#6fe0d2" stroke-width="1" opacity="0.75"/>
 <line x1="-112.5" y1="34.6" x2="-94.5" y2="34.6" stroke="#6fe0d2" stroke-width="1" opacity="0.75"/>
@@ -695,18 +695,18 @@
 <path d="M 548 1087 C 484 1049 346 1045 348 1013 L 348 812 C 348 786 364 790 382.1 790.4" fill="none" stroke="#ffb03c" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M 548 1087 C 484 1049 346 1045 348 1013 L 348 812 C 348 786 364 790 382.1 790.4" fill="none" stroke="#ffffff" stroke-width="1.3" opacity="0.40" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="542.3" y="915.4" width="51.6" height="17" rx="3" fill="#0a1017" fill-opacity="0.88" stroke="#fff1cf" stroke-width="0.8" stroke-opacity="0.6"/>
-<text x="568.1" y="927.9" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#fff1cf" text-anchor="middle">950 °C</text>
+<text x="568.1" y="927.9" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#fff1cf" text-anchor="middle">950 °C</text>
 <rect x="652.2" y="1090" width="51.6" height="17" rx="3" fill="#0a1017" fill-opacity="0.88" stroke="#ffb877" stroke-width="0.8" stroke-opacity="0.6"/>
-<text x="678" y="1102.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#ffb877" text-anchor="middle">600 °C</text>
+<text x="678" y="1102.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#ffb877" text-anchor="middle">600 °C</text>
 <rect x="446.2" y="1122" width="51.6" height="17" rx="3" fill="#0a1017" fill-opacity="0.88" stroke="#7fd6ea" stroke-width="0.8" stroke-opacity="0.6"/>
-<text x="472" y="1134.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#7fd6ea" text-anchor="middle">215 °C</text>
+<text x="472" y="1134.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#7fd6ea" text-anchor="middle">215 °C</text>
 <rect x="405.5" y="1225" width="45" height="17" rx="3" fill="#0a1017" fill-opacity="0.88" stroke="#7fb2ff" stroke-width="0.8" stroke-opacity="0.6"/>
-<text x="428" y="1237.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#7fb2ff" text-anchor="middle">35 °C</text>
+<text x="428" y="1237.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#7fb2ff" text-anchor="middle">35 °C</text>
 <rect x="624.2" y="1198" width="51.6" height="17" rx="3" fill="#0a1017" fill-opacity="0.88" stroke="#7fd6ea" stroke-width="0.8" stroke-opacity="0.6"/>
-<text x="650" y="1210.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#7fd6ea" text-anchor="middle">195 °C</text>
+<text x="650" y="1210.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#7fd6ea" text-anchor="middle">195 °C</text>
 <rect x="322.2" y="919" width="51.6" height="17" rx="3" fill="#0a1017" fill-opacity="0.88" stroke="#ffc46e" stroke-width="0.8" stroke-opacity="0.6"/>
-<text x="348" y="931.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#ffc46e" text-anchor="middle">580 °C</text>
-<text x="348" y="948" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="middle">to core inlet</text>
+<text x="348" y="931.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#ffc46e" text-anchor="middle">580 °C</text>
+<text x="348" y="948" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="middle">to core inlet</text>
 </g>
 <g id="detail-block">
 <path d="M 885 586.9 L 869.2 620.9 L 869.2 811.3 L 885 777.2 Z" fill="#414b58" stroke="#a6b3c2" stroke-width="1.1"/>
@@ -728,10 +728,10 @@
 <path d="M 826 596 L 869.2 620.9 L 885 586.9 L 841.8 561.9 L 782.8 571.1 L 767 605.1 L 788.6 617.6 Z" fill="none" stroke="#e2ecf5" stroke-width="1.3"/>
 <path d="M 821.8 536 L 821.8 557" stroke="#8ed8ff" stroke-width="1.4" fill="none" opacity="0.9" stroke-linecap="round"/><path d="M 819.1 557 L 824.5 557 L 821.8 563 Z" fill="#8ed8ff" opacity="0.9"/>
 <path d="M 784.4 545.6 L 784.4 566.6" stroke="#8ed8ff" stroke-width="1.4" fill="none" opacity="0.9" stroke-linecap="round"/><path d="M 781.7 566.6 L 787.1 566.6 L 784.4 572.6 Z" fill="#8ed8ff" opacity="0.9"/>
-<text x="766" y="530" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e8eff7" text-anchor="middle" letter-spacing="0.8">HEXAGONAL FUEL BLOCK</text>
-<text x="766" y="544" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle">360 mm across flats · 793 mm tall · IG-110 graphite</text>
-<text x="822" y="834.3" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#8ee4fb" text-anchor="middle">TPMS gyroid coolant network — true computed section</text>
-<text x="822" y="848.3" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle">15–20 mm cell (drawn ~3×) · ~50% void · dₕ 6–8 mm · Re 30–80k</text>
+<text x="766" y="530" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#e8eff7" text-anchor="middle" letter-spacing="0.8">HEXAGONAL FUEL BLOCK</text>
+<text x="766" y="544" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle">360 mm across flats · 793 mm tall · IG-110 graphite</text>
+<text x="822" y="834.3" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#8ee4fb" text-anchor="middle">TPMS gyroid coolant network — true computed section</text>
+<text x="822" y="848.3" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="middle">15–20 mm cell (drawn ~3×) · ~50% void · dₕ 6–8 mm · Re 30–80k</text>
 </g>
 <g id="detail-compact">
 <path d="M 992.4 600 A 17.6 10.2 0 0 0 1027.6 600 L 1027.6 712.7 A 17.6 10.2 0 0 1 992.4 712.7 Z" fill="url(#cylCompact)" stroke="#ddbd93" stroke-width="1.2"/>
@@ -854,11 +854,11 @@
 <circle cx="1009.4" cy="590.9" r="0.5" fill="#ffe6bd" opacity="0.8"/>
 <circle cx="1005.6" cy="604" r="1.15" fill="#2f2115"/>
 <circle cx="1005.3" cy="603.6" r="0.5" fill="#ffe6bd" opacity="0.8"/>
-<text x="1042" y="614" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#eecfa4" text-anchor="start" letter-spacing="0.7">FUEL COMPACT</text>
-<text x="1042" y="632" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">12.5 × 49 mm</text>
-<text x="1042" y="646" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">~5,000 TRISO</text>
-<text x="1042" y="660" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">35% packing</text>
-<text x="1042" y="674" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">3.0 g U · 4.8% ²³⁵U</text>
+<text x="1042" y="614" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#eecfa4" text-anchor="start" letter-spacing="0.7">FUEL COMPACT</text>
+<text x="1042" y="632" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">12.5 × 49 mm</text>
+<text x="1042" y="646" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">~5,000 TRISO</text>
+<text x="1042" y="660" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">35% packing</text>
+<text x="1042" y="674" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">3.0 g U · 4.8% ²³⁵U</text>
 </g>
 <g id="detail-triso">
 <circle cx="930" cy="985" r="118.8" fill="url(#hotGlow)" opacity="0.32"/>
@@ -877,30 +877,30 @@
 <circle cx="930" cy="985" r="66" fill="none" stroke="#cfe0ee" stroke-width="1.1"/>
 <path d="M 939.4 969.9 L 1020 907 L 1030 907" fill="none" stroke="#65798d" stroke-width="0.9"/>
 <circle cx="939.4" cy="969.9" r="2.1" fill="#cdd94f" stroke="#0e161e" stroke-width="0.7"/>
-<text x="1035" y="905" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">UO₂ kernel</text>
-<text x="1035" y="918" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">500 µm diameter</text>
+<text x="1035" y="905" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">UO₂ kernel</text>
+<text x="1035" y="918" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">500 µm diameter</text>
 <path d="M 965.3 961.2 L 1020 939 L 1030 939" fill="none" stroke="#65798d" stroke-width="0.9"/>
 <circle cx="965.3" cy="961.2" r="2.1" fill="#4a5058" stroke="#0e161e" stroke-width="0.7"/>
-<text x="1035" y="937" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">Buffer PyC</text>
-<text x="1035" y="950" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">100 µm · gas void</text>
+<text x="1035" y="937" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">Buffer PyC</text>
+<text x="1035" y="950" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">100 µm · gas void</text>
 <path d="M 981.4 974.1 L 1020 971 L 1030 971" fill="none" stroke="#65798d" stroke-width="0.9"/>
 <circle cx="981.4" cy="974.1" r="2.1" fill="#6b7480" stroke="#0e161e" stroke-width="0.7"/>
-<text x="1035" y="969" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">IPyC</text>
-<text x="1035" y="982" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">40 µm</text>
+<text x="1035" y="969" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">IPyC</text>
+<text x="1035" y="982" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">40 µm</text>
 <path d="M 986.6 997 L 1020 1007 L 1030 1007" fill="none" stroke="#65798d" stroke-width="0.9"/>
 <circle cx="986.6" cy="997" r="2.1" fill="#a6dded" stroke="#0e161e" stroke-width="0.7"/>
-<text x="1035" y="1005" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">SiC</text>
-<text x="1035" y="1018" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">35 µm · FP barrier</text>
+<text x="1035" y="1005" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">SiC</text>
+<text x="1035" y="1018" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">35 µm · FP barrier</text>
 <path d="M 981.1 1022.1 L 1020 1043 L 1030 1043" fill="none" stroke="#65798d" stroke-width="0.9"/>
 <circle cx="981.1" cy="1022.1" r="2.1" fill="#828c99" stroke="#0e161e" stroke-width="0.7"/>
-<text x="1035" y="1041" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">OPyC</text>
-<text x="1035" y="1054" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">40 µm · 930 µm OD</text>
-<text x="930" y="1075" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#e8eff7" text-anchor="middle" letter-spacing="0.7">TRISO PARTICLE · 930 µm OD</text>
-<text x="930" y="1090" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#ffb85c" text-anchor="middle">AGR-2: failed SiC released caesium at 1,600 °C</text>
+<text x="1035" y="1041" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">OPyC</text>
+<text x="1035" y="1054" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">40 µm · 930 µm OD</text>
+<text x="930" y="1075" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#e8eff7" text-anchor="middle" letter-spacing="0.7">TRISO PARTICLE · 930 µm OD</text>
+<text x="930" y="1090" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#ffb85c" text-anchor="middle">AGR-2: failed SiC released caesium at 1,600 °C</text>
 </g>
 <g id="detail-turbo">
 <rect x="686.0" y="1428.0" width="264.0" height="328.0" rx="5" fill="#0b131b" fill-opacity="0.75" stroke="#243645" stroke-width="1"/>
-<text x="698" y="1449" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" fill="#8fa9c0" text-anchor="start" letter-spacing="0.7">DETAIL A · TURBOMACHINE ×2</text>
+<text x="698" y="1449" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#8fa9c0" text-anchor="start" letter-spacing="0.7">DETAIL A · TURBOMACHINE ×2</text>
 <path d="M 727 1480 A 49 28.3 0 0 1 825 1480 L 825 1691.2 A 49 28.3 0 0 1 727 1691.2 Z" fill="#0b1219" stroke="none"/>
 <path d="M 741.4 1500 A 49 28.3 0 0 1 727 1480 L 727 1691.2 A 49 28.3 0 0 0 741.4 1711.2 Z" fill="url(#cylSteel)" stroke="#c6d8e7" stroke-width="1.2"/>
 <path d="M 825 1480 A 49 28.3 0 0 1 810.6 1500 L 810.6 1711.2 A 49 28.3 0 0 0 825 1691.2 Z" fill="url(#cylSteel)" stroke="#c6d8e7" stroke-width="1.2"/>
@@ -1000,53 +1000,53 @@
 <ellipse cx="776" cy="1491.2" rx="6.7" ry="3.8" fill="#eef5fb"/>
 <path d="M 776 1480 L 810.6 1500 A 49 28.3 0 1 0 741.4 1500 Z" fill="url(#top0)" stroke="#d4e3f0" stroke-width="1.1"/>
 <line x1="816.6" y1="1495.4" x2="826" y2="1495.4" stroke="#526677" stroke-width="0.8"/>
-<text x="830" y="1498.9" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#8fe6f4" text-anchor="start">magnetic bearing</text>
+<text x="830" y="1498.9" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fe6f4" text-anchor="start">magnetic bearing</text>
 <line x1="816.6" y1="1528" x2="826" y2="1528" stroke="#526677" stroke-width="0.8"/>
-<text x="830" y="1531.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#ffc18a" text-anchor="start">turbine · SiC/SiC blisk</text>
+<text x="830" y="1531.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#ffc18a" text-anchor="start">turbine · SiC/SiC blisk</text>
 <line x1="816.6" y1="1587.2" x2="826" y2="1587.2" stroke="#526677" stroke-width="0.8"/>
-<text x="830" y="1590.7" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#c3d2df" text-anchor="start">generator</text>
+<text x="830" y="1590.7" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#c3d2df" text-anchor="start">generator</text>
 <line x1="816.6" y1="1646.4" x2="826" y2="1646.4" stroke="#526677" stroke-width="0.8"/>
-<text x="830" y="1649.9" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#9fc9ff" text-anchor="start">compressor</text>
+<text x="830" y="1649.9" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#9fc9ff" text-anchor="start">compressor</text>
 <line x1="816.6" y1="1679" x2="826" y2="1679" stroke="#526677" stroke-width="0.8"/>
-<text x="830" y="1682.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#8fe6f4" text-anchor="start">magnetic bearing</text>
-<text x="698" y="1722" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">single vertical shaft · no gearbox</text>
-<text x="698" y="1735" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">~2.5 m OD · 3,000–6,000 rpm · 4–6 stages</text>
-<text x="698" y="1748" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">magnetic bearings — no oil in the helium</text>
+<text x="830" y="1682.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fe6f4" text-anchor="start">magnetic bearing</text>
+<text x="698" y="1722" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">single vertical shaft · no gearbox</text>
+<text x="698" y="1735" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">~2.5 m OD · 3,000–6,000 rpm · 4–6 stages</text>
+<text x="698" y="1748" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">magnetic bearings — no oil in the helium</text>
 </g>
 <g id="detail-links">
 <path d="M 524 782 L 765.3 708.1" stroke="#8fa9c0" stroke-width="1.2" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 766.2 711.1 L 764.4 705 L 772 706 Z" fill="#8fa9c0" opacity="0.85"/>
-<text x="650" y="726" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="middle">one of a few hundred blocks</text>
+<text x="650" y="726" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="middle">one of a few hundred blocks</text>
 <path d="M 892 600 L 979 600" stroke="#8fa9c0" stroke-width="1.2" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 979 603.1 L 979 596.9 L 986 600 Z" fill="#8fa9c0" opacity="0.85"/>
 <path d="M 1006 748 L 965.6 917.2" stroke="#8fa9c0" stroke-width="1.2" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 962.6 916.5 L 968.7 917.9 L 964 924 Z" fill="#8fa9c0" opacity="0.85"/>
 </g>
 <g id="ladder">
-<text x="58" y="252" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.3">EXPLODED IN FIVE LAYERS</text>
+<text x="58" y="252" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.3">EXPLODED IN FIVE LAYERS</text>
 <line x1="58" y1="262" x2="182" y2="262" stroke="#26333f" stroke-width="1"/>
 <circle cx="66" cy="368" r="9" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="66" y="372" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">A</text>
-<text x="82" y="366" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">above-grade building</text>
-<text x="82" y="378" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">shell</text>
+<text x="66" y="372" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">A</text>
+<text x="82" y="366" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">above-grade building</text>
+<text x="82" y="378" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">shell</text>
 <circle cx="66" cy="642" r="9" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="66" y="646" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">B</text>
-<text x="82" y="640" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">vessel head +</text>
-<text x="82" y="652" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">refuelling machine</text>
+<text x="66" y="646" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">B</text>
+<text x="82" y="640" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">vessel head +</text>
+<text x="82" y="652" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">refuelling machine</text>
 <circle cx="66" cy="858" r="9" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="66" y="862" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">C</text>
-<text x="82" y="856" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">reactor vessel +</text>
-<text x="82" y="868" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">annular core</text>
+<text x="66" y="862" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">C</text>
+<text x="82" y="856" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">reactor vessel +</text>
+<text x="82" y="868" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">annular core</text>
 <circle cx="66" cy="1118" r="9" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="66" y="1122" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">D</text>
-<text x="82" y="1116" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">power-conversion</text>
-<text x="82" y="1128" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">module</text>
+<text x="66" y="1122" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">D</text>
+<text x="82" y="1116" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">power-conversion</text>
+<text x="82" y="1128" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">module</text>
 <circle cx="66" cy="1334" r="9" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="66" y="1338" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">E</text>
-<text x="82" y="1332" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">pre-cast cavity, liner</text>
-<text x="82" y="1344" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">+ earth</text>
+<text x="66" y="1338" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#9fc4de" text-anchor="middle">E</text>
+<text x="82" y="1332" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">pre-cast cavity, liner</text>
+<text x="82" y="1344" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">+ earth</text>
 </g>
 <g id="envelope">
 <rect x="56.0" y="1428.0" width="272" height="328" rx="5" fill="#0b131b" fill-opacity="0.75" stroke="#243645" stroke-width="1"/>
-<text x="70" y="1450" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#8fa9c0" text-anchor="start" letter-spacing="0.9">THE 20 m ENVELOPE</text>
-<text x="70" y="1465" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#4f6376" text-anchor="start" font-style="italic">true elevation — the drawing above is exploded</text>
+<text x="70" y="1450" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#8fa9c0" text-anchor="start" letter-spacing="0.9">THE 20 m ENVELOPE</text>
+<text x="70" y="1465" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4f6376" text-anchor="start" font-style="italic">true elevation — the drawing above is exploded</text>
 <rect x="84" y="1482" width="94" height="72" fill="#1b2836" stroke="#6d8aa4" stroke-width="1"/>
 <rect x="84" y="1554" width="94" height="108" fill="#161f28" stroke="#5c6674" stroke-width="1"/>
 <rect x="114" y="1566" width="34" height="82.8" fill="#33414f" stroke="#8fa5b9" stroke-width="1"/>
@@ -1054,283 +1054,283 @@
 <line x1="70" y1="1554" x2="190" y2="1554" stroke="#9c8465" stroke-width="1.6" stroke-dasharray="10,3,3,3"/>
 <path d="M 70 1554 L 78 1545 L 86 1554 Z" fill="#9c8465"/>
 <line x1="180" y1="1482" x2="188" y2="1482" stroke="#6d8197" stroke-width="0.8"/>
-<text x="192" y="1485.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">+8 m</text>
+<text x="192" y="1485.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">+8 m</text>
 <line x1="180" y1="1554" x2="188" y2="1554" stroke="#6d8197" stroke-width="0.8"/>
-<text x="192" y="1557.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">0</text>
+<text x="192" y="1557.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">0</text>
 <line x1="180" y1="1662" x2="188" y2="1662" stroke="#6d8197" stroke-width="0.8"/>
-<text x="192" y="1665.5" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">−12 m</text>
+<text x="192" y="1665.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">−12 m</text>
 <path d="M 242 1662 L 242 1489" stroke="#6fe0d2" stroke-width="1.4" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 245.2 1489 L 238.8 1489 L 242 1482 Z" fill="#6fe0d2" opacity="0.85"/>
-<text x="250" y="1528" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="600" fill="#6fe0d2" text-anchor="start">~20 m</text>
-<text x="250" y="1541" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#8fb4bb" text-anchor="start">effective</text>
-<text x="250" y="1554" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#8fb4bb" text-anchor="start">chimney</text>
+<text x="250" y="1528" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="600" fill="#6fe0d2" text-anchor="start">~20 m</text>
+<text x="250" y="1541" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fb4bb" text-anchor="start">nominal</text>
+<text x="250" y="1554" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fb4bb" text-anchor="start">span</text>
 <line x1="70" y1="1676" x2="314" y2="1676" stroke="#26333f" stroke-width="1"/>
-<text x="70" y="1692" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" fill="#6fe0d2" text-anchor="start" letter-spacing="0.7">RCCS AIR — the other circuit</text>
-<text x="70" y="1709" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">Ambient air in at grade, up the annulus between vessel</text>
-<text x="70" y="1722" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">and liner, out through the roof louvres. No valves, no</text>
-<text x="70" y="1735" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">dampers, no pumps — nothing can isolate it, and it never</text>
-<text x="70" y="1748" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">touches the helium. Plot ~30 × 30 m. Dry cooling only.</text>
+<text x="70" y="1692" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#6fe0d2" text-anchor="start" letter-spacing="0.7">RCCS AIR — the other circuit</text>
+<text x="70" y="1709" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">Air would enter at grade, rise between vessel and</text>
+<text x="70" y="1722" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">liner and leave through the roof louvres. The air</text>
+<text x="70" y="1735" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">and helium circuits are separate. Isolation</text>
+<text x="70" y="1748" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">requirements remain open. Plot ~30 × 30 m. Dry cooling.</text>
 </g>
 <g id="callout-markers">
 <line x1="236" y1="300" x2="274" y2="316" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="274" cy="316" r="2.1" fill="#dbe8f4"/>
 <circle cx="236" cy="300" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="236" y="304" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">1</text>
+<text x="236" y="304" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">1</text>
 <line x1="556" y1="210" x2="478" y2="236" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="478" cy="236" r="2.1" fill="#dbe8f4"/>
 <circle cx="556" cy="210" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="556" y="214" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">2</text>
+<text x="556" y="214" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">2</text>
 <line x1="700" y1="288" x2="596" y2="356" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="596" cy="356" r="2.1" fill="#dbe8f4"/>
 <circle cx="700" cy="288" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="700" y="292" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">3</text>
+<text x="700" y="292" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">3</text>
 <line x1="250" y1="452" x2="330" y2="424" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="330" cy="424" r="2.1" fill="#dbe8f4"/>
 <circle cx="250" cy="452" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="250" y="456" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">4</text>
+<text x="250" y="456" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">4</text>
 <line x1="600" y1="512" x2="500" y2="496" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="500" cy="496" r="2.1" fill="#dbe8f4"/>
 <circle cx="600" cy="512" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="600" y="516" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">5</text>
+<text x="600" y="516" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">5</text>
 <line x1="582" y1="600" x2="484" y2="612" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="484" cy="612" r="2.1" fill="#dbe8f4"/>
 <circle cx="582" cy="600" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="582" y="604" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">6</text>
+<text x="582" y="604" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">6</text>
 <line x1="300" y1="690" x2="400" y2="678" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="400" cy="678" r="2.1" fill="#dbe8f4"/>
 <circle cx="300" cy="690" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="300" y="694" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">7</text>
+<text x="300" y="694" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">7</text>
 <line x1="300" y1="754" x2="406" y2="766" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="406" cy="766" r="2.1" fill="#dbe8f4"/>
 <circle cx="300" cy="754" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="300" y="758" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">8</text>
+<text x="300" y="758" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">8</text>
 <line x1="612" y1="862" x2="480" y2="852" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="480" cy="852" r="2.1" fill="#dbe8f4"/>
 <circle cx="612" cy="862" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="612" y="866" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">9</text>
+<text x="612" y="866" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">9</text>
 <line x1="604" y1="800" x2="468" y2="824" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="468" cy="824" r="2.1" fill="#dbe8f4"/>
 <circle cx="604" cy="800" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="604" y="804" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">10</text>
+<text x="604" y="804" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">10</text>
 <line x1="620" y1="924" x2="489" y2="900" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="489" cy="900" r="2.1" fill="#dbe8f4"/>
 <circle cx="620" cy="924" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="620" y="928" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">11</text>
+<text x="620" y="928" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">11</text>
 <line x1="730" y1="560" x2="783" y2="571" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="783" cy="571" r="2.1" fill="#dbe8f4"/>
 <circle cx="730" cy="560" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="730" y="564" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">12</text>
+<text x="730" y="564" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">12</text>
 <line x1="940" y1="736" x2="856" y2="720" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="856" cy="720" r="2.1" fill="#dbe8f4"/>
 <circle cx="940" cy="736" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="940" y="740" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">13</text>
+<text x="940" y="740" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">13</text>
 <line x1="1094" y1="566" x2="1026" y2="588" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="1026" cy="588" r="2.1" fill="#dbe8f4"/>
 <circle cx="1094" cy="566" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="1094" y="570" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">14</text>
+<text x="1094" y="570" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">14</text>
 <line x1="790" y1="1000" x2="866" y2="990" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="866" cy="990" r="2.1" fill="#dbe8f4"/>
 <circle cx="790" cy="1000" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="790" y="1004" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">15</text>
+<text x="790" y="1004" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">15</text>
 <line x1="690" y1="1000" x2="704" y2="1022" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="704" cy="1022" r="2.1" fill="#dbe8f4"/>
 <circle cx="690" cy="1000" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="690" y="1004" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">16</text>
+<text x="690" y="1004" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">16</text>
 <line x1="668" y1="1160" x2="746" y2="1140" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="746" cy="1140" r="2.1" fill="#dbe8f4"/>
 <circle cx="668" cy="1160" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="668" y="1164" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">17</text>
+<text x="668" y="1164" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">17</text>
 <line x1="556" y1="1216" x2="568" y2="1194" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="568" cy="1194" r="2.1" fill="#dbe8f4"/>
 <circle cx="556" cy="1216" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="556" y="1220" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">18</text>
+<text x="556" y="1220" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">18</text>
 <line x1="300" y1="1112" x2="332" y2="1126" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="332" cy="1126" r="2.1" fill="#dbe8f4"/>
 <circle cx="300" cy="1112" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="300" y="1116" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">19</text>
+<text x="300" y="1116" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">19</text>
 <line x1="640" y1="1620" x2="582" y2="1606" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="582" cy="1606" r="2.1" fill="#dbe8f4"/>
 <circle cx="640" cy="1620" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="640" y="1624" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">20</text>
+<text x="640" y="1624" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">20</text>
 <line x1="636" y1="1420" x2="524" y2="1450" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="524" cy="1450" r="2.1" fill="#dbe8f4"/>
 <circle cx="636" cy="1420" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="636" y="1424" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">21</text>
+<text x="636" y="1424" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">21</text>
 <line x1="700" y1="1298" x2="624" y2="1342" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="624" cy="1342" r="2.1" fill="#dbe8f4"/>
 <circle cx="700" cy="1298" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="700" y="1302" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">22</text>
+<text x="700" y="1302" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">22</text>
 </g>
 <g id="rail">
 <line x1="1148" y1="196" x2="1148" y2="1600" stroke="#26333f" stroke-width="1"/>
-<text x="1166" y="214" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.6">KEYED CALLOUTS</text>
+<text x="1166" y="214" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.6">KEYED CALLOUTS</text>
 <circle cx="1174" cy="240" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="244" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">1</text>
-<text x="1192" y="244" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Above-grade building shell</text>
-<text x="1192" y="259" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">15 × 12 m plan, 8 m tall, ghosted here. No cooling towers, no</text>
-<text x="1192" y="272" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">plume — an unremarkable industrial box.</text>
+<text x="1174" y="244" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">1</text>
+<text x="1192" y="244" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Above-grade building shell</text>
+<text x="1192" y="259" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">15 × 12 m plan, 8 m tall, ghosted here. No cooling towers, no</text>
+<text x="1192" y="272" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">plume — an unremarkable industrial box.</text>
 <circle cx="1174" cy="295" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="299" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">2</text>
-<text x="1192" y="299" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">RCCS louvred roof exhaust</text>
-<text x="1192" y="314" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Outlet of the ~20 m natural-draught chimney formed by the</text>
-<text x="1192" y="327" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">below-grade cavity.</text>
+<text x="1174" y="299" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">2</text>
+<text x="1192" y="299" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">RCCS louvred roof exhaust</text>
+<text x="1192" y="314" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Nominal span ~20 m from cavity floor to exhaust.</text>
+<text x="1192" y="327" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Effective stack height awaits calculation.</text>
 <circle cx="1174" cy="350" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="354" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">3</text>
-<text x="1192" y="354" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Maintenance hatch + crane rail</text>
-<text x="1192" y="369" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Vessel head, internals and turbomachine all lift out from</text>
-<text x="1192" y="382" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">above.</text>
+<text x="1174" y="354" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">3</text>
+<text x="1192" y="354" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Maintenance hatch + crane rail</text>
+<text x="1192" y="369" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Vessel head, internals and turbomachine all lift out from</text>
+<text x="1192" y="382" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">above.</text>
 <circle cx="1174" cy="405" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="409" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">4</text>
-<text x="1192" y="409" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Spent-fuel dry-storage bay</text>
-<text x="1192" y="424" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Two years of discharge in shielded air-cooled casks. No pool</text>
-<text x="1192" y="437" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">anywhere on site.</text>
+<text x="1174" y="409" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">4</text>
+<text x="1192" y="409" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Spent-fuel dry-storage bay</text>
+<text x="1192" y="424" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Two years of discharge in shielded air-cooled casks. No pool</text>
+<text x="1192" y="437" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">anywhere on site.</text>
 <circle cx="1174" cy="460" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="464" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">5</text>
-<text x="1192" y="464" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Switchgear, control cabinet, He store</text>
-<text x="1192" y="479" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Grid connection and the high-pressure helium inventory</text>
-<text x="1192" y="492" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">cylinders.</text>
+<text x="1174" y="464" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">5</text>
+<text x="1192" y="464" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Switchgear, control cabinet, He store</text>
+<text x="1192" y="479" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Grid connection and the high-pressure helium inventory</text>
+<text x="1192" y="492" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">cylinders.</text>
 <circle cx="1174" cy="515" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="519" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">6</text>
-<text x="1192" y="519" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Integral refuelling machine</text>
-<text x="1192" y="534" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">12-month cycle; blocks out and in from above. The machine stays</text>
-<text x="1192" y="547" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">on the vessel.</text>
+<text x="1174" y="519" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">6</text>
+<text x="1192" y="519" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Integral refuelling machine</text>
+<text x="1192" y="534" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">12-month cycle; blocks out and in from above. The machine stays</text>
+<text x="1192" y="547" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">on the vessel.</text>
 <circle cx="1174" cy="570" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="574" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">7</text>
-<text x="1192" y="574" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Reactor vessel top head</text>
-<text x="1192" y="589" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Bolted flange, ~5.5 m OD; control-rod drive housings penetrate</text>
-<text x="1192" y="602" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">the dome.</text>
+<text x="1174" y="574" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">7</text>
+<text x="1192" y="574" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Reactor vessel top head</text>
+<text x="1192" y="589" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Bolted flange, ~5.5 m OD; control-rod drive housings penetrate</text>
+<text x="1192" y="602" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">the dome.</text>
 <circle cx="1174" cy="625" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="629" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">8</text>
-<text x="1192" y="629" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Reactor vessel</text>
-<text x="1192" y="644" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">~5.5 m OD, ~13 m tall. High-temperature ferritic/austenitic</text>
-<text x="1192" y="657" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">steel; the 4 MPa boundary.</text>
+<text x="1174" y="629" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">8</text>
+<text x="1192" y="629" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Reactor vessel</text>
+<text x="1192" y="644" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">~5.5 m OD, ~13 m tall. High-temperature ferritic/austenitic</text>
+<text x="1192" y="657" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">steel; the 4 MPa boundary.</text>
 <circle cx="1174" cy="680" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="684" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">9</text>
-<text x="1192" y="684" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Annular prismatic core</text>
-<text x="1192" y="699" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Inner reflector r 0.8 m · fuel annulus 1.0 m thick (outer fuel</text>
-<text x="1192" y="712" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">r 1.8 m) · outer reflector 0.5 m · core OR 2.3 m · ~8.2 m²</text>
-<text x="1192" y="725" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">annulus · 150–250 t graphite.</text>
+<text x="1174" y="684" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">9</text>
+<text x="1192" y="684" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Annular prismatic core</text>
+<text x="1192" y="699" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Inner reflector r 0.8 m · fuel annulus 1.0 m thick (outer fuel</text>
+<text x="1192" y="712" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">r 1.8 m) · outer reflector 0.5 m · core OR 2.3 m · ~8.2 m²</text>
+<text x="1192" y="725" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">annulus · 150–250 t graphite.</text>
 <circle cx="1174" cy="748" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="752" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">10</text>
-<text x="1192" y="752" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Control rods in the inner reflector</text>
-<text x="1192" y="767" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">B₄C on SiC spines, gravity scram. Reserve B₄C spheres drop into</text>
-<text x="1192" y="780" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">the outer reflector.</text>
+<text x="1174" y="752" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">10</text>
+<text x="1192" y="752" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Control rods in the inner reflector</text>
+<text x="1192" y="767" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">B₄C on SiC spines, gravity scram. Reserve B₄C spheres drop into</text>
+<text x="1192" y="780" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">the outer reflector.</text>
 <circle cx="1174" cy="803" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="807" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">11</text>
-<text x="1192" y="807" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Top-down helium flow</text>
-<text x="1192" y="822" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">580 °C in at the top, 950 °C out to the hot plenum. ΔT 370 °C,</text>
-<text x="1192" y="835" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">core drop under 0.15 MPa.</text>
+<text x="1174" y="807" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">11</text>
+<text x="1192" y="807" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Top-down helium flow</text>
+<text x="1192" y="822" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">580 °C in at the top, 950 °C out to the hot plenum. ΔT 370 °C,</text>
+<text x="1192" y="835" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">core drop under 0.15 MPa.</text>
 <circle cx="1174" cy="858" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="862" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">12</text>
-<text x="1192" y="862" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Hexagonal fuel block</text>
-<text x="1192" y="877" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">360 mm across flats, ~793 mm tall, IG-110 nuclear graphite, Li</text>
-<text x="1192" y="890" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">under 0.1 ppm.</text>
+<text x="1174" y="862" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">12</text>
+<text x="1192" y="862" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Hexagonal fuel block</text>
+<text x="1192" y="877" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">360 mm across flats, ~793 mm tall, IG-110 nuclear graphite, Li</text>
+<text x="1192" y="890" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">under 0.1 ppm.</text>
 <circle cx="1174" cy="913" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="917" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">13</text>
-<text x="1192" y="917" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">TPMS gyroid coolant network</text>
-<text x="1192" y="932" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">15–20 mm unit cell, ~50% void, hydraulic dia 6–8 mm. Additively</text>
-<text x="1192" y="945" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">manufactured — it cannot be drilled.</text>
+<text x="1174" y="917" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">13</text>
+<text x="1192" y="917" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">TPMS gyroid coolant network</text>
+<text x="1192" y="932" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">15–20 mm unit cell, ~50% void, hydraulic dia 6–8 mm. Additively</text>
+<text x="1192" y="945" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">manufactured — it cannot be drilled.</text>
 <circle cx="1174" cy="968" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="972" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">14</text>
-<text x="1192" y="972" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Fuel compact</text>
-<text x="1192" y="987" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">12.5 × 49 mm, ~5,000 TRISO particles at 35% packing by volume.</text>
+<text x="1174" y="972" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">14</text>
+<text x="1192" y="972" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Fuel compact</text>
+<text x="1192" y="987" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">12.5 × 49 mm, ~5,000 TRISO particles at 35% packing by volume.</text>
 <circle cx="1174" cy="1010" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="1014" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">15</text>
-<text x="1192" y="1014" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">TRISO particle</text>
-<text x="1192" y="1029" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">930 µm OD. UO₂ 500 / buffer 100 / IPyC 40 / SiC 35 / OPyC 40</text>
-<text x="1192" y="1042" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">µm.</text>
+<text x="1174" y="1014" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">15</text>
+<text x="1192" y="1014" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">TRISO particle</text>
+<text x="1192" y="1029" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">930 µm OD. UO₂ 500 / buffer 100 / IPyC 40 / SiC 35 / OPyC 40</text>
+<text x="1192" y="1042" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">µm.</text>
 <circle cx="1174" cy="1065" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="1069" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">16</text>
-<text x="1192" y="1069" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Cross-vessel</text>
-<text x="1192" y="1084" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">The only hot duct in the plant: 950 °C helium, core to turbine.</text>
-<text x="1192" y="1097" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">No IHX, no secondary loop.</text>
+<text x="1174" y="1069" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">16</text>
+<text x="1192" y="1069" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Cross-vessel</text>
+<text x="1192" y="1084" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">The only hot duct in the plant: 950 °C helium, core to turbine.</text>
+<text x="1192" y="1097" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">No IHX, no secondary loop.</text>
 <circle cx="1174" cy="1120" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="1124" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">17</text>
-<text x="1192" y="1124" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Turbomachine vessel</text>
-<text x="1192" y="1139" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">~2.5 m OD. Turbine (hot, top) / generator / compressor (cold,</text>
-<text x="1192" y="1152" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">bottom) on one vertical shaft.</text>
+<text x="1174" y="1124" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">17</text>
+<text x="1192" y="1124" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Turbomachine vessel</text>
+<text x="1192" y="1139" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">~2.5 m OD. Turbine (hot, top) / generator / compressor (cold,</text>
+<text x="1192" y="1152" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">bottom) on one vertical shaft.</text>
 <circle cx="1174" cy="1175" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="1179" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">18</text>
-<text x="1192" y="1179" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Recuperator — PCHE</text>
-<text x="1192" y="1194" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Printed-circuit heat exchanger, ε 0.95, Alloy 617 hot side.</text>
-<text x="1192" y="1207" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Without it the cycle does not close.</text>
+<text x="1174" y="1179" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">18</text>
+<text x="1192" y="1179" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Recuperator — PCHE</text>
+<text x="1192" y="1194" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Printed-circuit heat exchanger, ε 0.95, Alloy 617 hot side.</text>
+<text x="1192" y="1207" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Without it the cycle does not close.</text>
 <circle cx="1174" cy="1230" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="1234" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">19</text>
-<text x="1192" y="1234" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Air-cooled precooler</text>
-<text x="1192" y="1249" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Returns helium to 35 °C at compressor inlet. Dry cooling;</text>
-<text x="1192" y="1262" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">pool, no tower, no river.</text>
+<text x="1174" y="1234" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">19</text>
+<text x="1192" y="1234" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Air-cooled precooler</text>
+<text x="1192" y="1249" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Returns helium to 35 °C at compressor inlet. Dry cooling. No</text>
+<text x="1192" y="1262" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">pool, no tower, no river.</text>
 <circle cx="1174" cy="1285" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="1289" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">20</text>
-<text x="1192" y="1289" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Modular pre-cast cavity rings</text>
-<text x="1192" y="1304" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Tunnelling-industry ring segments plus a welded steel liner.</text>
-<text x="1192" y="1317" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Cavity assembled in 2–3 weeks.</text>
+<text x="1174" y="1289" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">20</text>
+<text x="1192" y="1289" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Modular pre-cast cavity rings</text>
+<text x="1192" y="1304" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Tunnelling-industry ring segments plus a welded steel liner.</text>
+<text x="1192" y="1317" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Cavity assembled in 2–3 weeks.</text>
 <circle cx="1174" cy="1340" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="1344" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">21</text>
-<text x="1192" y="1344" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">RCCS annular gap and grade inlets</text>
-<text x="1192" y="1359" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Air rises between vessel and liner. Open to atmosphere; nothing</text>
-<text x="1192" y="1372" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">can isolate it.</text>
+<text x="1174" y="1344" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">21</text>
+<text x="1192" y="1344" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">RCCS annular gap and grade inlets</text>
+<text x="1192" y="1359" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Proposed air path between vessel and liner.</text>
+<text x="1192" y="1372" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Airflow and blockage risks await analysis.</text>
 <circle cx="1174" cy="1395" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="1399" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">22</text>
-<text x="1192" y="1399" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Earth section</text>
-<text x="1192" y="1414" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Cavity floor ~12 m below grade: chimney height, seismic</text>
-<text x="1192" y="1427" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">damping, shielding mass, security.</text>
+<text x="1174" y="1399" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">22</text>
+<text x="1192" y="1399" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Earth section</text>
+<text x="1192" y="1414" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Cavity floor ~12 m below grade. Seismic response,</text>
+<text x="1192" y="1427" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">shielding and security await analysis.</text>
 </g>
 <g id="legend">
 <line x1="1148" y1="1458" x2="1148" y2="1800" stroke="#26333f" stroke-width="1"/>
-<text x="1166" y="1484" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.2">HELIUM TEMPERATURE · 4 MPa · PR 2.5</text>
+<text x="1166" y="1484" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.2">HELIUM TEMPERATURE · 4 MPa · PR 2.5</text>
 <rect x="1166" y="1494" width="418" height="12" rx="2" fill="url(#tempBar)"/>
 <line x1="1180.6" y1="1492" x2="1180.6" y2="1510" stroke="#cfe0ee" stroke-width="1"/>
-<text x="1180.6" y="1522" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">35</text>
+<text x="1180.6" y="1522" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">35</text>
 <line x1="1247.5" y1="1492" x2="1247.5" y2="1510" stroke="#cfe0ee" stroke-width="1"/>
-<text x="1247.5" y="1522" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">195</text>
+<text x="1247.5" y="1522" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">195</text>
 <line x1="1275.5" y1="1492" x2="1275.5" y2="1510" stroke="#cfe0ee" stroke-width="1"/>
-<text x="1275.5" y="1522" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">215</text>
+<text x="1275.5" y="1522" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">215</text>
 <line x1="1408.4" y1="1492" x2="1408.4" y2="1510" stroke="#cfe0ee" stroke-width="1"/>
-<text x="1408.4" y="1522" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">580</text>
+<text x="1408.4" y="1522" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">580</text>
 <line x1="1436.4" y1="1492" x2="1436.4" y2="1510" stroke="#cfe0ee" stroke-width="1"/>
-<text x="1436.4" y="1522" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">600</text>
+<text x="1436.4" y="1522" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">600</text>
 <line x1="1563.1" y1="1492" x2="1563.1" y2="1510" stroke="#cfe0ee" stroke-width="1"/>
-<text x="1563.1" y="1522" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">950</text>
-<text x="1166" y="1539" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">°C  compressor in → recuperator → core → turbine → recuperator → precooler</text>
+<text x="1563.1" y="1522" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="middle">950</text>
+<text x="1166" y="1539" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">°C  compressor in → recuperator → core → turbine → recuperator → precooler</text>
 <rect x="1166" y="1555" width="20" height="8" rx="2" fill="#ff9a2e" opacity="0.9"/>
-<text x="1194" y="1563" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">helium — the primary circuit and the working fluid</text>
+<text x="1194" y="1563" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">helium — the primary circuit and the working fluid</text>
 <rect x="1166" y="1571" width="20" height="8" rx="2" fill="#6fe0d2" opacity="0.9"/>
-<text x="1194" y="1579" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">RCCS air — separate, passive, never in contact</text>
+<text x="1194" y="1579" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">RCCS air — separate, passive, never in contact</text>
 <rect x="1166" y="1587" width="20" height="8" rx="2" fill="#c8d7e4" opacity="0.9"/>
-<text x="1194" y="1595" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">sectioned faces carry a white cross-hatch</text>
+<text x="1194" y="1595" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">sectioned faces carry a white cross-hatch</text>
 <rect x="1166" y="1603" width="20" height="8" rx="2" fill="#828d9b" opacity="0.9"/>
-<text x="1194" y="1611" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">graphite — moderator, reflector, structure</text>
+<text x="1194" y="1611" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">graphite — moderator, reflector, structure</text>
 <rect x="1166" y="1619" width="20" height="8" rx="2" fill="#98a1af" opacity="0.9"/>
-<text x="1194" y="1627" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">pre-cast concrete · steel liner · earth</text>
-<text x="1166" y="1657" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#4f6376" text-anchor="start">True isometric projection, 30° axes; every horizontal circle</text>
-<text x="1166" y="1669" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#4f6376" text-anchor="start">is an ellipse of constant 1 : √3 minor-to-major ratio.</text>
-<text x="1166" y="1681" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#4f6376" text-anchor="start">Assembly at one common scale; details 12–15 and DETAIL A enlarged.</text>
+<text x="1194" y="1627" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">pre-cast concrete · steel liner · earth</text>
+<text x="1166" y="1657" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4f6376" text-anchor="start">True isometric projection, 30° axes; every horizontal circle</text>
+<text x="1166" y="1669" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4f6376" text-anchor="start">is an ellipse of constant 1 : √3 minor-to-major ratio.</text>
+<text x="1166" y="1681" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#4f6376" text-anchor="start">Assembly at one common scale; details 12–15 and DETAIL A enlarged.</text>
 </g>
 <g id="rail-footer">
 <line x1="1148" y1="1692" x2="1148" y2="1826" stroke="#26333f" stroke-width="1"/>
-<text x="1166" y="1716" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.2">WHAT IS NOT IN THIS DRAWING</text>
+<text x="1166" y="1716" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.2">WHAT IS NOT IN THIS DRAWING</text>
 <line x1="1168" y1="1732" x2="1177" y2="1723" stroke="#c0563a" stroke-width="1.3"/>
 <line x1="1168" y1="1723" x2="1177" y2="1732" stroke="#c0563a" stroke-width="1.3"/>
-<text x="1186" y="1736" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">intermediate heat exchanger</text>
+<text x="1186" y="1736" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">intermediate heat exchanger</text>
 <line x1="1168" y1="1747" x2="1177" y2="1738" stroke="#c0563a" stroke-width="1.3"/>
 <line x1="1168" y1="1738" x2="1177" y2="1747" stroke="#c0563a" stroke-width="1.3"/>
-<text x="1186" y="1751" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">secondary loop or working fluid</text>
+<text x="1186" y="1751" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">secondary loop or working fluid</text>
 <line x1="1168" y1="1762" x2="1177" y2="1753" stroke="#c0563a" stroke-width="1.3"/>
 <line x1="1168" y1="1753" x2="1177" y2="1762" stroke="#c0563a" stroke-width="1.3"/>
-<text x="1186" y="1766" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">cooling tower, pond or river intake</text>
+<text x="1186" y="1766" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">cooling tower, pond or river intake</text>
 <line x1="1168" y1="1777" x2="1177" y2="1768" stroke="#c0563a" stroke-width="1.3"/>
 <line x1="1168" y1="1768" x2="1177" y2="1777" stroke="#c0563a" stroke-width="1.3"/>
-<text x="1186" y="1781" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">spent-fuel pool</text>
+<text x="1186" y="1781" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">spent-fuel pool</text>
 <line x1="1168" y1="1792" x2="1177" y2="1783" stroke="#c0563a" stroke-width="1.3"/>
 <line x1="1168" y1="1783" x2="1177" y2="1792" stroke="#c0563a" stroke-width="1.3"/>
-<text x="1186" y="1796" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">gearbox, oil system or blade cooling</text>
+<text x="1186" y="1796" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">gearbox, oil system or blade cooling</text>
 <line x1="1168" y1="1807" x2="1177" y2="1798" stroke="#c0563a" stroke-width="1.3"/>
 <line x1="1168" y1="1798" x2="1177" y2="1807" stroke="#c0563a" stroke-width="1.3"/>
-<text x="1186" y="1811" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">any active safety system</text>
+<text x="1186" y="1811" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.2" font-weight="400" fill="#6d8197" text-anchor="start">any active safety system</text>
 </g>
 <g id="footer">
 <line x1="356" y1="1772" x2="1096" y2="1772" stroke="#26333f" stroke-width="1"/>
-<text x="356" y="1794" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffb85c" text-anchor="start" letter-spacing="1.4">SAFETY DESIGN TARGETS</text>
-<text x="356" y="1812" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Doppler feedback, graphite heat capacity and natural-draught RCCS are proposed; transient analysis remains open.</text>
-<text x="356" y="1826" font-family="system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">normal peak ~1,240 °C vs AGR-2 test at 1,600 °C; difference 360 °C, not a safety margin.</text>
+<text x="356" y="1794" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12.5" font-weight="700" fill="#ffb85c" text-anchor="start" letter-spacing="1.4">SAFETY DESIGN TARGETS</text>
+<text x="356" y="1812" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Doppler feedback, graphite heat capacity and natural-draught RCCS are proposed; transient analysis remains open.</text>
+<text x="356" y="1826" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">normal peak ~1,240 °C vs AGR-2 test at 1,600 °C; difference 360 °C, not a safety margin.</text>
 </g>
 </svg>

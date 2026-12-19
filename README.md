@@ -17,7 +17,9 @@ Each programme's front page shows a thumbnail of every drawing in that section. 
 
 The VHTR is a proposed source of electricity and high-temperature heat. Its performance, safety case, costs and constructability remain open questions.
 
-The [He-3 feasibility assessment](he3/design/03-feasibility.md) gives a negative result. At the canonical conditional rate of 67.8 ng/year, the laser route falls short of the lower target of 50 g/day by a factor of **2.7 × 10¹¹**. Even a deliberately optimistic conversion assumption leaves a **2.7 × 10⁹** shortfall. The project now focuses on a proposed photonuclear instrument. The [current alignment study](he3/design/08-proof-of-concept.md) covers simulation, training and a bill of materials. A hardware demonstration remains outside that scope.
+The [He-3 feasibility assessment](he3/design/03-feasibility.md) gives a negative result. At the canonical conditional rate of 67.8 ng/year, the laser route falls short of the lower target of 50 g/day by a factor of **2.7 × 10¹¹**. Even a deliberately optimistic conversion assumption leaves a **2.7 × 10⁹** shortfall. The project now focuses on a proposed photonuclear instrument.
+
+The [alignment study](he3/design/08-proof-of-concept.md) calls for building a simulator, generating synthetic training data and training a network to estimate beam phases. The bill of materials still needs finalising. The bench specification and test criteria are for reference only.
 
 The [primary deuterium-helium-3 reaction](he3/design/01-overview.md) yields charged particles. Side reactions in a real plasma can also produce neutrons. Fuel demand depends on a hypothetical power plant, and the work here establishes no current market for that scale of supply.
 

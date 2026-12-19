@@ -1,6 +1,27 @@
 # Todo
 
 
+### Move the Mistergy board to cleverlight [](?received_from=coordinator:fleet-shared&status=code-review)
+
+The public board and links to it should use the project account name throughout the checkout.
+
+#### Tasks
+
++ [X] Move the board folder to `docstech/users/cleverlight/` with `git mv`.
++ [X] Update every reference in the reports, instructions, standards and fixtures.
++ [X] Verify that the old folder name is absent from the working tree and all board links resolve.
+  + The working tree search found no old paths. All nine links from the evidence briefs and all 16 references within the board resolve.
++ [X] Review the fusion fuel comparison in `landscape/timeline.md` for inclusion in the same local batch.
+  + Checked the helium-3 assumptions against the design documents, corrected the merger dates and distinguished TAE's demonstration target from first power.
+
+#### Background
+
++ decision 2026-12-18 (operator): Include `landscape/timeline.md` with the board move and commit locally only.
++ source: 20261218T150657Z-486161
++ source: coordinator:fleet-shared story keep-the-operator-s-name-out-of-the-public-repos
++ sender task id convoy-keep-the-operator-s-name-out-of-the-public-repos-11
+
+
 ### Make merge-main refuse arguments it does not know [](?status=code-review)
 
 An unknown argument to the merge script must never start a real merge. Help and dry runs should explain the operation without changing either branch.
@@ -13,9 +34,15 @@ An unknown argument to the merge script must never start a real merge. Help and 
   + The stub also verifies `-h`, dry run and unknown arguments following valid options.
 + [X] Verify bare invocation preserves the three Git operations in order using a stub.
 + [X] Use camelCase for the test harness variables and verify the four command paths.
++ [X] Resolve Bash and dirname on the test host while keeping the merge script's PATH confined to the stub directory.
+  + With a relative PATH containing spaces, all four tests passed. Wrappers recorded seven Bash calls, one dirname call and zero calls to the host Git wrapper.
++ [X] Document the accepted options and early rejection of unknown arguments in the script header and the repository's Git workflow.
+  + Both match the parser. All four Git stub tests passed, including exit 1 for an unknown argument after `--help` or `--dry-run`.
 
 #### Review
 
++ review 2026-12-18: applied 1, disproved 0, rejected 0. The script header and Git workflow explain the options and when validation stops the script.
++ review 2026-12-18: applied 1, disproved 0, rejected 0. The harness resolves both tools before restricting PATH to the directory holding the Git stub.
 + review 2026-12-14: Renamed the TypeScript variables without changing the expected Git operations.
 + review 2026-11-30: applied 1, disproved 0, deferred 0. The bare-invocation test checks all three commands and their exact arguments in order, with Git resolved only from the stub directory.
 
@@ -84,15 +111,61 @@ The design set's citations are verified against published sources, and its figur
 + [X] Tie the historical evidence to reproducible snapshots and record how the manuscript addresses each disputed attribution.
   + Compared both programme directory objects against all three original pins. The two source snapshots passed 45 tests each. The disposition ledger covers the 22 wrong and 73 unverifiable register entries.
 + [X] Reconcile the revised forecast with its source evidence and use consistent commercial tests.
-  + The draft now separates the firm low-carbon and gas tests, identifies dated CPI data and states the assumptions behind the central dates. The arithmetic parser reports 32 expressions in the forecast.
+  + The forecast separates the firm low-carbon and gas tests, identifies dated CPI data and states the assumptions behind the central dates. The arithmetic parser checked 32 expressions at `6cc6692` and 51 with the fuel comparison.
 + [X] Link the evidence from the introduction, clarify research limitations and check numerical claims and links in an isolated export.
   + The introduction links the three audits. In an isolated export all 62 tests passed, and the suite caught all 11 deliberate changes to figures, links, an anchor and chart geometry.
 + [X] Align the conditional rate labels, remove unused test imports and reconcile forecast references.
   + Compared the revised He-3 wording with the saved manuscript. All numerical values are unchanged. Removed four uncited sources while preserving the other reference numbers.
++ [X] Correct the illustrative vessel-to-liner radiation calculation and distinguish it from RCCS capacity in the summary and both systems boards.
+  + The §05 inputs give 14.8 kW/m² and 2.96 MW across the gap. Both systems boards keep this example separate from the decay curve and omit the unsupported capacity line and shading.
++ [X] Distinguish the nominal vertical span from effective stack height in the VHTR text and drawings.
+  + Checked sections 01, 05, 07 and 11 against the summary, index and all eight rendered master drawings. The nominal 20 m span describes the layout. Effective stack height and airflow still need analysis.
++ [X] Describe cumulative helium-3 recovery consistently with the section 11 table.
+  + The rounded masses in section 11 give 28.2 g / 120 g and 95.8 g / 240 g. The summary and section 15 label the resulting 23.5% and 39.9% as cumulative fractions.
++ [X] Distinguish TAE's target fuel from compatible fuels and check the evidence for staging and first-plant plans.
+  + TAE's FAQ identifies proton-boron-11 as the target and lists deuterium-helium-3 as compatible. It specifies no intermediate stage. The forecast's sources leave the first plant's fuel open.
++ [X] Restore the original concept note's four footer lines.
+  + Compared the entire note below the provenance notice with ed841d4. It matches byte for byte, including all four footer lines.
++ [X] Apply the house font stack to the 19 revised labels on portrait sheet 4 and check the rendered drawing.
+  + Inspected all 19 labels in Inkscape at twice the sheet width. The smaller temperature caption fits its box. Callout 19 again reads “No pool, no tower, no river.”
++ [X] Fit the temperature caption inside its box on landscape sheet 4 and check the rendered drawing.
+  + At twice the original size in Inkscape, “NORMAL PEAK / AGR-2 TEST CONDITION” clears both borders on the landscape and portrait sheets. The temperatures and units above it are unchanged.
++ [X] Replace the obsolete quotations in He-3 section 11 with the current materials assumptions and reconcile the comparison.
+  + Section 11 and both introductions distinguish the proposed graphite limit from the unknown total tritium source. The comparison separates inventory from annual consumption.
++ [X] Match the cutaway temperature caption to the house string and verify its fit.
+  + At 3,840 px wide in Inkscape the full caption fits the landscape cutaway without scaling. Its position, colours and values are unchanged.
++ [X] Use the house font throughout the three affected portrait sheets and inspect the labels at twice the sheet width.
+  + All 884 text elements across the three portraits use the house stack. Inspected the 19 labels on sheet 4 and checked that both cutaway shutdown headings fit after scaling.
++ [X] Standardise the fit of the sheet 4 captions and check the board evidence against both drawings.
+  + Both orientations use the same 0.76 horizontal scale. All four narrow captions fit at twice the sheet width. The existing board entry already quoted the full string.
++ [X] Align the VHTR safety headings and drawing terminology with the limits of the evidence.
+  + The summary and section 07 describe objectives. Removed the unsupported house term and updated both literature reports that linked to the old heading.
++ [X] Distinguish the planned He-3 alignment software and unfinished bill of materials from the reference bench.
+  + Both introductions and sections 00, 03 and 07 to 10 describe planned work. Section 09 states the criteria for passing stage 0.
++ [X] Use the nominal vertical span in both VHTR questions about excavation depth and cost.
+  + Sections 07 and 11 leave effective stack height open. Section 11 retains all three depth options.
++ [X] Link the forecast's four VHTR cost cases to the calculation in the VHTR economics chapter.
++ [X] Reconcile the XE-Prime and Orion sources in the He-3 references and propulsion chapter.
++ [X] Identify the basis for the ITER inventory comparison in the summary, section 15 and forecast.
++ [X] Distinguish the simulator and training estimate from the full stage 0 schedule.
++ [X] Report malformed heading escapes as broken links and test the diagnostic.
++ [X] Show how the forecast rounds the 20% learning case for both cost targets.
++ [X] Use plain hyphens on the VHTR lines rewritten in the publication review and lower the corresponding fixture counts.
++ [X] Capitalise the header comment for the He-3 price check.
 
 #### Review
 
-+ review 2026-12-14: The production comparison now labels the conditional rate. All 61 source entries in the forecast are cited, including the range in section 2.
++ review 2026-12-19: applied 3, disproved 0, rejected 1. Explained fractional plant counts and whole fleets, corrected 26 punctuation marks in rewritten text and capitalised the price test header.
+  + Rejected including the separate history request in this batch. The hold keeps its tasks and question outside the publication review.
++ review 2026-12-19: applied 4, disproved 0, rejected 0. Linked the XE-Prime and Orion studies, qualified the ITER comparison and clarified the stage 0 estimate. Both link checks report malformed fragments with their locations and continue to the next heading.
++ review 2026-12-18: applied 1, disproved 0, rejected 0. Forecast section 7 links directly to the VHTR cost breakdown. All four totals and the discount rate match the chapter.
++ review 2026-12-18: applied 2, disproved 0, rejected 0. Clarified the status of the alignment study and the two questions about excavation depth.
++ review 2026-12-18: applied 5, disproved 0, rejected 0. Reconciled the tritium comparison, drawing captions, portrait fonts, caption fit and safety terminology.
++ review 2026-12-18: applied 1, disproved 0, rejected 0. The 19 revised portrait labels use the house font stack.
++ review 2026-12-18: applied 5, disproved 0, rejected 1. Corrected the radiation example, stack description, cumulative fractions and fuel claims, and restored the four footer lines.
+  + Rejected the separate request to expand the dash check and rewrite historical entities. All 74 flagged lines predate this batch. The workspace rule preserves historical text and the current check.
++ review 2026-12-18: applied 2, disproved 0, rejected 0. Recorded the evidence for all five corrections and checked the restored footer against the original note.
++ review 2026-12-14: The production comparison labels the conditional rate. The forecast at `6cc6692` cited all 61 source entries, including the range in section 2.
 + review 2026-11-25: verified the diagram caption at the audit's pinned revision `c505211374eb`. The current caption changed after that snapshot.
 + decision 2026-12-14 (operator): Apply the publication review to the manuscript and include the revised forecast in the local history rewrite.
 

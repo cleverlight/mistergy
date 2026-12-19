@@ -68,7 +68,7 @@ A 6–10 batch scheme is the baseline (see §04 neutronics). More batches push a
 
 **Refuelling interval: 12 months** is an operating assumption. Fuel handling, outages, discharge criteria and on-site inventory depend on a fuel-cycle and facility design.
 
-With a 12-month interval and 6–10 batches, each batch would nominally remain in-core for 6–10 years. Achievable burnup depends on fissile loading, power density, fuel performance and operating history. A full neutronics and fuel-performance analysis is required; feasibility is unknown.
+With a 12-month interval and 6-10 batches, each batch would nominally remain in-core for 6-10 years. Achievable burnup depends on fissile loading, power density, fuel performance and operating history. A full neutronics and fuel-performance analysis is required; feasibility is unknown.
 
 The proposed refuelling schedule has not been reconciled with turbine maintenance, fuel handling, inspection or outage duration.
 

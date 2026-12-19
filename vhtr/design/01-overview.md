@@ -64,13 +64,13 @@ The below-grade depth is a layout assumption. Its effects on RCCS draft, seismic
 
 - [x] **Core geometry: annular prismatic block**
 - [x] **Power conversion: direct Brayton cycle** — helium from core drives turbine directly; no IHX
-- [x] **Fuel enrichment: LEU (< 5% ²³⁵U)** — proposed fuel specification; safeguards assessment remains to be done
-- [x] **Turbine rotor: proposed phased strategy** — first unit: nickel-alloy turbine at 850 °C; later target: SiC/SiC CMC rotor at 950 °C, subject to design, qualification and manufacturing demonstration
+- [x] **Fuel enrichment: LEU (< 5% ²³⁵U)** - proposed fuel specification; safeguards assessment remains to be done
+- [x] **Turbine rotor: proposed phased strategy** - first unit: nickel-alloy turbine at 850 °C; later target: SiC/SiC CMC rotor at 950 °C, subject to design, qualification and manufacturing demonstration
 - [x] **Physical envelope: 20 m × 20 m × 20 m**
 - [ ] Thermal power rating: optimise for engineering margins within envelope — scaling is a later concern
 - [x] **Hydrogen: HTE (SOEC) as electrical secondary** — reactor unchanged; electrolyzer modules consume generator output; S–I rejected (requires IHX, contradicts simplicity)
-- [x] **Precooler: air-cooled concept** — avoids a cooling-water supply; hot-weather performance and site conditions remain to be assessed
-- [x] **Refuelling interval: 12 months** — proposed interval, subject to fuel-cycle analysis and a licensed handling and storage design
+- [x] **Precooler: air-cooled concept** - avoids a cooling-water supply; hot-weather performance and site conditions remain to be assessed
+- [x] **Refuelling interval: 12 months** - proposed interval, subject to fuel-cycle analysis and a licensed handling and storage design
 - [x] **Below-grade installation** — reactor vessel sited ~12 m below grade; 20 m envelope spans total depth + above-grade height
 
 ## Relationship to Prior Designs

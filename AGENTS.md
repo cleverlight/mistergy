@@ -32,7 +32,9 @@ The right-hand column contains every rule that matters most. A green suite means
 
 ## Git workflow
 
-Workspace-standard. This repository's `merge-main.sh` is the shared fast-forward core alone, with no staging-healthcheck gate and no prod `migrate deploy`, because there is no deployed app and no database. That is its finished state, not a half-finished script.
+With no arguments, `sh/git/merge-main.sh` fetches all remotes, fast-forwards local `main` to local `staging` and pushes `main` to `origin`. Mistergy has no deployed app or database, so the script needs neither a staging healthcheck nor a production migration.
+
+Use `--help` or `-h` for usage and `--dry-run` to preview the operations. Both exit 0 without calling Git. The script checks the entire argument list first. Any unknown argument, even after a valid option, makes it exit 1 before calling Git.
 
 ## The two programmes
 

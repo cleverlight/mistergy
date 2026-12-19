@@ -2,7 +2,7 @@
 
 This roadmap describes a proposed autonomous alignment controller and compact gamma source. The original helium-3 production goal falls short by a factor of **2.7 × 10¹¹** under the [canonical conditional assumptions](03-feasibility.md). The hardware stages are hypothetical. The costs, component performance and stability criteria below are planning assumptions or targets, pending supplier quotations and tests.
 
-**The current alignment proof of concept ends with the stage 0 simulator, synthetic training set, trained network and bill of materials.** Procurement, physical assembly, the manual alignment baseline and closed-loop bench measurements were dropped on 25 November 2026. Stage 1 and the later hardware stages below document the reference path.
+**Only stage 0 is planned for the alignment proof of concept.** The work is to build the simulator, generate the synthetic training set, train the network and finalise the bill of materials. Procurement, physical assembly, the manual alignment baseline and closed-loop bench measurements were dropped on 25 November 2026. Stage 1 and the later hardware stages below document the reference path.
 
 ---
 
@@ -10,7 +10,7 @@ This roadmap describes a proposed autonomous alignment controller and compact ga
 
 | Stage | What it is | Duration | Hardware | All-in cost | Exit criterion |
 |---|---|---|---|---|---|
-| **0** | Simulation and training | Months 1-2 | none | staff time only | CNN recovers phase on held-out synthetic data and the BOM is finalised |
+| **0** | Simulation and training | Months 1-2 | none | staff time only | The CNN must recover phase on held-out synthetic data and the BOM must be finalised |
 | **1** | Proof-of-concept bench, 10 beams | Months 2-6 | $16.7k | ~$170k | **autonomous phase-locking of 10 beams** |
 | **2** | 20-beam prototype | 3-6 months | ~$25k | ~$325k | coherence held autonomously for over an hour, and a measured scaling law |
 | **GATE** | **Decision gate** | - | - | - | **see [section 6](#6-the-decision-gate-after-stage-2)** |
@@ -35,16 +35,16 @@ Use open-source tooling to validate the optical simulator and train and evaluate
 
 ### Deliverables
 
-- Optics simulator computing the Fresnel diffraction pattern of N mutually coherent beams, given per-beam position, angle, amplitude and phase. Validated against the analytic two-beam fringe pattern, for which a closed-form answer exists.
-- Synthetic training set of 50,000 interference patterns with known per-beam phase offsets, varying beam count (5 to 10), wavelength, phase error, pointing error, detector noise and background.
-- Trained CNN mapping a single camera frame to per-beam phase estimates. A ResNet-18 class backbone is the sensible starting point; inference must fit in the control loop budget.
-- Hardware bill of materials finalised and priced.
+- Build an optics simulator to compute the Fresnel diffraction pattern of N mutually coherent beams, given per-beam position, angle, amplitude and phase. Validate it against the analytic two-beam fringe pattern, for which a closed-form answer exists.
+- Generate a synthetic training set of 50,000 interference patterns with known per-beam phase offsets, varying beam count (5 to 10), wavelength, phase error, pointing error, detector noise and background.
+- Train a CNN to map a single camera frame to per-beam phase estimates. A ResNet-18 class backbone is the sensible starting point. Inference must fit in the control loop budget.
+- Finalise and price the hardware bill of materials.
 
-The simulator, the dataset and the trained weights are the stage's real product. See [07-ai-control](07-ai-control.md) for the three control approaches and why the supervised CNN comes first. The reference plan also described a reinforcement learning environment to compare controllers across hardware stages.
+See [07-ai-control](07-ai-control.md) for the three control approaches and why the supervised CNN comes first. The reference plan also described a reinforcement learning environment to compare controllers across hardware stages.
 
 ### Exit criterion
 
-The trained network recovers per-beam phase on a **held-out** synthetic set to better than 0.3 rad RMS across 5 to 10 beams, and the simulator reproduces the analytic two-beam fringe spacing and contrast to numerical tolerance. The bill of materials is ready for review. If the network cannot recover phases in simulation, where the labels are exact and the noise model is the one it was trained on, it will not do it on a bench.
+To pass, the trained network must recover per-beam phase on a **held-out** synthetic set to better than 0.3 rad RMS across 5 to 10 beams, and the simulator must reproduce the analytic two-beam fringe spacing and contrast to numerical tolerance. The bill of materials must be ready for review. If the network cannot recover phases in simulation, where the labels are exact and the noise model is the one it was trained on, it will not do it on a bench.
 
 **Failure here is cheap and informative.** A simulator that cannot be inverted is a sign that the observation is under-determined, which is a design problem to fix in software before $16,700 of optics is committed.
 
@@ -60,7 +60,7 @@ Stage 1 is a reference experiment outside the current scope.
 
 Demonstrate that a learned controller can align and phase-lock ten cheap lasers from commodity camera feedback alone, with no wavefront sensor and no human in the loop. This is the claim the whole programme rests on, and it is the cheapest claim in the programme to test.
 
-The bench itself, its bill of materials, its phase structure and its success criteria are specified in [08-proof-of-concept](08-proof-of-concept.md) and are not repeated here. What follows is the roadmap view: where the stage sits, what it costs, and what has to be true to leave it.
+[08-proof-of-concept](08-proof-of-concept.md) describes the reference bench, its hardware estimate, test phases and success criteria. This roadmap gives the proposed schedule, costs and conditions for moving to the next stage.
 
 ### Deliverables
 
@@ -76,13 +76,13 @@ The bench itself, its bill of materials, its phase structure and its success cri
 
 | Item | Cost |
 |---|---|
-| Hardware (see [08-proof-of-concept](08-proof-of-concept.md) for the itemised BOM) | $16,700 |
+| Hardware (see [08-proof-of-concept](08-proof-of-concept.md) for the itemised estimate) | $16,700 |
 | Shipping, spares, one replacement laser, consumables | $3,000 |
 | Software and simulation tooling | $0, open source |
 | Personnel, 6 months at 1 FTE | $150,000 |
 | **Total** | **~$170,000** |
 
-**The hardware line is $16,700, not the concept note's "~$12,000".** The note's eight rows in fact sum to $12,200, and they omit fine phase actuation entirely - without which the bench cannot demonstrate phase locking at all, which is the one thing it exists to demonstrate. The piezo stacks and their drive electronics add $4,500. The itemised bill of materials is in [08-proof-of-concept](08-proof-of-concept.md) §5 and the canonical figure is in [00-summary](00-summary.md) §9. **Shipping, spares and consumables stay a separate $3,000 line and are not hardware**, so the under-$20,000 metric below is met with $3,300 of margin, exactly as [08-proof-of-concept](08-proof-of-concept.md) §5 states. The cash actually committed before the bench runs would be $19,700 under that reference plan.
+**The hardware line is $16,700, not the concept note's "~$12,000".** The note's eight rows in fact sum to $12,200, and they omit fine phase actuation entirely - without which the bench cannot demonstrate phase locking at all, which is the one thing it exists to demonstrate. The piezo stacks and their drive electronics add $4,500. The itemised estimate is in [08-proof-of-concept](08-proof-of-concept.md) §5 and the canonical figure is in [00-summary](00-summary.md) §9. **Shipping, spares and consumables stay a separate $3,000 line and are not hardware**, so the under-$20,000 metric below is met with $3,300 of margin, exactly as [08-proof-of-concept](08-proof-of-concept.md) §5 states. The cash actually committed before the bench runs would be $19,700 under that reference plan.
 
 ### Exit criterion
 
@@ -345,7 +345,7 @@ The decision is not purely a budget question. A noisier source makes the control
 
 ### 10.2 Simulate first
 
-Build the Fresnel diffraction simulator, generate 50,000 synthetic training patterns, train the baseline CNN. Cost: $0, open-source tooling only. Timeline: 2-3 weeks.
+Allow **2-3 weeks** to build the Fresnel diffraction simulator, generate 50,000 synthetic training patterns and train the baseline CNN. The open-source tools cost $0. The [full stage 0 schedule](#2-stage-0---simulation-and-training) spans **months 1-2** and includes validating the simulator, testing the CNN on held-out data and finalising the priced bill of materials. Staff time is the only cost, included in the [reference stage 1 estimate](10-economics.md#1-budget-by-stage).
 
 ### 10.3 Bill of materials and reference procurement
 
@@ -393,7 +393,7 @@ The reference schedule shows the hardware work that would follow the software an
 
 | Month | Activity |
 |---|---|
-| 1-2 | Stage 0: simulator, synthetic dataset, trained CNN, BOM finalised |
+| 1-2 | Stage 0 calls for building the simulator, generating the synthetic dataset, training the CNN and finalising the BOM |
 | 2-3 | Hardware arrives; bench assembly, collimation, motorised mounts, camera, control stack |
 | 3-4 | Manual alignment baseline; computer vision pipeline |
 | 4-5 | Controller deployed on live feed; closed-loop alignment |

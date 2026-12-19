@@ -97,7 +97,7 @@ describe('the he3 alignment decision', () => {
     });
 });
 
-/* require current price references to retain their date, unit, geography and source. */
+/* Require current price references to retain their date, unit, geography and source. */
 describe('the he3 price', () => {
     const CURRENT_PRICE_REFERENCES = [
         'he3/design/00-summary.md',

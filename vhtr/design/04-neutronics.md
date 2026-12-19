@@ -234,7 +234,7 @@ All calculations use established nuclear data libraries (ENDF/B-VIII.0 or JEFF-3
 - [ ] Burnup calculation — confirm discharge burnup and required number of batches for 12-month cycle
 - [ ] Optimal enrichment zoning (radial/axial) — uniform enrichment starting point, refine if peaking factors exceed targets
 - [ ] Xenon worth calculation — confirm control rod system can override xenon peak at shutdown
-- [ ] Fuel and moderator temperature coefficients — calculate sign and magnitude over relevant operating and accident states
+- [ ] Fuel and moderator temperature coefficients - calculate sign and magnitude over relevant operating and accident states
 
 ---
 

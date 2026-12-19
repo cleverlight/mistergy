@@ -131,7 +131,7 @@
 </g>
 <g font-size="8.5" fill="#90A4AE" letter-spacing="0.6">
   <text x="580" y="79">MW(th) THERMAL POWER</text><text x="744" y="79">MW(e) NET TO GRID</text><text x="908" y="79">BRAYTON CYCLE EFFICIENCY</text><text x="1072" y="79">CORE OUTLET AT 4 MPa</text>
-  <text x="1236" y="79">LEU ENRICHMENT</text><text x="1400" y="79">GWd/tHM DISCHARGE BURNUP</text><text x="1564" y="79">ENVELOPE, 12 m BELOW GRADE</text><text x="1728" y="79">NORMAL PEAK / AGR-2 TEST CONDITION</text>
+  <text x="1236" y="79">LEU ENRICHMENT</text><text x="1400" y="79">GWd/tHM DISCHARGE BURNUP</text><text x="1564" y="79">ENVELOPE, 12 m BELOW GRADE</text><text transform="translate(1728,79) scale(0.76,1)">NORMAL PEAK / AGR-2 TEST CONDITION</text>
 </g>
 <g stroke="#DBE4E9" stroke-width="1">
   <line x1="732" y1="44" x2="732" y2="84"/><line x1="896" y1="44" x2="896" y2="84"/><line x1="1060" y1="44" x2="1060" y2="84"/><line x1="1224" y1="44" x2="1224" y2="84"/>
@@ -525,17 +525,17 @@
 </g>
 
 <!-- ============================================================================ -->
-<!--  PANEL 04 : DECAY HEAT vs RCCS   cols 8-9   x 1284..1584   y 446..746        -->
+<!--  PANEL 04 : DECAY HEAT   cols 8-9   x 1284..1584   y 446..746                -->
 <!-- ============================================================================ -->
 <rect x="1284" y="446" width="300" height="300" rx="3" fill="#ffffff"/>
 <path d="M1287,446 H1581 A3,3 0 0 1 1584,449 V468 H1284 V449 A3,3 0 0 1 1287,446 Z" fill="#F2F6F8"/>
 <path d="M1287,446 H1288 V468 H1284 V449 A3,3 0 0 1 1287,446 Z" fill="#2FA88C"/>
 <line x1="1284" y1="468" x2="1584" y2="468" stroke="#CCD8DE" stroke-width="1"/>
 <rect x="1284" y="446" width="300" height="300" rx="3" fill="none" stroke="#CCD8DE" stroke-width="1.4"/>
-<text x="1300" y="461" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#12242E">04&#8195;DECAY-HEAT ESTIMATE vs RCCS TARGET</text>
-<text x="1574" y="461" text-anchor="end" font-size="9.5" fill="#5A7280">illustrative DLOFC case</text>
-<text x="1292" y="486" font-size="9.5" fill="#5A7280">Illustrative decay-heat fit through preliminary &#167;05 values.</text>
-<text x="1292" y="497" font-size="9.5" fill="#5A7280">RCCS capacity and crossover require validation.</text>
+<text x="1300" y="461" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#12242E">04&#8195;DECAY HEAT</text>
+<text x="1574" y="461" text-anchor="end" font-size="9.5" fill="#5A7280">DLOFC · 100 MW(th) core</text>
+<text x="1292" y="486" font-size="9.5" fill="#5A7280">Curve fitted to preliminary decay-heat estimates in §05.</text>
+<text x="1292" y="497" font-size="9.5" fill="#5A7280">RCCS capacity and peak fuel temperature remain unknown.</text>
 
 <g stroke="#DBE4E9" stroke-width="1">
   <line x1="1314" y1="620.7" x2="1570" y2="620.7"/><line x1="1314" y1="601.4" x2="1570" y2="601.4"/><line x1="1314" y1="582.1" x2="1570" y2="582.1"/>
@@ -543,9 +543,7 @@
   <line x1="1373.5" y1="505" x2="1373.5" y2="640"/><line x1="1433.1" y1="505" x2="1433.1" y2="640"/><line x1="1492.6" y1="505" x2="1492.6" y2="640"/><line x1="1552.1" y1="505" x2="1552.1" y2="640"/>
 </g>
 <g clip-path="url(#clipDk)">
-  <path d="M1314.0,514.6 L1316.0,514.6 L1318.0,514.6 L1320.0,514.6 L1321.9,514.6 L1323.9,514.6 L1325.9,514.6 L1327.9,514.6 L1329.9,514.6 L1331.9,514.6 L1333.8,514.6 L1335.8,514.6 L1337.8,515.9 L1339.8,519.2 L1341.8,522.4 L1343.8,525.4 L1345.8,528.4 L1347.7,531.4 L1349.7,534.2 L1351.7,537.0 L1353.7,539.7 L1355.7,542.3 L1357.7,544.9 L1359.6,547.3 L1361.6,549.8 L1363.6,552.1 L1365.6,554.4 L1367.6,556.7 L1369.6,558.9 L1371.6,561.0 L1373.5,563.1 L1375.5,565.1 L1377.5,567.0 L1379.5,568.9 L1381.5,570.8 L1383.5,572.6 L1385.4,574.4 L1387.4,576.1 L1389.4,577.8 L1391.4,579.4 L1393.4,581.0 L1395.4,582.5 L1397.3,584.0 L1399.3,585.5 L1401.3,586.9 L1403.3,588.3 L1405.3,589.7 L1407.3,591.0 L1409.3,592.3 L1411.2,593.5 L1411.6,593.7 L1314.0,593.7 Z" fill="#5C6670" opacity="0.3"/>
   <path d="M1314.0,514.6 L1316.0,514.6 L1318.0,514.6 L1320.0,514.6 L1321.9,514.6 L1323.9,514.6 L1325.9,514.6 L1327.9,514.6 L1329.9,514.6 L1331.9,514.6 L1333.8,514.6 L1335.8,514.6 L1337.8,515.9 L1339.8,519.2 L1341.8,522.4 L1343.8,525.4 L1345.8,528.4 L1347.7,531.4 L1349.7,534.2 L1351.7,537.0 L1353.7,539.7 L1355.7,542.3 L1357.7,544.9 L1359.6,547.3 L1361.6,549.8 L1363.6,552.1 L1365.6,554.4 L1367.6,556.7 L1369.6,558.9 L1371.6,561.0 L1373.5,563.1 L1375.5,565.1 L1377.5,567.0 L1379.5,568.9 L1381.5,570.8 L1383.5,572.6 L1385.4,574.4 L1387.4,576.1 L1389.4,577.8 L1391.4,579.4 L1393.4,581.0 L1395.4,582.5 L1397.3,584.0 L1399.3,585.5 L1401.3,586.9 L1403.3,588.3 L1405.3,589.7 L1407.3,591.0 L1409.3,592.3 L1411.2,593.5 L1413.2,594.7 L1415.2,595.9 L1417.2,597.1 L1419.2,598.2 L1421.2,599.3 L1423.1,600.4 L1425.1,601.4 L1427.1,602.4 L1429.1,603.4 L1431.1,604.4 L1433.1,605.3 L1435.1,606.2 L1437.0,607.1 L1439.0,607.9 L1441.0,608.8 L1443.0,609.6 L1445.0,610.4 L1447.0,611.2 L1448.9,611.9 L1450.9,612.7 L1452.9,613.4 L1454.9,614.1 L1456.9,614.8 L1458.9,615.4 L1460.9,616.1 L1462.8,616.7 L1464.8,617.3 L1466.8,617.9 L1468.8,618.5 L1470.8,619.0 L1472.8,619.6 L1474.7,620.1 L1476.7,620.6 L1478.7,621.1 L1480.7,621.6 L1482.7,622.1 L1484.7,622.6 L1486.7,623.0 L1488.6,623.5 L1490.6,623.9 L1492.6,624.3 L1494.6,624.7 L1496.6,625.1 L1498.6,625.5 L1500.5,625.9 L1502.5,626.3 L1504.5,626.6 L1506.5,627.0 L1508.5,627.3 L1510.5,627.7 L1512.4,628.0 L1514.4,628.3 L1516.4,628.6 L1518.4,628.9 L1520.4,629.2 L1522.4,629.5 L1524.4,629.8 L1526.3,630.0 L1528.3,630.3 L1530.3,630.5 L1532.3,630.8 L1534.3,631.0 L1536.3,631.3 L1538.2,631.5 L1540.2,631.7 L1542.2,631.9 L1544.2,632.1 L1546.2,632.3 L1548.2,632.5 L1550.2,632.7 L1552.1,632.9 L1554.1,633.1 L1556.1,633.3 L1558.1,633.5 L1560.1,633.6 L1562.1,633.8 L1564.0,634.0 L1566.0,634.1 L1568.0,634.3 L1570.0,634.4" fill="none" stroke="#D9481A" stroke-width="2.2"/>
-  <line x1="1314" y1="593.7" x2="1570" y2="593.7" stroke="#2FA88C" stroke-width="2" stroke-dasharray="6,3"/>
   <line x1="1443.6" y1="505" x2="1443.6" y2="640" stroke="#5C6670" stroke-width="1" stroke-dasharray="2,3"/>
 </g>
 <g fill="#D9481A">
@@ -555,9 +553,6 @@
   <text x="1430" y="615" text-anchor="end">1.8</text><text x="1490" y="619">0.9</text><text x="1519" y="625">0.6</text><text x="1568" y="632" text-anchor="end">0.25</text>
 </g>
 <text x="1320" y="512" font-size="9.5" font-weight="bold" fill="#D9481A">6.5 MW at shutdown (6.5%)</text>
-<text x="1322" y="578" font-size="9.5" font-weight="bold" fill="#5C6670">energy buffered</text>
-<text x="1322" y="589" font-size="9.5" font-weight="bold" fill="#5C6670">by the graphite</text>
-<text x="1568" y="589" text-anchor="end" font-size="9.5" font-weight="bold" fill="#12242E">illustrative RCCS heat-removal target ~2.4 MW</text>
 <text x="1448" y="522" font-size="9.5" fill="#5C6670">1.5 h &#8212; 200 t</text>
 <text x="1448" y="533" font-size="9.5" fill="#5C6670">graphite +100 &#176;C at</text>
 <text x="1448" y="544" font-size="9.5" fill="#5C6670">the initial 6.5 MW</text>
@@ -581,9 +576,9 @@
 <text x="1442" y="666" text-anchor="middle" font-size="9.5" fill="#5A7280">time after shutdown &#8212; hours, log scale</text>
 <text x="1442" y="677" text-anchor="middle" font-size="9.5" fill="#90A4AE">(0.01 h = 36 s; 168 h = 1 week)</text>
 <text x="1294" y="572" text-anchor="middle" font-size="9.5" fill="#5A7280" transform="rotate(-90,1294,572)">decay heat, MW(th)</text>
-<text x="1292" y="695" font-size="9.5" fill="#90A4AE">Illustrative crossover only; RCCS heat removal is a target.</text>
-<text x="1292" y="706" font-size="9.5" fill="#90A4AE">Graphite buffering and fuel retention need validation.</text>
-<text x="1292" y="717" font-size="9.5" fill="#90A4AE">This plot does not establish accident performance.</text>
+<text x="1292" y="695" font-size="9.5" fill="#90A4AE">Separate example in §05 at fixed surface temperatures</text>
+<text x="1292" y="706" font-size="9.5" fill="#90A4AE">Vessel-to-liner radiation ≈ 14.8 kW/m² over 200 m²</text>
+<text x="1292" y="717" font-size="9.5" fill="#90A4AE">This ~2.96 MW crosses the gap. Air cooling is unquantified.</text>
 
 <!-- ============================================================================ -->
 <!--  PANEL 06 : COST TRAJECTORY   cols 10-11   x 1600..1900   y 446..746         -->
@@ -672,8 +667,8 @@
 <polygon points="462,888 476,900 462,912" fill="#2FA88C"/>
 <text x="30" y="898" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#2FA88C">3 &#183; AIR RCCS</text>
 <text x="30" y="910" font-size="9.5" fill="#90A4AE">buoyancy</text>
-<text x="321" y="904" font-size="9.5" font-weight="bold" fill="#12242E">proposed natural-draught RCCS</text>
-<text x="146" y="924" font-size="9.5" fill="#5A7280">20 m chimney concept; heat-removal capacity and failure modes need analysis</text>
+<text x="334" y="904" font-size="9.5" font-weight="bold" fill="#12242E">natural draught proposed</text>
+<text x="146" y="924" font-size="9.5" fill="#5A7280">Nominal span ~20 m. Airflow and heat removal await analysis.</text>
 
 <line x1="321.9" y1="786" x2="321.9" y2="932" stroke="#5C6670" stroke-width="1" stroke-dasharray="2,3"/>
 <text x="328" y="798" font-size="9.5" fill="#5C6670">1.5 h</text>
@@ -728,7 +723,7 @@
 <rect x="598.5" y="912" width="10.5" height="11" fill="#D9481A"/>
 <rect x="598.5" y="928" width="10.5" height="10" fill="#5B4EA8"/>
 <rect x="598.5" y="943" width="10.5" height="10" fill="#1D76B8"/>
-<!-- RCCS chimney draft, full envelope height -->
+<!-- proposed RCCS air path -->
 <g stroke="#2FA88C" stroke-width="2" marker-end="url(#ahTeal)">
   <line x1="528" y1="968" x2="528" y2="858"/><line x1="625" y1="968" x2="625" y2="858"/>
 </g>
@@ -757,9 +752,9 @@
   <text x="664" y="915"><tspan font-weight="bold">REACTOR VESSEL</tspan> &#8960; 5.5 m</text>
   <text x="664" y="926" font-weight="bold">TURBOMACHINE VESSEL</text>
   <text x="664" y="937">&#8960; 2.5 m</text>
-  <text x="664" y="955" fill="#12242E" font-weight="bold">RCCS chimney &#8776; 20 m</text>
-  <text x="664" y="966">&#8212; the full envelope span, at</text>
-  <text x="664" y="977">no extra cost</text>
+  <text x="664" y="955" fill="#12242E" font-weight="bold">Nominal span ~20 m</text>
+  <text x="664" y="966">Effective stack height</text>
+  <text x="664" y="977">awaits calculation.</text>
 </g>
 <g stroke="#5A7280" stroke-width="0.8">
   <line x1="638" y1="866" x2="660" y2="814"/>

@@ -220,7 +220,7 @@
   <clipPath id="clipBuilding"><rect x="425" y="366" width="570" height="252"/></clipPath>
 </defs>
 
-<g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Helvetica, Arial, 'DejaVu Sans', sans-serif">
+<g font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif">
 
 <!-- ==================== PAGE ==================== -->
 <rect width="1400" height="1790" fill="#fbfaf7"/>
@@ -249,11 +249,11 @@
 <g id="introband">
   <text x="40" y="160" font-size="10" font-weight="700" fill="#b52208" letter-spacing="1.4">WHAT THE SECTION SHOWS</text>
   <g font-size="11.5" fill="#3f5464">
-    <text x="40" y="182">A 20-metre cube. Twelve metres of it sit below grade, and that depth is not spare</text>
-    <text x="40" y="200">volume — it is the chimney that makes the cooling passive. Helium at 4 MPa leaves the</text>
+    <text x="40" y="182">The nominal vertical span is 20 m, with 12 m below grade. Natural draught is proposed.</text>
+    <text x="40" y="200">Effective stack height and airflow await calculation. Helium at 4 MPa leaves the</text>
     <text x="40" y="218">core at 950 °C, turns the turbine directly, and comes back through a recuperator to</text>
-    <text x="40" y="236">that same core: no intermediate heat exchanger, no secondary loop, no cooling water,</text>
-    <text x="40" y="254">and not one valve, fan or pump anywhere in either air circuit.</text>
+    <text x="40" y="236">that same core. The design uses dry cooling and has no intermediate heat</text>
+    <text x="40" y="254">exchanger or secondary loop.</text>
   </g>
 
   <!-- plan key -->
@@ -979,7 +979,7 @@
     <g stroke="#c53c1c" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)">
       <path d="M451,610 V566"/><path d="M451,540 V496"/><path d="M451,470 V426"/><path d="M451,400 V362"/>
     </g>
-    <text x="451" y="500" font-size="9" fill="#8a3416" text-anchor="middle" font-weight="600" letter-spacing="1.1" transform="rotate(-90,451,500)">RCCS RISER — NO FANS, NO VALVES</text>
+    <text x="442" y="500" font-size="9" fill="#8a3416" text-anchor="middle" font-weight="600" letter-spacing="1.1" transform="rotate(-90,442,500)">PROPOSED RCCS RISER</text>
   </g>
   <!-- exhaust at the stack -->
   <g stroke="#c53c1c" stroke-width="2.2" fill="none" marker-end="url(#mArrowAirH)">
@@ -1029,7 +1029,7 @@
     <text x="1064" y="474" text-anchor="middle" transform="rotate(-90,1064,474)">+8 m ABOVE GRADE</text>
     <text x="1064" y="834" text-anchor="middle" transform="rotate(-90,1064,834)">−12 m BELOW GRADE</text>
   </g>
-  <text x="1096" y="675" font-size="11.5" fill="#1f2933" font-weight="700" text-anchor="middle" transform="rotate(-90,1096,675)">20 m TOTAL ENVELOPE = RCCS EFFECTIVE CHIMNEY HEIGHT</text>
+  <text x="1096" y="694" font-size="11.5" fill="#1f2933" font-weight="700" text-anchor="middle" transform="rotate(-90,1096,694)">20 m SPAN</text>
 
   <!-- 20 m footprint -->
   <g stroke="#1f2933" stroke-width="1" fill="none">
@@ -1126,7 +1126,7 @@
   <g text-anchor="end" fill="#3f5464">
     <g><text x="210" y="332" font-size="10.5" font-weight="700" fill="#1f2933" letter-spacing="0.5">RCCS EXHAUST</text>
        <text x="210" y="345" font-size="9.8">Louvred discharge at EL. +8.0 m,</text>
-       <text x="210" y="357" font-size="9.8">open to atmosphere. No damper.</text></g>
+       <text x="210" y="357" font-size="9.8">open to atmosphere.</text></g>
 
     <g><text x="210" y="393" font-size="10.5" font-weight="700" fill="#1f2933" letter-spacing="0.5">HATCH &amp; SERVICE CRANE</text>
        <text x="210" y="406" font-size="9.8">Shield plug over the vessel head;</text>
@@ -1139,7 +1139,7 @@
 
     <g><text x="210" y="551" font-size="10.5" font-weight="700" fill="#1f2933" letter-spacing="0.5">AIR INLETS AT GRADE</text>
        <text x="210" y="564" font-size="9.8">Louvred, screened, distributed round</text>
-       <text x="210" y="576" font-size="9.8">the cavity perimeter. Cannot be shut.</text></g>
+       <text x="210" y="576" font-size="9.8">the cavity perimeter.</text></g>
 
     <g><text x="210" y="629" font-size="10.5" font-weight="700" fill="#1f2933" letter-spacing="0.5">PRE-CAST CAVITY</text>
        <text x="210" y="642" font-size="9.8">Factory ring segments — bolted,</text>
@@ -1147,9 +1147,9 @@
        <text x="210" y="666" font-size="9.8">in situ. Cavity built in 2–3 weeks.</text></g>
 
     <g><text x="210" y="705" font-size="10.5" font-weight="700" fill="#1f2933" letter-spacing="0.5">RCCS ANNULAR GAP</text>
-       <text x="210" y="718" font-size="9.8">Radiation + convection to the</text>
-       <text x="210" y="730" font-size="9.8">liner, ε &gt; 0.85 both faces.</text>
-       <text x="210" y="742" font-size="9.8">Takes 6.5 MW decay heat at t = 0.</text></g>
+       <text x="210" y="718" font-size="9.8">Decay heat at shutdown ~6.5 MW</text>
+       <text x="210" y="730" font-size="9.8">for a 100 MW(th) core.</text>
+       <text x="210" y="742" font-size="9.8">RCCS capacity awaits analysis.</text></g>
 
     <g><text x="210" y="781" font-size="10.5" font-weight="700" fill="#1f2933" letter-spacing="0.5">REACTOR VESSEL</text>
        <text x="210" y="794" font-size="9.8">5.5 m OD × ~11 m, 4 MPa helium.</text>
@@ -1163,7 +1163,7 @@
        <text x="210" y="900" font-size="9.8">height 3.0–4.6 m. Helium flows</text>
        <text x="210" y="912" font-size="9.8">top-down, 580 → 950 °C.</text></g>
 
-    <g><text x="210" y="939" font-size="10.5" font-weight="700" fill="#1f2933" letter-spacing="0.5">PROPOSED PASSIVE SHUTDOWN FEATURES</text>
+    <g><text transform="translate(210,939) scale(0.76,1)" font-size="10.5" font-weight="700" fill="#1f2933" letter-spacing="0.5">PROPOSED PASSIVE SHUTDOWN FEATURES</text>
        <text x="210" y="952" font-size="9.8">B₄C rods drop by gravity into the</text>
        <text x="210" y="964" font-size="9.8">inner reflector; reserve B₄C spheres</text>
        <text x="210" y="976" font-size="9.8">gravity-feed the outer reflector.</text></g>
@@ -1394,7 +1394,7 @@
 
   <text x="1008" y="1416" font-size="10.5" font-weight="700" fill="#1f2933" text-anchor="middle" letter-spacing="0.6">DETAIL B — THE FIRST THREE BARRIERS</text>
   <text x="1008" y="1432" font-size="9.8" fill="#3f5464" text-anchor="middle">AGR-2 reported caesium release from particles with failed SiC at 1,600 °C.</text>
-  <text x="1008" y="1445" font-size="9.8" fill="#3f5464" text-anchor="middle">The result is condition-specific; it does not predict this design. 80–100 GWd/tHM.</text>
+  <text x="1008" y="1445" font-size="9.8" fill="#3f5464" text-anchor="middle">The result is condition-specific; it does not predict this design. 80-100 GWd/tHM.</text>
 </g>
 <!-- ==================== BRAYTON STATE CHAIN PANEL ==================== -->
 <g id="cycle">
@@ -1491,7 +1491,7 @@
   <g>
     <rect x="1180" y="1472" width="178" height="88" fill="#f2efe8" stroke="#d8d2c6" stroke-width="1"/><rect x="1180" y="1472" width="178" height="4" fill="#123a72"/>
     <text x="1269" y="1516" font-size="20" font-weight="700" fill="#1f2933" text-anchor="middle">1,240 / 1,600</text>
-    <text x="1269" y="1533" font-size="9.5" fill="#5b6b78" text-anchor="middle" letter-spacing="0.9">NORMAL PEAK / AGR-2 TEST CONDITION</text>
+    <text transform="translate(1269,1533) scale(0.76,1)" font-size="9.5" fill="#5b6b78" text-anchor="middle" letter-spacing="0.9">NORMAL PEAK / AGR-2 TEST CONDITION</text>
     <text x="1269" y="1548" font-size="8.5" fill="#8a93a0" text-anchor="middle">360 °C difference; not a safety margin</text>
   </g>
 </g>

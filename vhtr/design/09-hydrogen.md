@@ -32,7 +32,7 @@ The nuclear island requires **no modification** for hydrogen mode. The integrati
 
 ### Waste Heat Recovery (Optional Enhancement)
 
-The Brayton cycle precooler is modelled with helium entering at ~210–215 °C (see §05). The amount and temperature of recoverable heat are unverified. A heat exchanger could be assessed for feedwater preheating, subject to a heat balance and materials design.
+The Brayton cycle precooler is modelled with helium entering at ~210-215 °C (see §05). The amount and temperature of recoverable heat are unverified. A heat exchanger could be assessed for feedwater preheating, subject to a heat balance and materials design.
 
 The required heat exchanger, process loop and effect on cycle output are not designed. Integration could affect the power conversion system and requires analysis.
 
@@ -66,7 +66,7 @@ These are upper-bound arithmetic scenarios using all net generation for electrol
 
 SOEC technology is maturing rapidly. Key comparison:
 
-| Topic | SOEC concept | S–I concept |
+| Topic | SOEC concept | S-I concept |
 |---|---|---|
 | Evidence basis | DOE system status and targets; no vendor or plant selected | No process design or heat-integration study |
 | Energy input | Electricity and heat; temperature and split require a selected system | High-temperature process heat and electricity; integration unspecified |

@@ -6,7 +6,7 @@ This summary groups the concept's assumptions, targets and calculated scenarios.
 
 ## What This Is
 
-A proposed **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-moderated and TRISO-fuelled — with a 20 m × 20 m × 20 m target envelope and below-grade installation. The concept uses the primary helium in a direct Brayton cycle, avoiding an intermediate heat exchanger and steam-water power cycle. The integrated design, site layout and performance are unvalidated. Air cooling would avoid a cooling-water circuit, subject to site conditions and heat-exchanger performance.
+A proposed **Very High Temperature Reactor (VHTR)** - helium-cooled, graphite-moderated and TRISO-fuelled - with a 20 m × 20 m × 20 m target envelope and below-grade installation. The concept uses the primary helium in a direct Brayton cycle, avoiding an intermediate heat exchanger and steam-water power cycle. The integrated design, site layout and performance are unvalidated. Air cooling would avoid a cooling-water circuit, subject to site conditions and heat-exchanger performance.
 
 ---
 
@@ -150,7 +150,7 @@ A proposed **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-
 
 ---
 
-## Passive Safety
+## Safety Objectives and Proposed Cooling System
 
 | Parameter | Value | Source |
 |---|---|---|
@@ -159,7 +159,8 @@ A proposed **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-
 | Mechanism 2 | Graphite thermal storage and transient response require calculation | [§05](05-thermal-hydraulics.md) |
 | Mechanism 3 | Air-cooled RCCS is a proposed decay-heat-removal system; capacity unverified | [§07](07-safety.md) |
 | RCCS type | Natural-convection air cooling concept | [§07](07-safety.md) |
-| Nominal vertical span | ~20 m (below-grade installation) | [§11](11-siting.md) |
+| Nominal vertical span | ~20 m from cavity floor to exhaust | Effective stack height awaits calculation [§07](07-safety.md), [§11](11-siting.md) |
+| Illustrative vessel-to-liner radiation | ~14.8 kW/m² over 200 m², or ~2.96 MW | Assumed surfaces at 773 K and 473 K, effective emissivity 0.85. RCCS capacity remains unknown [§05](05-thermal-hydraulics.md) |
 | Decay heat at shutdown (t = 0) | 6.5 MW (6.5% of rated) | [§05](05-thermal-hydraulics.md) |
 | Decay heat at t = 1 hour | ~1.8 MW | [§05](05-thermal-hydraulics.md) |
 | Decay heat at t = 24 hours | ~0.6 MW | [§05](05-thermal-hydraulics.md) |
@@ -209,7 +210,7 @@ A proposed **Very High Temperature Reactor (VHTR)** — helium-cooled, graphite-
 | Fuel management | 6–10 batch, 12-month cycle | High burnup with annual site visits |
 | Precooler | Air-cooled concept | Avoids cooling-water use for power conversion; output depends on ambient conditions |
 | RCCS | Natural-convection air-cooling concept | Decay-heat capacity and accident performance remain to be demonstrated analytically and experimentally |
-| Installation | Below-grade, modular pre-cast cavity | RCCS chimney height; seismic; security; factory segments |
+| Installation | Below-grade, modular pre-cast cavity | Factory-made segments. Effects on natural draught, seismic response and security await analysis |
 | Hydrogen | HTE/SOEC electrical secondary | Nuclear island unchanged; S-I rejected (requires IHX) |
 | Graphite specification | Li < 0.1 ppm target | Limits the graphite lithium contribution only, see [§06](06-materials.md) |
 

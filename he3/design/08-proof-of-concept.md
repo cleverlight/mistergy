@@ -1,14 +1,16 @@
 # He-3 Programme - 08 Proof of Concept
 
-This section specifies the bench that tests the one hypothesis this programme most needs tested: that a learned controller can align and phase-lock a small array of beams autonomously, using commodity hardware and camera feedback alone. It covers the optical configuration, the detection chain and its constraints, the two-stage actuation the concept note did not have, a revised hardware budget, three phases of success criteria, the hard go/no-go metrics, and what a negative result would mean and how it would be told apart from a mistake.
+This section specifies a reference bench that could test whether a learned controller can align and phase-lock a small array of beams autonomously, using commodity hardware and camera feedback alone. It covers the optical configuration, the detection chain and its constraints, the two-stage actuation the concept note did not have, a revised hardware budget, three phases of success criteria, the hard go/no-go metrics, and what a negative result would mean and how it would be told apart from a mistake.
 
-**This proof of concept is unaffected by the feasibility verdict in [03-feasibility](03-feasibility.md).** That verdict is about a nuclear reaction: helium-4 has no bound excited state below breakup, so there is no ladder for multi-photon absorption to climb, and the helium-3 production route fails by orders of magnitude for reasons that have nothing to do with beam control. This bench tests the control hypothesis. Coherent beam combining is useful to a gamma source ([05-gamma-source](05-gamma-source.md)), to a wakefield driver, to directed-energy and free-space communication work, and to every large laser array that will ever be built.
+**This proof of concept is unaffected by the feasibility verdict in [03-feasibility](03-feasibility.md).** That verdict is about a nuclear reaction: helium-4 has no bound excited state below breakup, so there is no ladder for multi-photon absorption to climb, and the helium-3 production route fails by orders of magnitude for reasons that have nothing to do with beam control. Coherent beam combining is useful to a gamma source ([05-gamma-source](05-gamma-source.md)), to a wakefield driver, to directed-energy and free-space communication work, and to every large laser array that will ever be built.
 
 ---
 
 ## 1. Purpose and scope
 
-**The current proof of concept covers the simulator, synthetic training set, trained network and bill of materials.** Procurement, physical assembly, the manual alignment baseline and closed-loop bench measurements were dropped on 25 November 2026. The physical design and test criteria below are retained as a reference for a future bench.
+**The software proof of concept is planned.** The work is to build a simulator of the camera feedback, generate a synthetic training set and train a network to estimate beam phases. The bill of materials still needs finalising, including the piezo stage in the reference budget below.
+
+Procurement, physical assembly, the manual alignment baseline and closed-loop bench measurements were dropped on 25 November 2026. The physical design and test criteria below are retained as a reference for a future bench.
 
 The reference bench has this goal:
 

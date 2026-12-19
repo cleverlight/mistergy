@@ -45,7 +45,7 @@ The first-unit concept assumes a nickel-alloy turbine at 850 °C inlet. Alloy se
 
 The preliminary cycle assumptions give about 8% less electrical output at 850 °C than at 950 °C for the same thermal power. This comparison is not a validated performance result:
 
-- **Potentially reduced material development scope** — the complete turbine remains a new design for this helium service
+- **Potentially reduced material development scope** - the complete turbine remains a new design for this helium service
 - Recuperator materials and costs require design analysis and supplier quotations
 - The nominal difference to a 1,600 °C test condition is ~460 °C versus ~360 °C, not a validated accident margin
 - Schedule impact has not been estimated

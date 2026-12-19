@@ -78,7 +78,7 @@
 <rect x="1715.9" y="32" width="158.1" height="46" rx="3" fill="#161C24" stroke="#2A3441" stroke-width="1.4"/>
 <rect x="1715.9" y="32" width="3" height="46" rx="1.5" fill="#FF9A33" opacity="0.75"/>
 <text x="1794.95" y="56" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="18" font-weight="700" fill="#E8EFF7" text-anchor="middle">1,240 / 1,600 °C</text>
-<text x="1794.95" y="70" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="400" fill="#6E8296" text-anchor="middle" letter-spacing="0.6">NORMAL PEAK / AGR-2 TEST TEMPERATURE</text>
+<text transform="translate(1794.95,70) scale(0.76,1)" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="400" fill="#6E8296" text-anchor="middle" letter-spacing="0.6">NORMAL PEAK / AGR-2 TEST CONDITION</text>
 <line x1="46" y1="102" x2="1874" y2="102" stroke="#26303B" stroke-width="1"/>
 </g>
 <g id="L1-building" transform="translate(190,340)">
@@ -149,7 +149,7 @@
 <path d="M 1020 400 L 1009.7 358.8" stroke="#6EE1C3" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 1012.8 358 L 1006.6 359.6 L 1008 352 Z" fill="#6EE1C3" opacity="0.85"/>
 <path d="M 300 222 L 260.1 199.4" stroke="#6EE1C3" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 261.6 196.7 L 258.5 202.2 L 254 196 Z" fill="#6EE1C3" opacity="0.85"/>
 <text x="700" y="232" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#6EE1C3" text-anchor="middle" letter-spacing="0.2">RCCS air</text>
-<text x="700" y="246" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#8599A8" text-anchor="middle">Reactor Cavity Cooling System · passive natural draught</text>
+<text x="700" y="246" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#8599A8" text-anchor="middle">Reactor Cavity Cooling System · natural draught proposed</text>
 </g>
 <g id="L2-head" transform="translate(470,376.4)">
 <path d="M -47.2 0 A 47.2 27.2 0 0 0 47.2 0 L 47.2 9.1 A 47.2 27.2 0 0 1 -47.2 9.1 Z" fill="url(#cylSteel)" stroke="#A0B1C2" stroke-width="1.2"/>
@@ -1052,8 +1052,8 @@
 <text x="1258" y="347.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9" font-weight="400" fill="#6E8296" text-anchor="start">−12 m</text>
 <path d="M 1318 344 L 1318 191" stroke="#6EE1C3" stroke-width="1.4" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 1321.2 191 L 1314.8 191 L 1318 184 Z" fill="#6EE1C3" opacity="0.85"/>
 <text x="1326" y="228" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#6EE1C3" text-anchor="start">~20 m</text>
-<text x="1326" y="241" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B7" text-anchor="start">effective</text>
-<text x="1326" y="254" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B7" text-anchor="start">chimney</text>
+<text x="1326" y="241" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B7" text-anchor="start">nominal</text>
+<text x="1326" y="254" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B7" text-anchor="start">span</text>
 <text x="1130" y="356" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">20 × 20 × 20 m plot · nothing above 8 m</text>
 </g>
 <g id="callout-markers">
@@ -1159,9 +1159,9 @@
 <circle cx="1420" cy="245.4" r="9" fill="#151A22" stroke="#5D6873" stroke-width="1"/>
 <text x="1420" y="249.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#97D0E6" text-anchor="middle">2</text>
 <text x="1436" y="249.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#E8EFF7" text-anchor="start" letter-spacing="0.2">RCCS louvred roof exhaust</text>
-<text x="1436" y="263.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Outlet of the ~20 m natural-draught</text>
-<text x="1436" y="275.2" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">chimney formed by the below-grade</text>
-<text x="1436" y="287" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">cavity.</text>
+<text x="1436" y="263.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Nominal span ~20 m from cavity floor</text>
+<text x="1436" y="275.2" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">to exhaust. Effective stack height</text>
+<text x="1436" y="287" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">awaits calculation.</text>
 <circle cx="1420" cy="308.8" r="9" fill="#151A22" stroke="#5D6873" stroke-width="1"/>
 <text x="1420" y="312.8" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#97D0E6" text-anchor="middle">3</text>
 <text x="1436" y="312.8" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#E8EFF7" text-anchor="start" letter-spacing="0.2">Maintenance hatch + crane rail</text>
@@ -1268,15 +1268,15 @@
 <circle cx="1664" cy="729" r="9" fill="#151A22" stroke="#5D6873" stroke-width="1"/>
 <text x="1664" y="733" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#97D0E6" text-anchor="middle">21</text>
 <text x="1680" y="733" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#E8EFF7" text-anchor="start" letter-spacing="0.2">RCCS annular gap and grade inlets</text>
-<text x="1680" y="747" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Air rises between vessel and liner.</text>
-<text x="1680" y="758.8" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Open to atmosphere; nothing can isolate</text>
-<text x="1680" y="770.6" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">it.</text>
+<text x="1680" y="747" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Proposed air path between vessel and</text>
+<text x="1680" y="758.8" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">liner. Airflow and blockage risks</text>
+<text x="1680" y="770.6" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">await analysis.</text>
 <circle cx="1664" cy="792.4" r="9" fill="#151A22" stroke="#5D6873" stroke-width="1"/>
 <text x="1664" y="796.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#97D0E6" text-anchor="middle">22</text>
 <text x="1680" y="796.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#E8EFF7" text-anchor="start" letter-spacing="0.2">Earth section</text>
-<text x="1680" y="810.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Cavity floor ~12 m below grade: chimney</text>
-<text x="1680" y="822.2" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">height, seismic damping, shielding</text>
-<text x="1680" y="834" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">mass, security.</text>
+<text x="1680" y="810.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Cavity floor ~12 m below grade.</text>
+<text x="1680" y="822.2" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">Seismic response, shielding and</text>
+<text x="1680" y="834" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#6E8296" text-anchor="start">security await analysis.</text>
 </g>
 <g id="rail-footer">
 <rect x="1400" y="862" width="488" height="88" rx="3" fill="#161C24" stroke="#2A3441" stroke-width="1.4"/>
@@ -1340,10 +1340,10 @@
 <text x="1126" y="934" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#93A6B8" text-anchor="start">pre-cast concrete · steel liner · earth</text>
 <line x1="1100" y1="945" x2="1386" y2="945" stroke="#26303B" stroke-width="1"/>
 <text x="1100" y="959" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#3FD8B0" text-anchor="start" letter-spacing="0.2">RCCS AIR — the other circuit</text>
-<text x="1100" y="974" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">Ambient air in at grade, up the annulus between vessel and</text>
-<text x="1100" y="986" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">liner, out through the roof louvres. No valves, no dampers,</text>
-<text x="1100" y="998" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">no pumps — nothing can isolate it, and it never touches the</text>
-<text x="1100" y="1010" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">helium. Plot ~30 × 30 m. Dry cooling; no cooling-water circuit.</text>
+<text x="1100" y="974" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">Air would enter at grade, rise between vessel and liner</text>
+<text x="1100" y="986" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">and leave through the roof louvres. The air and helium</text>
+<text x="1100" y="998" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">circuits are separate. Isolation requirements remain open.</text>
+<text x="1100" y="1010" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9.5" font-weight="400" fill="#93A6B8" text-anchor="start">Plot ~30 × 30 m. Dry cooling only.</text>
 </g>
 <g id="footer">
 <line x1="30" y1="1032" x2="1386" y2="1032" stroke="#26303B" stroke-width="1"/>

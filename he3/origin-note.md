@@ -761,4 +761,7 @@ void loop() {
 
 ---
 
-**Document Status:** Living document — update as PoC progresses. **Last Updated:** September 2026 **Owner:** [Your Name] **Collaborators:** [Team members]
+**Document Status:** Living document — update as PoC progresses.
+**Last Updated:** September 2026
+**Owner:** [Your Name]
+**Collaborators:** [Team members]

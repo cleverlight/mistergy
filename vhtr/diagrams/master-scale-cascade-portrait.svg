@@ -453,8 +453,8 @@
   <line class="dim" x1="556" y1="407" x2="556" y2="417"/><line class="dim" x1="616" y1="407" x2="616" y2="417"/>
   <rect x="556" y="409" width="30" height="6" fill="#12242e"/>
   <text x="622" y="416" class="ink b" font-size="10">5 m</text>
-  <text x="556" y="436" class="mut" font-size="10">20 m of chimney height comes free with the</text>
-  <text x="556" y="449" class="mut" font-size="10">excavation; natural draught proposed, performance analysis open.</text>
+  <text x="556" y="436" class="mut" font-size="10">Nominal span ~20 m. Natural draught is proposed.</text>
+  <text x="556" y="449" class="mut" font-size="10">Effective stack height and airflow await calculation.</text>
 
   <!-- legend column -->
   <text x="816" y="162" class="ink b sc" font-size="10">BRAYTON LOOP</text>

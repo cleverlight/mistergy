@@ -1,180 +1,30 @@
 # Prod-ready Results
-# Version: 0.0.17
-# Date: 2026-12-14T19:11:29Z
-# Tree: ed841d4 plus 149 reviewed changed paths
-# Stories: make-merge-main-refuse-arguments-it-does-not-know=doing->code-review; sweep-recent-vhtr-and-he-3-literature=code-review->code-review; independently-rederive-design-figures=code-review->code-review; audit-design-citations-and-figure-traceability=doing->code-review; prepare-evidence-briefs-for-open-design-decisions=code-review->code-review; apply-the-operator-s-25-nov-board-decisions=doing->code-review; settle-the-pairwise-sensing-figures-in-section-07=code-review->code-review; decide-whether-the-bremsstrahlung-route-replaces-inverse-compton=code-review->code-review; measure-the-he-4-photodisintegration-cross-section-spread=code-review->code-review; show-each-section-s-drawings-as-thumbnails=code-review->code-review
-# Ship verdict: Ready for operator review. All ten stories are at code-review.
+# Version: 0.0.18
+# Date: 2026-12-19T02:23:44Z
+# Tree: 95f2d209f1b3 plus __tests__/{fixtures/dash-baseline.json,links.test.ts,structure.test.ts}, he3/{references.md,design/00,09,15,16}, landscape/timeline.md, vhtr/{README.md,design/00,01,03-10,diagrams/master-cutaway-section-portrait.svg}, docstech/users/cleverlight/todo.md (audit only) and docstech/reports/{jest-results,prod-ready-results}.txt
+# Stories: audit-design-citations-and-figure-traceability=doing->code-review, make-merge-main-refuse-arguments-it-does-not-know=doing->code-review (carried forward), move-the-mistergy-board-to-cleverlight=doing->code-review (carried forward)
+# Ship verdict: ✅ Ready to ship the scoped changes. The move to done.md passed rehearsal for "Audit design citations and figure traceability".
 # ---
-Scope | PASS | checks-only repository; 149 changed paths; no application | fresh
-Notethink pin | SKIPPED | not Notegit | inapplicable
-Shared pin | SKIPPED | takes no shared source | inapplicable
-Overseer inbox | OK | manager handled the six shortfalls from the OK review | cleared
-Story-state intake | PASS | 3 doing stories in scope; 7 code-review stories outside stories= | fresh
-Story reconciliation | PASS | 18/18 scoped tasks ticked; three move rehearsals exited 0 | fresh
-Postinstall | SKIPPED | no postinstall-dev script | inapplicable
-Build | SKIPPED | no build script | inapplicable
-Lint | PASS | 17 SVG files parse | reused green at 2026-12-14T19:07:52Z
-Project guards | PASS | document and drawing checks covered by lint and test-jest | covered
-Dependency audit | SKIPPED | no dependencies declared | inapplicable
-CODING_STANDARDS | PASS | mechanical checks and inline review clean; manager's six shortfalls addressed | fresh
-Exposure | PASS | public worktree and candidate message scan clean | fresh
-Fleet fix check | PASS | no new dependency class or shared-source hit | fresh
-Jest | PASS | 62/62 tests in 17 suites, zero failures and skips | reused green at 2026-12-14T19:07:53Z
-Playwright | SKIPPED | no Playwright suite | inapplicable
-Todo/Done | PASS | scoped board format check reports 0 findings | fresh
-Story-state advance | PASS | advanced 3 stories doing->code-review; each move rehearsal exited 0 | fresh
-Version bump | SKIPPED | fold; version remains 0.0.17 | inapplicable
+notethink pin | skipped | - | not applicable to this project
+Shared pin | skipped | - | no shared files
+Overseer inbox | pending | 2 previous reviews answered, 1 in flight at the check | 7 applied, 1 rejected
+Story-state intake | pass | 1 doing | fresh, 14 other stories outside scope and unchanged, including both carried forward
+Story reconciliation | pass | 32/32 tasks already ticked | fresh
+Build | skipped | - | no build or postinstall script
+Lint | pass | 17 SVGs parsed | fresh at 2026-12-19T02:23:44Z
+Project guards | covered | - | lint and document tests
+Dependency audit | skipped | - | no dependencies declared
+CODING_STANDARDS | pass | 22 tracked changes plus 2 reports, no untracked files | 40 mechanical checks, diff checks and inline review
+Exposure | pass | public, 0 findings in the proposed commit and message | fresh, excludes one unrelated local story containing both working copy findings
+Fleet fix check | pass | 0 shared changes and 0 new dependency classes | fresh
+Jest | pass | 64/64 tests in 17 suites, 0 skipped | fresh at 2026-12-19T02:23:44Z, node:test
+Playwright | skipped | - | no browser suite
+Todo/Done | pass | 0 format findings | fresh
+Story-state advance | pass | 1 doing -> code-review | fresh, move rehearsed before and after
+Version bump | skipped | 0.0.18 | review fixes retain the version
 # --- Fixed during review ---
-Applied no additional changes; the manager's six OK-review shortfalls were already resolved in the settled candidate.
+Sources and estimates | Cited the propulsion and inventory comparisons, distinguished the stage 0 schedule from the training estimate and explained the rounding of both forecast targets.
+Checks and typography | Tested malformed heading escapes and continued link checking. Corrected 26 punctuation marks in revised text and capitalised the price test header.
+Rejected findings | The separate history request remains outside the publication review. Its 46 local lines are excluded from the proposed commit.
 # --- Open ---
-None.
-# --- Changed paths ---
-AGENTS.md
-CLAUDE.md
-CODING_STANDARDS.md
-README.md
-__tests__/fixtures/dash-baseline.json
-__tests__/helpers.ts
-__tests__/links.test.ts
-__tests__/maths.test.ts
-__tests__/merge-main.test.ts
-__tests__/structure.test.ts
-docstech/reports/citation-audit/README.md
-docstech/reports/citation-audit/citation-audit.md
-docstech/reports/citation-audit/figure-trace-matrix.md
-docstech/reports/citation-audit/findings/he3-00-summary.md
-docstech/reports/citation-audit/findings/he3-01-overview.md
-docstech/reports/citation-audit/findings/he3-02-nuclear-physics.md
-docstech/reports/citation-audit/findings/he3-03-feasibility.md
-docstech/reports/citation-audit/findings/he3-04-laser-array.md
-docstech/reports/citation-audit/findings/he3-05-gamma-source.md
-docstech/reports/citation-audit/findings/he3-06-target-and-capture.md
-docstech/reports/citation-audit/findings/he3-07-ai-control.md
-docstech/reports/citation-audit/findings/he3-08-proof-of-concept.md
-docstech/reports/citation-audit/findings/he3-09-roadmap.md
-docstech/reports/citation-audit/findings/he3-10-economics.md
-docstech/reports/citation-audit/findings/he3-11-alternative-routes.md
-docstech/reports/citation-audit/findings/he3-12-intensity-limits.md
-docstech/reports/citation-audit/findings/he3-13-neutron-free-routes.md
-docstech/reports/citation-audit/findings/he3-14-surviving-mission.md
-docstech/reports/citation-audit/findings/he3-15-kilogram-scale-closure.md
-docstech/reports/citation-audit/findings/he3-16-hafnium-isomer-propulsion.md
-docstech/reports/citation-audit/findings/vhtr-00-summary.md
-docstech/reports/citation-audit/findings/vhtr-01-overview.md
-docstech/reports/citation-audit/findings/vhtr-02-fuel.md
-docstech/reports/citation-audit/findings/vhtr-03-core.md
-docstech/reports/citation-audit/findings/vhtr-04-neutronics.md
-docstech/reports/citation-audit/findings/vhtr-05-thermal-hydraulics.md
-docstech/reports/citation-audit/findings/vhtr-06-materials.md
-docstech/reports/citation-audit/findings/vhtr-07-safety.md
-docstech/reports/citation-audit/findings/vhtr-08-power-conversion.md
-docstech/reports/citation-audit/findings/vhtr-09-hydrogen.md
-docstech/reports/citation-audit/findings/vhtr-10-fuel-cycle.md
-docstech/reports/citation-audit/findings/vhtr-11-siting.md
-docstech/reports/citation-audit/findings/vhtr-12-economics.md
-docstech/reports/evidence-briefs/he4-cross-section-spread.md
-docstech/reports/evidence-briefs/index.md
-docstech/reports/evidence-briefs/vhtr-neutronics-validation.md
-docstech/reports/jest-results.txt
-docstech/reports/literature-frontier/README.md
-docstech/reports/literature-frontier/ai-alignment-control.md
-docstech/reports/literature-frontier/coherent-combining.md
-docstech/reports/literature-frontier/coolant-materials.md
-docstech/reports/literature-frontier/deployment-power-hydrogen.md
-docstech/reports/literature-frontier/fuel-graphite.md
-docstech/reports/literature-frontier/gamma-sources.md
-docstech/reports/literature-frontier/helium-evidence.md
-docstech/reports/literature-frontier/neutronics-validation.md
-docstech/reports/literature-frontier/summary.md
-docstech/reports/literature-frontier/thin-disk-lasers.md
-docstech/reports/prod-ready-results.txt
-docstech/reports/rederivation-audit/README.md
-docstech/reports/rederivation-audit/audit.md
-docstech/reports/rederivation-audit/findings/he3-00-summary.md
-docstech/reports/rederivation-audit/findings/he3-01-overview.md
-docstech/reports/rederivation-audit/findings/he3-02-nuclear-physics.md
-docstech/reports/rederivation-audit/findings/he3-03-feasibility.md
-docstech/reports/rederivation-audit/findings/he3-04-laser-array.md
-docstech/reports/rederivation-audit/findings/he3-05-gamma-source.md
-docstech/reports/rederivation-audit/findings/he3-06-target-and-capture.md
-docstech/reports/rederivation-audit/findings/he3-07-ai-control.md
-docstech/reports/rederivation-audit/findings/he3-08-proof-of-concept.md
-docstech/reports/rederivation-audit/findings/he3-09-roadmap.md
-docstech/reports/rederivation-audit/findings/he3-10-economics.md
-docstech/reports/rederivation-audit/findings/he3-11-alternative-routes.md
-docstech/reports/rederivation-audit/findings/he3-12-intensity-limits.md
-docstech/reports/rederivation-audit/findings/he3-13-neutron-free-routes.md
-docstech/reports/rederivation-audit/findings/he3-14-surviving-mission.md
-docstech/reports/rederivation-audit/findings/he3-15-kilogram-scale-closure.md
-docstech/reports/rederivation-audit/findings/he3-16-hafnium-isomer-propulsion.md
-docstech/reports/rederivation-audit/findings/vhtr-00-summary.md
-docstech/reports/rederivation-audit/findings/vhtr-01-overview.md
-docstech/reports/rederivation-audit/findings/vhtr-02-fuel.md
-docstech/reports/rederivation-audit/findings/vhtr-03-core.md
-docstech/reports/rederivation-audit/findings/vhtr-04-neutronics.md
-docstech/reports/rederivation-audit/findings/vhtr-05-thermal-hydraulics.md
-docstech/reports/rederivation-audit/findings/vhtr-06-materials.md
-docstech/reports/rederivation-audit/findings/vhtr-07-safety.md
-docstech/reports/rederivation-audit/findings/vhtr-08-power-conversion.md
-docstech/reports/rederivation-audit/findings/vhtr-09-hydrogen.md
-docstech/reports/rederivation-audit/findings/vhtr-10-fuel-cycle.md
-docstech/reports/rederivation-audit/findings/vhtr-11-siting.md
-docstech/reports/rederivation-audit/findings/vhtr-12-economics.md
-docstech/users/cleverlight/done.md
-docstech/users/cleverlight/todo.md
-he3/README.md
-he3/design/00-summary.md
-he3/design/01-overview.md
-he3/design/02-nuclear-physics.md
-he3/design/03-feasibility.md
-he3/design/04-laser-array.md
-he3/design/05-gamma-source.md
-he3/design/06-target-and-capture.md
-he3/design/07-ai-control.md
-he3/design/08-proof-of-concept.md
-he3/design/09-roadmap.md
-he3/design/10-economics.md
-he3/design/11-alternative-routes.md
-he3/design/12-intensity-limits.md
-he3/design/13-neutron-free-routes.md
-he3/design/14-surviving-mission.md
-he3/design/15-kilogram-scale-closure.md
-he3/design/16-hafnium-isomer-propulsion.md
-he3/diagrams/HOUSE-STYLE.md
-he3/diagrams/README.md
-he3/diagrams/energy-flow.svg
-he3/diagrams/system-architecture.svg
-he3/origin-note.md
-he3/references.md
-landscape/timeline.md
-package.json
-sh/git/merge-main.sh
-vhtr/README.md
-vhtr/design/00-summary.md
-vhtr/design/01-overview.md
-vhtr/design/02-fuel.md
-vhtr/design/03-core.md
-vhtr/design/04-neutronics.md
-vhtr/design/05-thermal-hydraulics.md
-vhtr/design/06-materials.md
-vhtr/design/07-safety.md
-vhtr/design/08-power-conversion.md
-vhtr/design/09-hydrogen.md
-vhtr/design/10-fuel-cycle.md
-vhtr/design/11-siting.md
-vhtr/design/12-economics.md
-vhtr/diagrams/HOUSE-STYLE.md
-vhtr/diagrams/brayton-cycle.svg
-vhtr/diagrams/defence-in-depth.svg
-vhtr/diagrams/master-cutaway-section-portrait.svg
-vhtr/diagrams/master-cutaway-section.svg
-vhtr/diagrams/master-isometric-explode-portrait.svg
-vhtr/diagrams/master-isometric-explode.svg
-vhtr/diagrams/master-scale-cascade-portrait.svg
-vhtr/diagrams/master-scale-cascade.svg
-vhtr/diagrams/master-systems-board-portrait.svg
-vhtr/diagrams/master-systems-board.svg
-vhtr/diagrams/triso-particle.svg
-vhtr/references.md
-__tests__/publication.test.ts
-docstech/reports/citation-audit/dispositions.md
+none

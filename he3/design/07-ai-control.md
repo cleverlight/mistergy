@@ -43,7 +43,7 @@ Pointing is looser but not loose. A sub-aperture of diameter D has a diffraction
 
 ### 1.3 The disturbance spectrum spans eight decades
 
-The control bandwidth estimates below use typical optical bench disturbance levels. Measuring the actual spectrum is the first Phase 1 objective for the reference bench in [08-proof-of-concept](08-proof-of-concept.md). The current proof of concept is scoped to software and the bill of materials, so the spectrum remains unmeasured.
+The control bandwidth estimates below use typical optical bench disturbance levels. Measuring the actual spectrum is the first Phase 1 objective for the reference bench in [08-proof-of-concept](08-proof-of-concept.md). The planned work is limited to software and finalising the bill of materials, so the spectrum remains unmeasured.
 
 | Disturbance | Band | Typical OPD amplitude | Unity-gain bandwidth needed to suppress it |
 |---|---|---|---|
@@ -86,7 +86,7 @@ The open questions there are genuine: how a controller behaves when the disturba
 | Tip and tilt | ~λ/(10 D), 21 µrad at D = 5 mm | indirectly, as the position and envelope of the fringe pattern | motorised kinematic mount |
 | Group delay | ≲ τ/10, i.e. 10 fs, i.e. 3 µm of OPD | **not at all** | delay line, mm travel, 0.1 µm resolution |
 
-The first two are what the proof of concept exercises. The third is where the concept note was optimistic, and it deserves to be spelled out.
+The reference bench would test the first two. The third is where the concept note was optimistic, and it deserves to be spelled out.
 
 ### 2.2 Group delay is a different measurement, not a harder version of the same one
 
@@ -105,7 +105,7 @@ Sensing that would actually be needed for the full femtosecond system:
 
 The workable architecture is therefore layered: mechanical metrology to get within a picosecond, cross-correlation or spectral interferometry to get within a few femtoseconds, and only then the fringe camera and the learned phase controller to hold the carrier. Each layer hands a smaller ambiguity to the next.
 
-For the proof of concept, the resolution is to sidestep the problem honestly: run the bench with continuous-wave or narrowband sources, where group delay does not arise, and say plainly that the experiment tests the phase hypothesis and says nothing about the delay hypothesis. Claiming otherwise would be the kind of over-reach that this document set exists to remove.
+The reference bench would use continuous-wave or narrowband sources, where group delay does not arise. The experiment would test the phase hypothesis and say nothing about the delay hypothesis.
 
 ### 2.3 Two invariances that constrain what a network can be asked to predict
 
@@ -195,6 +195,8 @@ Preserved from the concept note and sharpened. All three remain worth having, an
 ---
 
 ## 4. Recommended path
+
+The planned software study covers the forward model and synthetic training in the first two steps. Deployment and tests on real hardware belong to the reference bench.
 
 1. **Build the differentiable forward model.** It is the shared dependency of all three approaches and the thing the whole programme reasons with.
 2. **Train the supervised CNN on simulated patterns with heavy domain randomisation** (section 5) and deploy it as the proportional element of a 10 Hz loop.
@@ -500,7 +502,7 @@ That is the sparse-reward problem in physical units. It is not that the reward i
 | **Curriculum over N** | train at increasing channel counts with shared weights | any N | training time only |
 | **Pairwise pick-off sampling** (§9) | split a small fraction of each beam and interfere the pairs directly, so each measurement reads one relative phase at unit visibility rather than a 1/N share of a global intensity | indefinitely, subject to the graph-depth constraint in §9.4 | N beamsplitters, a sensing bench, and the non-common-path problem of §9.6 |
 
-The recommendation for the full array is hierarchical combining with local per-cluster sensing and a permutation-equivariant learned policy shared across clusters. The camera-only architecture that the proof of concept uses is correct at 10 channels and should not be assumed to scale; the transition point is where the fractional signal in the table above drops below what the sensor can measure in one frame, which on these numbers is somewhere between 30 and 100 channels.
+The recommendation for the full array is hierarchical combining with local per-cluster sensing and a permutation-equivariant learned policy shared across clusters. The camera-only architecture proposed for the proof of concept is correct at 10 channels and should not be assumed to scale. The transition point is where the fractional signal in the table above drops below what the sensor can measure in one frame, which on these numbers is somewhere between 30 and 100 channels.
 
 **Section 9 develops the last row of that table into the sensing architecture the full array should use.** It is not an alternative to the rows above it: frequency tagging and nearest-neighbour locking also change the measurement in the way §8.2 demands, and §9.6's recommended intra-cluster form is the nearest-neighbour option. What §9 adds is the composition, pairwise sensing carried on the hierarchical clustering already recommended here. That recommendation survives intact and gains a second justification: §9.4 shows that the clustering chosen for combining reasons is also what keeps the sensing graph shallow enough to meet the phase budget.
 
@@ -955,7 +957,7 @@ Section 8.4 argues that the learned element should target what a classical loop 
 - **non-common-path estimation**, holding a slowly varying model of the sensing bench's own drift, which is exactly the unmodelled non-stationary quantity §8.4 lists and which the classical loop has no handle on at all;
 - **actuator inversion**, hysteresis and creep, unchanged from §8.4.
 
-Note what has left the list: regressing N phases from one far-field image, which is approach A in §3.1 and what the originating concept note proposed. That formulation is correct at proof-of-concept scale, where §8.3 puts the crossover between 30 and 100 channels, and **it should not be carried into the full-array design**. The current proof of concept in [08-proof-of-concept](08-proof-of-concept.md) covers software and the bill of materials. Section 08 retains the camera-only bench as a reference design for testing the learning hypothesis. The pairwise architecture here is for the full array.
+Note what has left the list: regressing N phases from one far-field image, which is approach A in §3.1 and what the originating concept note proposed. That formulation is correct at proof-of-concept scale, where §8.3 puts the crossover between 30 and 100 channels, and **it should not be carried into the full-array design**. The simulator planned in [08-proof-of-concept](08-proof-of-concept.md) would model camera feedback. Section 08 retains the camera-only bench as a reference design for testing the learning hypothesis. The pairwise architecture here is for the full array.
 
 ---
 

@@ -8,12 +8,12 @@ This section estimates programme costs and compares them with the modelled heliu
 
 Stages 0 to 2 are taken from the originating concept note and survive largely intact, because their costs were realistic. Stages 3 and 4 do not survive, because the note costed the accelerator as an optical component and did not cost the facility at all. See [09-roadmap](09-roadmap.md) for what each stage delivers.
 
-The current proof of concept covers stage 0, including the simulator, synthetic training set, trained network and bill of materials. Stage 1 and the later hardware stages are costed as a reference path.
+The planned proof of concept is limited to stage 0. It calls for building the simulator, generating a synthetic training set, training the network and finalising the bill of materials. Stage 1 and the later hardware stages are costed as a reference path.
 
 | Stage | Hardware | Personnel | Other | **Total** | Status of the estimate |
 |---|---|---|---|---|---|
 | **0** Simulation, training and bill of materials | $0 | folded into the reference stage 1 estimate | $0 | **staff time only** | Concept note, retained. Open-source tooling throughout |
-| **1** Reference proof-of-concept bench, 10 beams | $16.7k | $150k (1 FTE × 6 mo) | $3k misc | **~$170k** | **Corrected.** Concept note said ~$12k; its rows sum to $12,200 and omit fine phase actuation. Itemised BOM in [08-proof-of-concept](08-proof-of-concept.md) §5 |
+| **1** Reference proof-of-concept bench, 10 beams | $16.7k | $150k (1 FTE × 6 mo) | $3k misc | **~$170k** | **Corrected.** Concept note said ~$12k; its rows sum to $12,200 and omit fine phase actuation. Itemised estimate in [08-proof-of-concept](08-proof-of-concept.md) §5 |
 | **2** 20-beam prototype | $25k | $300k (2 FTE × 6 mo) | - | **~$325k** | Concept note, retained |
 | **3** 100 beams + wakefield stage, hosted | $7-14M | $6-12M | hosted fit-out $2-5M, licensing $2-6M, cryogenic target $1-3M, diagnostics $1-3M | **$19-43M** | Reconciled to [09-roadmap](09-roadmap.md); excludes the conventional linac fallback |
 | **3** 100 beams + wakefield stage, standalone | $7-14M | $6-12M | new facility $10-30M, licensing $2-6M, cryogenic target $1-3M, diagnostics $1-3M | **$27-68M** | Reconciled to [09-roadmap](09-roadmap.md); excludes the conventional linac fallback |
@@ -233,7 +233,7 @@ The alignment controller is the highest-confidence asset in the programme, and i
 
 ### 5.1 Why the confidence is high
 
-- The current proof of concept covers the simulator, synthetic training set, trained network and bill of materials. The controller itself is software, with no manufacturing cost, supply chain or unit economics.
+- The planned simulator would generate synthetic data for training the phase-prediction network. The bill of materials for the reference bench still needs finalising. The controller itself is software, with no manufacturing cost, supply chain or unit economics.
 - The reference bench demonstration is estimated at **$16,700 of hardware and one FTE for six months** ([08-proof-of-concept](08-proof-of-concept.md) §5).
 - The applications exist and are funded today, independently of this programme.
 - Success is unambiguous and measurable: the criteria in [09-roadmap](09-roadmap.md) are numeric.

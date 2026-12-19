@@ -133,7 +133,7 @@ Unit separation, shared services, common-cause hazards, safety-system dependenci
 
 ## Open Questions
 
-- [ ] Exact below-grade depth: optimise chimney height vs. excavation cost (10 m vs 12 m vs 14 m)
+- [ ] How do the proposed depths below grade (10 m vs 12 m vs 14 m) compare in nominal vertical span and excavation cost? The effective stack height still needs to be calculated for each option.
 - [ ] Cavity liner material and emissivity specification
 - [ ] Spent fuel bay shielding thickness and container standard
 - [ ] Refuelling machine design: integral to vessel head or removable tool?

@@ -1,6 +1,6 @@
 # Landscape - Fission and Fusion Timeline
 
-This document forecasts the order in which fission and fusion technologies will arrive between now and commercial fusion, so that effort can be placed ahead of an arrival rather than behind it. It defines what counts as commercial, gives each milestone a dated forecast and a test that can fail, and lists what could not be checked. Evidence was checked on 1 December 2026 and revised on 4 December 2026 after every assumption was challenged (section 11).
+This document forecasts the order in which fission and fusion technologies will arrive between now and commercial fusion, so that effort can be placed ahead of an arrival rather than behind it. It defines what counts as commercial, gives each milestone a dated forecast and a test that can fail, and lists what could not be checked. Evidence was checked on 1 December 2026 and revised on 4 December 2026 after every assumption was challenged (section 11). The fuel comparison in section 2.6 was checked on 15 December 2026 and TAE's targets and merger dates on 18 December 2026.
 
 **Verdict.** This forecast keeps two market tests separate. Under the firm low-carbon test, a commercial fusion plant is judged to reach financial close around 2059 and run around 2065. Under the unabated US gas test, the date remains later than the 2076 horizon. These are judgements, not model outputs.
 
@@ -76,7 +76,8 @@ The US is a useful reference market because the cost sources and financing evide
 |---|---|---|
 | SPARC (Commonwealth Fusion Systems) | about 80% complete in July 2026; first plasma 2027, having moved from 2025 to 2026 to 2027 | [2] |
 | ARC (Commonwealth Fusion Systems) | about 400 MWe, "early 2030s"; status is design; Google's 200 MW agreement is contingent on SPARC reaching Q above 1 | [3] |
-| Orion (Helion) | 50 MW contract with Microsoft; "initial operations beginning in 2028"; a full-power date of 2029 or 2030 was reported but not confirmed from the original | [4] |
+| Orion (Helion) | 50 MW contract with Microsoft; "initial operations beginning in 2028"; a full-power date of 2029 or 2030 was reported but not confirmed from the original; its Polaris prototype showed D-T fusion at about 150 million °C in February 2026, with D-³He still to come | [4], [76] |
+| TAE | TAE targets hydrogen-boron fuel and aims to demonstrate fusion at Da Vinci by 2031. Trump Media shareholders approved the merger on 14 December 2026. It closed on 16 December 2026. | [73]-[75] |
 | BEST (China) | construction complete by the end of 2027; deuterium-tritium power generation demonstrations "around 2030" | [38] |
 | ITER | research operation 2034, deuterium-tritium 2039, on the 2024 baseline, repeated by DOE in March 2026 | [6], [40] |
 | STEP (UK) | prototype plant; first operations in the early 2040s | [7] |
@@ -117,7 +118,9 @@ This is a common consumer-price basis for comparison, not a harmonised project-c
 | 5% | about 486 | about 375,000 |
 | 8% | about 45 | about 2,700 |
 | 12% | about 12 | about 172 |
-| 20% | about 5 | about 20 |
+| 20% | about 4.15 | about 19.11 |
+
+At 20% learning, the plant count for a target cost of C $/MWh is `2^(ln(C / 276.6) / ln(0.80))`. The table gives the result in plant equivalents. For whole plants of equal capacity, round up to the first fleet size that meets each target. That takes 5 plants for 175 $/MWh and 20 for 107 $/MWh.
 
 **The median design does not get there by learning.** At the cited 2 to 8% rates, the arithmetic requires thousands to vastly more plants to reach 107 $/MWh. This is a sensitivity illustration, not a forecast. The forecast therefore depends on the starting cost and the market test. Lazard's US nuclear figure gives a rough converter from capital cost to cost of electricity for a seven-year build at its cost of capital: a capital component of 147 $/MWh at 12,300 $/kW, plus 28 $/MWh of other costs (15 + 4 + 9).
 
@@ -201,6 +204,66 @@ The first grid row can be met by a token delivery, so the first fusion headline 
 - **Physical time.** Half-lives, burn-up, creep, tritium doubling, concrete, forgings and separative work run on their own clocks.
 - **Few doublings.** A learning rate is per doubling, and nine gigawatt plants are about three doublings. AI may raise the rate; it cannot make a gigawatt plant a small product.
 - **The benchmark moves with AI.** Competing technologies could benefit too. Their relative learning rates remain uncertain.
+
+### 2.6 Which fuel
+
+This section compares the fuels a plant could burn, so that a low-neutron fuel is not read as a way round the clocks in section 2.3. Reaction and neutron energies are nuclear data. Temperatures and triple products are modelled values from the sources named, with ion and electron temperatures equal unless the row says otherwise. Everything else is derived below. The evidence was checked on 15 December 2026.
+
+| Fuel | Reaction, nuclear data | Ion temperature at the modelled optimum | Triple product for ignition, m⁻³ keV s | Fuel supply |
+|---|---|---|---|---|
+| D-T | D + T → ⁴He (3.5 MeV) + n (14.1 MeV), 17.6 MeV | 14 keV, about 162 million K | 2.9 × 10²¹ [69] | deuterium from water; tritium bred from lithium in a blanket not yet shown to work (section 2.3) |
+| D-³He | D + ³He → ⁴He (3.6 MeV) + p (14.7 MeV), 18.35 MeV | 68 keV, about 789 million K | 5.2 × 10²², ignoring D-D side reactions [69] | no terrestrial source at plant scale ([01-overview](../he3/design/01-overview.md)); otherwise made in the plant from D-D, below |
+| Catalysed D-D | D + D, with its tritium and helium-3 burnt in the plasma | 52 keV, about 603 million K | 1.1 × 10²³ [69] | deuterium only |
+| p-¹¹B | p + ¹¹B → 3 ⁴He, 8.7 MeV | a window of 170 to 380 keV, about 2.0 to 4.4 billion K, only with electrons cooler than ions [71] | none: no ignition with equal ion and electron temperatures [69] | hydrogen and natural boron, which is about 80% boron-11 |
+
+```
+  14 × 11.6 = 162                     → D-T optimum, million K, at 11.6 million K per keV
+  68 × 11.6 = 789                     → D-³He optimum, million K
+  52 × 11.6 = 603                     → catalysed D-D optimum, million K
+  170 × 11.6 = 1,972                  → lower edge of the p-¹¹B window, million K
+  380 × 11.6 = 4,408                  → upper edge of the p-¹¹B window, million K
+  5.2 × 10²² / 2.9 × 10²¹ = 17.9      → D-³He ignition triple product over D-T's
+  1.1 × 10²³ / 2.9 × 10²¹ = 37.9      → catalysed D-D over D-T's
+```
+
+D-T is the fuel the dates in section 2.4 are built on: the lowest temperature and the lowest triple product, paid for with the breeding and materials clocks.
+
+**D-³He is a fuel-supply problem before it is a plasma problem.** One reaction gives one alpha particle and one proton, both charged, so the primary reaction makes no neutrons, but the deuterium also burns against itself [69]. Its ignition condition is 18 times D-T's. Helium-3 has no terrestrial source at plant scale, and a hypothetical plant needs about 90 kg of it per GWe-year ([01-overview](../he3/design/01-overview.md#14-how-much-helium-3-would-actually-be-needed)), so a plant has to make its own from D-D reactions, as Helion plans [4], [76]. One D-D reaction of each branch yields one helium-3 nucleus directly and one triton, which decays to helium-3. What happens to that triton sets the neutron share:
+
+```
+  14.1 / 17.6 = 0.80                  → D-T, share of fusion energy carried by neutrons
+  4.03 + 3.27 = 7.30                  → MeV from two D-D reactions, one of each branch
+  2 × 18.35 = 36.7                    → MeV from burning the two helium-3 nuclei they yield
+  7.30 + 36.7 = 44.0                  → MeV per cycle with the triton stored until it decays
+  2.45 / 44.0 = 0.056                 → neutron share, triton stored
+  7.30 + 18.35 + 17.6 = 43.25         → MeV per cycle with the triton burnt at once
+  2.45 + 14.1 = 16.55                 → MeV carried by neutrons in that cycle
+  16.55 / 43.25 = 0.383               → neutron share, triton burnt
+```
+
+The low neutron share needs a tritium store. Holding the 60% conversion of all fusion power used in [01-overview](../he3/design/01-overview.md#14-how-much-helium-3-would-actually-be-needed), and the rule in the [He-3 summary](../he3/design/00-summary.md) that tritium held in kg is the helium-3 rate in kg/yr multiplied by 17.8:
+
+```
+  89.8 × 36.7 / 44.0 = 74.9           → kg/yr of helium-3 burnt per GWe when D-D supplies the rest
+  74.9 / 2 = 37.45                    → kg/yr of that arriving by tritium decay
+  37.45 × 17.8 = 667                  → kg of tritium held at equilibrium per GWe
+  667 / 4 = 167                       → times ITER's prospective site maximum of 4 kg
+```
+
+The ITER safety FAQ [77] says the French safety authorities will set the maximum tritium inventory for the whole site at no more than 4 kg. The comparison uses that figure for scale. The FAQ does not establish a licence condition.
+
+The store fills with a mean life of 17.8 years, so a plant reaches that balance only after decades and runs short of helium-3 until then unless it starts with a stock. A self-supplied D-³He plant therefore chooses between a tritium store of hundreds of kilograms and a neutron share near 38%, which is catalysed D-D. Helion states that it will run deuterium, tritium and helium-3 throughout a machine's life, and that recovered tritium can be recycled, stored or left to decay [76], which places it between the two cases. Polaris showed D-T fusion at about 150 million °C in February 2026. Helion says D-³He operation is still to come, in a regime of 200 to 600 million °C that it set with helium-3 production and D-D side reactions in mind, not reactivity alone [76].
+
+**p-¹¹B burns abundant fuel, but only inside a narrow window.** Its three alpha particles carry the energy. In the sources read, neutrons come only from side reactions. One source puts ¹¹B(p,n)¹¹C at about 10⁻⁵ [71]. No source read here quantifies ¹¹B(α,n)¹⁴N, so the plant's neutron share is awaiting a source. The obstacle is radiation from the electrons:
+
+- **Equal temperatures fail.** With electrons as hot as the ions, bremsstrahlung exceeds the charged fusion power at every temperature [69], [71]. On older reactivity data it does so whenever electrons are hotter than about a third of the ion temperature, and only modest gain is possible at triple products three orders of magnitude above D-T's [69].
+- **Newer cross sections open a window.** TAE's own analysis finds about 30% more yield, roughly 20% from cross sections and 10% from kinetic effects. At ions near 300 keV and electrons near 150 keV it calls ignition "marginal" but high gain reachable [70]. A 2026 preprint finds fusion power above bremsstrahlung for ions between 170 and 380 keV once the electron temperature is solved self-consistently, peaking near 250 keV [71].
+- **Both windows leave out other losses.** Each leaves out synchrotron radiation, and one also leaves out transport. TAE's analysis assumes the "almost perfect plasma confinement" of earlier studies [70]; the preprint compares power densities and computes no gain [71].
+- **The measurement so far counts reactions, not gain.** The first p-¹¹B fusion in a magnetically confined plasma was reported from Japan's Large Helical Device in 2023, driven by proton beams [72].
+
+TAE identifies p-¹¹B as its target fuel. World Nuclear News reported in 2025 that TAE used eight neutral beams to drive its plasma. TAE aims to demonstrate fusion at Da Vinci by 2031 [74]. The merger announcement on 18 December 2025 described plans to choose a site and begin building a 50 MWe plant in 2026, with later plants of 350 to 500 MWe [73]. Trump Media shareholders approved the merger with TAE on 14 December 2026. It closed on 16 December 2026 [75]. The releases read give no site, fuel choice or first-power date for the first plant.
+
+**The forecast dates stay the same.** Each fuel trades one unsolved clock for another. D-T carries breeding and 14 MeV materials. Self-supplied D-³He keeps a tritium clock, as a store or as neutrons, behind an ignition condition 18 times harder. Neither p-¹¹B model [70], [71] includes synchrotron loss, and the experiment [72] reports no measured gain. This forecast therefore places low-neutron plants in a later generation built on D-T's operating record.
 
 ---
 
@@ -323,7 +386,7 @@ The lowest fit is plasma confinement: it is heavily funded, needs large machines
 ## 7. What this means for the two programmes
 
 - **VHTR window.** The 900 °C or hotter gas-cooled reactor row is a judgement, not a scheduled Japanese demonstration. Its role as a bridge depends on the actual commercial fusion date and cannot be inferred from the row alone.
-- **VHTR cost.** The [four cost cases](../vhtr/design/12-economics.md#economic-summary) give $87.59, $84.45, $58.63 and $49.76/MWh at an 8% discount rate. Section 12 reconciles the inputs. Output, procurement costs and availability remain assumptions, so the figures do not establish commercial competitiveness.
+- **VHTR cost.** At an 8% discount rate, the [VHTR economics chapter](../vhtr/design/12-economics.md#lcoe-breakdown) calculates levelised electricity costs of $87.59, $84.45, $58.63 and $49.76/MWh for the four cases. Output, procurement costs and availability remain assumptions, so the figures do not establish commercial competitiveness.
 
 ```
   6,100 / 300 = 20.3           → CAD m/MWe, Unit 1 allocation only
@@ -339,7 +402,7 @@ OPG reports a CAD 6.1bn budget for Darlington Unit 1 and CAD 1.6bn for shared sy
 ```
 
   That equals the upper end of the 12 to 60 g/yr lithium-6 route for about 1 kg held, which is the same relation that section already uses. A fusion fleet would therefore be a helium-3 source in proportion to the tritium it stores. How much a plant would store is awaiting calculation.
-- **He-3 as fusion fuel.** Helion plans, according to Wikipedia, to make its own helium-3 from deuterium-deuterium reactions [4]. If that works it removes demand for externally made helium-3. It does not alter the verdict in [03-feasibility](../he3/design/03-feasibility.md).
+- **He-3 as fusion fuel.** Helion plans, according to Wikipedia, to make its own helium-3 from deuterium-deuterium reactions [4]. If that works it removes demand for externally made helium-3. It does not alter the verdict in [03-feasibility](../he3/design/03-feasibility.md). Section [2.6](#26-which-fuel) prices that self-supply: about 667 kg of tritium held per GWe, or a neutron share near 38% if the tritium is burnt instead.
 
 ---
 
@@ -349,7 +412,10 @@ OPG reports a CAD 6.1bn budget for Darlington Unit 1 and CAD 1.6bn for shared sy
 |---|---|
 | Whether the federal loans behind the restarts come from a programme open to every firm low-carbon source was not checked | decides whether restarts are commercial on this test |
 | China's 10 MWe thorium salt reactor rests on one secondary source with no named speaker | the fuel-in-salt and thorium electricity rows move by about three years; revert at the December 2027 re-score if unconfirmed |
-| Type One Energy, Tokamak Energy, Pacific Fusion, Xcimer, Zap, TAE, Terrestrial Energy and Moltex were researched only from search summaries or not at all | a faster entrant could be missing; stellarator and pulsed-power routes are under-represented |
+| Type One Energy, Tokamak Energy, Pacific Fusion, Xcimer, Zap, Terrestrial Energy and Moltex were researched only from search summaries or not at all | a faster entrant could be missing; stellarator and pulsed-power routes are under-represented |
+| TAE's 2031 target covers a fusion demonstration [74]. The releases read give no first-plant site, fuel choice or first-power date. The 2025 machine results were seen only in secondary or search summaries. | the TAE row in section 2.1 carries no first-power date |
+| Only the abstract of the 2023 experiment [72] and pages 1 to 6 of TAE's analysis [70] were checked | the abstract confirms alpha particle detection in the Large Helical Device and gives no figure for energy gain. The model discussion in section 2.6 covers only the pages read. |
+| The ¹¹B(α,n)¹⁴N neutron yield of a p-¹¹B plasma was not found in a source read | the p-¹¹B neutron share in section 2.6 is awaiting a source |
 | Korean nuclear costs, Japanese and EU firm low-carbon costs, and China's nuclear tariff were seen only in search summaries | the market table in section 1.2 is firm for the US and the UK only |
 | CPI-U is a consumer-price proxy for project costs | conversion is reproducible but does not adjust for energy-sector input prices |
 | Chinese fusion programmes beyond BEST were not resolved | the forecast may omit projects or evidence that would move the fusion dates |
@@ -428,6 +494,15 @@ Read means the page or report was opened and the cited statement found. Read in 
 | 66 | BLS CPI-U, US city average, all items, unadjusted. [2018 annual average](https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexannualandsemiannual_table.htm) and [November 2026, table 1](https://www.bls.gov/news.release/archives/cpi_12102026.htm) | 251.107 and 336.040 |
 | 67 | [Ontario Power Generation, 2026 Q3 financial statements](https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf#page=20) | cited in digest |
 | 68 | [JAEA, Outline of HTTR](https://www.jaea.go.jp/04/o-arai/nhc/en/faq/httr.html) | 2004 and 2010 operating milestones |
+| 69 | [Wurzel and Hsu, Progress toward fusion energy breakeven and gain as measured against the Lawson criterion, Physics of Plasmas 29, 062103, 2022; arXiv 2105.10954](https://arxiv.org/abs/2105.10954) | read, preprint text: the minimum-value tables and appendix D |
+| 70 | [Putvinski, Ryutov and Yushmanov, Fusion reactivity of the pB11 plasma revisited, Nuclear Fusion 59, 076018, 2019](https://doi.org/10.1088/1741-4326/ab1a60); [TAE's copy](https://tae.com/wp-content/uploads/fliphtml5/139/files/basic-html/) | read in digest, pages 1 to 6 of 9; the authors are TAE staff |
+| 71 | [Wang, Li, Wu and Cui, Revisiting p-11B fusion: updated cross-sections, reactivity, and energy balance, arXiv 2601.00241, January 2026](https://arxiv.org/abs/2601.00241) | read in digest, preprint |
+| 72 | [Magee et al., First measurements of p11B fusion in a magnetically confined plasma, Nature Communications 14, 955, 2023](https://www.nature.com/articles/s41467-023-36655-1) | [PubMed abstract](https://pubmed.ncbi.nlm.nih.gov/36804939/) read on 18 December 2026 |
+| 73 | [TAE Technologies, Trump Media and Technology Group to merge with TAE Technologies, 18 December 2025](https://tae.com/trump-media-and-technology-group-to-merge-with-tae-technologies/) | read |
+| 74 | [World Nuclear News, Trump Media announces merger with fusion firm TAE Technologies, 19 December 2025](https://www.world-nuclear-news.org/articles/trump-media-announces-merger-with-fusion-firm-tae-technologies) and [TAE Technologies, Norm upgrade, 17 November 2026](https://tae.com/tae-technologies-upgrades-norm-fusion-reactor-to-underpin-commercial-development/) | both read. The first is a secondary source for the beam count. The second gives the target fuel and demonstration date. |
+| 75 | [Trump Media, shareholder approval, 14 December 2026](https://www.globenewswire.com/news-release/2026/12/14/3421223/0/en/trump-media-technology-group-shareholders-approve-the-proposed-merger-with-tae-technologies.html) and [Trump Media and TAE Technologies, merger close, 16 December 2026](https://www.globenewswire.com/news-release/2026/12/16/3423128/0/en/Trump-Media-Technology-Group-and-TAE-Technologies-Close-Merger.html) | both read |
+| 76 | [Helion, new fusion energy milestones, 13 February 2026](https://www.helionenergy.com/newsroom/helion-achieves-new-fusion-energy-milestones); [Helion FAQ, updated 18 May 2026](https://www.helionenergy.com/faq) | read in digest; FAQ read in part |
+| 77 | [ITER safety FAQ, total amount of tritium stored on site](https://www.iter.org/faqs?thematic=75) | read, prospective site maximum |
 
 ---
 
@@ -451,6 +526,8 @@ Re-score every December, or sooner when a trigger below fires. Unless a row says
 | A primary Chinese source confirms the 10 MWe thorium salt reactor by end 2027 | the 2032 salt rows hold | revert fuel-in-salt first output to 2035 |
 | Any salt reactor reports a measured conversion ratio above 0.5 by 2040 | breeding in salt moves earlier | it moves later |
 | Centrus 12 t/yr HALEU capacity operating by end 2029 | HALEU-bound commercial dates hold | they move later by the slip |
+| A p-¹¹B experiment measures fusion power above its bremsstrahlung and synchrotron losses, with electrons measured cooler than ions, by 2035 | add a p-¹¹B line to section 5, dated from that result | p-¹¹B stays outside the forecast |
+| Helion runs D-³He on helium-3 recovered from its own D-D reactions and states its tritium inventory, by 2030 | replace the 667 kg equilibrium in section 2.6 with the reported fuel balance | the self-supplied D-³He case stays a calculation |
 
 ---
 
@@ -469,7 +546,7 @@ On 4 December 2026 the fusion dates, the cost and finance framing, and the fissi
 | AI-driven buyers make firm carbon-free power worth a premium | treated as a possible demand effect; no willingness-to-pay figure is inferred from annual cost |
 | AI can simulate away neutron exposure testing | rejected; no validation data exist at fusion conditions |
 | Insurance or guarantees can replace operating record for market-terms lenders | rejected for now; a market is forming but no product was found |
-| Aneutronic or low-tritium fuels bypass the fuel clock | rejected; no confirmed breakeven, published physics objections |
+| Aneutronic or low-tritium fuels bypass the fuel clock | rejected. Both p-¹¹B models in section 2.6 omit synchrotron loss. Self-supplied D-³He trades the breeding clock for a tritium store or a neutron share. |
 | Licensing is the brake AI will release | rejected; 2026 permits took 14 to 18 months and projects slipped for physical reasons |
 | Thorium breeding had never been shown | accepted as a framing error; Shippingport operated from 1977 to 1982, with its breeding result documented in 1987; the open milestone is breeding in salt |
 | Whether a restart or uprate already meets the test | Loan and power announcements alone leave commercial status open |
@@ -484,3 +561,6 @@ The earlier challenge cases used different assumptions about AI, cost and market
 - **How much tritium does a deuterium-tritium plant hold?** It fixes the helium-3 by-product in section 7 and the fleet growth limit in section 2.3, and is awaiting calculation.
 - **Will lenders pool operating record across units of one design?** The central path assumes that evidence from a supported site can help a later project obtain financing.
 - **How much of the VHTR budget could be obtained under actual supply contracts?** The model currently has no supplier-backed prices.
+- **Does the p-¹¹B window survive synchrotron loss and transport?** Both models in section 2.6 omit synchrotron loss. One also omits transport.
+- **What neutron share does a p-¹¹B plant produce once ¹¹B(α,n)¹⁴N is counted?** Only the ¹¹B(p,n)¹¹C channel, at about 10⁻⁵, was found in a source read here.
+- **Where between the two D-D cases in section 2.6 would a self-supplied D-³He plant run?** Helion states it will burn deuterium, tritium and helium-3 throughout. The tritium it holds and the neutron share it accepts await its fuel balance.

@@ -14,7 +14,7 @@ It did not start that way. It began as a scheme to produce helium-3 by photodisi
 
 Ranked by confidence that the work is worth doing:
 
-1. **AI-driven coherent beam alignment.** An unsolved problem at scale and valuable to any coherent array. The current proof of concept covers the simulator, synthetic training set, trained network and bill of materials. The bench hardware specification is retained for reference and comes in under the $20k cap.
+1. **AI-driven coherent beam alignment.** An unsolved problem at scale and valuable to any coherent array. The plan is to build a simulator, generate a synthetic training set and train a network to estimate beam phases. The bill of materials still needs finalising. The reference bench estimate comes in under the $20k cap.
 2. **A high-flux quasi-monochromatic gamma source** driven by a fibre-laser-driven wakefield stage.
 3. **Independently checking the published ⁴He(γ,n)³He cross-section spread.** At 26.5 MeV the cited laser-Compton active-target central values differ by 2.26 / 0.8 = 2.825; a new measurement would need to state how it checks the existing data.
 4. **Helium-3 production.** Not by this route.
@@ -189,7 +189,7 @@ One set of figures, so sections 10 and 11 cannot tell different stories.
 |---|---|---|
 | Historical US He-3 allocation price | $1,000/L in 2011 for commercial and nonfederal customers | [GAO, table 3](https://www.gao.gov/assets/gao-11-472.pdf#page=19). About $7,400/g at the [assumed gas conditions](10-economics.md). Current price unknown. |
 | Electricity sale scenario | $50/MWh, 47 MW(e), 90% capacity factor | Revenue illustration in [section 11](11-alternative-routes.md), independent of the VHTR cost cases |
-| Reference proof-of-concept bench | **$16,700** hardware | [Section 08](08-proof-of-concept.md) includes the piezo stage. The current study is software only. |
+| Reference proof-of-concept bench | **$16,700** hardware | The estimate in [section 08](08-proof-of-concept.md) includes the piezo stage. The bill of materials remains open and the study excludes hardware purchases. |
 | Stage 3 facility | $19-43M hosted, $27-68M standalone | [Section 09](09-roadmap.md) includes personnel and the wakefield stage. The conventional accelerator alternative is excluded. |
 | Lunar regolith grade assumption | 4-10 ppb by mass | **100-250 t of regolith per gram** at full recovery |
 
@@ -390,7 +390,8 @@ The figures that close the production question at fusion-fuel scale, from [15-ki
 | Mission band tested | **3 to 30 kg/yr** | fuels 33 to 333 MW(e) of D-³He plant |
 | Tritium decay constant | **0.0563 /yr** | from ln2 over the 12.32 yr half-life; nuclear data |
 | Mean tritium holding time | **17.8 yr** | the reciprocal of the decay constant |
-| Tritium held at the mission floor | **53.4 kg** | at 3 kg/yr. ITER's whole site licence is about 4 kg |
+| Cumulative helium-3 recovery at 1% capture | **23.5% after 10 yr**, **39.9% after 20 yr** | Fraction of the cumulative yield if decay were instantaneous, from the rounded masses in [section 11](11-alternative-routes.md) §2.3 |
+| Tritium held at the mission floor | **53.4 kg** | At 3 kg/yr. For scale, the [ITER safety FAQ](https://www.iter.org/faqs?thematic=75) gives a prospective site maximum of 4 kg. It does not establish a licence condition. |
 | D-D fusion power for the mission floor | **22.2 MW** | at a gain equivalent to Q(D-T) of 17.5, so circular |
 | ⁶Li(p,α)³He beam cost | **10.6 GeV per atom** | thick-target yield near 10⁻⁴; 32 GW for 3 kg/yr |
 | World helium stream processed for 3 kg/yr | **14%** | at a 10⁻⁶ helium-3 abundance; over 100% at 10⁻⁷ |
@@ -401,7 +402,7 @@ Tritium held in kg is the helium-3 production rate in kg/yr multiplied by 17.8, 
 
 ## 16. Hafnium isomer propulsion
 
-The figures that close the hafnium-178m2 rocket, a considered idea recorded as disproved in [16-hafnium-isomer-propulsion](16-hafnium-isomer-propulsion.md). The isomer data are nuclear data; the rest is arithmetic on them.
+The figures that close the hafnium-178m2 rocket, a considered idea recorded as disproved in [16-hafnium-isomer-propulsion](16-hafnium-isomer-propulsion.md). The hafnium estimates use the isomer data below. The XE-Prime figure comes from NASA's test history.
 
 | Quantity | Canonical value | Note |
 |---|---|---|
@@ -411,11 +412,12 @@ The figures that close the hafnium-178m2 rocket, a considered idea recorded as d
 | Natural line width | **4.66 × 10⁻²⁵ eV** | from the 31 yr half-life; why stimulated emission fails |
 | Fraction of rest mass released | **1.476 × 10⁻⁵** | 2.446 MeV over 1.6575 × 10⁵ MeV |
 | **Specific impulse, ideal directed photon exhaust** | **451 s** | 4,425 m/s effective exhaust velocity |
+| Specific impulse, NERVA XE-Prime | **710 s** | Overall at rated conditions for the ground-test engine, [NASA test history, PDF page 123](https://ntrs.nasa.gov/api/citations/19920005899/downloads/19920005899.pdf#page=123) |
 | Thrust advantage of matter at 10 km/s over photons | **6.0 × 10⁴** | 2c/v at equal exhaust power |
 | Spontaneous decay power | **0.939 W/g** | calculated from the stated isomer mass and half-life |
 | Radioisotope thermal rocket thrust | **0.23 N/kg** | per kilogram of isomer, at an assumed 8 km/s exhaust speed and 100% conversion |
 
-**The idea fails three times over**: the array cannot charge the isomer, the release cannot be triggered or directed, and an ideal photon exhaust has a low effective exhaust velocity. Section 16 does not provide a matched comparison with chemical engines. The version that works in principle absorbs the gammas in hydrogen, needs no trigger, and is beaten by a fission reactor doing the same job.
+**The idea fails three times over** because the array cannot charge the isomer, the release cannot be triggered or directed, and an ideal photon exhaust has a low effective exhaust velocity. Section 16 does not provide a matched comparison with chemical engines. The version that works in principle absorbs the gammas in hydrogen and needs no trigger. Fission heating remains preferable because the isomer is unavailable in quantity. The XE-Prime engine rating alone cannot establish how the two vehicles would perform.
 
 ## 17. Sections
 
@@ -429,7 +431,7 @@ The figures that close the hafnium-178m2 rocket, a considered idea recorded as d
 | 05 | [Gamma Source](05-gamma-source.md) | Wakefield acceleration and inverse Compton scattering |
 | 06 | [Target and Capture](06-target-and-capture.md) | Helium-4 target, product separation, neutron handling |
 | 07 | [AI Control](07-ai-control.md) | Alignment as a learning problem; pairwise sampling at full scale |
-| 08 | [Proof of Concept](08-proof-of-concept.md) | Simulator, synthetic training set, trained network and bill of materials. The bench specification and test criteria are retained for reference. |
+| 08 | [Proof of Concept](08-proof-of-concept.md) | Planned simulation and training, unfinished bill of materials. The bench specification and test criteria are retained for reference. |
 | 09 | [Roadmap](09-roadmap.md) | Reference staged path and the decision gate |
 | 10 | [Economics](10-economics.md) | Budget, cost per gram, the gamma-source framing |
 | 11 | [Alternative Routes](11-alternative-routes.md) | Li-6 breeding, VHTR coupling, spallation, lunar regolith |

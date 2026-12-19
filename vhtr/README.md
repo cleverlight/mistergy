@@ -45,7 +45,7 @@ A thumbnail of every sheet in [`diagrams/`](diagrams/). Each image links to the 
 | 11 | [Siting](design/11-siting.md) | Draft | Below-grade installation, civil layout, refuelling access, multi-unit sites |
 | 12 | [Economics](design/12-economics.md) | Draft | Capital, fuel and operating cost assumptions, LCOE scenarios and sensitivities |
 | — | [References](references.md) | Draft | Prior programmes, standards, key papers |
-| — | [Literature review summary](../docstech/reports/literature-frontier/summary.md) | Research | Evidence review for fuel, graphite, neutronics, coolant and materials |
+| - | [Literature review summary](../docstech/reports/literature-frontier/summary.md) | Research | Evidence review for fuel, graphite, neutronics, coolant and materials |
 
 ## Key Decisions Made
 
@@ -59,15 +59,15 @@ A thumbnail of every sheet in [`diagrams/`](diagrams/). Each image links to the 
 | Fuel enrichment | LEU < 5% ²³⁵U |
 | Fuel management | 6–10 batch, 12-month cycle, target 80–100 GWd/tHM |
 | Precooler | Air-cooled baseline; hot-climate bolt-on module |
-| RCCS | Air-cooled passive natural convection; ~20 m chimney height |
+| RCCS | Natural draught proposed over a nominal ~20 m vertical span. [Effective stack height and capacity await calculation](design/07-safety.md#chimney-height-and-siting). |
 | Installation | Below-grade; ~12 m cavity, ~8 m above-grade building |
 | Hydrogen | HTE/SOEC electrical secondary |
 
 ## Relationship to the He-3 programme
 
-The [He-3 programme](../he3/README.md) assesses routes to producing helium-3. Its conclusion is that the strongest available route is neutron irradiation of lithium-6 to breed tritium, which decays to helium-3 - and that a reactor of roughly this size is the natural host for it. That is a live tension with this design rather than a settled feature of it: section 06 currently specifies **low-lithium graphite** precisely to suppress tritium generation, on the grounds that tritium is a permeation and contamination problem in a helium circuit. Breeding helium-3 on purpose means putting lithium back, in a separable irradiation target rather than in the moderator, and accepting the tritium handling that follows.
+The [He-3 programme](../he3/README.md) favoured irradiating lithium-6 targets in a reactor of roughly this size over laser production before it closed its production mission. The resulting tritium decays to helium-3. [Section 06](design/06-materials.md#specification-low-lithium-nuclear-grade) proposes low-lithium graphite to limit one contribution to tritium production. Its share of the total is unknown.
 
-Nothing in the sections below has been changed to accommodate this. The estimate, the neutron budget it would consume and the argument for keeping the moderator lithium-free are in [`../he3/design/11-alternative-routes.md`](../he3/design/11-alternative-routes.md).
+The [He-3 comparison](../he3/design/11-alternative-routes.md) keeps the proposed graphite limit and assesses separate lithium targets, their neutron demand and the additional tritium handling they would require. These targets are outside the present VHTR design.
 
 ## Design Heritage
 

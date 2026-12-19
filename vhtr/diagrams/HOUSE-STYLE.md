@@ -97,6 +97,8 @@ Do not use `system-ui` or `-apple-system` — they resolve to different faces on
 
 Minimum size anywhere: **8.5**. Nothing below that.
 
+Keep the full temperature label in the headline strip and the full shutdown heading on the cutaway. If either crosses a frame or accent strip at its natural width, apply `scale(0.76,1)` about the text anchor. Leave the value, font size and panel geometry unchanged. Check both orientations at twice the sheet width for clear space on both sides.
+
 ## 4. Terminology — canonical strings
 
 Use exactly these. They are what the design documents use.
@@ -111,7 +113,6 @@ Use exactly these. They are what the design documents use.
 | TPMS gyroid *(first use)* → gyroid | TPMS alone, gyroid TPMS |
 | pre-cast concrete | precast concrete |
 | RCCS *(expand once per sheet as* Reactor Cavity Cooling System *)* | RCCS unexpanded |
-| walk-away safe | walkaway safe, walk away safe |
 | direct Brayton | direct-Brayton, open Brayton |
 | SiC/SiC CMC blisk | ceramic blisk, CMC blisk |
 | TRISO particle | TRISO fuel particle |

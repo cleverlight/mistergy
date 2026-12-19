@@ -123,8 +123,8 @@ The proposed TPMS geometry is one candidate for addressing heat transfer and pre
 
 Published TPMS studies report geometry-specific results, which cannot be transferred directly to this fuel block. The design has not established the following proposed comparison:
 
-- Nusselt number 20–40% higher than a circular tube at the same Reynolds number
-- Colburn j-factor / friction factor ratio 15–30% better than circular tubes
+- Nusselt number 20-40% higher than a circular tube at the same Reynolds number
+- Colburn j-factor / friction factor ratio 15-30% better than circular tubes
 
 Flow redirection and mixing are proposed mechanisms. The resulting heat transfer and pressure loss depend on the exact geometry, surface condition, Reynolds number and fluid properties.
 
@@ -210,15 +210,17 @@ This constant-input, graphite-only estimate is not a transient calculation. It n
 
 ### RCCS Heat Removal in DLOFC
 
-The passive RCCS removes heat by three mechanisms operating simultaneously:
+The proposed RCCS has several coupled heat-transfer paths. Heat transferred from the vessel to the liner still has to reach the environment.
 
-1. **Thermal radiation** from reactor vessel outer surface to cavity liner:
+1. **Thermal radiation from the reactor vessel to the cavity liner.** For illustration, assume a vessel surface at 500 °C (773 K), a liner at 200 °C (473 K), effective emissivity 0.85 and radiating area 200 m². Using the [Stefan-Boltzmann constant](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf) rounded to 5.67 × 10⁻⁸ W/(m²·K⁴) gives
    ```
-   Q_rad = σ × ε_eff × A_vessel × (T_vessel⁴ − T_liner⁴)
+   q_rad = σ × ε_eff × (T_vessel⁴ − T_liner⁴)
+         = 5.67 × 10⁻⁸ × 0.85 × (773⁴ − 473⁴) W/m² ≈ 14.8 kW/m²
+   Q_rad = q_rad × A_vessel ≈ 14.8 kW/m² × 200 m² = 2,960 kW ≈ 2.96 MW
    ```
-   With vessel outer wall at ~500°C (773K) and liner at ~200°C (473K), emissivity 0.85: Q_rad ≈ 5.67×10⁻⁸ × 0.85 × A × (773⁴ − 473⁴) ≈ 12,000 × A W/m² For a vessel outer surface area of ~200 m²: Q_rad ≈ 2.4 MW
+   This illustrates net radiation across the gap at fixed temperatures. It gives no estimate of RCCS heat rejection to air.
 
-2. **Natural convection** in the RCCS air annulus — rises with temperature difference and chimney height (20 m effective chimney, see §07 and §11)
+2. **Natural convection in the RCCS air annulus.** The proposed layout spans about 20 m from the cavity floor to the exhaust. Effective stack height and airflow remain to be calculated (see [§07](07-safety.md) and [§11](11-siting.md)).
 
 3. **Conduction** through the vessel wall — limited by graphite thermal resistance
 

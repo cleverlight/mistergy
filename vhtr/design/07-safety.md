@@ -8,15 +8,15 @@ The concept identifies several potential barriers. Their independence, performan
 
 The five barriers, from innermost to outermost:
 
-1. **UO₂ fuel kernel** — may retain some fission products, depending on species and conditions
-2. **TRISO coatings** — intended fission-product barriers; release depends on fuel design, isotope, irradiation and heating conditions
-3. **Graphite fuel element matrix** — may retain or delay transport of some released species
-4. **Helium pressure boundary** — proposed pressure boundary for the primary circuit
-5. **Confinement building** — proposed outer structure; leakage, filtration and pressure functions are not specified
+1. **UO₂ fuel kernel** - may retain some fission products, depending on species and conditions
+2. **TRISO coatings** - intended fission-product barriers; release depends on fuel design, isotope, irradiation and heating conditions
+3. **Graphite fuel element matrix** - may retain or delay transport of some released species
+4. **Helium pressure boundary** - proposed pressure boundary for the primary circuit
+5. **Confinement building** - proposed outer structure; leakage, filtration and pressure functions are not specified
 
 This is not yet a safety case or a demonstration of NRC functional containment. No release fraction, barrier independence, accident source term or public consequence analysis is available for this design. AGR-2 safety tests reported isotope- and kernel-dependent release, including caesium release from UO₂ particles with SiC failure at 1,600 °C; the result cannot be reduced to a universal retention percentage. See the [AGR-2 test report](https://doi.org/10.1016/j.nucengdes.2017.08.006).
 
-## Walk-Away Safety Criterion
+## Accident Analysis Objectives
 
 **Design objective:** analyse defined accident scenarios, calculate fuel temperatures and radionuclide releases, and identify required operator actions, active systems, external power and mission time. No acceptance limit or no-action safety case has been established.
 
@@ -50,7 +50,7 @@ The proposed heat path uses conduction, radiation and natural convection. Its ca
   RISER DUCTS → ATMOSPHERE
 ```
 
-Ambient air enters the RCCS at low-level inlets around the base of the reactor cavity. It rises through the annular gap between the reactor vessel outer surface and the cavity liner, heating as it goes. The hot air exits via riser ducts to atmosphere at the top — the chimney effect. No moving parts anywhere in this path.
+In the proposed circuit, ambient air enters through louvres at grade, warms as it rises between the reactor vessel and the cavity liner, and leaves through riser ducts at roof level. The design relies on natural draught. The need for dampers and isolation remains open (see [§11](11-siting.md#rccs-air-circuit)).
 
 ### Chimney Height and Siting
 
@@ -135,7 +135,7 @@ The building's barrier role, pressure capability, leakage limit, filtration and 
 ## Open Questions
 
 - [ ] RCCS annular gap dimensions and liner coating specification
-- [ ] Below-grade depth: optimise chimney height vs. civil construction cost
+- [ ] How does below-grade depth affect the nominal vertical span and civil construction cost? The effective stack height still needs to be calculated.
 - [ ] DLOFC peak fuel temperature calculation (requires §04 neutronics + §05 T-H)
 - [ ] Air ingress accident analysis: oxidation kinetics and structural graphite margin
 - [ ] Confinement leakage rate specification and filtered vent design

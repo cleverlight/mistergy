@@ -63,7 +63,7 @@ Tritium and helium-3 have the same molar mass to four figures, 3.016 g/mol, so t
 |---|---|---|
 | 12 g/yr (the repository's best route) | 0.21 kg | illustrative steady-state inventory |
 | 60 g/yr (the same route at its 5% capture case) | 1.1 kg | illustrative steady-state inventory |
-| **3 kg/yr (mission floor)** | **53.4 kg** | illustrative steady-state inventory; no licensing comparison asserted |
+| **3 kg/yr (mission floor)** | **53.4 kg** | For scale, ITER gives a prospective site maximum of 4 kg |
 | 30 kg/yr (mission ceiling) | 534 kg | illustrative steady-state inventory; licensing status is jurisdiction- and design-specific |
 
 The arithmetic for the floor:
@@ -72,12 +72,14 @@ The arithmetic for the floor:
   53.4 kg = 3 kg/yr × 17.8 yr
 ```
 
-**This is a material design constraint on family A.** It scales in exact proportion to production: a design that doubles its helium-3 output doubles the steady-state tritium inventory. This calculation does not establish a regulatory limit or determine whether any specific facility could be licensed.
+The [ITER safety FAQ](https://www.iter.org/faqs?thematic=75) says the French safety authorities will set the maximum tritium inventory for the whole site at no more than 4 kg. The FAQ gives a prospective ceiling and does not establish a licence condition.
+
+**The inventory is a material design constraint on family A.** A design that doubles its helium-3 output doubles the steady-state tritium inventory. This calculation does not establish a regulatory limit or determine whether any specific facility could be licensed.
 
 Two consequences follow that are easy to miss:
 
-- **The hazard cannot be moved off the site by ageing the tritium elsewhere.** Wherever the tritium ages, that place holds 53 kg, and that place is the one producing the helium-3. Splitting breeding from ageing relocates the licence; it does not shrink it.
-- **The 17.8 yr holding time is also a ramp.** A plant started today delivers 23.5% of its nameplate rate at year ten and 40.0% at year twenty ([11-alternative-routes](11-alternative-routes.md) §2.3). Adding a decade of licensing and construction puts the first meaningful inventory beyond 2050.
+- **Ageing the tritium elsewhere moves the inventory without reducing it.** At the mission floor the ageing facility still holds 53.4 kg at equilibrium. Its licensing requirements would depend on the site and design.
+- **Decay delays recovery.** At 1% capture, the [section 11](11-alternative-routes.md) §2.3 table compares the helium-3 accumulated since start-up with the amount available if tritium decayed immediately. Its rounded masses give 28.2 g / 120 g = 23.5% after 10 yr and 95.8 g / 240 g ≈ 39.9% after 20 yr. These fractions describe cumulative yield. The production rate at each date is a separate quantity.
 
 ### 3.3 No machine architecture escapes it, hybrids included
 
@@ -238,5 +240,4 @@ The lithium-6 route remains what [11-alternative-routes](11-alternative-routes.m
 - [ ] **The proton mass stopping power in §6 is a round 100 MeV cm²/g rather than a tabulated value.** A stopping-power table for lithium at 0.5 to 3 MeV would replace both it and the single-energy treatment, which ignores the cross-section's variation over the slowing-down range.
 - [ ] **The helium-3 abundance in natural helium is the number that decides whether §7 has a route at all**, and it is quoted across the order of magnitude that decides it. Abundances are measured per field and vary with the radiogenic helium-4 fraction, so a single world figure may not be the right form for the question.
 - [ ] **The D-T to D-D power density ratio in §5 is evaluated at a single temperature.** A real comparison optimises each reaction over its own temperature profile and confinement, and 175 is an estimate of the penalty rather than a calculated one.
-- [ ] **The ITER site tritium inventory used for comparison in [00-summary](00-summary.md) §15 is quoted from memory at about 4 kg and has not been verified against a licensing document.** It carries no derivation in this repository, and the §3.2 comparison column should name a source or drop the comparison.
 - [ ] **Nothing here establishes what cryogenic helium isotope separation actually costs** at the scale §7 needs. That number, not the physics, is what decides the only surviving route, and it is outside this repository's competence as currently written.

@@ -31,7 +31,7 @@ Moisture, oxygen and carbon dioxide can react with hot graphite. Reaction rates 
 
 ### Helium Purification System
 
-The design assumes a continuous slip-stream purification loop processing ~1–5% of the primary helium flow. Required flow, operating pressure, regeneration and return conditions need a mass-balance and component design.
+The design assumes a continuous slip-stream purification loop processing ~1-5% of the primary helium flow. Required flow, operating pressure, regeneration and return conditions need a mass-balance and component design.
 
 ```
   PRIMARY CIRCUIT (4 MPa, up to 950 °C)
@@ -43,11 +43,11 @@ The design assumes a continuous slip-stream purification loop processing ~1–5%
 
 **Purification train stages, in order:**
 
-1. **Cooler** — reduces slip-stream temperature; condensation depends on pressure, impurity partial pressure and outlet temperature
+1. **Cooler** - reduces slip-stream temperature; condensation depends on pressure, impurity partial pressure and outlet temperature
 2. **Catalytic oxidiser** — converts CO, H₂, and hydrocarbons to CO₂ and H₂O over a Pd/Al₂O₃ catalyst
 3. **Molecular sieve dryer** — adsorbs H₂O and CO₂ (regenerable)
 4. **Activated charcoal trap (ambient)** — removes heavy hydrocarbons
-5. **Cryogenic charcoal trap** — candidate capture stage for specified impurities; capture fractions and breakthrough capacity are unverified
+5. **Cryogenic charcoal trap** - candidate capture stage for specified impurities; capture fractions and breakthrough capacity are unverified
 6. **Return to circuit** — purified helium at circuit pressure
 
 Regeneration, off-gas handling, shielding, hold-up and release controls require a design basis. Ar-41 activity decreases by decay, but storage time and release criteria have not been specified.
@@ -85,7 +85,7 @@ Supply availability and achievable impurity levels require dated supplier quotat
 
 Because the turbomachine is inside the primary helium circuit (direct Brayton), every component wetted by helium must be compatible with the purity requirements:
 
-- **Bearing system** — selection depends on turbomachine layout, loads, contamination controls and safety analysis; no bearing type is established as mandatory.
+- **Bearing system** - selection depends on turbomachine layout, loads, contamination controls and safety analysis; no bearing type is established as mandatory.
 - **Shaft seals** — labyrinth seals with a purified helium buffer gas seal prevent leakage both inward (air) and outward (radioactive helium) without introducing a seal fluid.
 - **Ceramic blisk surface** — SiC has negligible outgassing at operating temperatures in helium. No surface treatment or coating required.
 - **No lubricants, adhesives, or polymers** in the primary circuit — all materials are metals, ceramics, or carbon-based materials specifically qualified for helium service.

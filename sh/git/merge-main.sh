@@ -1,18 +1,11 @@
 #!/usr/bin/env bash
-# merge staging -> main. this is the whole deployment for this repository.
+# With no arguments, fetch all remotes, fast-forward local main to local staging
+# in place and push main to origin. If the branches diverge, stop and investigate
+# without forcing the update. This repository has no app or database to check.
 #
-# every other project in the workspace gates this script on something before it advances the ref: a
-# staging healthcheck (a deployed app that can be unhealthy) and, where the project owns a database,
-# a `prisma migrate deploy` against prod. mistergy has neither. there is no app, no database, no
-# build and nothing deployed - it is markdown and SVG - so the script is the shared core alone and
-# the absence of those gates is correct rather than an omission to be filled in later.
-#
-# main MUST stay a fast-forward of staging - the ref update below fast-forwards main to staging in
-# place and can never create a merge commit or prompt for a message. if it aborts with a non-fast-
-# forward rejection, main has diverged (it carries a commit staging lacks, e.g. an old merge commit
-# or a direct push); realign once with:
-#   git checkout main && git reset --hard origin/staging && git push --force-with-lease origin main && git checkout staging
-# then re-run. never "fix" a non-ff by forcing the update.
+# --help or -h prints usage. --dry-run describes the operations. Both exit 0
+# without calling Git. Any unknown argument, even after a valid option, causes
+# the script to exit 1 before printing a preview or calling Git.
 set -euo pipefail
 
 SOURCE_ENV="staging"

@@ -44,7 +44,7 @@ Key properties that make TPMS compelling here:
 | Mathematically defined | Exactly reproducible; parameterisable for computational optimisation |
 | Additive-manufacture-native | Cannot be drilled or conventionally machined; requires additive fabrication — which we already need for this design |
 
-The **gyroid** is a candidate TPMS geometry. Its mathematical connectivity does not establish manufacturability in nuclear graphite or performance in this fuel block. Published heat-exchanger results are geometry-specific; the proposed 30–50% surface-area comparison is not verified for this design and is withdrawn.
+The **gyroid** is a candidate TPMS geometry. Its mathematical connectivity does not establish manufacturability in nuclear graphite or performance in this fuel block. Published heat-exchanger results are geometry-specific; the proposed 30-50% surface-area comparison is not verified for this design and is withdrawn.
 
 ```
   Conventional prismatic block:     TPMS gyroid block:

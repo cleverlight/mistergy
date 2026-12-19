@@ -63,9 +63,30 @@ function resolveMarkdownTarget(source: string, target: string): string | null {
         : null;
 }
 
+function location(link: Link): string {
+    return `${link.file}:${link.line} -> ${link.target}`;
+}
+
+function brokenHeadingLinks(links: Link[]): string[] {
+    return links.filter((link) => {
+        const hash = link.target.indexOf('#');
+        if (hash === -1 || hash === link.target.length - 1) return false;
+        const resolved = resolveMarkdownTarget(link.file, link.target);
+        if (resolved === null || !fs.existsSync(resolved)) return true;
+        if (!resolved.endsWith('.md')) return false;
+        let fragment: string;
+        try {
+            fragment = decodeURIComponent(link.target.slice(hash + 1));
+        } catch (error) {
+            if (error instanceof URIError) return true;
+            throw error;
+        }
+        return !headingSlugs(resolved).has(fragment.toLowerCase());
+    }).map(location);
+}
+
 function checkLinks(files: string[], minimum: number): void {
     const links = collectLinks(files).filter((link) => !/^(https?:|mailto:)/i.test(link.target));
-    const location = (link: Link) => `${link.file}:${link.line} -> ${link.target}`;
 
     it('discovers the expected document set', () => {
         assert.ok(links.length > minimum, `only ${links.length} local links found`);
@@ -84,14 +105,7 @@ function checkLinks(files: string[], minimum: number): void {
     });
 
     it('resolves cross-document and in-page heading anchors', () => {
-        const broken = links.filter((link) => {
-            const fragment = link.target.split('#')[1];
-            if (!fragment) return false;
-            const resolved = resolveMarkdownTarget(link.file, link.target);
-            return resolved === null || !fs.existsSync(resolved) ||
-                (resolved.endsWith('.md') && !headingSlugs(resolved).has(decodeURIComponent(fragment).toLowerCase()));
-        });
-        assert.deepEqual(broken.map(location), []);
+        assert.deepEqual(brokenHeadingLinks(links), []);
     });
 }
 
@@ -114,5 +128,24 @@ describe('link resolution', () => {
         const sourcePath = path.join(REPO_ROOT, source);
         assert.equal(resolveMarkdownTarget(source, '#missing-heading'), sourcePath);
         assert.equal(headingSlugs(sourcePath).has('missing-heading'), false);
+    });
+
+    it('accepts encoded heading anchors in the current file and across documents', () => {
+        assert.deepEqual(brokenHeadingLinks([
+            { file: source, line: 2, target: '#how%2Dthe-evidence-was-checked' },
+            { file: source, line: 3, target: '../../../AGENTS.md#%56erification' },
+        ]), []);
+    });
+
+    it('reports each malformed heading escape with its location and continues checking', () => {
+        assert.deepEqual(brokenHeadingLinks([
+            { file: source, line: 4, target: '#bad%zz' },
+            { file: source, line: 5, target: '../../../AGENTS.md#%E2%82' },
+            { file: source, line: 6, target: '#missing-heading' },
+        ]), [
+            `${source}:4 -> #bad%zz`,
+            `${source}:5 -> ../../../AGENTS.md#%E2%82`,
+            `${source}:6 -> #missing-heading`,
+        ]);
     });
 });

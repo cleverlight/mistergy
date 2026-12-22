@@ -2,7 +2,15 @@
 >
 > This is the originating concept note for the He-3 programme, as written before the feasibility assessment. It is kept because the design set repeatedly says "the concept note claimed X", and those corrections should be checkable against the actual source rather than against a paraphrase of it.
 >
-> **Do not treat anything below as current.** Three of its figures are wrong and are corrected in [`design/00-summary.md`](design/00-summary.md): the photodisintegration threshold (19.8 MeV is the proton channel, which makes tritium; the helium-3 channel is 20.578 MeV), the peak cross-section (~1.3 mb, not 8 mb), and the focal intensity (1.3 × 10²² W/cm², not 10²⁴). Its central mechanism, multi-photon absorption of ten 2.35 MeV photons, does not work at all, for the reasons set out in [`design/03-feasibility.md`](design/03-feasibility.md).
+> **Do not treat anything below as current.** The [design summary](design/00-summary.md) corrects three figures in the note.
+>
+> | Concept note | Correction |
+> |---|---|
+> | 19.8 MeV threshold | This approximates the proton separation energy (19.814 MeV) for the channel that produces tritium. The helium-3 channel has a neutron separation energy of 20.578 MeV. Recoil raises the stationary-target photon threshold to about 20.635 MeV. |
+> | 8 mb peak cross-section | Measured (γ,n) central values at 26.5 MeV span 0.8 mb to 2.26 mb. The rate tables use 1.3 mb as a working assumption within that spread. |
+> | 10²⁴ W/cm² focal intensity | The 100-channel calculation gives 1.3 × 10²² W/cm². |
+>
+> The [feasibility assessment](design/03-feasibility.md) explains why the note's proposed mechanism, multi-photon absorption of ten 2.35 MeV photons, cannot work.
 >
 > Its live content - the array architecture, the AI alignment approach, the proof-of-concept bench, the budgets and the roadmap - has been restructured into [`design/`](design/) and is maintained there. Edit those, never this.
 

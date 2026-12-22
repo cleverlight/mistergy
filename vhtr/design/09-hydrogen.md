@@ -2,30 +2,30 @@
 
 ## Architecture Decision: HTE as Electrical Secondary
 
-Hydrogen production is a **secondary capability**, not a primary mission. The reactor and Brayton cycle are designed for electricity. Hydrogen is produced by diverting generator output to electrolyzer modules when hydrogen demand exists; otherwise the full output goes to the grid. The nuclear island is identical in both operating modes.
+Hydrogen production is a **secondary capability**. The reactor and Brayton cycle are designed for electricity. The baseline diverts generator output to electrolysis when hydrogen demand exists and sends the full output to the grid otherwise. Precooler heat recovery is a separate option.
 
 **Why not sulfur–iodine (S–I) thermochemical cycle:** S–I requires delivering ~850 °C heat to a corrosive acid process plant via an intermediate heat exchanger. We eliminated the IHX precisely because it adds a high-temperature, high-complexity component. Adding it back in for hydrogen contradicts the design philosophy. S–I also operates at much lower technology readiness than SOEC. It is not pursued further here.
 
 ## High-Temperature Electrolysis (HTE)
 
-Solid oxide electrolyzer cells (SOECs) split steam into hydrogen and oxygen electrochemically at elevated temperature:
+Solid oxide electrolyser cells (SOECs) split steam into hydrogen and oxygen electrochemically at elevated temperature:
 
 ```
 H₂O  →  H₂  +  ½O₂        (at 700–900 °C, electrically driven)
 ```
 
-DOE's 2022 status values for high-temperature electrolyzer systems are 38 kWh/kg H₂ electrical input and 47 kWh/kg H₂ total energy input, including heat. The 2026 targets are 36 kWh/kg electrical and 44 kWh/kg total. These are technology status and targets, not guaranteed plant performance. This concept has no selected electrolyzer or heat integration design. See [DOE technical targets](https://www.energy.gov/cmei/fuels/technical-targets-high-temperature-electrolysis).
+DOE's 2022 status values for high-temperature electrolyser systems are 38 kWh/kg H₂ electrical input and 47 kWh/kg H₂ total energy input, including heat. The 2026 targets are 36 kWh/kg electrical and 44 kWh/kg total. These are technology status and targets, not guaranteed plant performance. This concept has no selected electrolyser or heat integration design. See [DOE technical targets](https://www.energy.gov/cmei/fuels/technical-targets-high-temperature-electrolysis).
 
 ## Integration with the Brayton Cycle
 
-The nuclear island requires **no modification** for hydrogen mode. The integration points are all on the conventional side:
+The design assumes that switching the electrical load alone leaves the nuclear island unchanged. The diagram excludes optional heat recovery.
 
 ```
   GENERATOR output
         │
         ├──── [electricity mode] ──── GRID
         │
-        └──── [hydrogen mode] ──────  ELECTROLYZER MODULES
+        └──── [hydrogen mode] ──────  ELECTROLYSER MODULES
                                             │
                                      Steam in, H₂ + O₂ out
 ```
@@ -34,23 +34,23 @@ The nuclear island requires **no modification** for hydrogen mode. The integrati
 
 The Brayton cycle precooler is modelled with helium entering at ~210-215 °C (see §05). The amount and temperature of recoverable heat are unverified. A heat exchanger could be assessed for feedwater preheating, subject to a heat balance and materials design.
 
-The required heat exchanger, process loop and effect on cycle output are not designed. Integration could affect the power conversion system and requires analysis.
+The heat exchanger and process loop remain undesigned. Integration could affect the power conversion system and requires analysis of the plant interfaces and the effect on cycle output.
 
 ```
   PRECOOLER  ──(He, ~210°C)──►  [water-side HX]  ──►  preheated feedwater to SOEC
 ```
 
-No efficiency benefit or cost has been estimated. Heat supply, feedwater conditions, parasitic power and the electrolyzer's thermal duty remain open.
+No efficiency benefit or cost has been estimated. Heat supply, feedwater conditions, parasitic power and the electrolyser's thermal duty remain open.
 
 ## Operating Modes
 
-| Mode | Generator output | Electrolyzer | Grid output |
+| Mode | Generator output | Electrolyser | Grid output |
 |---|---|---|---|
 | Full electricity | 100% | Off | 100% |
 | Full hydrogen | 100% | 100% of generation | 0% (or grid-import for parasitic loads) |
 | Split | Variable | Partial load | Remainder to grid |
 
-SOEC stacks are inherently modular — electrolyzer capacity is sized independently of the reactor and can be expanded by adding modules. The reactor operates at constant full power in all modes; the electrolyzer is the variable element.
+SOEC stacks are inherently modular — electrolyser capacity is sized independently of the reactor and can be expanded by adding modules. The reactor operates at constant full power in all modes; the electrolyser is the variable element.
 
 ## Hydrogen Output Estimate
 
@@ -82,7 +82,7 @@ SOEC technology is maturing rapidly. Key comparison:
 
 ## Open Questions
 
-- [ ] Electrolyzer capacity: size to absorb full generator output, or a fixed fraction?
+- [ ] Electrolyser capacity: size to absorb full generator output, or a fixed fraction?
 - [ ] Hydrogen storage: gaseous, liquefied, or direct pipeline connection to industrial user?
 - [ ] Precooler waste heat recovery: include in baseline or leave as a future option?
 

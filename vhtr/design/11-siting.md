@@ -15,9 +15,9 @@ The 20 m × 20 m × 20 m envelope spans **total installed height**, split betwee
 
 The cavity floor sits ~12 m below grade. The tallest above-grade element (RCCS exhaust stack or maintenance crane structure) reaches ~8 m. Total vertical span: 20 m.
 
-### What Below-Grade Gives for Free
+### What the Below-Grade Layout Still Needs to Demonstrate
 
-**RCCS geometry.** The nominal 20 m vertical span could contribute to natural draft. It is not a calculated effective stack height, and no analysis shows sufficient airflow or acceptable fuel temperature at the proposed decay-heat load.
+**RCCS geometry.** The nominal 20 m vertical span could contribute to natural draught. It is not a calculated effective stack height, and no analysis shows sufficient airflow or acceptable fuel temperature at the proposed decay-heat load.
 
 **Seismic response.** Soil-structure interaction may affect ground motion and structural loads. No site model or seismic analysis establishes isolation or reduced demand.
 
@@ -42,7 +42,7 @@ The below-grade cavity is constructed from **factory-produced pre-cast concrete 
 
 Each ring segment is assumed to be factory-cast with embedded rebar, lifting points and alignment keys. Assembly time and any comparison with cast-in-place construction have no project-specific basis and are withdrawn pending civil design and supplier quotations.
 
-No cost saving has been established for the precast cavity. Geotechnical work, groundwater control, liner, fire protection, seismic design and construction sequence are not costed.
+No cost saving has been established for the pre-cast cavity. Geotechnical work, groundwater control, liner, fire protection, seismic design and construction sequence are not costed.
 
 ## Above-Grade Surface Expression
 

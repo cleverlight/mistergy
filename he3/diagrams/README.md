@@ -30,7 +30,7 @@ The prose is weakest where the architecture is most easily misread, so the drawi
 - **The two-arm split and its femtosecond synchronisation** is a serious constraint that reads as a detail in text. Sheet B gives it a sheet, including the failure mode, which is silent.
 - **The energy chain.** The programme is lost in the conversion efficiencies rather than in any one component, and sheet C carries the losses end to end faster than [`../design/03-feasibility.md`](../design/03-feasibility.md) can. It also carries the inversion that makes the surviving mission work: read as a production line the chain fails by eleven orders, and read as an instrument the 10⁻⁴ stage is not a loss but the product.
 
-## What is not drawn yet
+## What is not drawn here
 
-- A sheet for the ⁶Li(p,α)³He proton route of [`../design/13-neutron-free-routes.md`](../design/13-neutron-free-routes.md), which is a different machine and would need its own architecture sheet if the channel decision goes that way.
+- The ⁶Li(p,α)³He proton route in [13-neutron-free-routes](../design/13-neutron-free-routes.md) would require a different machine. The production mission closed on 2026-09-11, retiring the channel choice without adopting that route.
 - The pairwise sensing graph of [`../design/07-ai-control.md`](../design/07-ai-control.md) §9. The two-tier topology, its 27 clusters and its 26 routed top-tier edges are the kind of structure that a drawing explains and a paragraph does not.

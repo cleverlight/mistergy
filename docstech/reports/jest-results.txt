@@ -1,70 +1,70 @@
 # Jest Test Results
 # Version: 0.0.18
-# Date: 2026-12-19T02:23:44Z
-# Command: pnpm run test-jest
-# Exit status: 0
-# Tree: 95f2d209f1b3 plus __tests__/{fixtures/dash-baseline.json,links.test.ts,structure.test.ts}, he3/{references.md,design/00,09,15,16}, landscape/timeline.md, vhtr/{README.md,design/00,01,03-10,diagrams/master-cutaway-section-portrait.svg}, docstech/users/cleverlight/todo.md (audit only) and docstech/reports/{jest-results,prod-ready-results}.txt
+# Date: 2026-12-22T10:45:41Z
+# Command: pnpm -C . run test-jest
+# Exit status: 0 (reused green run at 2026-12-22T10:45:41Z)
+# Tree: a1e52f9 plus the audit board, contributor guidance, chart check, He-3 index, summary, reaction table, feasibility, source, mission and architecture, and forecast
 # ---
-$ bash sh/run-checked.sh test-jest 'bash sh/test-jest.sh'
 ▶ dash glyphs
-  ✔ appear in no file that did not already carry them (0.866042ms)
-  ✔ have not increased in any file that already carried them (0.137076ms)
-  ✔ match the recorded baseline exactly, so it cannot go stale (0.187952ms)
-✔ dash glyphs (2.12695ms)
+  ✔ appear in no file that did not already carry them (1.358165ms)
+  ✔ have not increased in any file that already carried them (0.170327ms)
+  ✔ match the recorded baseline exactly, so it cannot go stale (0.235246ms)
+✔ dash glyphs (3.083504ms)
 ▶ British spelling
-  ✔ is used throughout the design documents (0.129625ms)
-✔ British spelling (0.248718ms)
+  ✔ is used throughout the design documents (0.146584ms)
+✔ British spelling (0.301989ms)
 ▶ design sections
-  ✔ exist in both programmes (0.211552ms)
-  ✔ close with an open-questions list (2.191685ms)
-  ✔ do not carry a stale entry in the open-questions exemption list (0.24756ms)
-  ✔ open with a level-one heading naming the section (2.502531ms)
-✔ design sections (5.412144ms)
+  ✔ exist in both programmes (0.250927ms)
+  ✔ close with an open-questions list (1.784599ms)
+  ✔ do not carry a stale entry in the open-questions exemption list (0.352327ms)
+  ✔ open with a level-one heading naming the section (2.60285ms)
+✔ design sections (5.396094ms)
 ▶ SVG diagrams
-  ✔ are well-formed XML (4.804723ms)
-  ✔ are committed as source with no generated companion (0.324561ms)
-✔ SVG diagrams (5.251823ms)
+  ✔ are well-formed XML (2.776313ms)
+  ✔ are committed as source with no generated companion (0.273585ms)
+✔ SVG diagrams (3.215838ms)
 ▶ relative links
-  ✔ discovers the expected document set (0.57256ms)
-  ✔ uses relative paths (0.736801ms)
-  ✔ resolves files inside this checkout (7.058273ms)
-  ✔ resolves cross-document and in-page heading anchors (10.516563ms)
-✔ relative links (19.917525ms)
+  ✔ discovers the expected document set (0.607499ms)
+  ✔ uses relative paths (0.68341ms)
+  ✔ resolves files inside this checkout (21.826707ms)
+  ✔ resolves cross-document and in-page heading anchors (10.463262ms)
+✔ relative links (34.691041ms)
 ▶ report links
-  ✔ discovers the expected document set (0.118728ms)
-  ✔ uses relative paths (0.180154ms)
-  ✔ resolves files inside this checkout (9.023893ms)
-  ✔ resolves cross-document and in-page heading anchors (36.418409ms)
-✔ report links (46.132562ms)
+  ✔ discovers the expected document set (0.117646ms)
+  ✔ uses relative paths (0.202626ms)
+  ✔ resolves files inside this checkout (20.493346ms)
+  ✔ resolves cross-document and in-page heading anchors (29.695479ms)
+✔ report links (50.877882ms)
 ▶ link resolution
-  ✔ preserves repeated hyphens in GitHub heading slugs (0.220501ms)
-  ✔ distinguishes the repository policy from a sibling file (0.161498ms)
-  ✔ uses the current file for fragment-only links (0.172959ms)
-  ✔ accepts encoded heading anchors in the current file and across documents (0.15144ms)
-  ✔ reports each malformed heading escape with its location and continues checking (0.233547ms)
-✔ link resolution (1.143765ms)
+  ✔ preserves repeated hyphens in GitHub heading slugs (0.258034ms)
+  ✔ distinguishes the repository policy from a sibling file (0.237621ms)
+  ✔ checks symbolic links against the real checkout before validating headings (1.208238ms)
+  ✔ uses the current file for fragment-only links (0.157179ms)
+  ✔ accepts encoded heading anchors in the current file and across documents (0.2159ms)
+  ✔ reports each malformed heading escape with its location and continues checking (0.214117ms)
+✔ link resolution (2.603244ms)
 ▶ number parsing
-  ✔ reads a scientific literal as one value rather than a multiplication (0.963336ms)
-  ✔ binds the exponent tighter than a preceding division (0.236225ms)
-  ✔ reads thousands separators (0.137723ms)
-  ✔ reads a plain exponent (0.142799ms)
-  ✔ derives tolerance from the last quoted significant digit (0.160954ms)
-✔ number parsing (3.383466ms)
+  ✔ reads a scientific literal as one value rather than a multiplication (0.837666ms)
+  ✔ binds the exponent tighter than a preceding division (0.173676ms)
+  ✔ reads thousands separators (0.086574ms)
+  ✔ reads a plain exponent (0.09804ms)
+  ✔ derives tolerance from the last quoted significant digit (0.118576ms)
+✔ number parsing (2.516612ms)
 ▶ unit handling
-  ✔ does not read the solidus in a unit as division (0.206188ms)
-  ✔ checks a product carrying units between its factors (0.163626ms)
-  ✔ strips bold markers around a stated result (0.181422ms)
-✔ unit handling (0.863236ms)
+  ✔ does not read the solidus in a unit as division (0.161952ms)
+  ✔ checks a product carrying units between its factors (0.101804ms)
+  ✔ strips bold markers around a stated result (0.126115ms)
+✔ unit handling (0.622419ms)
 ▶ detection
-  ✔ fails an arithmetic claim that is actually wrong (0.216243ms)
-  ✔ accepts a result rounded to the quoted precision (0.205247ms)
-  ✔ skips a symbolic line rather than guessing at it (0.106456ms)
-  ✔ skips a square root rather than reading half of it (0.066577ms)
-✔ detection (0.871915ms)
+  ✔ fails an arithmetic claim that is actually wrong (0.166561ms)
+  ✔ accepts a result rounded to the quoted precision (0.126741ms)
+  ✔ skips a symbolic line rather than guessing at it (0.070384ms)
+  ✔ skips a square root rather than reading half of it (0.041871ms)
+✔ detection (0.568226ms)
 ▶ the design documents
-  ✔ state arithmetic that checks out (0.085272ms)
-  ✔ are actually being read, so a parser regression cannot pass silently (0.065601ms)
-  ✔ reports arithmetic coverage for every section, including sections with zero matches (0.15991ms)
+  ✔ state arithmetic that checks out (0.054428ms)
+  ✔ are actually being read, so a parser regression cannot pass silently (0.061781ms)
+  ✔ reports arithmetic coverage for every section, including sections with zero matches (0.152069ms)
   ℹ vhtr/design/01-overview.md: 0
   ℹ vhtr/design/02-fuel.md: 0
   ℹ vhtr/design/03-core.md: 0
@@ -89,57 +89,60 @@ $ bash sh/run-checked.sh test-jest 'bash sh/test-jest.sh'
   ℹ he3/design/09-roadmap.md: 0
   ℹ he3/design/10-economics.md: 2
   ℹ he3/design/11-alternative-routes.md: 9
-  ℹ he3/design/12-intensity-limits.md: 15
+  ℹ he3/design/12-intensity-limits.md: 14
   ℹ he3/design/13-neutron-free-routes.md: 12
   ℹ he3/design/14-surviving-mission.md: 0
   ℹ he3/design/15-kilogram-scale-closure.md: 6
   ℹ he3/design/16-hafnium-isomer-propulsion.md: 11
   ℹ he3/design/00-summary.md: 12
   ℹ landscape/timeline.md: 51
-✔ the design documents (0.592868ms)
-✔ prints usage for both help flags before calling git (8.024678ms)
-✔ refuses unknown arguments even after a recognised option, before calling git (10.837626ms)
-✔ prints the fast-forward and push in a dry run without calling git (3.288247ms)
-✔ fetches remotes, fast-forwards main and pushes main in order on a bare invocation (8.68975ms)
+✔ the design documents (0.540759ms)
+✔ prints usage for both help flags before calling git (10.267495ms)
+✔ refuses unknown arguments even after a recognised option, before calling git (11.60211ms)
+✔ prints the fast-forward and push in a dry run without calling git (4.377357ms)
+✔ fetches remotes, fast-forwards main and pushes main in order on a bare invocation (12.31092ms)
 ▶ publication arithmetic
-  ✔ recomputes all VHTR LCOE scenarios from the economic summary inputs (2.518303ms)
-  ✔ reconciles hosted and standalone stage 3 component sums to both tables (1.570048ms)
-  ✔ keeps the optics comparison distinct for a beamlet, incoherent array and equal aperture (0.449077ms)
-  ✔ derives the canonical conditional shortfall from the target and annual rate (0.514447ms)
-  ✔ places every power bar endpoint and tick on the stated logarithmic SVG scale (0.480622ms)
-✔ publication arithmetic (6.682915ms)
+  ✔ recomputes all VHTR LCOE scenarios from the economic summary inputs (3.173678ms)
+  ✔ reconciles hosted and standalone stage 3 component sums to both tables (2.160587ms)
+  ✔ keeps the optics comparison distinct for a beamlet, incoherent array and equal aperture (0.507662ms)
+  ✔ derives the canonical conditional shortfall from the target and annual rate (0.592045ms)
+  ✔ checks both isotropic bremsstrahlung shortfalls against the annual target (1.171524ms)
+  ✔ pairs each He-3 production shortfall with its scenario in the verdict and mission summaries (1.490015ms)
+  ✔ keeps the obsolete production shortfall range out of He-3 Markdown (3.511276ms)
+  ✔ places every power bar endpoint and tick on the stated logarithmic SVG scale (1.129838ms)
+✔ publication arithmetic (15.474808ms)
 ▶ the vhtr programme
-  ✔ has the four documents the structure requires (1.739144ms)
-  ✔ has a diagrams directory (0.178439ms)
-  ✔ numbers its design sections contiguously from 01 (1.252032ms)
-  ✔ indexes every design section in its README (1.715521ms)
-  ✔ records the decisions that have been taken (0.382887ms)
-  ✔ names its summary as the canonical source of numbers (0.2808ms)
-✔ the vhtr programme (6.78865ms)
+  ✔ has the four documents the structure requires (1.606924ms)
+  ✔ has a diagrams directory (0.268343ms)
+  ✔ numbers its design sections contiguously from 01 (3.228909ms)
+  ✔ indexes every design section in its README (1.9294ms)
+  ✔ records the decisions that have been taken (0.477026ms)
+  ✔ names its summary as the canonical source of numbers (0.217475ms)
+✔ the vhtr programme (9.447234ms)
 ▶ the he3 programme
-  ✔ has the four documents the structure requires (0.233616ms)
-  ✔ has a diagrams directory (0.138732ms)
-  ✔ numbers its design sections contiguously from 01 (0.910965ms)
-  ✔ indexes every design section in its README (0.864307ms)
-  ✔ records the decisions that have been taken (0.131982ms)
-  ✔ names its summary as the canonical source of numbers (0.237137ms)
-✔ the he3 programme (2.906962ms)
+  ✔ has the four documents the structure requires (0.203608ms)
+  ✔ has a diagrams directory (0.368976ms)
+  ✔ numbers its design sections contiguously from 01 (1.523292ms)
+  ✔ indexes every design section in its README (1.336417ms)
+  ✔ records the decisions that have been taken (0.186306ms)
+  ✔ names its summary as the canonical source of numbers (0.331132ms)
+✔ the he3 programme (4.556142ms)
 ▶ the repository
-  ✔ documents both programmes in the root README (0.132676ms)
-  ✔ keeps the merge script the only executable it ships (2.876556ms)
-✔ the repository (3.121832ms)
+  ✔ documents both programmes in the root README (0.181036ms)
+  ✔ keeps the merge script the only executable it ships (3.885642ms)
+✔ the repository (4.227198ms)
 ▶ the he3 alignment decision
-  ✔ names the full-scale sensing architecture in every key-decision table (0.649981ms)
-✔ the he3 alignment decision (0.732592ms)
+  ✔ names the full-scale sensing architecture in every key-decision table (0.724541ms)
+✔ the he3 alignment decision (0.796733ms)
 ▶ the he3 price
-  ✔ identifies the dated US price and GAO source in each current summary chapter (0.548106ms)
-  ✔ does not carry the unsupported $1,000-2,000 per-litre range into current chapters (3.337098ms)
-✔ the he3 price (4.003828ms)
-ℹ tests 64
+  ✔ identifies the dated US price and GAO source in each current summary chapter (0.430842ms)
+  ✔ does not carry the unsupported $1,000-2,000 per-litre range into current chapters (2.753266ms)
+✔ the he3 price (3.320469ms)
+ℹ tests 68
 ℹ suites 17
-ℹ pass 64
+ℹ pass 68
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 202.473602
+ℹ duration_ms 261.200617

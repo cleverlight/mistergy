@@ -1,7 +1,9 @@
 #!/usr/bin/env bash
 # With no arguments, fetch all remotes, fast-forward local main to local staging
-# in place and push main to origin. If the branches diverge, stop and investigate
-# without forcing the update. This repository has no app or database to check.
+# in place and push main to origin. This repository has no app or database to check.
+#
+# If the branches diverge, stop, preserve any commits unique to either branch
+# and wait for the operator to realign main with staging before retrying.
 #
 # --help or -h prints usage. --dry-run describes the operations. Both exit 0
 # without calling Git. Any unknown argument, even after a valid option, causes

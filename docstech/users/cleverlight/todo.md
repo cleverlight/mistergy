@@ -1,6 +1,56 @@
 # Todo
 
 
+### Remove personal details from Mistergy history [](?received_from=coordinator:fleet-shared&tokens_estimated=8.0&status=code-review)
+
+Prepare a local copy of every branch and tag with the cleverlight board path and without the operator's name or email. Preserve uncommitted work and unpushed commits when switching checkouts at release.
+
+#### Tasks
+
++ [X] Compare the source refs with origin and account for the local board move and all unpushed commits.
++ [X] Keep a verified private mirror backup outside the checkout until the operator explicitly requests deletion.
++ [X] Rewrite every branch and tag with `git filter-repo` in a separate fresh mirror only.
+  + Resolve the old path and personal identifiers privately from the source story and pre-rename history.
+  + Use `docstech/users/cleverlight/` and the project's existing cleverlight identity for paths, content, messages and metadata.
+  + Retain the commit map privately for the checkout and coordinator updates.
++ [X] Verify zero matches in `git log --all -p`, all reachable trees, commit identities, messages and annotated tags.
+  + Compare refs and tip trees with the backup, allowing only the intended substitutions.
++ [X] Write and check the commands for capturing and realigning all three checkouts.
+  + Cover staged, unstaged and untracked work, unpushed commits, coordinator records and recovery checks.
++ [X] Include the audit and board revision references in the checkout realignment instructions.
+
+#### Review
+
++ acceptance: The local mirror passes the identifier scan and tree comparisons. The source checkout keeps its history.
++ review 2026-12-20: applied 1, disproved 0, rejected 0. Publication remains with the operator. The source history still contains the old board path.
++ review 2026-12-20: applied 1, disproved 0, rejected 0. The local commit message covers both the checkout realignment instructions and the He-3 manuscript changes.
++ review 2026-12-20: applied 1, disproved 0, rejected 0. The release instructions cover the historical pins and the check against the private commit map.
++ measured 2026-12-20: At source tip `2fa0279`, both mirrors passed `git fsck --full --strict`. The map retained all 52 commits. All 2,360 file entries matched after substitution and the staging tree ID stayed identical.
++ measured 2026-12-20: The patch log, ref metadata and all 765 rewritten objects had zero identifier matches. The private ref lists distinguish the rewritten remote tips from local commits awaiting release.
++ measured 2026-12-20: Disposable main and staging checkouts kept four unpushed commits, partial staging, working edits and untracked files. The private recovery commands mapped both ready batches, rejected changes after capture and passed a rollback trial.
+
+#### Release
+
++ ship: Operator only. Never use a plain push. Stop the Mistergy coordinators and capture all three checkouts before publication.
++ ship: Recheck the remote refs against the backup and include any later commits in a fresh verified rewrite before publishing branches and tags to origin. Verify the published refs.
++ ship: Realign each checkout, compare restored work with the capture, map recorded commit IDs and restart only previously running coordinators. Verify boards and ready markers.
++ ship: During operator-only realignment at publication, explain in `docstech/reports/citation-audit/README.md` and on this story that the old Mistergy audit and board hashes identify pre-rewrite commits. Resolve earlier audit pins via the baseline table in `dispositions.md`, then use the retained private commit map to verify that each mapped audit and board revision is reachable in the new history.
+
+#### Background
+
++ depends on [Move the Mistergy board to cleverlight](?nt_ref=move-the-mistergy-board-to-cleverlight)
++ measured 2026-12-20: `git ls-remote --refs --heads --tags origin` returned main, staging and no tags. Local main matched origin. Both remote tips still used the old board folder.
++ measured 2026-12-20: `git rev-list origin/staging..staging` listed four unpushed commits. The last moved both board files to `docstech/users/cleverlight/`. The private backup records the original commit IDs.
++ decision 2026-12-15 (operator): Rewrite Mistergy history. Existing clones may break. Preserve uncommitted work and unpushed commits.
++ decision 2026-12-18 (operator): Delegate the rewrite and checkout recovery to Mistergy. Publication remains an operator step.
++ decision 2026-12-20 (operator): Prepare and verify the rewritten history locally. Write the realignment commands and leave publication to the operator.
++ source: 20261220T154723Z-96267a
++ new pattern: Rewrite a fresh mirror with a separate retained backup. PATTERNS.md has no history rewrite entry.
++ source: 20261218T213241Z-68e56d
++ source: coordinator:fleet-shared story keep-the-operator-s-name-out-of-the-public-repos
++ sender task id convoy-keep-the-operator-s-name-out-of-the-public-repos-18
+
+
 ### Move the Mistergy board to cleverlight [](?received_from=coordinator:fleet-shared&status=code-review)
 
 The public board and links to it should use the project account name throughout the checkout.
@@ -38,9 +88,12 @@ An unknown argument to the merge script must never start a real merge. Help and 
   + With a relative PATH containing spaces, all four tests passed. Wrappers recorded seven Bash calls, one dirname call and zero calls to the host Git wrapper.
 + [X] Document the accepted options and early rejection of unknown arguments in the script header and the repository's Git workflow.
   + Both match the parser. All four Git stub tests passed, including exit 1 for an unknown argument after `--help` or `--dry-run`.
++ [X] Explain how to handle a diverged main in the script header and Git workflow, keeping realignment with the operator.
 
 #### Review
 
++ review 2026-12-21: rejected the request to capitalise the validation comment. The workspace requires lowercase for standalone comments.
++ review 2026-12-20: applied 1, disproved 0, rejected 0. Both instructions preserve commits unique to either branch. All four Git stub tests passed with no change to the executable lines.
 + review 2026-12-18: applied 1, disproved 0, rejected 0. The script header and Git workflow explain the options and when validation stops the script.
 + review 2026-12-18: applied 1, disproved 0, rejected 0. The harness resolves both tools before restricting PATH to the directory holding the Git stub.
 + review 2026-12-14: Renamed the TypeScript variables without changing the expected Git operations.
@@ -99,6 +152,57 @@ The design set's citations are verified against published sources, and its figur
 
 #### Tasks
 
++ [X] Align the proposed accelerator allowance and energy convention in the He-3 index, section 02 and architecture drawing.
++ [X] Restore the five-column reaction table and reconcile photon thresholds and neutron energy rounding.
++ [X] Name both comparators for the optimistic conversion case.
++ [X] Align the contributor guidance with the conditional lithium comparison and closed production mission.
++ [X] Date the cost evidence and qualify the forecast licensing example.
++ [X] Check the chart against unique tick labels and the vertical position of each labelled bar.
++ [X] Qualify the shared nuclear island assumption and check both cutaway captions.
++ [X] Separate ring facilities from the linac fallback and distinguish accelerator length from footprint.
++ [X] Check both isotropic shortfalls against the annual target before rounding.
++ [X] Align forecast claims and source statuses with the evidence cutoff.
++ [X] Check local link containment through symbolic links with disposable fixtures.
++ [X] Use British spelling for electrolyser in the VHTR overview and hydrogen chapter.
++ [X] Explain how the coefficient inside the square root affects the Wilks temperature comparison.
++ [X] Tabulate the 500-channel catalogue case and reconcile precision with the He-3 summary.
++ [X] Align the He-3 references with the closed production mission and the recoil correction.
++ [X] Check the 26 MeV sensitivity calculation against its stated input.
++ [X] Trace the catalogue channel temperature estimates to the He-3 summary.
++ [X] Distinguish the historical allocation illustration from a current valuation in the He-3 summary.
++ [X] Separate the isotropic collection factor from the resulting conditional rate in the overview.
++ [X] Qualify the proposed instrument's performance and demand in the mission decision.
++ [X] Align the proposed gamma source and preliminary accelerator allowance across the decision tables.
++ [X] Distinguish future bench measurements from the software study in the laser array chapter.
++ [X] Label the hydrogen input on both systems boards and check the rendered fit.
++ [X] Carry the kilogram-scale model caveats and conclusion into the He-3 summary.
++ [X] Qualify the isotope comparison and assumed capture rates in feasibility.
++ [X] State the electrical connection assumption in the VHTR hydrogen decision.
++ [X] Match the overview ceiling precision to the He-3 summary.
++ [X] Document the portrait sheet markers, identify the VHTR cost scenario in He-3 and clarify the single excluded linac allowance.
++ [X] Identify the power assumptions behind the hydrogen and feedwater scenarios in the VHTR summary.
++ [X] Document the He-3 scenario pairing and obsolete shortfall range checks.
++ [X] Show oil avoidance as a design aim on both systems boards.
++ [X] Qualify the control room choice on the cutaways and scale cascades.
++ [X] Use the same optical path tolerance throughout the laser chapter.
++ [X] Align the roadmap camera and budget allowance with the sensor assessment.
++ [X] Align the ceramic blisk coating claim with section 08.
++ [X] Distinguish electrical hydrogen production from optional heat recovery in both chapters and boards.
++ [X] Replace the buffering duration on the landscape board with the heat capacity estimate.
++ [X] Qualify the licensing schedule and lithium option in the He-3 roadmap and costs.
++ [X] Align the neutron threshold and lithium conclusions with their stated limitations.
++ [X] Show both output cases for every VHTR operating cost.
++ [X] Qualify the portrait cooling water claim and both cutaway confinement labels, document the portrait strip and align the temperature comment and pre-cast spelling.
++ [X] Qualify the proposed air circuits and active safety requirements on both pairs of VHTR plates, remove the unsupported efficiency comparison and standardise natural draught in the chapters.
++ [X] Align the portrait confinement labels, He-3 sensor and flux questions and VHTR net output assumption with their source sections.
++ [X] Check the remaining portrait blisk and vessel labels and separate the landscape panel 09 lines in Inkscape.
++ [X] Align both VHTR systems boards with the hydrogen and burnup evidence in sections 09 and 10.
++ [X] Raise six portrait systems board subscripts to 8.5 and check both rendered boards.
++ [X] Reconcile the retired reaction choice, threshold comparisons and alternative route link across the He-3 documents.
++ [X] Align VHTR vessel, graphite and blisk labels with the house terminology and check rendered fit.
++ [X] Align the He-3 conversion and flux labels with the conditional case in the summary.
++ [X] Document the two VHTR portrait headline strip layouts.
++ [X] Raise the four undersized cutaway labels and verify their fit in Inkscape.
 + [X] Verify the design citations against published sources and record the evidence and status of each.
 + [X] Write one findings file per design section and trace figures and quoted numbers to their sources, including diagram comparisons.
 + [X] Deliver the method, citation register and figure trace matrix in `docstech/reports/citation-audit/`.
@@ -152,9 +256,67 @@ The design set's citations are verified against published sources, and its figur
 + [X] Show how the forecast rounds the 20% learning case for both cost targets.
 + [X] Use plain hyphens on the VHTR lines rewritten in the publication review and lower the corresponding fixture counts.
 + [X] Capitalise the header comment for the He-3 price check.
++ [X] Label the canonical conditional and optimistic production shortfalls separately in He-3 sections 03, 12 and 14.
++ [X] Distinguish the working cross-section from the measured spread in the origin note's warning and preserve the original text.
++ [X] Test the shortfall labels in He-3 sections 03, 12 and 14 and reject the old range in He-3 Markdown.
++ [X] Qualify below-grade claims in the siting heading and both systems boards.
++ [X] Align the lithium window, source limits, branching measurement and laser cost basis across the He-3 chapters.
++ [X] Explain where the He-3 reading map gives full citations and retain all sources.
++ [X] Align both orientations of the VHTR master drawings with the evidence on site appearance, assembly time, spent-fuel storage and turbine costs.
+  + Checked all eight rendered sheets at twice their width. Callout 19 now leaves site water demand open. Both cost panels show the difference between the assumed first-unit totals.
+  + Expanded RCCS on five sheets. Checked the SVG text and rendered labels at twice the sheet width. Each of the eight sheets spells out Reactor Cavity Cooling System once.
++ [X] Remove unsupported spent-fuel classifications from both systems boards in line with section 10.
+  + Both panels state that the study leaves composition and proliferation risk unassessed. The text fits in both rendered orientations.
++ [X] Match the house disclaimer to the full footer used on the VHTR master sheets.
++ [X] Qualify the molybdenum-93m evidence in the He-3 reading map.
++ [X] Place the three energy loss labels beside their connectors and check the rendered chart.
++ [X] Separate the pressure drop estimate from its explanation in VHTR section 05.
++ [X] Cite Helion directly for the proposed helium-3 supply in the forecast.
++ [X] Align the portrait temperature caption and the He-3 conversion assumption with their respective sources.
++ [X] Align the He-3 branching estimate at 26 MeV, qualify the barrier description and distinguish effective emissivity from coating emissivity.
++ [X] Add the house disclaimer to the three remaining portrait sheets and check the rendered footers.
++ [X] Reconcile forecast source 53 with the schedule paragraph and check every citation including expanded ranges.
++ [X] Align the three He-3 system sheet footers with the evidence and house style.
++ [X] Separate the dropped route (b) quotation from the section 12 checklist.
++ [X] Explain the two Lorentz factors and distinguish the absolute ceiling from the optimistic stress test.
++ [X] Align the EXFOR reference with section 02 and clarify the cost of adding the Stage 3 fallback.
++ [X] Match the AGR-2 caveat across both cutaways and check the landscape caption in Inkscape.
++ [X] Restore the portrait temperature unit, qualify natural draught and magnetic bearings, use S-I on the revised systems line and check all six sheets in Inkscape.
 
 #### Review
 
++ review 2026-12-22: applied 6, disproved 0, rejected 0. Checked the ideal electron energies and preliminary allowance against the rendered architecture drawing. Verified five columns in the reaction table and recalculated the neutron energy shares. The conversion comparison names both assumptions. The lithium comparison remains conditional. The forecast dates the cost evidence and cites one permit. The chart test rejects swapped bars and duplicate ticks independently.
++ review 2026-12-22: applied 5, disproved 0, rejected 0. Both cutaways fit at twice sheet width in Inkscape. The comparison assumes a shared nuclear island. The roadmap and source chapter agree on the linac fallback. Both isotropic ratios use the annual target. The forecast records its evidence limits. Link tests cover internal, external and dangling symbolic links.
++ review 2026-12-21: applied 3, disproved 0, rejected 0. Both VHTR chapters use electrolyser. The 500-channel catalogue row gives 42.72 MeV and 60.63 MeV. The Wilks estimate is about 42% higher in both catalogue cases.
++ review 2026-12-21: applied 4, disproved 0, rejected 0. The references record mission closure and distinguish the photon threshold from the separation energy. The sensitivity uses 67.8 ng/yr. The summary separates the two 500-channel cases and gives the Wilks comparison for 100 channels.
++ review 2026-12-21: applied 1, disproved 0, rejected 0. Section 04 reserves physical measurements for a possible future bench and keeps the reference specification separate from the software study.
++ review 2026-12-21: applied 5, disproved 0, rejected 0. Both systems boards separate the hydrogen input from the core bar. Checked landscape at twice size and portrait at three times size in Inkscape. Qualified the electrical connection, kilogram-scale estimates, medical isotope comparison and assumed capture rates. Matched the overview precision to the summary.
++ review 2026-12-21: applied 3, disproved 0, rejected 0. Section 5 of the VHTR drawing guide records all four portrait layouts. He-3 names the single excluded linac allowance and links the first-of-a-kind electricity cost to its scenario.
++ review 2026-12-21: applied 2, disproved 0, rejected 0. The VHTR summary links both rows to the power assumptions in sections 09 and 12. The standards describe both He-3 shortfall checks.
++ review 2026-12-21: applied 4, disproved 0, rejected 0. Checked the oil avoidance and control room labels on six sheets at 192 dpi in Inkscape. The array chapter uses 51.5 nm throughout and the roadmap names the candidate sensor with its unverified allowance.
++ review 2026-12-21: applied 6, disproved 0, rejected 0. Both systems boards distinguish electrical load switching from heat recovery. Checked panel 05 and both hydrogen panels in Inkscape at twice size. Aligned coating, licensing, lithium and threshold qualifications and recalculated the operating cost rows for both outputs.
++ review 2026-12-21: applied 4, disproved 0, rejected 0. Both cutaways label the 950 °C model target and leave valve and damper needs open. Both isometric sheets leave active safety and isolation requirements open. Sections 05, 07 and 11 use natural draught.
++ review 2026-12-21: applied 4, disproved 0, rejected 0. The portrait strip gives °C. Both cutaways describe proposed natural draught and pending airflow calculations. All six sheets qualify bearing selection and both systems boards use S-I in the revised sentence. Checked the labels in Inkscape at twice sheet width.
++ review 2026-12-21: applied 3, disproved 0, rejected 0. The EXFOR entry distinguishes measurements from the working value. Stage 3 shows the additive cost case. Both cutaways carry the same test limitation and read clearly in Inkscape.
++ review 2026-12-21: applied 2, disproved 0, rejected 0. Section 05 explains why the separation energy and stationary-target threshold give different Lorentz factors. Section 03 calls the absolute ceiling an unreachable upper bound.
++ review 2026-12-21: applied 4, disproved 0, rejected 0. Checked all three portrait blisk labels and the full graphite description in Inkscape. Panel 09 has at least 1.89 px clear above and below the preheating line. The batch summary covers both boards and the six raised subscripts.
++ review 2026-12-21: applied 2, disproved 0, rejected 0. Both systems boards distinguish DOE electrical and total energy inputs and mark the burnup target as unverified. Checked both boards and the six enlarged portrait subscripts in Inkscape at 220 dpi.
++ review 2026-12-21: applied 4, disproved 0, rejected 0. Recorded the retired channel choice, distinguished the two photon energies and linked the alternative routes chapter. Checked the vessel, graphite and blisk labels on four portrait sheets in Inkscape.
++ review 2026-12-21: applied 3, disproved 0, rejected 0. The He-3 sheets label conversion and flux as conditional. The VHTR guide specifies both portrait strip layouts. All four cutaway labels fit at 8.5 in the Inkscape render.
++ review 2026-12-21: applied 3, disproved 0, rejected 0. Section 2.5 cites DOE [41] for document preparation and names each project source separately. Expanding ranges gives 119 citations to 69 sources with no gaps. The three He-3 footers distinguish data from assumptions and estimates. Section 12 records the dropped quotation in §3.1.
++ review 2026-12-21: applied 2, disproved 0, rejected 0. All eight masters carry the disclaimer. Checked the three new footers in Inkscape at twice the sheet width. The initial citation check counted only explicit references and missed source 53 inside a range.
++ review 2026-12-21: applied 5, disproved 0, rejected 1. The siting heading and both systems boards leave site benefits open. Checked both panels at 192 dpi. Panel 05 retains equivalent labels sized for each layout. He-3 distinguishes target screening from facility design, leaves the lithium window unverified, calls for measuring the branching ratio and prices optical output.
++ review 2026-12-21: applied 4, disproved 0, rejected 0. Checked both confinement building labels in Inkscape at 192 dpi. Sensor exposure depends on the selected detector. The two conversion models remain unreconciled. The core section uses the summary's assumed net output pending validation of auxiliary loads.
++ review 2026-12-21: applied 3, disproved 0, rejected 0. The nine-card strip limits zero water to Brayton cooling. Both cutaways identify the proposed building and leave the licensing basis open. Checked the three labels in Inkscape at 192 dpi and aligned the temperature comment and pre-cast spelling.
++ review 2026-12-21: applied 6, disproved 0, rejected 0. The house disclaimer matches the five sheets that use the full text. Checked the portrait caption and all three energy loss labels in Inkscape at twice their size.
++ review 2026-12-21: applied 4, disproved 0, rejected 0. The He-3 summary labels the historical price illustration and qualifies the source and accelerator assumptions. The overview separates collection from reaction rate and leaves performance and demand unverified.
++ review 2026-12-21: applied 3, disproved 0, rejected 0. G-2 uses the section 02 model estimate at 26 MeV. The safety diagram description calls the barriers proposed. The summary and section 05 distinguish the assumed emissivity of the pair from the coating specification.
+  + Separated the pressure estimate from its explanation, qualified the molybdenum evidence, cited Helion's fuel plan and matched the conversion wording to the summary. The production verdict is unchanged.
++ review 2026-12-20: applied 1, disproved 0, rejected 0. Both orientations leave assembly time and spent-fuel capacity open. The cost panels omit the plant comparisons and state that both turbines require qualification.
++ review 2026-12-20: applied 1, disproved 0, rejected 0. The batch message identifies the earlier paragraph reflow in AGENTS.md, CLAUDE.md and CODING_STANDARDS.md alongside the manuscript changes.
++ review 2026-12-20: applied 1, disproved 1, rejected 0. The reading map explains the mix of general pointers and specific citations. The board move, merge script, forecast and drawings already have their own commit messages in the local history.
++ review 2026-12-20: applied 2, disproved 0, rejected 0. The commit message covers both stories. The publication tests check each figure against its scenario in four passages and reject the old range across He-3 Markdown.
++ review 2026-12-20: applied 2, disproved 0, rejected 0. Four passages now separate the canonical and optimistic shortfalls. The warning identifies 1.3 mb as a working assumption. The original note below it matches the source byte for byte.
 + review 2026-12-19: applied 3, disproved 0, rejected 1. Explained fractional plant counts and whole fleets, corrected 26 punctuation marks in rewritten text and capitalised the price test header.
   + Rejected including the separate history request in this batch. The hold keeps its tasks and question outside the publication review.
 + review 2026-12-19: applied 4, disproved 0, rejected 0. Linked the XE-Prime and Orion studies, qualified the ITER comparison and clarified the stage 0 estimate. Both link checks report malformed fragments with their locations and continue to the next heading.
@@ -277,12 +439,13 @@ The channel-count reference case provides an illustrative roadmap budget. The al
   + "Detask it and close the story."
 + compute the geometric collection factor properly, for a converter target and a 1 m cryogenic helium column
   + detasked by the operator; no actual converter transport calculation is claimed
-  + exact isotropic point-source reference: 7.83 x 10⁻³. Conditional rate 8.77 x 10⁸ /s, shortfall 1.28 x 10¹¹
+  + exact isotropic point-source reference: 7.83 x 10⁻³. Conditional rate 8.77 x 10⁸ /s, shortfall 1.31 x 10¹¹
   + the previous tick did not establish the converter's angular distribution; a broad source is not necessarily isotropic
   + limitation: converter material, thickness, position, electron phase space and window geometry are unspecified
   + the isotropic reference remains illustrative; it does not establish actual collection
 + note: production is short by 1e9 on the better of the two routes, so this decides the instrument, not the verdict
-+ note: the 1e9 figure is the collection-equals-1 step. The isotropic cell reference is 1.28 x 10¹¹ short; actual collection has not been calculated
++ note: the 1e9 figure is the collection-equals-1 step. The isotropic cell reference is 1.31 x 10¹¹ short. Actual collection has not been calculated.
++ review 2026-12-22: corrected the illustrative ratio using the annual target and the yield before rounding. The source decision stands.
 
 
 ### Measure the He-4 photodisintegration cross-section spread [](?status=code-review)

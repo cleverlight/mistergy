@@ -87,7 +87,7 @@ Because the turbomachine is inside the primary helium circuit (direct Brayton), 
 
 - **Bearing system** - selection depends on turbomachine layout, loads, contamination controls and safety analysis; no bearing type is established as mandatory.
 - **Shaft seals** — labyrinth seals with a purified helium buffer gas seal prevent leakage both inward (air) and outward (radioactive helium) without introducing a seal fluid.
-- **Ceramic blisk surface** — SiC has negligible outgassing at operating temperatures in helium. No surface treatment or coating required.
+- **Ceramic blisk surface** - whether the blisk needs surface treatment or a coating remains open. See [section 08 on coating requirements](08-power-conversion.md#coating-requirements).
 - **No lubricants, adhesives, or polymers** in the primary circuit — all materials are metals, ceramics, or carbon-based materials specifically qualified for helium service.
 
 ### Fission Gas Monitoring: Early Warning System

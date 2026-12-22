@@ -65,7 +65,7 @@ The separation energy is the difference of the tabulated binding energies. It is
 ```
 
 | Channel | Separation energy | Stationary-target photon threshold, including recoil | Products | Wanted? |
-|---|---|---|---|
+|---|---|---|---|---|
 | ⁴He(γ,p)³H | **19.814 MeV** | **about 19.867 MeV** | tritium + proton | **no.** Makes tritium, not helium-3 |
 | ⁴He(γ,n)³He | **20.578 MeV** | **about 20.635 MeV** | helium-3 + neutron | **yes.** This is the programme's reaction |
 | ⁴He(γ,d)d | **23.847 MeV** | **about 23.923 MeV** | two deuterons | no, but see §5.3 - it is weak and costs little |
@@ -235,13 +235,17 @@ Subentries that are ratios, differentials, multipole components or data outside 
 
 ### 5.1 The tradeoff
 
-| Band | (γ,p) | (γ,n) | (γ,d) | σ(γ,n) | ³H per ³He | Neutron energy | Electron energy needed |
+| Photon band | (γ,p) | (γ,n) | (γ,d) | σ(γ,n) | ³H per ³He | Estimated neutron energy | Ideal electron energy (Thomson) |
 |---|---|---|---|---|---|---|---|
-| **20.7-21 MeV** just above threshold | open; little relative energy | open | closed | near zero in the phase-space model | ~5 or worse | < 0.32 MeV | about 1.06-1.07 GeV |
-| **22-24 MeV** intermediate | open | open, rising | closed below 23.847 | climbing, perhaps 0.3-0.7 mb, awaiting measurement | ~1.4-1.9 | 1.1-2.6 MeV | 1.09-1.14 GeV |
-| **26-28 MeV** near peak | open | open, at peak | open but weak, see §5.3 | 0.8 to 2.26 mb; working value 1.3 mb | ~1.2 | 4.1-5.6 MeV | 1.19-1.23 GeV |
+| **20.7-21 MeV** just above threshold | open, little relative energy | open | closed | near zero in the phase-space model | ~5 or worse | 0.05-0.27 MeV | 1.06-1.07 GeV |
+| **22-24 MeV** intermediate | open | open, rising | opens at about 23.923 MeV | climbing, perhaps 0.3-0.7 mb, awaiting measurement | ~1.4-1.9 | 1.0-2.5 MeV | 1.09-1.14 GeV |
+| **26-28 MeV** near peak | open | open, at peak | open but weak, see §5.3 | 0.8 to 2.26 mb (working value 1.3 mb) | ~1.2 | 4.0-5.5 MeV | 1.19-1.23 GeV |
 
-The listed neutron energies are approximate two-body energy shares. Available relative energy is approximately Eγ − S − Eγ²/(2M₄c²), before small mass-ratio refinements; the neutron receives about three quarters of that. Electron energies use the Thomson inverse-Compton relation in [00-summary](00-summary.md) §7. The 20.578 MeV figure is the separation energy; the stationary-target photon threshold is about 20.635 MeV.
+Channel openings use the stationary-target photon thresholds in §2.1. The ³H per ³He estimates use the simpler phase-space model in §2.2, which neglects recoil.
+
+The neutron receives about three quarters of the available relative energy Eγ − Sₙ − Eγ²/(2M₄c²). Using Sₙ = 20.578 MeV and M₄c² ≈ 3,727 MeV gives about 5.33 MeV of relative energy at 26 MeV, of which the neutron takes about 4.0 MeV. These are calculated energy shares, as in [06-target-and-capture](06-target-and-capture.md) §§6 and 7.
+
+The electron energies use the ideal Thomson relation in [05-gamma-source](05-gamma-source.md) §2.1. The 1.23 GeV entry corresponds to the 28 MeV comparison point before inverse-Compton recoil, outside the recommended operating band.
 
 ### 5.2 The threshold band is the trap
 
@@ -258,10 +262,10 @@ The appeal of sitting just above the recoil-corrected 20.635 MeV photon threshol
 1. The (γ,n) reported central values in the 26-28 MeV band run from 0.8 mb to 2.26 mb (§4.3). The design point sits in that band, and the rate scenarios use 1.3 mb as an internal working assumption, not a measured point. At threshold the cross-section is zero, and the yield depends on the energy-dependent cross-section.
 2. The phase-space model estimates a tritium-to-helium-3 branching near 1.2 : 1 there, against roughly 5 : 1 near threshold. These are estimates, not measured branching ratios.
 3. The deuteron channel, though open, is isospin-suppressed and takes little flux (§5.3).
-4. The 4.1 MeV neutron is below the (n,2n) threshold of every common structural element, which keeps the activation problem in §6 as small as it can be made.
-5. The whole band lies within a 1.06-1.23 GeV electron energy range, so tuning across it is a 16% change in accelerator energy. Tuning is cheap; the accelerator does not need redesigning to move around the resonance.
+4. The neutron energy estimate in §5.1 provides an input for assessing activation. Whether this operating point minimises activation remains open (§6.3).
+5. The proposed inverse Compton source would tune across 25-27 MeV by varying the electron energy over about 1.16-1.21 GeV in the Thomson limit.
 
-This was briefly inconsistent with [00-summary](00-summary.md), which rounded the envelope to 1.0-1.2 GeV while its own kinematics table put 27 MeV at 1.21 GeV. It is now settled in [00-summary](00-summary.md) §7: the canonical envelope is **1.06-1.21 GeV** on the ideal two-body kinematics, about 1% higher once the Compton recoil correction is applied, so the top of the band sits nearer 1.22 GeV, and an accelerator should be specified to **1.25 GeV** so the whole band is reachable with margin. The 1.23 GeV quoted in the table above is the recoil-corrected 28 MeV edge and is consistent with that figure.
+The wider **1.06-1.21 GeV** ideal electron energy range in [00-summary](00-summary.md) §7 corresponds to photon energies from the stationary-target (γ,n) threshold of about 20.635 MeV to 27 MeV. At 27 MeV, inverse-Compton recoil raises the electron energy estimate to about 1.22 GeV. The **1.25 GeV** figure remains a preliminary design allowance. The accelerator specification depends on the source geometry and beam quality ([05-gamma-source](05-gamma-source.md) §2.1).
 
 ---
 
@@ -269,11 +273,11 @@ This was briefly inconsistent with [00-summary](00-summary.md), which rounded th
 
 ### 6.1 One neutron per helium-3 atom, by definition
 
-The reaction is ⁴He(γ,n)³He. There is no version of it that does not liberate a free neutron. The production rate and the neutron source term are therefore the same number, and **the number that sizes the facility is the canonical conditional one, not the ceiling**:
+Each ⁴He(γ,n)³He reaction releases one neutron. The helium-3 production rate therefore gives the neutron rate from this channel alone. None of the cases below establishes the facility shielding requirement.
 
 | Case | Reactions/s | Neutrons/s | What it is for |
 |---|---|---|---|
-| **Canonical conditional** (5 kW array, 10⁻⁴ conversion, liquid target) | **4.29 × 10⁸** | **4.29 × 10⁸** | **shielding, activation, facility design, detection** |
+| **Canonical conditional** (5 kW array, 10⁻⁴ conversion, liquid target) | **4.29 × 10⁸** | **4.29 × 10⁸** | **preliminary target-source scenario only** |
 | 1 kW ceiling | 3.03 × 10¹⁴ | 3.03 × 10¹⁴ | stating the bound only |
 | 5 kW ceiling | 1.52 × 10¹⁵ | 1.52 × 10¹⁵ | stating the bound only |
 
@@ -291,54 +295,54 @@ For scale, against the canonical conditional figure:
 | 1 MW(th) fission reactor | 7.6 × 10¹⁶ n/s |
 | 100 MW(th) VHTR | 7.58 × 10¹⁸ n/s |
 
-**At 4.29 × 10⁸ n/s the target sits at the bottom of the sealed D-T generator range**, which is a modest laboratory neutron term: a shielded enclosure, an interlock and area monitoring, not a research neutron source and not a building-scale shield. An earlier version of this section put the 1 kW ceiling in that comparison and concluded the target emitted about as many neutrons as a 4 kW(th) fission reactor. That comparison is against a rate the machine cannot reach and it is withdrawn.
+The conditional target rate lies near the lower end of the sealed D-T generator range. Comparing emission rates alone cannot establish facility classification or shielding requirements.
 
-**The correction cuts both ways, and the sceptical direction is the honest one.** 4.29 × 10⁸ n/s is easy to shield and it is also easy to *count*: neutron counting detects the reaction comfortably, so the physics experiment works even though the factory does not. The radiological envelope of this facility is set by the GeV electron beam dump and the 20-27 MeV photon field (§6.3), not by the target neutrons.
+[06-target-and-capture](06-target-and-capture.md) considers neutron counting separately, with illustrative detector efficiencies and background rates.
 
-### 6.2 Shielding, to an order of magnitude
+### 6.2 Point-source screening
 
-Taking the standard few-MeV fluence-to-dose conversion of about 4.0 × 10⁻¹⁰ Sv per n/cm², a point source at the **canonical conditional** rate gives, unshielded at 1 metre:
+Assume an isotropic point source at the **canonical conditional** rate and an approximate few-MeV fluence-to-dose coefficient of 4.0 × 10⁻¹⁰ Sv per n/cm². At 1 m without shielding this gives
 
 ```
   flux at 1 m   = 4.29e8 / (4 pi x 1e4 cm2)   =  3.41e3 n/cm2/s
   dose rate     = 3.41e3 x 4.0e-10            =  1.36e-6 Sv/s  =  4.9e-3 Sv/h
 ```
 
-Reaching an unrestricted-area target of about 1 µSv/h needs an attenuation of 4.9 × 10³, which is 3.7 decades. At a fast-neutron tenth-value layer of 20-25 cm in ordinary concrete, that is roughly **0.75 to 0.95 metres of concrete** - a shielded enclosure of entirely ordinary construction, and one that a laboratory wall or an existing accelerator vault largely provides already.
+Relative to an illustrative 1 µSv/h reference level, the calculated dose rate is higher by a factor of 4.9 × 10³, or 3.7 decades. This comparison establishes neither a concrete thickness nor the adequacy of any existing wall or vault.
 
-For the record, and for the record only, the same arithmetic at the unreachable 1 kW ceiling gives 2.41 × 10⁹ n/cm²/s at 1 m, 3.5 × 10³ Sv/h, 9.5 decades of attenuation and **1.9 to 2.4 metres of concrete**, with the 5 kW ceiling adding a further 15-18 cm. That is a major building element rather than a local enclosure, and it is the figure this section previously quoted as though it were the design case. It is not: it is a bound on a source that assumes 100% conversion and 100% absorption.
+At the unreachable 1 kW ceiling, the same arithmetic gives 2.41 × 10⁹ n/cm²/s at 1 m and 3.5 × 10³ Sv/h, or 9.5 decades above the same reference level. This bound assumes 100% conversion and absorption.
 
-In either case a proper calculation must also handle the capture gammas the shield itself produces, hydrogenous shielding with a thermal-neutron absorber (borated polyethylene inside the concrete), the gamma beam dump, and skyshine. This is an order-of-magnitude sizing only; the real calculation is [06-target-and-capture](06-target-and-capture.md)'s and is awaiting calculation. Note that it will be dominated by the electron beam dump and the collimator (§6.3), not by the target.
+Neither case predicts a boundary dose. Source geometry, scatter, streaming, capture gammas, the beam dump, collimator, activation and occupancy remain outside this calculation. See [06-target-and-capture](06-target-and-capture.md) §7.
 
 ### 6.3 Activation
 
-A continuous few-MeV neutron field activates everything inside the shield. At the canonical conditional rate of 4.29 × 10⁸ n/s the target's own contribution to that is small, and the reactions below are listed because they are the ones that matter for the **beam dump**, which is the facility's dominant neutron source. The list is the same either way:
+These reactions illustrate possible activation products. Their half-lives alone cannot establish the inventory, dose after shutdown or maintenance schedule.
 
 | Reaction | Product half-life | Where it bites |
 |---|---|---|
-| ²⁷Al(n,α)²⁴Na | 15.0 h | aluminium structure and cryostat components; dominates the short-term dose rate after shutdown |
-| ⁵⁴Fe(n,p)⁵⁴Mn | 312 d | steel structure and vessels; sets the medium-term hands-on wait |
-| ⁵⁹Co(n,γ)⁶⁰Co | 5.27 yr | cobalt trace impurity in steels and in any hard-facing alloy; sets the long-term problem |
-| ²³Na(n,γ)²⁴Na | 15.0 h | the concrete shield itself |
+| ²⁷Al(n,α)²⁴Na | 15.0 h | aluminium structure and cryostat components |
+| ⁵⁴Fe(n,p)⁵⁴Mn | 312 d | steel structure and vessels |
+| ⁵⁹Co(n,γ)⁶⁰Co | 5.27 yr | cobalt impurity in steels and hard-facing alloys |
+| ²³Na(n,γ)²⁴Na | 15.0 h | concrete, if used |
 
-Two features are specific to this design and worth calling out. First, the cryostat is the closest object to the source, cannot be built from anything but metal, and has to be entered for maintenance, which makes its material selection a radiological decision rather than only a cryogenic one. Second, **the electron beam dump is an independent neutron source, and at the canonical conditional beam rate it is the larger one**. A 1.2 GeV electron beam dumped into any high-Z material produces bremsstrahlung well above the (γ,n) thresholds of the dump material, so the dump generates photoneutrons whether or not the helium target is in the beam, and it does so at a rate set by the beam power rather than by the helium reaction rate. It needs its own shielding assessment, it cannot be treated as an appendage of the target shield, and it, not the target, sets the facility's radiological envelope.
+The cryostat sits close to the target, so activation could affect maintenance access. The electron beam dump can produce photoneutrons independently of the helium reaction. The relative contributions of the target, dump and collimator to facility dose and activation await calculation.
 
 ### 6.4 What this does to the selling point, stated honestly
 
-Section 1 of [01-overview](01-overview.md) makes the case for helium-3 on the grounds that D-³He fusion emits no 14.1 MeV neutron and therefore avoids first-wall activation, tritium breeding and remote maintenance. This section has just shown that the proposed production route emits **exactly one neutron per helium-3 atom manufactured**. Three things follow, and all three should be on the record.
+The primary D-³He reaction produces charged particles, but side reactions can produce neutrons, as [01-overview](01-overview.md) explains. The ⁴He(γ,n)³He production channel itself emits **one neutron per helium-3 atom**.
 
-- **The neutron has moved, not vanished.** It has been relocated from the power plant to the fuel factory. That is not nothing: the fuel factory is a fixed site, not a machine whose internals must survive the flux, and its shielding can be concrete rather than a breeding blanket.
-- **The neutron has also been downgraded, which is a genuine gain.** A 4.1 MeV neutron at the 26 MeV design point sits below the (n,2n) threshold of essentially every structural element and produces one to two orders of magnitude less helium in the lattice per dpa than a 14.1 MeV neutron does. The damage physics is qualitatively easier. But "no neutron flux" is not a true description of the fuel cycle taken end to end, and the claim should not be made in that form.
-- **The energy bookkeeping is adverse before any efficiency is counted.** Making one helium-3 atom costs at least 20.578 MeV of photon energy delivered into a nucleus. Burning it later releases 18.353 MeV. The ratio is 0.892, so the cycle is **nuclear-energy-negative at 100% efficiency in both directions**, and the real laser-to-gamma and gamma-to-reaction efficiencies then apply on top of that. This is a physics fact rather than an engineering shortfall. The full balance is [03-feasibility](03-feasibility.md)'s.
+- **Neutron production occurs upstream.** Any assessment of the fuel cycle must include the production facility and its shielding requirements.
+- **The neutron energy depends on the photon energy.** The approximate energy shares in §5.1 alone cannot establish material damage or activation in the production facility.
+- **The energy balance is negative even before conversion losses.** Using the separation energy of 20.578 MeV as a lower bound on input and 18.353 MeV as fusion output gives a ratio of 0.892. The stationary-target photon threshold is higher once recoil is included. See [03-feasibility](03-feasibility.md) for the full balance.
 
-And one constructive consequence. The neutron is worth more than it costs to shield, if it is caught rather than merely stopped:
+One can also put an upper bound on the additional yield from neutron capture in lithium.
 
 ```
   ⁶Li + n  ->  ⁴He + ³H     Q = 4.78 MeV, thermal capture cross-section 940 b
   ³H  ->  ³He                t½ = 12.32 yr
 ```
 
-A lithium blanket around the target, in place of part of the concrete, would convert a large fraction of those neutrons into tritium and hence, on a decade clock, into a **second helium-3 atom per reaction**. It roughly doubles the eventual yield for the cost of a tritium licence. It does not save the route: doubling the canonical conditional 68 ng/yr gives 136 ng/yr, and even doubling the unreachable 1 kW ceiling of 0.048 g/yr gives only 0.096 g/yr. What it does is point at the finding that matters.
+Even if every target neutron produced tritium and every decay product were recovered, the eventual yield would at most double. Doubling the canonical conditional 68 ng/yr gives 136 ng/yr, and doubling the unreachable 1 kW ceiling of 0.048 g/yr gives only 0.096 g/yr. Actual capture efficiency, cost and shielding performance remain unknown.
 
 The productive step in this whole chain is a neutron being captured in lithium, so compare the neutron supplies directly. **This target supplies 4.29 × 10⁸ n/s in the canonical conditional case. A 100 MW(th) VHTR supplies 7.58 × 10¹⁸ n/s, a factor of 1.8 × 10¹⁰ - about ten orders of magnitude more - as a by-product of doing something else it is already paid for.** Even against this target's unreachable 1 kW ceiling the VHTR is twenty-five thousand times better. That comparison, not the laser physics, is the argument of [11-alternative-routes](11-alternative-routes.md).
 
@@ -347,12 +351,12 @@ The productive step in this whole chain is a neutron being captured in lithium, 
 ## Open questions
 
 - [ ] Which absolute scale is correct for ⁴He(γ,n)³He. §4.3 measures the spread. At 26.5 MeV the two laser-Compton active-target tables differ by 2.26 / 0.8 = 2.825, and the 26-28 MeV central values run from 0.8 mb to 2.26 mb. The residual is the scale itself: neutron efficiency, photon flux, bremsstrahlung unfolding, the Partovi monitor, curve digitisation, and a pure (γ,n) cross-section against the (γ,n)+(γ,np) neutron yield. Every yield figure in this set scales linearly with the 1.3 mb working value until that scale is settled. Resolving it is both a programme need and the programme's most defensible scientific deliverable.
-- [ ] The measured ratio σ(γ,p)/σ(γ,n) as a function of photon energy across 20-30 MeV. §2.2 gives a phase-space estimate only; the real branching decides how much tritium the facility produces and therefore what licence it needs. This is now load-bearing rather than informational: [01-overview](01-overview.md) requirement G-2 is written as a branching-ratio target of roughly 1.3 : 1 in the 25-27 MeV band, because there is no bandwidth at which the proton channel is closed, and that target rests on this table rather than on a measurement.
+- [ ] How does σ(γ,p)/σ(γ,n) vary across 20-30 MeV? [01-overview](01-overview.md) requirement G-2 calls for measuring the tritium-to-helium-3 branching ratio in the 25-27 MeV band. The phase-space estimates in §2.2 cannot replace measurements of the beam spectrum and both channel excitation functions.
 - [ ] Whether the near-threshold rise really follows (E - E_thr)^(3/2). The p-wave argument is sound for pure E1, but the 0⁺₂ resonance sits at 20.21 MeV, immediately below the (γ,n) threshold, and its tail may distort the threshold region.
 - [ ] The true width and centroid of the helium-4 dipole strength, and what fraction of the 60 MeV·mb sum rule actually sits below 40 MeV. This determines whether 26 MeV is the right design point or whether the peak is higher and flatter than assumed.
 - [X] Resolve the electron energy envelope against the 27 MeV top of the operating band. [00-summary](00-summary.md) §7 now distinguishes the separation-energy convention, stationary-target nuclear recoil and the separate inverse-Compton recoil correction. The 1.25 GeV figure is a preliminary design allowance, not a validated specification.
 - [ ] Whether the ⁴He(γ,d)d channel is weak enough to ignore entirely in the yield model, or whether the isospin-forbidden E1 leaks enough through isospin mixing to matter at the 26-28 MeV design point. Awaiting a literature value.
-- [ ] Whether a lithium blanket around the target is worth building at demonstration scale (§6.4). It doubles yield and it makes the neutron-economy argument for [11-alternative-routes](11-alternative-routes.md) concrete rather than rhetorical, but it turns a radiation facility into a tritium facility.
+- [ ] Would the additional helium-3 yield from a lithium blanket (§6.4) justify handling tritium at demonstration scale?
 
 ---
 

@@ -123,17 +123,26 @@ D may use **power-conversion module** as the name of its exploded assembly *laye
 
 ## 5. Sheet identity
 
-Every sheet carries, in this form:
+The sheet marker depends on the orientation.
 
 - **Top-left**: sheet title, then a one-line subtitle in muted ink.
-- **Top-right of the title band**: `VHTR DESIGN PROJECT · MASTER SET · SHEET n OF 4` in 9.5/700, tracking 1.1, uppercase, muted ink. n is A=1, B=2, C=3, D=4.
-- **Bottom rule**, full width, hairline, with this disclaimer at 8.5 in faint ink: `Preliminary design — every value is an estimate awaiting calculation. All values traced to design/00-summary.md and the linked sections.`
+- **Landscape marker**, top-right of the title band: `VHTR DESIGN PROJECT · MASTER SET · SHEET n OF 4` in 9.5/700, tracking 1.1, uppercase, muted ink. n is A=1, B=2, C=3, D=4.
+- **Bottom rule**, full width, hairline. Set the full disclaimer at 8.5 in faint ink. `Preliminary concept. Model inputs and operating targets need validation; accident response and fuel retention are not established.`
+
+**Portrait markers** replace the landscape numbering as follows.
+
+| Portrait sheet | Marker |
+|---|---|
+| A · [Cutaway](master-cutaway-section-portrait.svg) | Identify sheet A as `GENERAL ARR.` in the title block and repeat `SHEET A` in the footer. |
+| B · [Scale cascade](master-scale-cascade-portrait.svg) | Omit the sheet marker. |
+| C · [Systems board](master-systems-board-portrait.svg) | Set `VHTR DESIGN PROJECT · MASTER SYSTEMS BOARD · SHEET 1 OF 1` at top left in 10/700, tracking 2.6, muted ink. |
+| D · [Exploded isometric](master-isometric-explode-portrait.svg) | Omit the sheet marker. |
 
 Panel frames: 1.4 stroke, 3 corner radius, panel header band 22 high. Same on all sheets.
 
 ## 6. Headline statistic strip
 
-Every sheet carries this strip, same eight cells, same order, same labels, same wording. Value on top (18–22, weight 700), label beneath (8.5, faint, uppercase, tracking 0.6).
+Use these eight cells in order with the labels shown, except for the portrait layouts below. Value on top (18-22, weight 700), label beneath (8.5, faint, uppercase, tracking 0.6).
 
 | # | Value | Label |
 |---|---|---|
@@ -147,6 +156,12 @@ Every sheet carries this strip, same eight cells, same order, same labels, same 
 | 8 | 1,240 / 1,600 °C | NORMAL PEAK / AGR-2 TEST CONDITION |
 
 Position is free — top band, bottom band, or a column — whatever suits the sheet. Content is not.
+
+**Portrait layouts.** These are the only exceptions to the strip content and typography.
+
+- [Scale cascade](master-scale-cascade-portrait.svg) uses eight values with sentence-case captions beneath. In order, show thermal power, net electric power, Brayton cycle efficiency, LEU enrichment, discharge burnup, months between refuellings, Brayton cycle cooling water and the AGR-2 test temperature. Identify the last value as a test condition and explicitly exclude its use as a limit.
+- [Systems board](master-systems-board-portrait.svg) uses five columns headed THERMAL, NET ELECTRIC, CYCLE η, CORE OUTLET and ENVELOPE. Set each value below its heading and the units or operating conditions beneath it. Keep the lower-temperature comparisons under net output and efficiency.
+- [Exploded isometric](master-isometric-explode-portrait.svg) uses nine cards with captions below the values. In order, show thermal power, net electric power, cycle efficiency, core outlet temperature, primary pressure, pressure ratio, envelope, Brayton cooling water and the normal peak / AGR-2 test comparison. The water figure applies only to Brayton cycle cooling.
 
 ## 7. Line conventions
 

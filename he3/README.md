@@ -65,11 +65,11 @@ Three corrections to the originating concept note run through the whole set. The
 
 | Topic | Decision |
 |---|---|
-| Reaction channel | ⁴He(γ,n)³He by single-photon absorption. The separation energy is 20.578 MeV; the stationary-target photon threshold is about 20.635 MeV including recoil. **Under review**, see [13-neutron-free-routes](design/13-neutron-free-routes.md) |
+| Reaction channel | ⁴He(γ,n)³He by single-photon absorption. The separation energy is 20.578 MeV; the stationary-target photon threshold is about 20.635 MeV including recoil. The production mission closed on 2026-09-11, retiring the channel choice. Neither [alternative](design/13-neutron-free-routes.md) was adopted. |
 | Multi-photon absorption | **Rejected.** He-4 has no bound excited state below breakup; there is no ladder to climb |
-| Gamma generation | Inverse Compton scattering off a laser-wakefield electron beam |
+| Gamma generation | Proposed inverse Compton scattering off a laser-wakefield electron beam |
 | Bremsstrahlung route | **Not carried.** It does not replace inverse Compton |
-| Electron energy | 1.06-1.21 GeV |
+| Electron energy | About 1.06-1.21 GeV under ideal conditions. The 1.25 GeV preliminary design allowance awaits validation. See [00-summary](design/00-summary.md) §7. |
 | Target | He-II at ~2 K reference case; the modelled reacting fraction is about 900 times the stated 10 bar, 10 cm gas case |
 | Array architecture | Coherently combined, tiled aperture, actively phase-locked |
 | Channel count | The originating 100-500 channel case is the roadmap reference-budget basis, not an established cost floor. [00](design/00-summary.md#3-laser-array-specification) §3 records the decision |

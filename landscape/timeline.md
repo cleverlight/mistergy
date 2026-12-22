@@ -1,6 +1,8 @@
 # Landscape - Fission and Fusion Timeline
 
-This document forecasts the order in which fission and fusion technologies will arrive between now and commercial fusion, so that effort can be placed ahead of an arrival rather than behind it. It defines what counts as commercial, gives each milestone a dated forecast and a test that can fail, and lists what could not be checked. Evidence was checked on 1 December 2026 and revised on 4 December 2026 after every assumption was challenged (section 11). The fuel comparison in section 2.6 was checked on 15 December 2026 and TAE's targets and merger dates on 18 December 2026.
+This document forecasts the order in which fission and fusion technologies will arrive between now and commercial fusion, so that effort can be placed ahead of an arrival rather than behind it. It defines what counts as commercial, gives each milestone a dated forecast and a test that can fail, and lists what could not be checked.
+
+The initial evidence check was on 1 December 2026, followed by the challenge to the assumptions on 4 December (section 11). The cost comparison in section 2.2 uses the November CPI-U published on 10 December 2026 [66]. The fuel comparison in section 2.6 was checked on 15 December 2026 and TAE's targets and merger dates on 18 December 2026.
 
 **Verdict.** This forecast keeps two market tests separate. Under the firm low-carbon test, a commercial fusion plant is judged to reach financial close around 2059 and run around 2065. Under the unabated US gas test, the date remains later than the 2076 horizon. These are judgements, not model outputs.
 
@@ -81,7 +83,7 @@ The US is a useful reference market because the cost sources and financing evide
 | BEST (China) | construction complete by the end of 2027; deuterium-tritium power generation demonstrations "around 2030" | [38] |
 | ITER | research operation 2034, deuterium-tritium 2039, on the 2024 baseline, repeated by DOE in March 2026 | [6], [40] |
 | STEP (UK) | prototype plant; first operations in the early 2040s | [7] |
-| US regulation | NRC proposed rule of 26 February 2026 licenses fusion machines under Part 30, the byproduct-material framework; final rule not yet issued | [35] |
+| US regulation | On 26 February 2026 the NRC proposed licensing byproduct material associated with fusion machines under Part 30. Developments after 14 September 2026 are unchecked. | [35] |
 | Industry plans | 26 plants planned, eight of them for the early 2030s | [8] |
 
 71% of companies surveyed by the Fusion Industry Association expect a plant to be delivering power to the grid "by the 2030s" [9]. That is a developer survey about first power, so it does not conflict with the forecast here for a financed, competitive plant.
@@ -196,7 +198,7 @@ The first grid row can be met by a token delivery, so the first fusion headline 
 | Fission not yet designed (fuel-in-salt power units, 900 °C gas, breeding salt reactors) | unquantified | materials and chemistry modelling, fewer build-and-test loops | validation experiments, long-duration test data a code body accepts |
 | Commercial close, every line | possible effect, not quantified | AI demand and available capital | only for designs a buyer has chosen |
 
-**The evidence so far.** The cited examples show AI-assisted document preparation and project schedules affected by engineering, construction, fuel and commissioning [31], [39], [41], [52]-[56], [59]. They do not establish a general licensing rate or quantify AI's effect on completion dates.
+**The evidence so far.** DOE describes AI-assisted preparation of licensing documents [41]. The project reports cover a construction permit [52], revised construction and engineering schedules [39], [59], fuel loading and pre-commissioning tests [31], [54], demonstration fuel fabrication [55] and a planned critical experiment [56]. These examples do not establish a general licensing rate or quantify AI's effect on completion dates.
 
 **Where the limit sits.** Four things set it, and capability does not move them:
 
@@ -312,7 +314,7 @@ Dates are first useful output for each entry. Official targets are in the eviden
 | Fuel-in-salt molten salt, not breeding | China's 10 MWe unit reported for 2030 [32]; US experiments: the Molten Chloride Reactor Experiment could be critical in 2027 [57] | 2030 | 2032 | 2040 | 2044 |
 | Sodium fast (Natrium) | construction completion expected February 2031 in the owner's filing; first core depends on new HALEU supply [50]; Meta agreement for up to eight units [58]; contractor offering price and completion guarantees [64] | 2031 | 2033 | 2037 | 2037 |
 | Salt-cooled, TRISO fuel (Hermes 2) | broke ground April 2026 for 2030 [61]; its non-power precursor Hermes 1 has slipped to 2028 [39] | 2031 | 2033 | 2038 | 2041 |
-| High-temperature gas, West (Xe-100, Long Mott) | permit November 2026 after an 18 month review; Dow has not decided to proceed [25], [52] | 2032 | 2034 | 2040 | 2039 |
+| High-temperature gas, West (Xe-100, Long Mott) | the NRC issued the construction permit in November 2026 within 18 months of starting its review [52]. Dow had yet to decide whether to build [25] | 2032 | 2034 | 2040 | 2039 |
 | Gas-cooled power or heat delivered to a customer from a reactor operating at 900 °C or more | none under construction found; a Japanese demonstration for heat above 900 °C is reported for the 2030s, search summary only | 2035 | 2041 | 2058 | 2050 |
 
 HTTR reached 950 °C outlet coolant temperature at 30 MW(th) in April 2004, and operated continuously at that condition for 50 days in 2010 [68]. This was a test reactor and measured outlet heat, not commercial power generation. HTR-PM is the operating precedent for commercial gas-cooled power; Tsinghua confirmed it in commercial operation in 2024, as recorded in the [deployment survey](../docstech/reports/literature-frontier/deployment-power-hydrogen.md).
@@ -402,7 +404,7 @@ OPG reports a CAD 6.1bn budget for Darlington Unit 1 and CAD 1.6bn for shared sy
 ```
 
   That equals the upper end of the 12 to 60 g/yr lithium-6 route for about 1 kg held, which is the same relation that section already uses. A fusion fleet would therefore be a helium-3 source in proportion to the tritium it stores. How much a plant would store is awaiting calculation.
-- **He-3 as fusion fuel.** Helion plans, according to Wikipedia, to make its own helium-3 from deuterium-deuterium reactions [4]. If that works it removes demand for externally made helium-3. It does not alter the verdict in [03-feasibility](../he3/design/03-feasibility.md). Section [2.6](#26-which-fuel) prices that self-supply: about 667 kg of tritium held per GWe, or a neutron share near 38% if the tritium is burnt instead.
+- **He-3 as fusion fuel.** Helion plans to produce helium-3 through deuterium-deuterium reactions and tritium decay to reduce its reliance on external supplies [76]. This does not alter the verdict in [03-feasibility](../he3/design/03-feasibility.md). Section [2.6](#26-which-fuel) models full self-supply with about 667 kg of tritium held per GWe, or a neutron share near 38% if the tritium is burnt instead.
 
 ---
 
@@ -478,7 +480,6 @@ Read means the page or report was opened and the cited statement found. Read in 
 | 50 | [Power Magazine, Natrium timeline](https://www.powermag.com/terrapowers-kemmerer-1-enters-construction-timeline-of-the-natrium-projects-road-to-first-power/) | read in digest, secondary |
 | 51 | [ANS, Centrus HALEU, 6 July 2026](https://www.ans.org/news/2026-07-06/article-8180/doe-contract-boosts-centruss-haleu-goals-as-urenco-continues-leu-expansion/) | read in digest, secondary |
 | 52 | [ANS, Long Mott construction permit, 10 November 2026](https://www.ans.org/news/article-8573/nrc-issues-construction-permit-for-dowxenergy-long-mott-project/) | read in digest, secondary |
-| 53 | [Nextgov, AI and NRC licensing times, 25 June 2026](https://www.nextgov.com/artificial-intelligence/2026/06/ai-has-helped-slash-nuclear-licensing-review-times-nrc-official-says/414446/) | read in digest, secondary |
 | 54 | [World Nuclear News, Chinese reactor start-up milestones, 3 August 2026](https://world-nuclear-news.org/articles/chinese-reactors-start-up-milestones) | read in digest, secondary |
 | 55 | [Canadian Nuclear Laboratories, ANEEL demonstration fuel, 16 April 2026](https://www.cnl.ca/ccte-cnl-initiate-fabrication-of-thorium-based-aneel-fuel-for-commercial-reactor-demonstration/) | read in digest |
 | 56 | [Paul Scherrer Institute, project Balder](https://www.psi.ch/en/ahl/project-balder) | read in digest |
@@ -491,9 +492,9 @@ Read means the page or report was opened and the cited statement found. Read in 
 | 63 | [Institute for Progress, nuclear power plant construction costs](https://ifp.org/nuclear-power-plant-construction-costs/) | read in digest, secondary survey |
 | 64 | [ANS, X-energy and TerraPower updates, 17 August 2026](https://www.ans.org/news/2026-08-17/article-8297/xenergy-terrapower-share-updates-on-advanced-reactor-projects/) | read in digest, secondary |
 | 65 | [Google DeepMind, AI for fusion energy with Commonwealth Fusion Systems, 16 October 2025](https://deepmind.google/discover/blog/bringing-ai-to-the-next-generation-of-fusion-energy/) | read in digest |
-| 66 | BLS CPI-U, US city average, all items, unadjusted. [2018 annual average](https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexannualandsemiannual_table.htm) and [November 2026, table 1](https://www.bls.gov/news.release/archives/cpi_12102026.htm) | 251.107 and 336.040 |
+| 66 | BLS CPI-U, US city average, all items, unadjusted. [2018 annual average](https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexannualandsemiannual_table.htm) 251.107 and [November 2026, table 1](https://www.bls.gov/news.release/archives/cpi_12102026.htm) 336.040 | read |
 | 67 | [Ontario Power Generation, 2026 Q3 financial statements](https://www.opg.com/wp-content/uploads/2026/11/2026-Q3-OPG-PR-MDA-FS-FINAL.pdf#page=20) | cited in digest |
-| 68 | [JAEA, Outline of HTTR](https://www.jaea.go.jp/04/o-arai/nhc/en/faq/httr.html) | 2004 and 2010 operating milestones |
+| 68 | [JAEA, Outline of HTTR](https://www.jaea.go.jp/04/o-arai/nhc/en/faq/httr.html), 2004 and 2010 operating milestones | read |
 | 69 | [Wurzel and Hsu, Progress toward fusion energy breakeven and gain as measured against the Lawson criterion, Physics of Plasmas 29, 062103, 2022; arXiv 2105.10954](https://arxiv.org/abs/2105.10954) | read, preprint text: the minimum-value tables and appendix D |
 | 70 | [Putvinski, Ryutov and Yushmanov, Fusion reactivity of the pB11 plasma revisited, Nuclear Fusion 59, 076018, 2019](https://doi.org/10.1088/1741-4326/ab1a60); [TAE's copy](https://tae.com/wp-content/uploads/fliphtml5/139/files/basic-html/) | read in digest, pages 1 to 6 of 9; the authors are TAE staff |
 | 71 | [Wang, Li, Wu and Cui, Revisiting p-11B fusion: updated cross-sections, reactivity, and energy balance, arXiv 2601.00241, January 2026](https://arxiv.org/abs/2601.00241) | read in digest, preprint |
@@ -547,7 +548,7 @@ On 4 December 2026 the fusion dates, the cost and finance framing, and the fissi
 | AI can simulate away neutron exposure testing | rejected; no validation data exist at fusion conditions |
 | Insurance or guarantees can replace operating record for market-terms lenders | rejected for now; a market is forming but no product was found |
 | Aneutronic or low-tritium fuels bypass the fuel clock | rejected. Both p-¹¹B models in section 2.6 omit synchrotron loss. Self-supplied D-³He trades the breeding clock for a tritium store or a neutron share. |
-| Licensing is the brake AI will release | rejected; 2026 permits took 14 to 18 months and projects slipped for physical reasons |
+| Licensing is the brake AI will release | Rejected. The NRC decided on the Long Mott construction permit within 18 months [52]. This single review establishes neither a typical licensing time nor how much time AI could save. |
 | Thorium breeding had never been shown | accepted as a framing error; Shippingport operated from 1977 to 1982, with its breeding result documented in 1987; the open milestone is breeding in salt |
 | Whether a restart or uprate already meets the test | Loan and power announcements alone leave commercial status open |
 | The fuel-in-salt row relied on company announcements | accepted; distinguish announced targets from operating evidence and use the Chinese report as unconfirmed |

@@ -1,6 +1,6 @@
 # He-3 Programme - 15 Kilogram-Scale Closure
 
-[03-feasibility](03-feasibility.md) closed the laser photodisintegration route. [11-alternative-routes](11-alternative-routes.md) worked the lithium-6 route in full and recommended it as the strongest option in this repository. [13-neutron-free-routes](13-neutron-free-routes.md) found two routes that make no free neutron at all. Each of those assessments answered the question "what is the best route?" and none of them answered the question a fusion customer actually asks, which is "can any route reach kilograms per year?"
+[Section 03](03-feasibility.md) closed the laser photodisintegration route for production. [Section 11](11-alternative-routes.md) identifies lithium-6 breeding as a candidate for further assessment, subject to unverified capture and facility assumptions. [Section 13](13-neutron-free-routes.md) examines two reactions that emit no neutron directly. Neutron-free operation remains unproven for both. This section asks whether any route can reach kilograms per year.
 
 This section tests a 3 to 30 kg/yr mission against four production pathways. **The calculations rule out or constrain several proposed routes under their stated assumptions, but the natural-helium case remains unresolved because the global isotope abundance and recoverable fraction are not established.** The evidence here does not demonstrate that any route can deliver the mission.
 

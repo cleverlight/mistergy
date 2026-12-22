@@ -39,7 +39,7 @@ This temperature rise follows from the preliminary cycle assumptions and is used
 
 ### FOAK Variant: 850 °C Core Outlet
 
-The FOAK units operate with a metallic turbine at 850 °C (see §08 phased strategy). The nuclear island is identical; only the turbomachine and recuperator material differ. The temperature chain recalculates as:
+This comparison assumes the same nuclear island for the 850 °C FOAK variant with a metallic turbine and the 950 °C target. As the [phased turbine strategy](08-power-conversion.md#phased-turbine-strategy) explains, other components may also need to change. Sustained core outlet operation at 950 °C remains unproven.
 
 | Point | Location | 950 °C Target | 850 °C FOAK |
 |---|---|---|---|
@@ -212,7 +212,7 @@ This constant-input, graphite-only estimate is not a transient calculation. It n
 
 The proposed RCCS has several coupled heat-transfer paths. Heat transferred from the vessel to the liner still has to reach the environment.
 
-1. **Thermal radiation from the reactor vessel to the cavity liner.** For illustration, assume a vessel surface at 500 °C (773 K), a liner at 200 °C (473 K), effective emissivity 0.85 and radiating area 200 m². Using the [Stefan-Boltzmann constant](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf) rounded to 5.67 × 10⁻⁸ W/(m²·K⁴) gives
+1. **Thermal radiation from the reactor vessel to the cavity liner.** For illustration, assume a vessel surface at 500 °C (773 K), a liner at 200 °C (473 K) and a radiating area of 200 m². The calculation assumes an effective emissivity of 0.85 for the vessel and liner together. The coating specification in [§07](07-safety.md) applies to each surface separately and does not establish this effective value. Using the [Stefan-Boltzmann constant](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf) rounded to 5.67 × 10⁻⁸ W/(m²·K⁴) gives
    ```
    q_rad = σ × ε_eff × (T_vessel⁴ − T_liner⁴)
          = 5.67 × 10⁻⁸ × 0.85 × (773⁴ − 473⁴) W/m² ≈ 14.8 kW/m²
@@ -244,7 +244,7 @@ The helium circulator (compressor in the Brayton cycle) must overcome:
 - Recuperator pressure drop: ~0.05 MPa (each side)
 - Precooler pressure drop: ~0.03 MPa
 
-Total circuit pressure drop (excluding turbomachine): ~0.30 MPa This represents ~7.5% of the 4 MPa circuit pressure — acceptable but should be minimised. Each 0.01 MPa of unnecessary pressure drop reduces net electrical output slightly.
+The estimated total circuit pressure drop (excluding the turbomachine) is ~0.30 MPa. This represents ~7.5% of the 4 MPa circuit pressure, an acceptable loss that should still be minimised. Each 0.01 MPa of unnecessary pressure drop reduces net electrical output slightly.
 
 The TPMS channel study (§03) would evaluate pressure drop and heat transfer. The target circuit pressure loss and cycle penalty have not been validated.
 
@@ -265,7 +265,7 @@ The rig operates at ambient pressure and temperature — no nuclear material, no
 
 - [ ] Full conjugate CFD of TPMS gyroid block — confirm Nu, f, peak fuel temperature
 - [ ] DLOFC transient simulation — confirm peak fuel temperature below 1,600°C with time-accurate decay heat and RCCS model
-- [ ] RCCS sizing calculation — confirm air-side natural draft sufficient at peak decay heat
+- [ ] RCCS sizing calculation — confirm air-side natural draught sufficient at peak decay heat
 - [ ] Core pressure drop optimisation — TPMS geometry iteration to meet < 0.15 MPa target
 - [ ] Air-loop test programme — validate CFD model against physical measurements before nuclear qualification
 

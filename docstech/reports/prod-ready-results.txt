@@ -1,30 +1,46 @@
 # Prod-ready Results
 # Version: 0.0.18
-# Date: 2026-12-19T02:23:44Z
-# Tree: 95f2d209f1b3 plus __tests__/{fixtures/dash-baseline.json,links.test.ts,structure.test.ts}, he3/{references.md,design/00,09,15,16}, landscape/timeline.md, vhtr/{README.md,design/00,01,03-10,diagrams/master-cutaway-section-portrait.svg}, docstech/users/cleverlight/todo.md (audit only) and docstech/reports/{jest-results,prod-ready-results}.txt
-# Stories: audit-design-citations-and-figure-traceability=doing->code-review, make-merge-main-refuse-arguments-it-does-not-know=doing->code-review (carried forward), move-the-mistergy-board-to-cleverlight=doing->code-review (carried forward)
-# Ship verdict: ✅ Ready to ship the scoped changes. The move to done.md passed rehearsal for "Audit design citations and figure traceability".
+# Date: 2026-12-22T10:47:25Z
+# Tree: Proposed fold of local HEAD a1e52f9 and working changes onto 2fa0279. Reviewed AGENTS.md, CODING_STANDARDS.md, sh/git/merge-main.sh, __tests__/{links.test.ts,publication.test.ts,fixtures/dash-baseline.json}, he3/{README,references,origin-note}.md, he3/design/{00-summary,01-overview,02-nuclear-physics,03-feasibility,04-laser-array,05-gamma-source,06-target-and-capture,08-proof-of-concept,09-roadmap,10-economics,12-intensity-limits,13-neutron-free-routes,14-surviving-mission,15-kilogram-scale-closure}.md, he3/diagrams/{README.md,HOUSE-STYLE.md,energy-flow.svg,system-architecture.svg,two-arm-synchronisation.svg}, landscape/timeline.md, vhtr/design/{00-summary,01-overview,03-core,05-thermal-hydraulics,06-materials,07-safety,09-hydrogen,11-siting,12-economics}.md, vhtr/diagrams/HOUSE-STYLE.md, eight vhtr/diagrams/master-*.svg sheets, docstech/users/cleverlight/todo.md and docstech/reports/{jest-results,prod-ready-results}.txt
+# Stories: audit-design-citations-and-figure-traceability=doing->code-review, make-merge-main-refuse-arguments-it-does-not-know=code-review->code-review (carried), remove-personal-details-from-mistergy-history=code-review->code-review (carried)
+# Ship verdict: ✅ Ready for local review. Audit move rehearsed. Only the operator may publish the rewritten history and switch checkouts.
 # ---
 notethink pin | skipped | - | not applicable to this project
 Shared pin | skipped | - | no shared files
-Overseer inbox | pending | 2 previous reviews answered, 1 in flight at the check | 7 applied, 1 rejected
-Story-state intake | pass | 1 doing | fresh, 14 other stories outside scope and unchanged, including both carried forward
-Story reconciliation | pass | 32/32 tasks already ticked | fresh
+Overseer inbox | pass | 6 applied, 0 rejected | fresh review pending at probe
+Story-state intake | pass | 1 doing | fresh, 14 stories outside scope including the two carried stories
+Story reconciliation | pass | 106/106 audit tasks ticked | fresh
 Build | skipped | - | no build or postinstall script
-Lint | pass | 17 SVGs parsed | fresh at 2026-12-19T02:23:44Z
+Lint | pass | 17 SVGs parsed | reused (green at 2026-12-22T10:45:41Z)
 Project guards | covered | - | lint and document tests
 Dependency audit | skipped | - | no dependencies declared
-CODING_STANDARDS | pass | 22 tracked changes plus 2 reports, no untracked files | 40 mechanical checks, diff checks and inline review
-Exposure | pass | public, 0 findings in the proposed commit and message | fresh, excludes one unrelated local story containing both working copy findings
+CODING_STANDARDS | pass | mechanical checks, inline review and no untracked files | fresh
+Exposure | pass | public, working tree and candidate message | fresh, prior fold review carried
 Fleet fix check | pass | 0 shared changes and 0 new dependency classes | fresh
-Jest | pass | 64/64 tests in 17 suites, 0 skipped | fresh at 2026-12-19T02:23:44Z, node:test
+Jest | pass | 68/68 node:test in 17 suites, 0 skipped | reused (green at 2026-12-22T10:45:41Z)
 Playwright | skipped | - | no browser suite
 Todo/Done | pass | 0 format findings | fresh
-Story-state advance | pass | 1 doing -> code-review | fresh, move rehearsed before and after
-Version bump | skipped | 0.0.18 | review fixes retain the version
+Story-state advance | pass | 1 doing -> code-review | fresh, audit move rehearsed before and after
+Version bump | skipped | 0.0.18 | local fold
 # --- Fixed during review ---
-Sources and estimates | Cited the propulsion and inventory comparisons, distinguished the stage 0 schedule from the training estimate and explained the rounding of both forecast targets.
-Checks and typography | Tested malformed heading escapes and continued link checking. Corrected 26 punctuation marks in revised text and capitalised the price test header.
-Rejected findings | The separate history request remains outside the publication review. Its 46 local lines are excluded from the proposed commit.
+The EXFOR entry gives the measured range and identifies the working assumption. Stage 3 shows the additional fallback cost and paraphrases section 05. The AGR-2 caveat matches on both cutaways, checked in Inkscape at 192 dpi.
+Section 05 distinguishes the two Lorentz factors and section 03 labels the absolute ceiling and its assumed photon energy. The portrait sheets use the full blisk and graphite labels. The Inkscape review recorded at least 1.89 px of clearance around the landscape preheating line. The batch summary includes the hydrogen and burnup evidence on both boards and the six raised portrait subscripts.
+Six sheets qualify the bearing choice. Both cutaways identify the proposed draught and pending airflow calculation. The portrait strip restores °C. Both revised cycle lines use S-I. The drawing review checked all six at twice sheet width. The standalone validation comment stays lowercase under workspace rules.
+Both portrait labels use confinement building. The drawing review checked both in Inkscape at 192 dpi. The separator was already present. He-3 section 08 leaves exposure to the sensor calculation. Section 14 distinguishes the two conversion assumptions and the bandwidth comparison. VHTR section 03 identifies net output as preliminary pending the auxiliary load calculation.
+The two cutaways identify the 950 °C model target and leave isolation, valve and damper needs open. Both isometric sheets leave isolation and active safety requirements open. The drawing review covered eight crops at twice sheet width. Four chapters use draught. The section 05 separator predates this change.
+The portrait strip limits the water claim to Brayton cooling and both cutaways leave the licensing basis open. The drawing review checked all three labels in Inkscape at 192 dpi. The guide describes the nine cards. Section 11 uses pre-cast and the portrait board comment matches the temperature comparison.
+Section 06 leaves blisk coatings open. Both systems boards and the chapters separate optional heat recovery from electrical load switching. The landscape board labels estimated heat capacity and leaves accident analysis open. The drawing review checked both at twice sheet width. He-3 identifies the licensing allowance and breeding assumptions as unverified and distinguishes separation energies from photon thresholds. The fixed operating costs agree with division by annual generation at both outputs.
+Both boards explain why magnetic bearings are preferred. Both cutaways and both scale cascades leave the control room choice open. The drawing review covered all six sheets in Inkscape at 192 dpi. He-3 section 04 matches the summary at 51.5 nm. Section 09 identifies the candidate camera and its unverified allowance.
+The siting heading and both panel 07 drawings leave seismic, shielding and security claims open. The drawing review checked both at 192 dpi. Panel 05 wording was retained because the two layouts convey equivalent qualifications in the available space. He-3 separates target screening from facility assessment, leaves the lithium window open, calls for measuring the branching ratio and prices optical output.
+He-3 G-2 matches the section 02 model estimate at 26 MeV and leaves the ratio to measurement. The safety drawing description identifies proposed barriers. The VHTR summary and section 05 distinguish the assumed effective emissivity of the pair from the specification for each coating.
+The VHTR summary links the hydrogen and feedwater rows to the assumed thermal and net electrical outputs. The standards describe the He-3 scenario pairing and obsolete range checks.
+The drawing guide records all four portrait marker layouts. He-3 identifies one excluded linac allowance and links the modelled cost to the 850 °C first-of-a-kind scenario. Earlier review findings carry over for unchanged paths.
+Both systems boards label hydrogen input and electrical outputs. The drawing review checked landscape at twice size and portrait at three times size in Inkscape. The VHTR decision qualifies the connection assumption. The He-3 summary records model limits, the overview matches its precision and feasibility qualifies isotope comparisons and capture estimates.
+He-3 section 04 distinguishes the planned software study from the reference design in section 08. Physical measurements depend on a future bench.
+The He-3 summary labels the historical allocation price and proposed source. The overview distinguishes collection from conditional rate and leaves performance and demand open. The closing review aligned the introduction and requirements with the proposal, marked the reaction decision retired and qualified the accelerator allowance.
+The He-3 references distinguish the closed mission and recoil correction. The 26 MeV sensitivity uses 67.8 ng/yr and gives 53.7 ng/yr. The summary separates the catalogue and reference estimates and identifies the Wilks comparison.
+Both VHTR chapters use electrolyser. The 500-channel catalogue row matches the summary at 42.72 MeV and gives 60.63 MeV with the Wilks scaling. The factor of two applies inside the square root.
+Both cutaways and the thermal comparison qualify the common nuclear island assumption. The drawing review covered both at twice sheet width in Inkscape. The source chapter separates storage rings from the linac fallback and leaves footprint open. Both isotropic shortfalls use the annual target. The forecast records the evidence cutoff and source status. Link checks cover internal, escaping and dangling symbolic links.
+The He-3 index, architecture drawing and chapters separate ideal electron energies from the preliminary allowance. The drawing review checked the labels in Inkscape at twice sheet width. The five-column reaction table renders correctly. The band comparison uses photon thresholds and recalculated neutron energy shares. Both conversion comparisons identify their assumptions. The contributor guidance keeps lithium breeding conditional. The forecast dates the cost data and limits the permit example to one case. The chart check rejects swapped bars and duplicate ticks independently.
 # --- Open ---
 none

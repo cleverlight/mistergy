@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { tmpdir } from 'node:os';
 import { describe, it } from 'node:test';
 import * as fs from 'fs';
 import * as path from 'path';
@@ -21,6 +22,7 @@ interface Link {
 function collectLinks(files: string[]): Link[] {
     const links: Link[] = [];
     for (const file of files) {
+        assert.ok(resolveMarkdownTarget(file, ''), `unresolved or external document: ${file}`);
         for (const line of readLines(file)) {
             for (const match of line.text.matchAll(LINK_PATTERN)) {
                 links.push({ file, line: line.number, target: match[1] });
@@ -50,30 +52,42 @@ function headingSlugs(absolutePath: string): Set<string> {
 
 const reports = path.join(REPO_ROOT, 'docstech', 'reports');
 
-function resolveMarkdownTarget(source: string, target: string): string | null {
+function insideRoot(root: string, resolved: string): boolean {
+    const relative = path.relative(root, resolved);
+    return relative !== '..' && !relative.startsWith(`..${path.sep}`) && !path.isAbsolute(relative);
+}
+
+function resolveMarkdownTarget(source: string, target: string, root = REPO_ROOT): string | null {
     const fileTarget = target.split(/[?#]/)[0];
     const resolved = path.resolve(
-        REPO_ROOT,
+        root,
         path.dirname(source),
         fileTarget || path.basename(source),
     );
-    const relative = path.relative(REPO_ROOT, resolved);
-    return relative === '' || (!relative.startsWith(`..${path.sep}`) && relative !== '..' && !path.isAbsolute(relative))
-        ? resolved
-        : null;
+    if (!insideRoot(root, resolved)) return null;
+    const canonicalRoot = fs.realpathSync.native(root);
+    try {
+        const canonical = fs.realpathSync.native(resolved);
+        return insideRoot(canonicalRoot, canonical) ? canonical : null;
+    } catch (error) {
+        if (error instanceof Error && 'code' in error &&
+            (error.code === 'ENOENT' || error.code === 'ENOTDIR' || error.code === 'ELOOP')) return null;
+        throw error;
+    }
 }
 
 function location(link: Link): string {
     return `${link.file}:${link.line} -> ${link.target}`;
 }
 
-function brokenHeadingLinks(links: Link[]): string[] {
+function brokenHeadingLinks(links: Link[], root = REPO_ROOT): string[] {
     return links.filter((link) => {
         const hash = link.target.indexOf('#');
         if (hash === -1 || hash === link.target.length - 1) return false;
-        const resolved = resolveMarkdownTarget(link.file, link.target);
-        if (resolved === null || !fs.existsSync(resolved)) return true;
-        if (!resolved.endsWith('.md')) return false;
+        const resolved = resolveMarkdownTarget(link.file, link.target, root);
+        if (resolved === null) return true;
+        const document = link.target.split(/[?#]/)[0] || link.file;
+        if (!document.endsWith('.md') && !resolved.endsWith('.md')) return false;
         let fragment: string;
         try {
             fragment = decodeURIComponent(link.target.slice(hash + 1));
@@ -97,10 +111,7 @@ function checkLinks(files: string[], minimum: number): void {
     });
 
     it('resolves files inside this checkout', () => {
-        const broken = links.filter((link) => {
-            const resolved = resolveMarkdownTarget(link.file, link.target);
-            return resolved === null || !fs.existsSync(resolved);
-        });
+        const broken = links.filter((link) => resolveMarkdownTarget(link.file, link.target) === null);
         assert.deepEqual(broken.map(location), []);
     });
 
@@ -122,6 +133,36 @@ describe('link resolution', () => {
     it('distinguishes the repository policy from a sibling file', () => {
         assert.equal(resolveMarkdownTarget(source, '../../../AGENTS.md'), path.join(REPO_ROOT, 'AGENTS.md'));
         assert.equal(resolveMarkdownTarget(source, '../../../../AGENTS.md'), null);
+    });
+
+    it('checks symbolic links against the real checkout before validating headings', () => {
+        const dir = fs.mkdtempSync(path.join(tmpdir(), 'mistergy-links-'));
+        try {
+            const checkout = path.join(dir, 'checkout');
+            const root = path.join(dir, 'alias');
+            fs.mkdirSync(checkout);
+            fs.symlinkSync(checkout, root, 'dir');
+            const file = 'index.md';
+            fs.writeFileSync(path.join(root, file), '# Example');
+            fs.writeFileSync(path.join(dir, 'outside.md'), '# Example');
+            fs.symlinkSync(file, path.join(root, 'inside.md'));
+            fs.symlinkSync('../outside.md', path.join(root, 'escape.md'));
+            fs.symlinkSync('missing.md', path.join(root, 'broken.md'));
+
+            assert.equal(resolveMarkdownTarget(file, 'inside.md', root), fs.realpathSync(path.join(root, file)));
+            assert.equal(resolveMarkdownTarget(file, 'escape.md', root), null);
+            assert.equal(resolveMarkdownTarget(file, 'broken.md', root), null);
+            assert.deepEqual(brokenHeadingLinks([
+                { file, line: 1, target: 'inside.md#example' },
+                { file, line: 2, target: 'escape.md#example' },
+                { file, line: 3, target: 'inside.md#missing' },
+            ], root), [
+                'index.md:2 -> escape.md#example',
+                'index.md:3 -> inside.md#missing',
+            ]);
+        } finally {
+            fs.rmSync(dir, { recursive: true, force: true });
+        }
     });
 
     it('uses the current file for fragment-only links', () => {

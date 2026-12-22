@@ -34,6 +34,8 @@ The right-hand column contains every rule that matters most. A green suite means
 
 With no arguments, `sh/git/merge-main.sh` fetches all remotes, fast-forwards local `main` to local `staging` and pushes `main` to `origin`. Mistergy has no deployed app or database, so the script needs neither a staging healthcheck nor a production migration.
 
+If the branches diverge, stop, preserve any commits unique to either branch and wait for the operator to realign `main` with `staging` before retrying.
+
 Use `--help` or `-h` for usage and `--dry-run` to preview the operations. Both exit 0 without calling Git. The script checks the entire argument list first. Any unknown argument, even after a valid option, makes it exit 1 before calling Git.
 
 ## The two programmes
@@ -43,7 +45,7 @@ Use `--help` or `-h` for usage and `--dry-run` to preview the operations. Both e
 | VHTR | [`vhtr/`](vhtr/README.md) | A preliminary reactor design with open fuel, transient and cost questions. |
 | He-3 | [`he3/`](he3/README.md) | A negative production assessment and a proposed photonuclear instrument. |
 
-**These are peers, not a project and a side project.** A change to one does not imply a change to the other, but the two are genuinely coupled at one point: the He-3 programme's recommended production route is lithium-6 breeding hosted by a reactor of roughly the VHTR's size, and that cuts against the VHTR's current low-lithium graphite decision. If you touch either side of that, check the other. See [`he3/design/11-alternative-routes.md`](he3/design/11-alternative-routes.md).
+**The two programmes are peers.** The He-3 production mission is closed. The [lithium-6 breeding comparison](he3/design/11-alternative-routes.md) considers separate targets outside the present VHTR design and retains the [proposed lithium limit for graphite](vhtr/design/06-materials.md#specification-low-lithium-nuclear-grade). The comparison is conditional. If you change either the comparison or the graphite proposal, check both programmes.
 
 ## Do not quietly make the He-3 programme sound better than it is
 

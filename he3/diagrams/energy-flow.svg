@@ -33,9 +33,9 @@
     <text class="statval" x="450" y="128">1.7 x 10⁷</text><text class="statlbl" x="450" y="146">INVERSE COMPTON LEAP, 4γ²</text>
     <text class="statval" x="670" y="128">1-5 kW</text><text class="statlbl" x="670" y="146">ARRAY AVERAGE POWER</text>
     <text class="statval" x="860" y="128">100-500 TW</text><text class="statlbl" x="860" y="146">ARRAY PEAK POWER</text>
-    <text class="statval" x="1060" y="128">10⁻⁴</text><text class="statlbl" x="1060" y="146">LASER TO GAMMA CONVERSION</text>
+    <text class="statval" x="1060" y="128">10⁻⁴</text><text class="statlbl" x="1060" y="146">LASER TO GAMMA CONVERSION<tspan x="1060" y="158">CONDITIONAL</tspan></text>
     <text class="statval" x="1260" y="128">~10 fs</text><text class="statlbl" x="1260" y="146">INTER-ARM TIMING BUDGET</text>
-    <text class="statval" x="1430" y="128">1.5 x 10¹¹ /s</text><text class="statlbl" x="1430" y="146">GAMMA FLUX AT 5 kW</text>
+    <text class="statval" x="1430" y="128">1.5 x 10¹¹ /s</text><text class="statlbl" x="1430" y="146">GAMMA FLUX AT 5 kW<tspan x="1430" y="158">CONDITIONAL</tspan></text>
   </g>
   <line x1="40" y1="168" x2="1560" y2="168" stroke="#DBE4E9" stroke-width="1"/>
 
@@ -74,11 +74,11 @@
     <text class="callbody muted" x="60" y="466">n σ L = 2.83 x 10⁻³</text>
 
     <path d="M858.25,346 L858.25,370" stroke="#90A4AE" stroke-width="10" stroke-opacity="0.5"/>
-    <text class="callbody muted" x="1150" y="366">4,999.5 W outside the gamma beam</text>
+    <text class="callbody muted" x="868" y="361">4,999.5 W outside the gamma beam</text>
     <path d="M524.9,406 L524.9,430" stroke="#90A4AE" stroke-width="10" stroke-opacity="0.5"/>
-    <text class="callbody muted" x="650" y="426">0.4986 W outside the selected reaction</text>
+    <text class="callbody muted" x="535" y="421">0.4986 W outside the selected reaction</text>
     <path d="M932.1,286 L932.1,310" stroke="#90A4AE" stroke-width="10" stroke-opacity="0.5"/>
-    <text class="callbody muted" x="1150" y="306" text-anchor="end">33.5 kW of heat at the heads</text>
+    <text class="callbody muted" x="942" y="301">33.5 kW of heat at the heads</text>
 
     <text class="callhdr" x="60" y="512">END TO END</text>
     <text class="dvalue" x="60" y="532">3.7 x 10⁻⁸ of wall power reaches a nucleus</text>
@@ -153,5 +153,5 @@
   </g>
 
   <line x1="40" y1="1000" x2="1560" y2="1000" stroke="#DBE4E9" stroke-width="1"/>
-  <text class="foot" x="40" y="1018">Preliminary design - every value is an estimate awaiting calculation. All values traced to design/00-summary.md and the linked sections.</text>
+  <text class="foot" x="40" y="1018">Preliminary design. See design/00-summary.md and linked sections for measured data, design assumptions and conditional estimates. System performance remains unverified.</text>
 </svg>

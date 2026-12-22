@@ -378,7 +378,7 @@
     <line x1="668" y1="368" x2="668" y2="616"/><line x1="742" y1="368" x2="742" y2="616"/>
     <line x1="860" y1="368" x2="860" y2="616"/><line x1="960" y1="368" x2="960" y2="616"/>
   </g>
-  <text x="772" y="378" font-size="10" fill="#5A7280" text-anchor="middle" letter-spacing="0.9">CONFINEMENT BUILDING — FUNCTIONAL CONTAINMENT (SECY-18-0096)</text>
+  <text x="808" y="378" font-size="10" fill="#5A7280" text-anchor="middle" letter-spacing="0.9">PROPOSED CONFINEMENT BUILDING - LICENSING BASIS OPEN</text>
 
   <!-- ===== RCCS exhaust stack ===== -->
   <g>
@@ -437,7 +437,7 @@
     <text x="705" y="565" font-size="10" fill="#12242E" text-anchor="middle" transform="rotate(-90,705,565)" letter-spacing="0.9">He INVENTORY</text>
   </g>
 
-  <!-- ===== autonomous control cabinet ===== -->
+  <!-- ===== candidate control cabinet ===== -->
   <g>
     <rect x="672" y="424" width="66" height="62" fill="#F2F6F8" stroke="#8FA3B0" stroke-width="1.2"/>
     <rect x="678" y="430" width="54" height="30" fill="#292E32" stroke="#5A7280" stroke-width="0.8"/>
@@ -461,10 +461,10 @@
     <text x="927" y="466" font-size="10" fill="#12242E" text-anchor="middle" letter-spacing="0.8">HV SWITCHGEAR</text>
   </g>
 
-  <!-- ===== spent fuel dry store ===== -->
+  <!-- proposed spent-fuel bay -->
   <g>
     <rect x="866" y="478" width="122" height="128" fill="#F2F6F8" stroke="#8FA3B0" stroke-width="1.4"/>
-    <!-- shielded dry casks, 2 years' discharge -->
+    <!-- illustrative containers -->
     <g>
       <g fill="url(#gConcH)" stroke="#53504A" stroke-width="1.1">
         <rect x="874" y="506" width="26" height="70" rx="3"/>
@@ -482,15 +482,14 @@
       </g>
       <g fill="#53504A"><rect x="872" y="500" width="30" height="7"/><rect x="904" y="500" width="30" height="7"/><rect x="936" y="500" width="30" height="7"/><rect x="964" y="500" width="20" height="7"/></g>
     </g>
-    <!-- passive air cooling of the dry store -->
+    <!-- illustrative airflow -->
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAir)" opacity="0.9">
       <path d="M872,603 h18"/><path d="M904,603 h18"/><path d="M936,603 h18"/>
     </g>
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)" opacity="0.9">
       <path d="M886,494 v-9"/><path d="M918,494 v-9"/><path d="M950,494 v-9"/>
     </g>
-    <text x="934" y="586" font-size="10" fill="#12242E" text-anchor="middle" letter-spacing="0.4">DRY STORE · 2 yr</text>
-    <text x="934" y="598" font-size="10" fill="#12242E" text-anchor="middle" letter-spacing="0.4">NO POOL</text>
+    <text x="927" y="590" font-size="10" fill="#12242E" text-anchor="middle" letter-spacing="0.4">SPENT-FUEL BAY</text>
   </g>
 
   <!-- ===== generator busbar to switchgear and grid ===== -->
@@ -864,7 +863,8 @@
     <line x1="1019" y1="548" x2="1019" y2="618" stroke="#12242E" stroke-width="1.4"/>
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)"><path d="M1008,556 V538"/></g>
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAir)"><path d="M1031,534 V554"/></g>
-    <text x="1002" y="534" font-size="10" fill="#12242E" text-anchor="middle" font-weight="700">PRECOOLER AIR</text>
+    <text x="1026" y="526" font-size="9" fill="#12242E" text-anchor="middle" font-weight="700">PRECOOLER</text>
+    <text x="1020" y="536" font-size="9" fill="#12242E" text-anchor="middle" font-weight="700">AIR</text>
   </g>
 
   <!-- redraw cold-outlet stub on top so the 35 °C riser reads as passing behind -->
@@ -1118,7 +1118,7 @@
     <g><text x="210" y="629" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">PRE-CAST CAVITY</text>
        <text x="210" y="642" font-size="9.5">Factory ring segments — bolted,</text>
        <text x="210" y="654" font-size="9.5">grouted, keyed; steel liner welded</text>
-       <text x="210" y="666" font-size="9.5">in situ. Cavity built in 2–3 weeks.</text></g>
+       <text x="210" y="666" font-size="9.5">in situ. Assembly time unknown.</text></g>
 
     <g><text x="210" y="705" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">RCCS ANNULAR GAP</text>
        <text x="210" y="718" font-size="9.5">Decay heat at shutdown ~6.5 MW</text>
@@ -1195,29 +1195,30 @@
        <text x="1186" y="375" font-size="9.5">gearbox anywhere in the train.</text></g>
 
     <g><text x="1186" y="402" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">SWITCHGEAR &amp; CONTROL</text>
-       <text x="1186" y="415" font-size="9.5">HV switchgear plus autonomous</text>
-       <text x="1186" y="427" font-size="9.5">control cabinet. A full control</text>
-       <text x="1186" y="439" font-size="9.5">room is optional.</text></g>
+       <text x="1186" y="415" font-size="9.5">HV switchgear. Control room or</text>
+       <text x="1186" y="427" font-size="9.5">cabinet subject to operating</text>
+       <text x="1186" y="439" font-size="9.5">and licensing requirements.</text></g>
 
-    <g><text x="1186" y="478" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">SPENT FUEL DRY STORE</text>
-       <text x="1186" y="491" font-size="9.5">Two years' discharge in shielded,</text>
-       <text x="1186" y="503" font-size="9.5">air-cooled casks; dry-cask buffer</text>
-       <text x="1186" y="515" font-size="9.5">and no pool cooling to fail.</text></g>
+    <g><text x="1186" y="478" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">SPENT-FUEL BAY</text>
+       <text x="1186" y="491" font-size="9.5">Proposed interim storage. Capacity,</text>
+       <text x="1186" y="503" font-size="9.5">shielding and cooling remain open.</text>
+       <text x="1186" y="515" font-size="9.5">Airflow shown for illustration only.</text></g>
 
     <g><text x="1186" y="554" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">PRECOOLER AIR COWL</text>
        <text x="1186" y="567" font-size="9.5">Louvred intake and discharge at</text>
        <text x="1186" y="579" font-size="9.5">grade, separate from the RCCS.</text></g>
 
     <g><text x="1186" y="638" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">PRECOOLER AIR SHAFT</text>
-       <text x="1186" y="651" font-size="9.5">Cool lane down to the floor</text>
-       <text x="1186" y="663" font-size="9.5">plenum; warm lane back up to</text>
-       <text x="1186" y="675" font-size="9.5">the cowl. Pure natural draft.</text></g>
+       <text x="1186" y="651" font-size="9.5">Cool air descends to the floor</text>
+       <text x="1186" y="663" font-size="9.5">plenum. Warm air rises to the cowl.</text>
+       <text x="1186" y="675" font-size="9.5">Natural draught is proposed.</text>
+       <text x="1186" y="687" font-size="9.5">Airflow awaits calculation.</text></g>
 
     <g><text x="1186" y="714" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">TURBOMACHINE</text>
-       <text x="1186" y="727" font-size="9.5">One vertical shaft: turbine (hot,</text>
-       <text x="1186" y="739" font-size="9.5">top), generator, then compressor</text>
-       <text x="1186" y="751" font-size="9.5">(cold, bottom). Magnetic bearings</text>
-       <text x="1186" y="763" font-size="9.5">— no oil. 3,000–6,000 rpm.</text></g>
+       <text x="1186" y="727" font-size="9.5">One vertical shaft. Hot turbine</text>
+       <text x="1186" y="739" font-size="9.5">above generator, cold compressor</text>
+       <text x="1186" y="751" font-size="9.5">below. Magnetic bearings preferred</text>
+       <text x="1186" y="763" font-size="9.5">to avoid oil. 3,000-6,000 rpm.</text></g>
 
     <g><text x="1186" y="790" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">RECUPERATOR</text>
        <text x="1186" y="803" font-size="9.5">PCHE, ε = 0.95, Alloy 617. Puts</text>
@@ -1238,9 +1239,9 @@
 
     <g><text x="1186" y="1006" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">BALANCE-OF-PLANT BAY</text>
        <text x="1186" y="1019" font-size="9.5">Shielded from the reactor cavity.</text>
-       <text x="1186" y="1031" font-size="9.5">RCCS and precooler air are two</text>
-       <text x="1186" y="1043" font-size="9.5">independent circuits — no valve,</text>
-       <text x="1186" y="1055" font-size="9.5">no fan, no pump in either.</text></g>
+       <text x="1186" y="1031" font-size="9.5">Separate RCCS and precooler air</text>
+       <text x="1186" y="1043" font-size="9.5">circuits proposed. Valve, damper</text>
+       <text x="1186" y="1055" font-size="9.5">and isolation needs remain open.</text></g>
   </g>
 </g>
 <!-- ==================== DETAIL MARKS ==================== -->
@@ -1383,7 +1384,7 @@
   <text x="1566" y="594" font-size="11" font-weight="700" fill="#5E0B07" letter-spacing="0.2">AGR-2 test: 1,600 °C; normal peak ~1,240 °C</text>
   <g font-size="9.5" fill="#5A7280">
     <text x="1394" y="610">AGR-2 reported caesium release from particles with failed SiC at 1,600 °C.</text>
-    <text x="1394" y="624">The SiC layer is the principal particle barrier; the vessel holds the coolant. 80–100 GWd/tHM.</text>
+    <text x="1394" y="624">The result is condition-specific; it does not predict this design. 80-100 GWd/tHM.</text>
   </g>
 </g>
 
@@ -1489,7 +1490,7 @@
     <rect x="502" y="882" width="221" height="4" fill="#EF8B1F"/>
     <text x="612.5" y="909" font-size="20" font-weight="700" fill="#12242E" text-anchor="middle">~47 %</text>
     <text x="612.5" y="922" font-size="8.5" fill="#90A4AE" text-anchor="middle" letter-spacing="0.6">BRAYTON CYCLE EFFICIENCY</text>
-    <text x="612.5" y="934" font-size="8.5" fill="#90A4AE" text-anchor="middle">against ~33 % for an LWR Rankine</text>
+    <text x="612.5" y="934" font-size="8.5" fill="#90A4AE" text-anchor="middle">model target at 950 °C</text>
   </g>
   <g>
     <rect x="733" y="882" width="221" height="58" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
@@ -1592,18 +1593,18 @@
     <text x="1072" y="1013">cut on A–A</text>
   </g>
 
-  <!-- site requirements -->
-  <text x="1192" y="962" font-size="12" font-weight="700" fill="#12242E" letter-spacing="1.1">SITE REQUIREMENTS</text>
+  <!-- site assumptions -->
+  <text x="1192" y="962" font-size="12" font-weight="700" fill="#12242E" letter-spacing="1.1">SITE ASSUMPTIONS</text>
   <g stroke="#DBE4E9" stroke-width="1">
-    <path d="M1192,980.8 H1560 M1192,992.4 H1560 M1192,1004 H1560 M1192,1015.6 H1560 M1192,1027.2 H1560"/>
+    <path d="M1192,978.4 H1560 M1192,990 H1560 M1192,1001.6 H1560 M1192,1013.2 H1560 M1192,1024.8 H1560"/>
   </g>
   <g font-size="10">
-    <text x="1192" y="975" fill="#90A4AE" letter-spacing="0.5">PLOT AREA, PER UNIT</text><text x="1336" y="975" fill="#12242E" font-weight="700">~30 × 30 m, including the exclusion zone</text>
+    <text x="1192" y="975" fill="#90A4AE" letter-spacing="0.5">PLOT AREA, PER UNIT</text><text x="1336" y="975" fill="#12242E" font-weight="700">~30 × 30 m, exclusion zone undetermined</text>
     <text x="1192" y="986.6" fill="#90A4AE" letter-spacing="0.5">EXCAVATION</text><text x="1336" y="986.6" fill="#12242E" font-weight="700">~12–14 m into rock or firm soil</text>
-    <text x="1192" y="998.2" fill="#90A4AE" letter-spacing="0.5">HEAT REJECTION</text><text x="1336" y="998.2" fill="#2FA88C" font-weight="700">dry cooling; other site water uses not assessed</text>
+    <text x="1192" y="998.2" fill="#90A4AE" letter-spacing="0.5">HEAT REJECTION</text><text x="1336" y="998.2" fill="#2FA88C" font-weight="700">air cooling, site water demand unknown</text>
     <text x="1192" y="1009.8" fill="#90A4AE" letter-spacing="0.5">GRID CONNECTION</text><text x="1336" y="1009.8" fill="#12242E" font-weight="700">HV cable or overhead line</text>
     <text x="1192" y="1021.4" fill="#90A4AE" letter-spacing="0.5">SERVICE INTERVAL</text><text x="1336" y="1021.4" fill="#12242E" font-weight="700">one visit a year; 6–10 fuel batches</text>
-    <text x="1192" y="1033" fill="#90A4AE" letter-spacing="0.5">SPENT FUEL ON SITE</text><text x="1336" y="1033" fill="#12242E" font-weight="700">two years' discharge, dry, air-cooled</text>
+    <text x="1192" y="1033" fill="#90A4AE" letter-spacing="0.5">SPENT FUEL ON SITE</text><text x="1336" y="1033" fill="#12242E" font-weight="700">capacity and cooling undetermined</text>
   </g>
 
   <!-- graphic scale -->
@@ -1629,7 +1630,7 @@
 <g id="footer">
   <line x1="40" y1="1044" x2="1880" y2="1044" stroke="#DBE4E9" stroke-width="1"/>
   <text x="40" y="1055" font-size="8.5" fill="#5A7280" letter-spacing="0.4">PRELIMINARY CONCEPT · AIR-COOLED HEAT REJECTION · SAFETY AND RETENTION PERFORMANCE NOT VALIDATED</text>
-  <text x="740" y="1055" font-size="8.5" fill="#90A4AE">FOAK variant - 850 °C outlet, nickel turbine, ~43 % cycle, ~43-65 MW(e), estimated peak ~1,140 °C, 460 °C below AGR-2 test condition; not a safety margin. Nuclear island unchanged.</text>
+  <text x="740" y="1055" font-size="8.5" fill="#90A4AE">FOAK variant - 850 °C outlet, nickel turbine, ~43 % cycle, ~43-65 MW(e), estimated peak ~1,140 °C, 460 °C below AGR-2 test condition; not a safety margin. This comparison assumes the same nuclear island for both variants.</text>
   <text x="40" y="1065" font-size="8.5" fill="#90A4AE">Preliminary concept. Model inputs and operating targets need validation; accident response and fuel retention are not established.</text>
 </g>
 </g>

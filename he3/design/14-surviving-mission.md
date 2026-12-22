@@ -2,18 +2,20 @@
 
 [03-feasibility](03-feasibility.md) Part 5 reassigned the production mission and recorded "Gamma source design: Go" in the same table. Every section since has referred to that decision in passing without any section owning it. This one owns it: what the mission is, why inverse Compton scattering is the only mechanism that serves it, where the instrument would sit against the two facilities that already exist, what each application actually needs, and who would use the thing if it were built.
 
-Nothing here changes a verdict. The production verdict stands at 10⁹ to 10¹¹ short and is not revisited.
+The production verdict stands. The canonical conditional case falls short of the 50 g/day target by a factor of 2.7 × 10¹¹. Even the optimistic stress test falls short by a factor of 2.7 × 10⁹.
 
 ---
 
 ## 1. The mission, in one statement
 
-**Build a tunable, quasi-monochromatic, polarised gamma-ray source covering 1 to 30 MeV, by using the coherently combined array to drive a laser-wakefield accelerator to 1.06-1.21 GeV and inverse-Compton scattering a second laser arm off that electron beam. The gamma beam is the product.**
+**The proposed instrument splits the coherently combined laser beam into two arms. One drives a laser-wakefield accelerator. Electrons from that stage scatter photons from the second arm by inverse Compton scattering. The aim is a tunable, quasi-monochromatic, polarised gamma-ray beam covering 1 to 30 MeV.**
+
+[05-gamma-source](05-gamma-source.md) §2 gives an ideal electron energy envelope of about 1.06-1.21 GeV from the stationary-target photon threshold to 27 MeV. The preliminary 1.25 GeV accelerator allowance for the reference band does not establish that the instrument can cover the full tuning target.
 
 ```
   array  ->  coherent combining  ->  two-arm split
                                        |
-             drive arm  ->  laser wakefield accelerator  ->  1.06-1.21 GeV electrons
+             drive arm  ->  laser wakefield accelerator  ->  electron beam
                                                                      |
              scattering arm  ------------------------------>  interaction point
                                                                      |
@@ -34,7 +36,7 @@ A photon of energy E_L meeting an electron of Lorentz factor γ head-on is Doppl
   E_γ ≈ 4 γ² E_L
 ```
 
-At γ = 2,067 that turns a 1.204 eV photon into about a 20.635 MeV photon, the stationary-target threshold including recoil. The 20.578 MeV value is the neutron separation energy. [05-gamma-source](05-gamma-source.md) §2 works the arithmetic and recoil correction.
+In the Thomson approximation, γ ≈ 2,070 turns a 1.204 eV photon into about a 20.635 MeV photon, the stationary-target threshold including recoil. The 20.578 MeV value is the neutron separation energy. [05-gamma-source](05-gamma-source.md) §2 works the arithmetic and recoil correction.
 
 Four properties follow from the kinematics, and the mission needs all four at once:
 
@@ -47,7 +49,7 @@ Four properties follow from the kinematics, and the mission needs all four at on
 
 For the specified combination of tunability, bandwidth and collimation, inverse Compton scattering is the selected concept. The bremsstrahlung estimates in [12-intensity-limits](12-intensity-limits.md) §6 are model calculations with unverified collection and spectrum; they do not establish a measured rate advantage. Bremsstrahlung's broad spectrum is a limitation for energy-resolved cross-section work, but comparisons with other source types depend on the application and are not quantified here.
 
-This is the third independent argument in the set that converges on inverse Compton: the mission needs it here, [13-neutron-free-routes](13-neutron-free-routes.md) §2 needs a band-limited source to keep the lithium-7 window closed to neutrons, and [12-intensity-limits](12-intensity-limits.md) §6 rejects its own cheaper alternative for the same reason.
+The proposed neutron-free lithium-7 window in [13-neutron-free-routes](13-neutron-free-routes.md) §2 remains unverified. Even for a narrow-band inverse Compton source, the full photon spectrum must be checked against the recoil-corrected threshold of every neutron-producing channel.
 
 ---
 
@@ -64,9 +66,9 @@ Two relevant facilities provide comparison points. Their specifications, operati
 | Driver | storage-ring free-electron laser | VEGA design uses a storage-ring-based gamma source; the earlier EuroGammaS design was a different system | **laser wakefield** |
 | Status | operating; a 2026 user call planned about 1,500 nuclear-physics hours, not a verified achieved annual total | design and commissioning programme; specifications are not achieved user-beam measurements | design only |
 
-**Flux.** Under the assumed 10⁻⁴ conversion, a 5 kW array would put 0.5 W into photons near the 20.635 MeV stationary-target threshold, corresponding to about **1.5 × 10¹¹ photons/s** before collection. This is a conditional total-flux calculation, not a measured source result or an in-band delivered rate. [05-gamma-source](05-gamma-source.md) §6.2 gives a separate illustrative single-shot model near 10⁻⁵ conversion; it uses different assumptions and has not been reconciled with the average-power estimate. Neither estimate is compared here with facility output.
+**Flux.** Under the canonical conditional 10⁻⁴ conversion assumption, a 5 kW array would put 0.5 W into gamma rays. On the 20.578 MeV separation-energy basis in [00-summary](00-summary.md) §14, that gives about **1.5 × 10¹¹ photons/s** before collection. The stationary-target photon threshold is about 20.635 MeV. The calculated total does not establish the flux delivered in a selected band.
 
-The two estimates in this document are not comparable facility measurements. [05-gamma-source](05-gamma-source.md) §6.2 models bunch charge and spot area rather than scaling average power, and its illustrative case gives 2.5 x 10⁷ gamma photons per shot at an assumed 100 Hz:
+The separate pulse model in [05-gamma-source](05-gamma-source.md) §6.2 uses bunch charge and spot area to estimate 2.5 × 10⁷ gamma photons per shot. Section 6.3 converts this count to 8.2 × 10⁻⁶ of the full 10 J pulse energy, roughly 10⁻⁵. The photon rates below assume 100 Hz.
 
 | §6.2 illustrative case | Flux |
 |---|---|
@@ -158,9 +160,9 @@ Several options have been examined in this set and only one of them is the missi
 |---|---|---|
 | **Gamma source, photonuclear measurement** | **the surviving mission** | this section, [03](03-feasibility.md) Part 5 |
 | Learned coherent alignment control | survives separately and unconditionally | [07](07-ai-control.md), [08](08-proof-of-concept.md) |
-| He-3 by ⁴He photodisintegration | closed, short by 10⁹ to 10¹¹ | [03](03-feasibility.md) |
+| He-3 by ⁴He photodisintegration | closed, with a canonical conditional shortfall of 2.7 × 10¹¹ and an optimistic stress-test shortfall of 2.7 × 10⁹ | [03](03-feasibility.md) |
 | Multi-photon absorption | closed permanently, on nuclear structure | [03](03-feasibility.md) Part 1 |
-| He-3 by ⁶Li(p,α) with laser-driven protons | open as a channel decision, closed as a business | [13](13-neutron-free-routes.md) §4 |
+| He-3 by ⁶Li(p,α) with laser-driven protons | channel choice retired when production closed on 2026-09-11, no alternative adopted | [13](13-neutron-free-routes.md) §4 |
 | He-3 production as a mission | **closed** 2026-09-11; ⁶Li breeding kept as a finding | [11](11-alternative-routes.md) |
 | Aneutronic fusion power | not assessed in this set; see Open questions | - |
 
@@ -168,8 +170,8 @@ Several options have been examined in this set and only one of them is the missi
 
 ## Open questions
 
-- [ ] **The gamma flux figure spans an order of magnitude and the set has not closed it.** §3 quotes 1.5 x 10¹¹ γ/s at 5 kW on the canonical 10⁻⁴ conversion, while [05-gamma-source](05-gamma-source.md) §6.2 lands nearer 10⁻⁵ for this specific machine. The difference decides whether the instrument leads the field or trails it, and no section resolves it.
-- [ ] **Bandwidth is costed once and never carried forward.** Spectral density, not total flux, is what HIgS and ELI-NP are specified on. [05-gamma-source](05-gamma-source.md) §6.2 gives one worked collimated figure, 2.5 x 10⁷ γ/s at 100 Hz into 1% bandwidth, and nothing scales it to the array's operating point or to the bandwidth a wakefield energy spread actually permits. Until that exists, §3's comparison table has an empty cell where the decisive row should be.
-- [ ] **The footprint claim is asserted rather than costed.** §3 says the commercial thesis is university-scale delivery of national-facility performance. Nobody has drawn the hall, costed the shielding, or established what a wakefield stage needs around it.
+- [ ] **What fraction of the full array's pulse energy reaches the gamma beam?** The average-power case in §3 assumes 10⁻⁴. The illustrative calculation in [05-gamma-source](05-gamma-source.md) §6.3 gives about 10⁻⁵ under the pulse and overlap assumptions of §6.2. The two models still need to be reconciled. Neither figure has been measured for the proposed instrument.
+- [ ] **What flux can the array deliver within 1% bandwidth?** [05-gamma-source](05-gamma-source.md) §6.2 estimates 2.5 x 10⁷ γ/s at the reference 100 Hz. The effect of the wakefield beam's energy spread on that estimate remains open. The HIgS total intensity and VEGA design spectral density in §3 use different measures. A comparison requires matched energy, bandwidth, angular acceptance and duty conditions.
+- [ ] **How much space would the facility need and what would it cost?** A smaller accelerator could still require a large hall. The layout and cost estimates must include shielding, beam transport, target handling and the equipment needed to support the wakefield stage.
 - [ ] **No laser-wakefield-driven Compton source is a user facility anywhere.** That is either the opportunity or the reason it has not been done, and this set does not know which.
 - [ ] **The applied markets are named but not sized.** NRF portal screening and medical isotope production both have real demand and neither has a number in this section beyond the flux gap.

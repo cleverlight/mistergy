@@ -1,6 +1,6 @@
 # He-3 Programme - 01 Overview
 
-This section states what the programme is for, why helium-3 is worth producing at all, why it is scarce, and what the system looks like once the physics of the originating concept note has been corrected. It sets out the mission in two halves - a gamma-ray source mission that is achievable and a production mission that is not, and has been reassigned - gives the corrected block architecture including the GeV accelerator the original diagram omitted, and records the design decisions that the rest of the set builds on. All numbers here come from [00-summary](00-summary.md).
+This section explains why helium-3 is scarce and why the proposed laser system falls short of the production target. The production mission is closed. The programme now studies a proposed gamma-ray source whose performance remains unverified. The architecture includes the GeV accelerator omitted from the original diagram. The design decisions and figures follow [00-summary](00-summary.md).
 
 ---
 
@@ -239,31 +239,31 @@ These mirror section 11 of [00-summary](00-summary.md). The reasoning column is 
 
 | Topic | Decision | Reasoning |
 |---|---|---|
-| Reaction channel | ⁴He(γ,n)³He, single-photon | the 20.578 MeV separation energy corresponds to a stationary-target photon threshold of about 20.635 MeV including recoil; the (γ,p) channel's 19.814 MeV separation energy corresponds to about 19.867 MeV |
+| Reaction channel | **Decision retired** when the production mission closed. Single-photon ⁴He(γ,n)³He remains the reference case. Neither alternative in [13](13-neutron-free-routes.md) was adopted. | the 20.578 MeV separation energy corresponds to a stationary-target photon threshold of about 20.635 MeV including recoil; the (γ,p) channel's 19.814 MeV separation energy corresponds to about 19.867 MeV |
 | Multi-photon absorption | **rejected** | helium-4 has no bound excited state below breakup, so there is no ladder of real intermediate states to climb. [03-feasibility](03-feasibility.md) |
 | Gamma generation | proposed inverse Compton scattering off a laser-wakefield electron beam | inverse Compton sources are demonstrated with other accelerator architectures; this wakefield-driven source's spectrum, flux and operation are not demonstrated |
-| Bremsstrahlung route | **Not carried.** It does not replace inverse Compton | a continuum needs spectral unfolding. [12](12-intensity-limits.md) §6.4 gives an isotropic point-source reference factor of 7.83 x 10⁻³, about twice the canonical rate; actual converter collection is awaiting calculation |
+| Bremsstrahlung route | **Not carried.** It does not replace inverse Compton | a continuum needs spectral unfolding. In the isotropic point-source reference case in [12](12-intensity-limits.md) §6.4, a collection factor of 7.83 x 10⁻³ gives 8.77 x 10⁸ reactions/s at 5 kW, about twice the canonical conditional rate. Actual converter collection is awaiting calculation |
 | Electron energy | about 1.06-1.21 GeV ideal; 1.25 GeV preliminary design allowance | the low end corresponds to the stationary-target photon threshold near 20.635 MeV, including nuclear recoil; the top reaches 27 MeV before the separate Compton recoil correction. These estimates do not constitute a validated accelerator specification |
 | Target | superfluid He-II at ~2 K | 2.18 × 10²² /cm³ against 2.41 × 10²⁰ for 10 bar gas; with a 100 cm liquid path versus 10 cm gas path, the modelled reacting fraction is about 900 times larger |
 | Array architecture | coherently combined, tiled aperture, actively phase-locked | tiled aperture keeps per-element optics simple and makes element count a manufacturing variable rather than a redesign |
 | **Channel count** | Roadmap reference-budget basis: 100-500 × 0.10 J. It is not an established cost floor. [04](04-laser-array.md) retains route (a) as a technical recommendation | [04-laser-array](04-laser-array.md) §2.4 estimates the fibre pulse-energy limit. [00-summary](00-summary.md) §3 records the reference-case decision; an attainable cost floor is not established |
 | Alignment control | learned controller; camera feedback and no wavefront sensor at proof-of-concept scale, pairwise pick-off sensing on a two-tier graph at full scale ([07](07-ai-control.md) §9) | at bench scale the point of the demonstration is that commodity sensing suffices, and adding a wavefront sensor would prove a different and less interesting claim; at full scale a global metric carries only a 1/N share of the information about any one channel, so the camera formulation does not survive the scale-up |
-| Primary mission | gamma-ray source and photonuclear instrument | it is achievable with the specified hardware and has real users |
-| Production mission | **closed** (operator decision 2026-09-11); the ⁶Li route is a recorded finding | 12-60 g/yr against ≤ 0.24 g/yr at an unreachable 100% efficiency, so the assessment stands and is worth keeping. What changed is that this programme no longer carries the requirement. [11-alternative-routes](11-alternative-routes.md) |
+| Primary mission | gamma-ray source and photonuclear instrument | [14](14-surviving-mission.md) identifies potential applications. Beam performance, facility footprint and user demand remain unverified for the proposed wakefield-driven source |
+| Production mission | **closed** (operator decision 2026-09-11); the ⁶Li route is a recorded finding | 12-60 g/yr against ≤ 0.240 g/yr at an unreachable 100% efficiency, so the assessment stands and is worth keeping. What changed is that this programme no longer carries the requirement. [11-alternative-routes](11-alternative-routes.md) |
 
 ---
 
 ## 7. Requirements
 
-### 7.1 Gamma-source mission (primary, achievable)
+### 7.1 Gamma-source mission (primary, proposed)
 
 The system shall:
 
 | Ref | Requirement | Basis |
 |---|---|---|
 | G-1 | deliver a collimated gamma beam continuously tunable across **20-27 MeV** | spans the stationary-target ⁴He(γ,n)³He photon threshold of about 20.635 MeV, including recoil, to the measured 26-28 MeV cross-section region |
-| G-2 | measure the tritium-to-helium-3 branching ratio in the 25-27 MeV band | the roughly 1.3 : 1 figure is a phase-space estimate, not an established branching ratio. The beam spectrum and channel excitation functions must be measured; the (γ,p) channel is open throughout the band |
-| G-3 | produce a 1.06-1.21 GeV electron bunch from a laser-wakefield stage driven by the combined array, with pointing and charge stability sufficient for a repeatable ICS luminosity; specify the accelerator to 1.25 GeV so the whole band is reachable once the ~1% Compton recoil correction is applied | [05-gamma-source](05-gamma-source.md), [00-summary](00-summary.md) §7 |
+| G-2 | measure the tritium-to-helium-3 branching ratio in the 25-27 MeV band | the phase-space model in [§02](02-nuclear-physics.md) estimates about 1.2 : 1 at 26 MeV. The (γ,p) channel is open throughout the band. Establishing the ratio requires measurements of the beam spectrum and both channel excitation functions |
+| G-3 | produce a 1.06-1.21 GeV electron bunch from a laser-wakefield stage driven by the combined array, with pointing and charge stability sufficient for a repeatable ICS luminosity. | The ideal energy range excludes the ~1% Compton recoil correction. The preliminary allowance of 1.25 GeV requires validation across the band. [05-gamma-source](05-gamma-source.md), [00-summary](00-summary.md) §7 |
 | G-4 | maintain coherent combination of the full array at 100 Hz with residual piston phase error at or below **λ/20 RMS** (51.5 nm at 1.03 µm), target λ/40, giving a combining efficiency of 0.91 | [04-laser-array](04-laser-array.md), [00-summary](00-summary.md) §10. The proof-of-concept bench is held to the looser π/4 rad (λ/8) acceptance bar; the two are different stages, not a conflict |
 | G-5 | hold alignment autonomously, recovering from thermal and mechanical disturbance without human intervention, for at least one hour at prototype scale | inherited from the concept note's 20-beam scaling criterion |
 | G-6 | measure delivered photon flux and spectrum absolutely, to a precision better than a factor of two | this is the scientific deliverable, not an ancillary diagnostic. The measured discrepancy is 2.26 / 0.8 = 2.825; it does not relax the precision requirement. [02-nuclear-physics](02-nuclear-physics.md) §4.3 |

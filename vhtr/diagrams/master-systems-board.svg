@@ -272,8 +272,8 @@
 <g font-size="9.5" fill="#5A7280">
   <text x="1104" y="204">&#8960; 2.5 m &#183; single vertical shaft</text>
   <text x="1104" y="216">turbine / generator / compressor</text>
-  <text x="1104" y="228">no gearbox &#183; no oil in the helium</text>
-  <text x="1104" y="240">magnetic bearings</text>
+  <text x="1104" y="228">no gearbox &#183; magnetic bearings</text>
+  <text x="1104" y="240">preferred to keep oil out of helium</text>
 </g>
 <text x="1104" y="452" font-size="9.5" fill="#5A7280">total circuit &#916;P ~0.30 MPa</text>
 <text x="1104" y="464" font-size="9.5" fill="#5A7280">= 7.5% of 4 MPa; core &lt; 0.15</text>
@@ -581,14 +581,14 @@
 <text x="1292" y="717" font-size="9.5" fill="#90A4AE">This ~2.96 MW crosses the gap. Air cooling is unquantified.</text>
 
 <!-- ============================================================================ -->
-<!--  PANEL 06 : COST TRAJECTORY   cols 10-11   x 1600..1900   y 446..746         -->
+<!-- panel 06 cost scenarios -->
 <!-- ============================================================================ -->
 <rect x="1600" y="446" width="300" height="300" rx="3" fill="#ffffff"/>
 <path d="M1603,446 H1897 A3,3 0 0 1 1900,449 V468 H1600 V449 A3,3 0 0 1 1603,446 Z" fill="#F2F6F8"/>
 <path d="M1603,446 H1604 V468 H1600 V449 A3,3 0 0 1 1603,446 Z" fill="#a9702f"/>
 <line x1="1600" y1="468" x2="1900" y2="468" stroke="#CCD8DE" stroke-width="1"/>
 <rect x="1600" y="446" width="300" height="300" rx="3" fill="none" stroke="#CCD8DE" stroke-width="1.4"/>
-<text x="1616" y="461" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#12242E">06&#8195;COST TRAJECTORY</text>
+<text x="1616" y="461" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#12242E">06&#8195;COST SCENARIOS</text>
 <text x="1608" y="486" font-size="9.5" fill="#5A7280">8% WACC &#183; 40 yr &#183; 92% CF. Bars: specific capital,</text>
 <text x="1608" y="497" font-size="9.5" fill="#5A7280">$/kW(e), left scale. Line: LCOE, $/MWh, right scale 0&#8211;100.</text>
 
@@ -626,13 +626,11 @@
   <text x="1664.5" y="650">FOAK</text><text x="1721.5" y="650">FOAK</text><text x="1778.5" y="650">NOAK</text><text x="1835.5" y="650">MATURE</text>
 </g>
 <g font-size="9" fill="#90A4AE" text-anchor="middle">
-  <text x="1664.5" y="661">850 &#176;C, Ni</text><text x="1721.5" y="661">950 &#176;C, CMC</text><text x="1778.5" y="661">10th&#8211;20th</text><text x="1835.5" y="661">50th+ unit</text>
-  <text x="1778.5" y="672">unit</text>
+  <text x="1664.5" y="661">850 &#176;C, Ni</text><text x="1721.5" y="661">950 &#176;C, CMC</text><text x="1778.5" y="661">later unit</text><text x="1835.5" y="661">50th+ unit</text>
 </g>
-<text x="1608" y="694" font-size="9.5" fill="#90A4AE">Context: Vogtle AP1000 ~$13,000/kW(e); Hinkley C</text>
-<text x="1608" y="705" font-size="9.5" fill="#90A4AE">~$12,000; APR1400 (UAE) ~$4,500. The 850 &#176;C FOAK</text>
-<text x="1608" y="716" font-size="9.5" fill="#90A4AE">costs $23M less than the 950 &#176;C FOAK and carries no</text>
-<text x="1608" y="727" font-size="9.5" fill="#90A4AE">blisk risk.</text>
+<text x="1608" y="694" font-size="9.5" fill="#5A7280">Assumed FOAK capital difference (950 &#176;C vs 850 &#176;C)</text>
+<text x="1608" y="708" font-size="9.5" fill="#5A7280">$349M - $326M = $23M.</text>
+<text x="1608" y="722" font-size="9.5" fill="#5A7280">Both turbine concepts require qualification.</text>
 
 <!-- ============================================================================ -->
 <!--  PANEL 05 : PASSIVE SAFETY   cols 0-2   x 20..478   y 754..1010              -->
@@ -643,7 +641,7 @@
 <line x1="20" y1="776" x2="478" y2="776" stroke="#CCD8DE" stroke-width="1"/>
 <rect x="20" y="754" width="458" height="256" rx="3" fill="none" stroke="#CCD8DE" stroke-width="1.4"/>
 <text x="36" y="769" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#12242E">05&#8195;PASSIVE RESPONSE DESIGN TARGETS</text>
-<text x="468" y="769" text-anchor="end" font-size="9.5" fill="#5A7280">illustrative mechanisms; accident analysis remains open</text>
+<text x="468" y="769" text-anchor="end" font-size="9.5" fill="#5A7280">accident analysis pending</text>
 
 <g stroke="#DBE4E9" stroke-width="1">
   <line x1="183.2" y1="786" x2="183.2" y2="932"/><line x1="249.3" y1="786" x2="249.3" y2="932"/><line x1="315.4" y1="786" x2="315.4" y2="932"/>
@@ -653,20 +651,21 @@
 <rect x="146" y="786" width="74.4" height="24" rx="2" fill="#D9481A"/>
 <text x="30" y="796" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#D9481A">1 &#183; DOPPLER</text>
 <text x="30" y="808" font-size="9.5" fill="#90A4AE">nuclear physics</text>
-<text x="226" y="802" font-size="9.5" font-weight="bold" fill="#D9481A">prompt feedback to be modelled</text>
+<text x="226" y="802" font-size="9.5" font-weight="bold" fill="#D9481A">model pending</text>
 <text x="146" y="824" font-size="9.5" fill="#5A7280">&#8722;2 to &#8722;5 &#215; 10&#8315;&#8309; &#916;k/k per &#176;C &#8212; a material response, not a system</text>
 
 <rect x="220.4" y="832" width="158.1" height="24" rx="2" fill="#a9702f"/>
 <text x="30" y="842" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#5C6670">2 &#183; GRAPHITE</text>
 <text x="30" y="854" font-size="9.5" fill="#90A4AE">thermal capacitance</text>
-<text x="226" y="848" font-size="9.5" font-weight="bold" fill="#ffffff">hours of buffering</text>
+<text x="226" y="848" font-size="9.5" font-weight="bold" fill="#ffffff">est. 3.6 &#215; 10&#8312; J/&#176;C</text>
 <text x="146" y="870" font-size="9.5" fill="#5A7280">3.6 &#215; 10&#8312; J/&#176;C over 150&#8211;250 t of graphite = 36 GJ per 100 &#176;C;</text>
 <text x="146" y="881" font-size="9.5" fill="#5A7280">transient temperatures depend on the unresolved accident analysis</text>
 
 <rect x="315.4" y="888" width="146.6" height="24" rx="2" fill="#2FA88C"/>
 <polygon points="462,888 476,900 462,912" fill="#2FA88C"/>
 <text x="30" y="898" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#2FA88C">3 &#183; AIR RCCS</text>
-<text x="30" y="910" font-size="9.5" fill="#90A4AE">buoyancy</text>
+<text x="30" y="910" font-size="9.5" fill="#5A7280">Reactor Cavity Cooling System</text>
+<text x="30" y="922" font-size="9.5" fill="#90A4AE">buoyancy</text>
 <text x="334" y="904" font-size="9.5" font-weight="bold" fill="#12242E">natural draught proposed</text>
 <text x="146" y="924" font-size="9.5" fill="#5A7280">Nominal span ~20 m. Airflow and heat removal await analysis.</text>
 
@@ -746,9 +745,9 @@
   <text x="664" y="828">pressure-rated</text>
   <text x="664" y="846"><tspan font-weight="bold" fill="#6D4C41">GRADE</tspan> &#8212; figure is 1.8 m</text>
   <text x="664" y="864" font-weight="bold">PRE-CAST CAVITY, &#8722;12 m</text>
-  <text x="664" y="875">factory segments; seismic</text>
-  <text x="664" y="886">isolation, shielding mass</text>
-  <text x="664" y="897">and security for free</text>
+  <text x="664" y="875">Seismic response,</text>
+  <text x="664" y="886">shielding and security</text>
+  <text x="664" y="897">await analysis.</text>
   <text x="664" y="915"><tspan font-weight="bold">REACTOR VESSEL</tspan> &#8960; 5.5 m</text>
   <text x="664" y="926" font-weight="bold">TURBOMACHINE VESSEL</text>
   <text x="664" y="937">&#8960; 2.5 m</text>
@@ -772,7 +771,7 @@
 <line x1="810" y1="776" x2="1426" y2="776" stroke="#CCD8DE" stroke-width="1"/>
 <rect x="810" y="754" width="616" height="256" rx="3" fill="none" stroke="#CCD8DE" stroke-width="1.4"/>
 <text x="826" y="769" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#12242E">08&#8195;FUEL CYCLE</text>
-<text x="1416" y="769" text-anchor="end" font-size="9.5" fill="#5A7280">one visit a year, in and out</text>
+<text x="1416" y="769" text-anchor="end" font-size="9.5" fill="#5A7280">annual refuelling assumed</text>
 
 <g>
   <rect x="822" y="796" width="110" height="60" rx="3" fill="#EBEAF5" stroke="#5B4EA8" stroke-width="1.2"/>
@@ -791,39 +790,29 @@
   <text x="1145" y="843" text-anchor="middle" font-size="9.5" fill="#A81D0E">~0.41 t HM per year</text>
 
   <rect x="1214" y="796" width="90" height="60" rx="3" fill="#E0F2EE" stroke="#2FA88C" stroke-width="1.2"/>
-  <text x="1259" y="815" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#12242E">DRY BAY</text>
-  <text x="1259" y="829" text-anchor="middle" font-size="9.5" fill="#12242E">2 years&#8217; buffer</text>
-  <text x="1259" y="843" text-anchor="middle" font-size="9.5" fill="#12242E">dry-cask buffer</text>
+  <text x="1259" y="815" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#12242E">SPENT-FUEL BAY</text>
+  <text x="1259" y="829" text-anchor="middle" font-size="9.5" fill="#12242E">capacity and</text>
+  <text x="1259" y="843" text-anchor="middle" font-size="9.5" fill="#12242E">cooling unresolved</text>
 
   <rect x="1318" y="796" width="96" height="60" rx="3" fill="#DBE4E9" stroke="#5A7280" stroke-width="1.2"/>
-  <text x="1366" y="815" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#5A7280">REPOSITORY</text>
-  <text x="1366" y="829" text-anchor="middle" font-size="9.5" fill="#5A7280">TRISO is its own</text>
-  <text x="1366" y="843" text-anchor="middle" font-size="9.5" fill="#5A7280">waste form</text>
+  <text x="1366" y="815" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#5A7280">DISPOSAL</text>
+  <text x="1366" y="829" text-anchor="middle" font-size="9.5" fill="#5A7280">no route</text>
+  <text x="1366" y="843" text-anchor="middle" font-size="9.5" fill="#5A7280">selected</text>
 </g>
 <g stroke="#90a4ae" stroke-width="2" marker-end="url(#ahDim)">
   <line x1="934" y1="826" x2="944" y2="826"/><line x1="1078" y1="826" x2="1088" y2="826"/>
   <line x1="1202" y1="826" x2="1212" y2="826"/><line x1="1306" y1="826" x2="1316" y2="826"/>
 </g>
 
-<text x="822" y="886" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#12242E">Discharge burnup, GWd/tHM &#8212; sweating the fuel</text>
+<text x="822" y="886" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#12242E">Discharge burnup, GWd/tHM (unverified target)</text>
 <g stroke="#DBE4E9" stroke-width="1">
   <line x1="977.8" y1="892" x2="977.8" y2="954"/><line x1="1055.6" y1="892" x2="1055.6" y2="954"/><line x1="1133.3" y1="892" x2="1133.3" y2="954"/>
 </g>
 <g>
-  <line x1="900" y1="900" x2="970" y2="900" stroke="#DBE4E9" stroke-width="1" stroke-dasharray="2,2"/>
-  <rect x="970" y="893" width="15.6" height="14" fill="#90A4AE"/>
-  <text x="894" y="904" text-anchor="end" font-size="9.5" fill="#5A7280">LWR UO&#8322;</text>
-  <text x="992" y="904" font-size="9.5" fill="#5A7280">45&#8211;55</text>
-
   <line x1="900" y1="925" x2="1024.4" y2="925" stroke="#DBE4E9" stroke-width="1" stroke-dasharray="2,2"/>
   <rect x="1024.4" y="918" width="31.2" height="14" fill="#D9481A"/>
   <text x="894" y="929" text-anchor="end" font-size="9.5" font-weight="bold" fill="#12242E">this design</text>
-  <text x="1062" y="929" font-size="9.5" font-weight="bold" fill="#A81D0E">80&#8211;100 &#8212; about 2&#215; an LWR</text>
-
-  <line x1="900" y1="950" x2="1164.4" y2="950" stroke="#DBE4E9" stroke-width="1" stroke-dasharray="2,2"/>
-  <polygon points="1164.4,943 1171.4,950 1164.4,957 1157.4,950" fill="#2FA88C"/>
-  <text x="894" y="954" text-anchor="end" font-size="9.5" fill="#5A7280">TRISO tested</text>
-  <text x="1178" y="954" font-size="9.5" fill="#12242E">170 (BWXT)</text>
+  <text x="1062" y="929" font-size="9.5" font-weight="bold" fill="#A81D0E">80&#8211;100</text>
 </g>
 <line x1="900" y1="962" x2="1190" y2="962" stroke="#5A7280" stroke-width="1"/>
 <g stroke="#5A7280" stroke-width="1"><line x1="900" y1="962" x2="900" y2="967"/><line x1="977.8" y1="962" x2="977.8" y2="967"/><line x1="1055.6" y1="962" x2="1055.6" y2="967"/><line x1="1133.3" y1="962" x2="1133.3" y2="967"/></g>
@@ -831,15 +820,14 @@
 <text x="1210" y="978" font-size="9.5" fill="#90A4AE">GWd/tHM</text>
 <text x="1242" y="886" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#3F3675">PROLIFERATION</text>
 <g font-size="9.5" fill="#5B4EA8">
-  <text x="1242" y="900">Discharge Pu is 30&#8211;35% Pu-240</text>
-  <text x="1242" y="912">&#8212; reactor grade, not weapons</text>
-  <text x="1242" y="924">grade.</text>
-  <text x="1242" y="940">Recovering it means breaching</text>
-  <text x="1242" y="952">SiC on millions of sub-mm</text>
-  <text x="1242" y="964">particles.</text>
+  <text x="1242" y="900">Spent-fuel composition</text>
+  <text x="1242" y="912">remains unknown.</text>
+  <text x="1242" y="928">The study does not</text>
+  <text x="1242" y="940">classify spent fuel or</text>
+  <text x="1242" y="952">assess proliferation risk.</text>
 </g>
-<text x="822" y="992" font-size="9.5" fill="#90A4AE">Twice an LWR&#8217;s burnup on less than half its enrichment headroom: a 12-month</text>
-<text x="822" y="1003" font-size="9.5" fill="#90A4AE">cycle, ~0.41 t of heavy metal a year, and no wet handling anywhere in the chain.</text>
+<text x="822" y="992" font-size="9.5" fill="#5A7280">The model assumes a reload of ~0.41 t of heavy metal per 12-month cycle.</text>
+<text x="822" y="1003" font-size="9.5" fill="#5A7280">Spent-fuel handling, transport and collection dates remain open.</text>
 
 <!-- ============================================================================ -->
 <!--  PANEL 09 : OUTPUT   cols 9-11   x 1442..1900   y 754..1010                  -->
@@ -879,19 +867,20 @@
 <text x="1779" y="908" text-anchor="middle" font-size="9.5" fill="#5A7280">an electrical take-off, not a thermal one</text>
 
 <line x1="1454" y1="922" x2="1884" y2="922" stroke="#DBE4E9" stroke-width="1"/>
-<text x="1454" y="936" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#12242E">FULL HYDROGEN MODE</text>
+<text x="1454" y="936" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#12242E">H&#8322; UPPER BOUND</text>
+<text x="1560" y="936" font-size="9.5" fill="#5A7280">~130 MW(th) input</text>
 <text x="1454" y="962" font-size="18" font-weight="bold" fill="#12242E">~38,000</text>
 <text x="1534" y="962" font-size="9.5" fill="#12242E">kg H&#8322; per day</text>
-<text x="1534" y="951" font-size="9.5" fill="#12242E">(950 &#176;C)</text>
+<text x="1534" y="951" font-size="9.5" fill="#12242E">950 &#176;C at 60 MW(e)</text>
 <g font-size="9.5" fill="#5A7280">
-  <text x="1650" y="932">60,000 kW &#215; 24 h &#247; 38 kWh/kg = 37,900 kg/day</text>
-  <text x="1650" y="944">~35,000 kg/day at 850 &#176;C FOAK</text>
-  <text x="1650" y="956">SOEC 35&#8211;40 kWh/kg vs ~50 for PEM; precooler</text>
-  <text x="1650" y="968">heat can preheat feedwater.</text>
+  <text x="1650" y="932">60,000 kW &#215; 24 h &#247; 38 kWh/kg &#8776; 37,900 kg/day</text>
+  <text x="1650" y="944">~35,000 kg/day at 850 &#176;C FOAK, 55 MW(e)</text>
+  <text x="1650" y="956">DOE 2022 SOEC status (kWh/kg H&#8322;)</text>
+  <text x="1650" y="968">38 electrical, 47 total including heat.</text>
+  <text x="1454" y="979">Optional precooler heat recovery needs analysis of power conversion and plant interfaces.</text>
 </g>
-<text x="1454" y="984" font-size="9.5" fill="#90A4AE">S&#8211;I thermochemical was rejected: it needs ~850 &#176;C process heat through an</text>
-<text x="1454" y="995" font-size="9.5" fill="#90A4AE">intermediate heat exchanger &#8212; the one component this design exists to delete.</text>
-<text x="1454" y="1006" font-size="9.5" fill="#90A4AE">The nuclear island is identical in both modes; only the load changes.</text>
+<text x="1454" y="990" font-size="9.5" fill="#90A4AE">The S-I cycle requires an intermediate heat exchanger for ~850 &#176;C process heat.</text>
+<text x="1454" y="1002" font-size="9.5" fill="#90A4AE">The electrical-only SOEC connection assumes no change to the nuclear island.</text>
 
 <!-- ============================================================================ -->
 <!--  KEY DECISIONS SPINE  (full width)                                           -->

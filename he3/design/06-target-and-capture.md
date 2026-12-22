@@ -183,7 +183,7 @@ Every reaction emits exactly one neutron, so the neutron rate equals the reactio
 |---|---|---|---|
 | 1 kW gamma ceiling | 3.03 × 10¹⁴ | 3.03 × 10¹⁴ | stating the bound only |
 | 5 kW gamma ceiling | 1.52 × 10¹⁵ | 1.52 × 10¹⁵ | stating the bound only |
-| **Canonical conditional** | **4.29 × 10⁸** | **4.29 × 10⁸** | **shielding, activation, facility design** |
+| **Canonical conditional** | **4.29 × 10⁸** | **4.29 × 10⁸** | **preliminary target-source scenario only** |
 
 **The canonical target rate is a conditional source-term scenario, not a facility design basis.** The ceiling assumes 100% laser-to-gamma conversion and 100% absorption; it is not an expected source. The calculated target rate is small relative to a reactor neutron source, but the separate electron beam dump, collimator and activation terms have not been modelled. Facility classification and shielding cannot be inferred from target rate alone.
 
@@ -195,13 +195,13 @@ Every reaction emits exactly one neutron, so the neutron rate equals the reactio
   4.29 × 10⁸ / (4π × 10⁴ cm²) = 3.4 × 10³ cm⁻² s⁻¹
 ```
 
-This point-source estimate is only an order-of-magnitude screening calculation. It assumes an isotropic source, an approximate dose coefficient and a generic attenuation length. It excludes source geometry, room scatter, capture-gamma dose, streaming, the electron beam dump, collimator, activation and occupancy. It does not establish a concrete thickness, a boundary dose or whether a bunker is required. A radiation-protection specialist must assess the complete facility before any shielding or licensing claim is made. The ceiling case is retained as an energy-bound scenario, not an enclosure design.
+This point-source screening calculation gives only the unshielded fluence rate. [02-nuclear-physics](02-nuclear-physics.md) §6.2 applies an approximate dose coefficient. Both estimates exclude source geometry, room scatter, capture-gamma dose, streaming, the electron beam dump, collimator, activation and occupancy. Neither establishes a concrete thickness, a boundary dose or whether a bunker is required. A radiation-protection specialist must assess the complete facility before any shielding or licensing claim is made.
 
-The photoneutrons are in any case unlikely to be the dominant radiological source term on the site. The spent electron beam carries about 10 W at 1.0 GeV into a dump a few metres from the target (§2.1), and a GeV-class beam dump is a photoneutron and activation source in its own right. The facility is more likely to be sized against the dump than against the target, and that is a calculation this section has not done.
+The electron beam dump in §2.1 is a separate potential source of photoneutrons and activation. Its contribution relative to the target and collimator awaits calculation.
 
-**Activation.** Fast neutrons activate everything within the shield. The species that set the decommissioning cost are the familiar ones: Co-59(n,γ)Co-60 from the cobalt impurity in stainless steel, at 5.27 years; Fe-58(n,γ)Fe-59 at 44.5 days; Al-27(n,α)Na-24 at 15 hours, which dominates the dose rate for the first day after a run and then disappears. Material selection inside the shield (low-cobalt steel, aluminium in preference to steel where strength permits) is worth doing at design time and impossible to retrofit. The activated inventory scales with the source term, so at 4.29 × 10⁸ n/s it is modest rather than decommissioning-driving; the material selection is worth doing anyway, because it costs nothing at design time and the beam dump is activating the same hall.
+**Activation.** [02-nuclear-physics](02-nuclear-physics.md) §6.3 lists possible activation products in the cryostat and surrounding structures. The target rate alone cannot predict the activated inventory, dose after shutdown or decommissioning cost.
 
-**Using the neutrons rather than absorbing them.** A lithium blanket around the target would capture neutrons in Li-6(n,α)T and breed tritium, which decays to helium-3. This is the same chemistry that [11-alternative-routes](11-alternative-routes.md) recommends for the VHTR, and it is worth doing here for shielding reasons regardless of yield, because Li-6 is an excellent thermal absorber. But it is worth being precise about what it buys. The stoichiometry is one neutron per reaction and one helium-3 per reaction, so **capturing every single neutron in lithium would exactly double the programme's helium-3 output.** A factor of two against a shortfall of 2.7 × 10¹¹ is not a rescue, and the observation is useful mainly because it demonstrates that the problem is the reaction rate and not the capture scheme. No improvement in capture, separation or blanket design can change the conclusion.
+**Neutron capture in lithium.** The Li-6(n,α)T reaction produces tritium, which decays to helium-3, as described in [11-alternative-routes](11-alternative-routes.md). Even with complete capture of the target neutrons and recovery of all decay products, the eventual helium-3 yield would only double against a shortfall of 2.7 × 10¹¹. The calculation establishes no shielding benefit.
 
 ## 8. Instrumentation: detecting that the reaction happened at all
 

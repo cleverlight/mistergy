@@ -123,7 +123,9 @@ The 2.76 mb line adds Murata's statistical 0.25 mb and positive systematic 0.25 
 
 ### 4.4 Conversion efficiency: which figure is canonical
 
-**10⁻⁴ is the canonical conditional conversion assumption used in the rate table above.** Section [05-gamma-source](05-gamma-source.md) §6.2 gives an illustrative calculation near **10⁻⁵**, while its ceiling with several improvements applied is 10⁻⁴ to 10⁻³. These are model scenarios, not demonstrated efficiencies. The separately labelled **optimistic** 10⁻² case in [03-feasibility](03-feasibility.md) is an intentionally generous stress test above that ceiling, not a physical estimate. It gives the optimistic shortfall of 2.7 × 10⁹; it must not be combined with the canonical conditional value as a range.
+**10⁻⁴ is the canonical conditional conversion assumption used in the rate table above.** In [05-gamma-source](05-gamma-source.md), §6.3 uses the photon count from §6.2 to estimate a full-array conversion efficiency near **10⁻⁵**. Section 6.3 also gives an illustrative extrapolation of 10⁻⁴ to 10⁻³ if several improvements work together. None of these efficiencies has been demonstrated for the proposed source.
+
+The **optimistic** 10⁻² stress test in [03-feasibility](03-feasibility.md) assumes ten times the upper end of that extrapolation and 100 times the canonical assumption. Its optimistic shortfall of 2.7 × 10⁹ and the canonical conditional shortfall of 2.7 × 10¹¹ describe separate scenarios. They must not be combined into a range.
 
 ## 5. Target interaction
 
@@ -249,14 +251,14 @@ The companion figure to both is the **68.0 µm synthetic wavelength** of the pul
 | Topic | Decision |
 |---|---|
 | Programme mission | Gamma-ray source and photonuclear instrument |
-| Production mission | **Closed** (operator decision 2026-09-11). The Li-6 breeding route of §11 is a recorded finding, not work this programme takes on |
-| Reaction channel | ⁴He(γ,n)³He at 20.578 MeV, single-photon, not multi-photon. **Under review**: [13](13-neutron-free-routes.md) finds two neutron-free alternatives, one of them 364x faster and needing no accelerator |
+| Production mission | **Closed** (operator decision 2026-09-11). The Li-6 breeding route in [11-alternative-routes](11-alternative-routes.md) is a recorded finding, not work this programme takes on |
+| Reaction channel | **Decision retired** when the production mission closed on 2026-09-11. The single-photon ⁴He(γ,n)³He reference case has a separation energy of 20.578 MeV and a stationary-target photon threshold of about 20.635 MeV including nuclear recoil. [13-neutron-free-routes](13-neutron-free-routes.md) records two alternatives. Neither was adopted. |
 | Multi-photon absorption | **Rejected.** He-4 has no bound excited state below breakup; there is no ladder to climb |
 | Operating band | 25-27 MeV, design point 26 MeV |
 | Tritium co-production | Unavoidable; managed as a branching ratio, never eliminated |
-| Gamma generation | Inverse Compton scattering off a laser-wakefield electron beam |
+| Gamma generation | Proposed inverse Compton scattering off a laser-wakefield electron beam |
 | Bremsstrahlung route | **Not carried.** It does not replace inverse Compton |
-| Electron energy | 1.06-1.21 GeV ideal; specify the accelerator to 1.25 GeV |
+| Electron energy | About 1.06-1.21 GeV under ideal conditions. The 1.25 GeV figure is a preliminary design allowance pending validation of the accelerator specification. |
 | Target | He-II at ~2 K is the reference scenario; its modelled reacting fraction is about 900 times the stated 10 bar, 10 cm gas case |
 | Array architecture | Coherently combined, tiled aperture, actively phase-locked |
 | **Channel count** | The roadmap uses 100-500 × 0.10 J for its illustrative budget. The alternative in [04](04-laser-array.md) remains unpriced. |
@@ -284,39 +286,41 @@ From [12-intensity-limits](12-intensity-limits.md). These are the figures that s
 | Array aperture | 36 to 53 cm, focused by an OAP of the same diameter |
 | Against the 2021 record | **30x lower intensity, 10⁴x higher shot rate** |
 
-**Temperature at the focus.** a₀ = 0.854 sqrt(I λ² / 10¹⁸); T_pond = m_e c² [sqrt(1 + a₀²/2) - 1], which is the conservative of the two forms in the literature and the one this set quotes.
+**Temperature at the focus.** The table uses a₀ = 0.854 sqrt(I λ² / 10¹⁸) and the more conservative of the two forms in [12](12-intensity-limits.md) §5, T_pond = m_e c² [sqrt(1 + a₀²/2) - 1].
 
 | Focused intensity | a₀ | T_pond | In kelvin |
 |---|---|---|---|
-| 3.7 x 10²¹ W/cm² (100 commercial channels) | 53.5 | **18.83 MeV** | 2.2 x 10¹¹ K |
+| 3.7 x 10²¹ W/cm² (100 catalogue channels) | 53.5 | **18.83 MeV** | 2.2 x 10¹¹ K |
+| 1.85 x 10²² W/cm² (500 catalogue channels) | 119.6 | 42.72 MeV | 5.0 x 10¹¹ K |
 | 2.2 x 10²² W/cm² (reference case, 500 ch, η = 0.6) | 130.5 | 46.63 MeV | 5.4 x 10¹¹ K |
 
-**The temperature comparison is only an idealised electron-energy scale, not a production threshold calculation.** The 18.83 MeV estimate is below the 20.578 MeV separation energy; the 500-channel case's modelled ponderomotive temperature exceeds that scale. A thermal energy parameter does not by itself specify a photon spectrum, reaction rate or threshold yield. The production shortfall remains governed by the conditional photon-rate calculation, and coherent combination does not increase total average power.
+**The temperature comparison gives an idealised electron-energy scale.** At 100 catalogue channels, the 18.83 MeV estimate falls below the 20.578 MeV separation energy. The alternative Wilks form gives 26.83 MeV for the same intensity ([12](12-intensity-limits.md) §5.2). Both 500-channel cases exceed the separation energy even with the conservative form. A thermal energy parameter does not by itself specify a photon spectrum, reaction rate or threshold yield. The production shortfall remains governed by the conditional photon-rate calculation, and coherent combination does not increase total average power.
 
 **Direct bremsstrahlung, costed, and not carried.** Laser to hot electrons (0.30) to thick-target bremsstrahlung (0.50), of which the fraction of energy above threshold is exp(-E_th / T_hot). That chain, using the working photon-energy and constant-cross-section approximations and letting every above-threshold photon traverse 1 m of liquid, is about 260x the canonical inverse Compton rate. [12](12-intensity-limits.md) §6.4 derives an illustrative isotropic point source at the entrance of the 1 m, 20 mm bore, with path-weighted collection 7.83 x 10⁻³. The actual converter's energy-resolved collection and delivered rate are awaiting calculation; a broad source is not necessarily isotropic.
 
-| Route, at 5 kW average power | Reactions/s | He-3 per year | Shortfall vs 50 g/day |
-|---|---|---|---|
-| Inverse Compton, canonical (§4.2) | 4.29 x 10⁸ | 6.78 x 10⁻⁸ g | 2.7 x 10¹¹ |
-| Bremsstrahlung, isotropic point-source reference in that cell | 8.77 x 10⁸ | 1.39 x 10⁻⁷ g | 1.28 x 10¹¹ |
+| Route | Average power | Reactions/s | He-3 per year | Shortfall vs 50 g/day |
+|---|---|---|---|---|
+| Inverse Compton, canonical (§4.2) | 5 kW | 4.29 x 10⁸ | 6.78 x 10⁻⁸ g | 2.7 x 10¹¹ |
+| Bremsstrahlung, isotropic point-source reference | 5 kW | 8.77 x 10⁸ | 1.39 x 10⁻⁷ g | 1.31 x 10¹¹ |
+| Bremsstrahlung, isotropic point-source reference | 50 kW | 8.77 x 10⁹ | 1.39 x 10⁻⁶ g | 1.31 x 10¹⁰ |
 
-**About 2x the canonical rate under the isotropic reference, with the production verdict unchanged.** The continuum requires spectral unfolding rather than a directly swept line, which is why §11 does not carry the route. The p-wave model with equal channel normalisations and a shared dipole envelope gives a continuum tritium-to-helium-3 ratio of 1.15, against about 1.2 on the 26 MeV line (§6.5 of that section). Neither is a measured branching ratio; the continuum result also omits energy-dependent collection.
+**About 2x the canonical rate at 5 kW under the isotropic reference, with the production verdict unchanged.** The continuum requires spectral unfolding rather than a directly swept line, which is why §11 does not carry the route. The p-wave model with equal channel normalisations and a shared dipole envelope gives a continuum tritium-to-helium-3 ratio of 1.15, against about 1.2 on the 26 MeV line (§6.5 of that section). Neither is a measured branching ratio; the continuum result also omits energy-dependent collection.
 
 ## 13. Neutron-free routes and array electrical supply
 
-From [13-neutron-free-routes](13-neutron-free-routes.md) and [04-laser-array](04-laser-array.md) §4.5. Thresholds are nuclear data computed from AME atomic masses; everything else is an estimate.
+From [13-neutron-free-routes](13-neutron-free-routes.md) and [04-laser-array](04-laser-array.md) §4.5. The mass comparisons use AME atomic masses. The photon reactions below list separation energies. Recoil raises the incident-photon thresholds.
 
-**The current route cannot be made neutron-free.** ⁴He(γ,n)³He yields one neutron per reaction by construction, and the ⁴He(γ,p)³H channel opens 0.764 MeV lower, so a helium-4 target has no clean window in either neutron or tritium.
+**The current route cannot be made neutron-free.** ⁴He(γ,n)³He yields one neutron per reaction by construction, and the ⁴He(γ,p)³H channel has a separation energy 0.764 MeV lower, so a helium-4 target has no clean window in either neutron or tritium.
 
-**Two neutron-free routes exist.**
+**Two candidate reactions emit no neutron directly.** Neutron-free operation requires checking the full source spectrum against competing channels and accounting for target impurities.
 
-| Route | Threshold or Q | Products | Neutron | Tritium |
+| Route | Separation energy or Q | Products | Neutron | Tritium |
 |---|---|---|---|---|
-| ⁷Li(γ,t)⁴He, operated in a window | 2.468 MeV, window closes at 7.251 MeV | ³H then ³He, plus ⁴He | **none in the window** | product |
+| ⁷Li(γ,t)⁴He | 2.468 MeV | ³H then ³He, plus ⁴He | None directly. The operating window remains unverified. | product |
 | **⁶Li(p,α)³He** | **Q = +4.020 MeV, exothermic** | **³He + ⁴He** | **none** | **none** |
-| ⁶Li(γ,t)³He, two ³He per photon | 15.794 MeV | ³He + ³H then ³He | ⁶Li(γ,n)⁵Li opens at 5.665 MeV | product |
+| ⁶Li(γ,t)³He, two ³He per photon | 15.794 MeV | ³He + ³H then ³He | ⁶Li(γ,n)⁵Li has separation energy 5.665 MeV | product |
 
-**Supporting thresholds, all computed:** ⁷Li(γ,n)⁶Li 7.251 MeV, ⁶Li(γ,d)⁴He 1.474 MeV, ⁶Li(γ,n)⁵Li 5.665 MeV, ⁶Li(p,n)⁶Be 5.920 MeV lab, **⁷Li(p,n)⁷Be 1.880 MeV lab**, ⁶Li(n,α)³H Q = +4.783 MeV.
+**Separation energies.** ⁷Li(γ,n)⁶Li 7.251 MeV, ⁶Li(γ,d)⁴He 1.474 MeV and ⁶Li(γ,n)⁵Li 5.665 MeV. **Laboratory proton thresholds.** ⁶Li(p,n)⁶Be 5.920 MeV and **⁷Li(p,n)⁷Be 1.880 MeV**. **Reaction energy.** ⁶Li(n,α)³H Q = +4.783 MeV.
 
 **⁶Li(p,α)³He rate scenario.** The quoted σ ≈ 200 to 250 mb is inferred from the assumed S(0) = 3.52 MeV·b; that S-factor input has not been verified here. The TNSA conversion efficiency below is also an assumed scenario input, not a demonstrated value. The resulting thick-target yield, 3.0 x 10⁻⁴ per 3 MeV proton in enriched ⁶Li metal, is therefore an estimate, not a measured output.
 
@@ -325,9 +329,9 @@ From [13-neutron-free-routes](13-neutron-free-routes.md) and [04-laser-array](04
 | **5 kW array** | **5%** | **1.56 x 10¹¹** | **2.47 x 10⁻⁵ g** | **7.4 x 10⁸** |
 | 50 kW array | 5% | 1.56 x 10¹² | 2.47 x 10⁻⁴ g | 7.4 x 10⁷ |
 
-**364x the canonical inverse Compton rate at equal average power, the highest modelled laser-route figure in this repository, and the production shortfall remains.** This scenario's 2.47 x 10⁻⁵ g/yr is not converted to a product value because a current comparable helium-3 price has not been established here. The lithium-breeding scenario remains about five orders of magnitude higher under the stated assumptions.
+**364x the canonical inverse Compton rate at equal average power, the highest modelled laser-route figure in this repository, and the production shortfall remains.** The 2011 allocation price reported by GAO corresponds to about $7,400/g ([§9](#9-economics-reference-values)). At that historical price, the modelled 5 kW yield of 2.47 x 10⁻⁵ g/yr would amount to roughly $0.18/yr. A comparable current market price remains unknown. The lithium-breeding scenario remains about five orders of magnitude higher under the stated assumptions.
 
-**Neutron-free operation requires a band-limited source**, which disqualifies the bremsstrahlung continuum of §12 for this mission and reinstates inverse Compton scattering.
+**The proposed lithium-7 window remains unverified.** The bremsstrahlung continuum of §12 extends above the neutron threshold. An inverse Compton source would still need a full spectrum check against recoil-corrected thresholds.
 
 **The array's design focus is 60x too intense for the proton route.** TNSA proton spectra are quasi-exponential with a slope of order the hot-electron temperature, so focal intensity sets the proton spectrum, and ⁶Li(p,n)⁶Be at 5.920 MeV caps it. Fractions are 1 - exp(-E_th / T_p) with T_p taken as T_hot.
 
@@ -392,13 +396,13 @@ The figures that close the production question at fusion-fuel scale, from [15-ki
 | Mean tritium holding time | **17.8 yr** | the reciprocal of the decay constant |
 | Cumulative helium-3 recovery at 1% capture | **23.5% after 10 yr**, **39.9% after 20 yr** | Fraction of the cumulative yield if decay were instantaneous, from the rounded masses in [section 11](11-alternative-routes.md) §2.3 |
 | Tritium held at the mission floor | **53.4 kg** | At 3 kg/yr. For scale, the [ITER safety FAQ](https://www.iter.org/faqs?thematic=75) gives a prospective site maximum of 4 kg. It does not establish a licence condition. |
-| D-D fusion power for the mission floor | **22.2 MW** | at a gain equivalent to Q(D-T) of 17.5, so circular |
-| ⁶Li(p,α)³He beam cost | **10.6 GeV per atom** | thick-target yield near 10⁻⁴; 32 GW for 3 kg/yr |
-| World helium stream processed for 3 kg/yr | **14%** | at a 10⁻⁶ helium-3 abundance; over 100% at 10⁻⁷ |
+| D-D fusion power for the mission floor | **22.2 MW** | The comparison with Q(D-T) = 17.5 uses a provisional power-density ratio based on unverified reactivities at 50 keV. It does not establish equivalent confinement. |
+| ⁶Li(p,α)³He beam cost | **10.6 GeV per atom** | The thick-target yield near 10⁻⁴ and 32 GW for 3 kg/yr assume constant stopping power of 100 MeV cm²/g and a constant cross-section of 100 mb. Both inputs are unverified. |
+| Modelled world helium stream processed for 3 kg/yr | **14%** | Assumes a helium-3 abundance of 10⁻⁶. At 10⁻⁷ the required share exceeds 100%. Global abundance and recovery are unverified. |
 
 Tritium held in kg is the helium-3 production rate in kg/yr multiplied by 17.8, because the two nuclides share a molar mass of 3.016 g/mol to four figures.
 
-**No route in this repository reaches the mission band**, and extraction from natural helium is the only origin that touches it. The closure is categorical rather than technological: the tritium routes are bounded by the decay constant, which is a weak-interaction property that no machine architecture, hybrid or applied field alters.
+**No route assessed here is demonstrated to deliver 3 kg/yr of helium-3.** Natural-helium extraction depends on field-specific isotope abundance, recoverable feed and separation performance. For routes through tritium, the decay constant limits how much helium-3 a given inventory can supply.
 
 ## 16. Hafnium isomer propulsion
 

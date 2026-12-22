@@ -65,7 +65,7 @@ Demonstrate that a learned controller can align and phase-lock ten cheap lasers 
 ### Deliverables
 
 - Optical bench assembled: 10 sources collimated and mounted, motorised kinematic mounts on three degrees of freedom per beam, spatial filtering, combining optics, focal lens.
-- Camera at the observation plane with an infrared pass filter, streaming at 10 Hz or better.
+- The candidate loop sensor at the observation plane is a monochrome USB3 machine-vision CMOS camera with a global shutter and no IR-cut filter. It must stream at 10 Hz or better. An external IR-pass filter cannot recover light blocked inside the camera. See [the sensor assessment](08-proof-of-concept.md#32-the-ir-cut-filter-which-is-the-trap).
 - Microcontroller and stepper driver stack, with a Python control interface over serial.
 - Human alignment baseline documented: time taken, fringe contrast achieved, drift over five minutes. The controller has to beat a person, and nobody can say whether it has without this number.
 - Computer vision pipeline as a fallback and a cross-check on the network: FFT-based fringe frequency extraction and contrast measurement.
@@ -174,7 +174,7 @@ Continuing to stage 3 is not "the next stage of the laser programme". It is a de
 | Capital | under $0.5M | $19-68M, excluding the conventional linac fallback |
 | Funding source | a research grant, a single sponsor | a facility-scale programme, usually multi-party |
 | Siting | any laboratory bench | a shielded vault, or a host facility with one |
-| Regulator | none | radiation licensing, 12-24 months lead before construction |
+| Regulator | none | radiation licensing before construction, with an unverified planning allowance of 12-24 months |
 | Staff | 1-2 FTE, optical and software | 10-15 FTE, adding health physics, accelerator operations, cryogenics |
 | Reversibility | walk away, keep the code | a licensed facility is a long-lived commitment |
 | Time to a result | months | years |
@@ -185,7 +185,7 @@ Continuing to stage 3 is not "the next stage of the laser programme". It is a de
 
 **Option B: continue to stage 3 as a gamma-source programme**, with the helium-3 framing dropped entirely and the deliverable stated as a compact high-flux quasi-monochromatic photon source. This is a defensible decision, but it should be made on the gamma source's own merits and funded by people who want a gamma source. See [10-economics](10-economics.md) for what that business case looks like and [05-gamma-source](05-gamma-source.md) for the physics.
 
-**Option C: hand the control technology on and redirect the production mission.** The alignment controller is licensable or open-sourceable independently of any of this, and the helium-3 production question is better answered by the lithium-6 route in [11-alternative-routes](11-alternative-routes.md), which reaches 12-60 g/yr in a reactor that is being built for electricity anyway. A programme genuinely motivated by helium-3 supply should take this option.
+**Option C: hand the control technology on and redirect the production mission.** The alignment controller could be licensed or released independently. [Section 11](11-alternative-routes.md) identifies lithium-6 breeding in a proposed VHTR as a candidate for further assessment. The steady-state estimate of 12-60 g/yr assumes 1-5% neutron capture. Capture, tritium retention and recovery, host availability and licensing remain unverified.
 
 ### Why the gate needs protecting
 
@@ -212,9 +212,9 @@ Produce and characterise a quasi-monochromatic photon beam above the stationary-
 
 At 100 elements the array reaches 1 kW average and 100 TW peak, which is squarely in laser-wakefield territory and is the genuine strength of the architecture. It is also the point at which the following all become true at once, and none of them appear in the concept note's costing:
 
-- **A GeV-class electron accelerator is required.** Reaching the approximately 20.635 MeV stationary-target photon threshold by inverse Compton scattering off 1.03 µm light needs about γ = 2,067, or **1.06 GeV**; reaching the 26-28 MeV measurement region needs **about 1.21 GeV**. The 20.578 MeV value is the reaction separation energy, before recoil. The concept note's architecture diagram showed this as a single block labelled "Compton backscatter converter" costed at $500k, as though it were an optical element.
+- **A GeV-class electron accelerator is required.** Reaching the approximately 20.635 MeV stationary-target photon threshold by inverse Compton scattering off 1.03 µm light requires a Lorentz factor γ of about 2,070, or **1.06 GeV**, in the [Thomson approximation](00-summary.md#7-the-missing-subsystem-a-gev-electron-accelerator). Reaching the 26-28 MeV measurement region needs **about 1.21 GeV**. The 20.578 MeV value is the reaction separation energy, before recoil. The concept note's architecture diagram showed this as a single block labelled "Compton backscatter converter" costed at $500k, as though it were an optical element.
 - **A radiation-controlled facility is required.** A GeV electron beam, a >20 MeV photon field and the photoneutrons that come with it need a shielded vault, interlocks, area monitoring, a beam dump and a radiation protection programme. This is the cost that dominates if the wakefield stage works, because a wakefield stage is cheap in hardware and does nothing at all to reduce the shielding.
-- **A licence is required**, with a 12-24 month lead time before construction can start.
+- **Licensing before construction.** The plan allows 12-24 months for licensing. The site-specific schedule remains unverified.
 - **A cryogenic target is required.** [00-summary](00-summary.md) gives the reacting fraction as 3.14 × 10⁻⁶ for 10 bar gas over 10 cm against 2.83 × 10⁻³ for liquid helium-4 over a metre. The gas target is not worth building; the liquid one brings a cryoplant and a helium inventory.
 
 ### The array reference budget
@@ -227,7 +227,7 @@ Three consequences follow, and only the second is comfortable:
 - **The control work gets more valuable, not less.** At 10⁴ independent phases the convergence time of a hand-tuned dithering scheme becomes the binding constraint, which is the case for a learned controller stated at its strongest.
 - **The capital cost rises substantially.** Capital here is dominated by channel count, and a hundredfold increase in channels is not absorbed anywhere inside the ranges below, wide as they are. The same limit applies to the ranges in [10-economics](10-economics.md).
 
-**The budget below illustrates the original array scenario. Its cost has yet to be established.** The programme closed the restaging decision in [00-summary](00-summary.md) §3. The stage 3 facility totals below include personnel and the wakefield stage, but exclude the conventional accelerator fallback and the alternative accelerator's $25-60M allowance. They are planning ranges assembled from unquoted assumptions, not supplier quotations or a funded estimate.
+**The budget below illustrates the original array scenario. Its cost has yet to be established.** The programme closed the restaging decision in [00-summary](00-summary.md) §3. The stage 3 facility totals below include personnel and the wakefield stage but exclude the conventional GeV linac fallback ($25-60M). They are planning ranges assembled from unquoted assumptions, not supplier quotations or a funded estimate.
 
 ### Corrected cost estimate
 
@@ -241,7 +241,7 @@ Three consequences follow, and only the second is comfortable:
 | Conventional GeV linac fallback | not costed | $25-60M | only if the wakefield stage cannot deliver the beam quality or rep rate |
 | Shielded facility, interlocks, monitoring - new build | not costed | $10-30M | |
 | Shielded facility - fit-out within an existing host | not costed | $2-5M | the single largest cost lever in the programme |
-| Licensing and radiation protection programme | not costed | $2-6M | 12-24 months lead |
+| Licensing and radiation protection programme | not costed | $2-6M | 12-24 months for licensing, an unverified planning assumption |
 | Cryogenic liquid helium-4 target and handling | not costed | $1-3M | |
 | Photon and neutron diagnostics, data acquisition | not costed | $1-3M | |
 | Personnel | $675k (3 FTE × 18 mo) | $6-12M (10-15 FTE × 3 yr) | a facility needs health physics, accelerator operations and cryogenics as well as optics |
@@ -357,7 +357,7 @@ Use this reference parts list to complete the stage 0 bill of materials. Orderin
 | Motorised kinematic mounts, 3 degrees of freedom | 10 |
 | Stepper motors and drivers | 30 |
 | Optical elements: lenses, filters, combiners | 1 set |
-| Mirrorless camera and infrared pass filter | 1 |
+| Monochrome machine-vision CMOS camera without an IR-cut filter ($800 allowance pending datasheet checks and measurement at 1.03 µm) | 1 |
 | Control computer and microcontroller | 1 each |
 | Optical breadboard and table | 1 |
 | Cables, brackets, power supplies | 1 set |
@@ -414,7 +414,7 @@ The 13-24 month band is the one most often left out of roadmaps of this kind. It
 - **Piezo fibre stretchers or electro-optic modulators for the stage 2 fast phase loop?** The choice determines the stage 3 combining architecture and the per-channel cost at 100 elements. Not resolvable until the stage 1 phase noise spectrum is measured.
 - **Can the wakefield stage deliver the beam quality inverse Compton needs at 100 Hz**, or does the practical rep rate collapse towards single-shot? Rep rate is what makes the source useful to external users, and it is the single largest unknown in stage 3.
 - **Hosted or standalone for stage 3?** The planning ranges are $19-43M hosted and $27-68M standalone, excluding the conventional linac fallback. Site-specific scope and quotes are needed; approaching candidate hosts is an information-gathering step, not a settled month-one cost decision.
-- **Which cost branch is the gate decision taken against?** The costing half of this is now settled: [section 7](#7-stage-3---100-beam-system-with-a-wakefield-stage) carries the wakefield stage ($3-6M) and the conventional GeV linac fallback ($25-60M) as separate lines, which is what [05-gamma-source](05-gamma-source.md) asked for. What is not settled is which of them the gate decision is taken on, and the fallback moves stage 3 into the standalone cost class on its own. **The residue of 05's request is the third option it also named: buying beam time at an existing facility rather than building any accelerator.** That is costed nowhere in this set, and on 05's own recommendation - "use a linac to get the physics, build the array to do the research" - it is the branch most likely to be taken first.
+- **Which stage 3 cost should guide the decision after stage 2?** [Section 7](#7-stage-3---100-beam-system-with-a-wakefield-stage) lists the wakefield stage ($3-6M) and the conventional GeV linac fallback ($25-60M) separately. The fallback alone is comparable to the $27-68M standalone budget. If the hosted project incurs the full fallback cost after trying the wakefield stage, its range rises from $19-43M to $44-103M ($19M + $25M to $43M + $60M). The ranges overlap, but the hosted upper estimate then exceeds the $68M standalone ceiling without the fallback. [Section 05](05-gamma-source.md) recommends assessing access to an existing facility for the initial measurement. Beam time remains uncosted and suitability is unverified. The linac fallback applies only if the wakefield stage falls short on beam quality or repetition rate.
 - **Answered: 0.10 J per laser per pulse is not achievable from fibre.** [04-laser-array](04-laser-array.md) §2.4 works the B-integral and the facet-damage limit independently and both land near a ~0.6 mJ ceiling, roughly 100× below the reference case, and lengthening the compressed pulse does not rescue it. The recommendation is route (a), about 10,000-50,000 channels at ~1 mJ for 1-5 kW. The stage 2 to stage 3 hardware continuity is **not** broken by this - the bench is 5-10 fibre channels either way - and the case for stages 0-2 as control research is strengthened, because 10⁴ independent phases is the regime in which a learned controller stops being a convenience. [00-summary](00-summary.md) §3 records the decision to retain the reference case as an illustrative budget.
 - **What is the minimum publishable control result?** The gate recommendation in [section 6](#6-the-decision-gate-after-stage-2) assumes stage 2 stands alone as a publication. That assumption is worth testing against a real venue early, because it is load-bearing for the "stop and publish" option.
 - **Does the lithium-6 route deserve a roadmap of its own?** It is the route that actually reaches useful quantities ([11-alternative-routes](11-alternative-routes.md)), and it currently has an assessment but no staged plan.

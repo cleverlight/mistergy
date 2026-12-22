@@ -117,12 +117,14 @@ The scenario assumes $4 million annual staffing cost. No comparison with convent
 
 ### Total O&M
 
-| Item | Annual Cost ($M) | $/MWh |
-|---|---|---|
-| Staffing | 4 | 9.02 (55 MW(e)); 8.27 (60 MW(e)) |
-| Maintenance & consumables | 1.5 | 3.10 (60 MW(e)) |
-| Insurance & fees | 1 | 2.07 (60 MW(e)) |
-| **Total fixed O&M** | **6.5** | **14.66 (55 MW(e)); 13.44 (60 MW(e))** |
+Divide each annual cost in dollars by 443,256 MWh at 55 MW(e) or 483,552 MWh at 60 MW(e), using the generation assumptions below.
+
+| Item | Annual cost ($M) | 55 MW(e) ($/MWh) | 60 MW(e) ($/MWh) |
+|---|---|---|---|
+| Staffing | 4 | 9.02 | 8.27 |
+| Maintenance & consumables | 1.5 | 3.38 | 3.10 |
+| Insurance & fees | 1 | 2.26 | 2.07 |
+| **Total fixed O&M** | **6.5** | **14.66** | **13.44** |
 
 The $6.5 million listed total is a FOAK scenario input. The NOAK case uses $5 million and the mature-fleet case uses $4.5 million. These assumptions do not have a staffing or maintenance study behind them.
 

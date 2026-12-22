@@ -67,11 +67,11 @@ Every sheet carries this strip, same eight cells, same order, same labels. Value
 | 3 | 1.7 x 10⁷ | INVERSE COMPTON LEAP, 4γ² |
 | 4 | 1-5 kW | ARRAY AVERAGE POWER |
 | 5 | 100-500 TW | ARRAY PEAK POWER |
-| 6 | 10⁻⁴ | LASER TO GAMMA CONVERSION |
+| 6 | 10⁻⁴ | LASER TO GAMMA CONVERSION<br>CONDITIONAL |
 | 7 | ~10 fs | INTER-ARM TIMING BUDGET |
-| 8 | 1.5 x 10¹¹ /s | GAMMA FLUX AT 5 kW |
+| 8 | 1.5 x 10¹¹ /s | GAMMA FLUX AT 5 kW<br>CONDITIONAL |
 
-Cell 6 is the canonical optimistic bound and cell 8 follows from it. Both are labelled optimistic on every sheet that draws them; see [`../design/03-feasibility.md`](../design/03-feasibility.md) Step 5.
+Cell 6 gives the canonical conditional conversion assumption and cell 8 gives the resulting flux. Set CONDITIONAL on a second label line in both cells. Reserve optimistic for the separate stress test in [03-feasibility](../design/03-feasibility.md), Steps 5 and 6.
 
 ## 6. Sheet identity
 
@@ -84,7 +84,7 @@ HE-3 PROGRAMME · SYSTEM SET · SHEET n OF 3
 n is A=1, B=2, C=3. A data figure is not one of these sheets. [`he4-photoneutron-spread.svg`](he4-photoneutron-spread.svg) carries the marker `HE-3 PROGRAMME · DATA FIGURE · NOT A SYSTEM SHEET`, and it does not carry the eight-cell strip, the disclaimer below, or a sheet letter. Bottom rule disclaimer, 8.5 in faint ink:
 
 ```
-Preliminary design - every value is an estimate awaiting calculation. All values traced to design/00-summary.md and the linked sections.
+Preliminary design. See design/00-summary.md and linked sections for measured data, design assumptions and conditional estimates. System performance remains unverified.
 ```
 
 ## 7. The one thing every sheet must get right

@@ -167,7 +167,7 @@ At a conservative power density of 4 MW(th)/m³:
 
 These cylindrical sizing estimates are within the nominal 20 m dimensions, but do not include a detailed layout, shielding, penetrations, construction tolerances or maintainability review. Fit of the integrated plant has not been demonstrated.
 
-**Working assumption: 100-150 MW(th).** Applying the preliminary 43-47% cycle-efficiency assumptions gives a gross range of ~43-70 MW(e) before a validated balance-of-plant and auxiliary-load calculation. Net output has not been established.
+**Working assumption: 100-150 MW(th).** Applying the [summary](00-summary.md) assumptions of 43-47% net cycle efficiency gives a preliminary net electrical output of ~43-70 MW(e) across the two scenarios. Validating this range requires a balance-of-plant calculation that accounts for auxiliary loads.
 
 ## Open Questions
 

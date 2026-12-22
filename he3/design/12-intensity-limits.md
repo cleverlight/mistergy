@@ -2,7 +2,7 @@
 
 This section answers three questions that the rest of the set assumes rather than derives. What does constructive superposition of many beams actually buy, stated as a theorem rather than an intuition? What is the ceiling on focused intensity, and how far below it does hardware you can order today sit? And what temperature does that intensity correspond to, given that the originating idea is to heat a point in space until helium-4 comes apart?
 
-The short answers, because they are not what the intuition predicts. Superposition buys concentration and nothing else, but concentration is exactly the thing that cannot be bought any other way, so the architectural instinct is right. Focused intensity from an array of catalogue lasers is modelled at 3.7 × 10²¹ W/cm². For context, Yoon et al. reported approximately 1.1 × 10²³ W/cm² in a 2021 experiment; that is a dated reported result, not a claim about the current record ([paper](https://doi.org/10.1364/OPTICA.420520)). Under the hot-electron model used here, a hundred coherently combined catalogue amplifiers give a characteristic temperature of 18.83 MeV and a five-hundred-channel case gives 42.7 MeV. These are model parameters, not photon energies or evidence that a reaction threshold is crossed; the relevant stationary-target photon threshold is about 20.635 MeV, including recoil.
+The short answers, because they are not what the intuition predicts. Superposition buys concentration and nothing else, but concentration is exactly the thing that cannot be bought any other way, so the architectural instinct is right. Focused intensity from an array of catalogue lasers is modelled at 3.7 × 10²¹ W/cm². For context, Yoon et al. reported approximately 1.1 × 10²³ W/cm² in a 2021 experiment; that is a dated reported result, not a claim about the current record ([paper](https://doi.org/10.1364/OPTICA.420520)). Under the hot-electron model used here, a hundred coherently combined catalogue amplifiers give a characteristic temperature of 18.83 MeV and a five-hundred-channel case gives 42.72 MeV. These are model parameters, not photon energies or evidence that a reaction threshold is crossed; the relevant stationary-target photon threshold is about 20.635 MeV, including recoil.
 
 That last finding is the reason this section exists. The programme does not fail on temperature. It fails on rate, and the distinction matters because they are fixed by different quantities and only one of them is available for purchase.
 
@@ -113,6 +113,8 @@ Three observations that matter more than the individual rows.
 
 **This is [04-laser-array](04-laser-array.md) route (b) sitting in a catalogue.** Section 04 lists "change the gain medium, thin-disk or slab amplifiers at 0.1 to 1 J per element" as route (b), recommends against it in favour of route (a), and says plainly that "if the only objective were a gamma source, the correct engineering decision would be to buy a commercial system". The Dira 1000-1 row is what that sentence refers to, and this section is the first time the set has priced the observation in physical units rather than leaving it as an aside.
 
+**Route (b) capital cost remains unknown.** These systems are priced to order. The supplier-quotation work was dropped on 24 November 2026, and the architecture choice remains open.
+
 ### 3.2 What one box focuses to
 
 At f/1, single channel, with no combining and the ideal Airy formula derated by nothing:
@@ -179,7 +181,7 @@ with a₀ = 1 marking the onset of relativistic electron motion. The hot-electro
   T_Wilks = m_e c² [ sqrt(1 + a₀²)   - 1 ]        Wilks et al. 1992, as originally written
 ```
 
-**This section quotes T_pond throughout**, which is the lower of the two by about 40% at the intensities of interest, on the principle that the conservative figure is the one that should carry an argument. Both are given below so the choice is visible.
+**This section uses the lower estimate, T_pond.** Wilks doubles the coefficient of a₀² inside the square root, so T_Wilks/T_pond approaches √2 at large a₀. At 100 catalogue channels, 26.83 MeV is about 42% above 18.83 MeV. Conversely, T_pond is about 30% below T_Wilks.
 
 ### 5.2 The numbers
 
@@ -189,11 +191,14 @@ with a₀ = 1 marking the onset of relativistic electron motion. The hot-electro
 | 10²⁰ W/cm² | 2.7 x 10¹³ V/m | 8.8 | 9.9 MeV | 2.71 MeV | 4.01 MeV | 3.1 x 10¹⁰ K |
 | **3.7 x 10²¹ W/cm²** | **1.7 x 10¹⁴ V/m** | **53.5** | **366 MeV** | **18.83 MeV** | **26.83 MeV** | **2.2 x 10¹¹ K** |
 | 10²² W/cm² | 2.7 x 10¹⁴ V/m | 88.0 | 990 MeV | 31.28 MeV | 44.44 MeV | 3.6 x 10¹¹ K |
+| 1.85 x 10²² W/cm² | 3.7 x 10¹⁴ V/m | 119.6 | 1.83 x 10³ MeV | 42.72 MeV | 60.63 MeV | 5.0 x 10¹¹ K |
 | 2.2 x 10²² W/cm² | 4.1 x 10¹⁴ V/m | 130.5 | 2178 MeV | 46.63 MeV | 66.16 MeV | 5.4 x 10¹¹ K |
+
+For 500 catalogue channels the intensity is five times the 100-channel value. The peak field is √(2I/(c ε₀)) with I in W/m². At λ = 1.03 µm, §5.1 gives a₀ ≈ 119.6413. The row uses the unrounded a₀ for the classical ponderomotive energy m_e c² a₀²/4 and both temperature estimates, with m_e c² = 0.511 MeV. Dividing T_pond by the Boltzmann constant gives the kelvin equivalent.
 
 ### 5.3 The finding: the temperature is sufficient
 
-**At 100 catalogue channels the modelled hot-electron temperature is 18.83 MeV; at 500 channels it is 42.7 MeV** (1.85 x 10²² W/cm², a₀ = 120). On the Wilks form the corresponding model estimate for 100 channels is 26.83 MeV. The reference fibre case in [00-summary](00-summary.md) §3, at 500 channels and η = 0.6, gives 46.63 MeV under its assumptions. These are characteristic electron-temperature estimates, not measured photon spectra or evidence of reaction yield. A spectrum and transport calculation would be needed to estimate the above-threshold photon population.
+**At 100 catalogue channels the modelled hot-electron temperature is 18.83 MeV; at 500 channels it is 42.72 MeV** (1.85 x 10²² W/cm², a₀ = 119.6). On the Wilks form the corresponding model estimate for 100 channels is 26.83 MeV. The reference fibre case in [00-summary](00-summary.md) §3, at 500 channels and η = 0.6, gives 46.63 MeV under its assumptions. These are characteristic electron-temperature estimates, not measured photon spectra or evidence of reaction yield. A spectrum and transport calculation would be needed to estimate the above-threshold photon population.
 
 It is worth stating why this does not contradict [03-feasibility](03-feasibility.md) Part 1, which rejects multi-photon absorption. Part 1 rejects the *mechanism* of climbing a ladder of nuclear states with 2.35 MeV photons, and that rejection stands: helium-4 has no ladder. What the temperature above describes is a completely different route, in which the field accelerates electrons, the electrons radiate bremsstrahlung, and a single bremsstrahlung photon above threshold does the work. That route is real, it is used in laser-driven photonuclear experiments, and Part 1 says nothing against it.
 
@@ -239,8 +244,8 @@ and the total is T², so **the fraction of bremsstrahlung energy above threshold
 |---|---|---|---|---|
 | Inverse Compton, canonical ([03](03-feasibility.md)) | 5 kW | 4.29 x 10⁸ | 6.78 x 10⁻⁸ g | 2.7 x 10¹¹ |
 | Bremsstrahlung, every above-threshold photon traverses 1 m | 5 kW | 1.12 x 10¹¹ | 1.78 x 10⁻⁵ g | 1.0 x 10⁹ |
-| Bremsstrahlung, isotropic point-source reference (§6.4) | 5 kW | 8.77 x 10⁸ | 1.39 x 10⁻⁷ g | 1.28 x 10¹¹ |
-| Bremsstrahlung, same isotropic reference at the 50 kW array | 50 kW | 8.77 x 10⁹ | 1.39 x 10⁻⁶ g | 1.28 x 10¹⁰ |
+| Bremsstrahlung, isotropic point-source reference | 5 kW | 8.77 x 10⁸ | 1.39 x 10⁻⁷ g | 1.31 x 10¹¹ |
+| Bremsstrahlung, isotropic point-source reference | 50 kW | 8.77 x 10⁹ | 1.39 x 10⁻⁶ g | 1.31 x 10¹⁰ |
 
 The second row is a step, not a rate the geometry can deliver: it is what §6.1 gives if collection is 1. The third and fourth rows additionally assume isotropic emission from the centre of the entrance window, with no window or converter attenuation. They are illustrative model rates; the actual rate into the cell is awaiting converter and spectrum transport.
 
@@ -254,7 +259,7 @@ The spectrum and geometry limit this route; the branching model does not add a t
 - **The model does not predict worse tritium co-production.** §6.5 works the continuum against the same p-wave factors as [02-nuclear-physics](02-nuclear-physics.md) §2.2 and gets 1.15 tritium per helium-3, against about 1.2 on the 26 MeV line. The pure-tritium window is real and it is where the cross section has barely risen, so it does not dominate. What the continuum removes is the ability to choose that ratio, not the ratio itself.
 - **The geometry remains a calculation to do.** §6.4 gives 7.83 x 10⁻³ for an isotropic point source, which removes most of the model rate advantage. A broad angular distribution alone does not establish that reference as the converter's collection factor.
 
-In the isotropic reference the shortfall is 1.28 x 10¹¹, the same order as the canonical 2.7 x 10¹¹, not the 1.0 x 10⁹ of the collection-equals-1 step. The levers analysis in [03-feasibility](03-feasibility.md) Part 3 is unaffected because the bounded levers are bounded for the same reasons. The verdict on production does not move, and nothing in this section should be read as moving it. The production target in that verdict is unreachable by 2.7 x 10¹¹ in the canonical conditional case.
+At 5 kW in the isotropic reference the shortfall is 1.31 x 10¹¹, the same order as the canonical 2.7 x 10¹¹, not the 1.0 x 10⁹ of the collection-equals-1 step. The levers analysis in [03-feasibility](03-feasibility.md) Part 3 is unaffected because the bounded levers are bounded for the same reasons. The verdict on production does not move, and nothing in this section should be read as moving it. The production target in that verdict is unreachable by 2.7 x 10¹¹ in the canonical conditional case.
 
 ### 6.4 Geometric collection into the 1 m cell
 
@@ -299,12 +304,18 @@ The first term integrates the cap rays' actual sec θ path rather than treating 
 ```
   1.12 x 10¹¹ x 7.83 x 10⁻³ = 8.77 x 10⁸
   1.78 x 10⁻⁵ x 7.83 x 10⁻³ = 1.39 x 10⁻⁷
-  1.0 x 10⁹ / 7.83e-3 = 1.28 x 10¹¹
   8.77 x 10⁸ / 4.29 x 10⁸ = 2.04
   260 x 7.83 x 10⁻³ = 2.04
 ```
 
-**About 2.04 times the canonical inverse Compton rate in this isotropic reference.** The 50 kW row is the same factor of ten on average power: 8.77 x 10⁸ x 10 = 8.77 x 10⁹ reactions/s, and the shortfall divides by ten, 1.28 x 10¹¹ / 10 = 1.28 x 10¹⁰.
+**About 2.04 times the canonical inverse Compton rate in this isotropic reference.**
+
+The annual target is 50 g/day x 365 days = 18,250 g. Divide it by the annual yield, retaining the full product of the working inputs until rounding each shortfall to three significant figures. At 50 kW the yield scales by ten.
+
+```
+  5 kW:  18,250 / (1.78 x 10⁻⁵ x 7.83 x 10⁻³) = 1.31 x 10¹¹
+  50 kW: 18,250 / (1.78 x 10⁻⁵ x 7.83 x 10⁻³ x 10) = 1.31 x 10¹⁰
+```
 
 For this isotropic reference at small R/L, the factor scales as (R/L) times about π/4:
 
@@ -354,7 +365,7 @@ This model does not predict a worse branching ratio than the design point. The a
 
 Inverse Compton scattering. Not both.
 
-The production mission is closed, and the isotropic reference rate is still short by 1.28 x 10¹¹, the same order as the canonical figure. The measurement mission needs a line that can be swept. Bremsstrahlung is a continuum, and the model ratio of §6.5 does not establish a useful measured selectivity advantage. Section 12 keeps the comparison. It is not a second gamma source, and [05-gamma-source](05-gamma-source.md) does not gain a second mission from it. The key-decisions tables record the choice.
+The production mission is closed, and the isotropic reference rate at 5 kW is still short by 1.31 x 10¹¹, the same order as the canonical figure. The measurement mission needs a line that can be swept. Bremsstrahlung is a continuum, and the model ratio of §6.5 does not establish a useful measured selectivity advantage. Section 12 keeps the comparison. It is not a second gamma source, and [05-gamma-source](05-gamma-source.md) does not gain a second mission from it. The key-decisions tables record the choice.
 
 ---
 
@@ -368,7 +379,7 @@ The production mission is closed, and the isotropic reference rate is still shor
 | Hot-electron temperature at that intensity is 18.83 MeV, at the nuclear scale | **New here.** The originating thermal intuition is vindicated |
 | Multi-photon absorption is rejected | Unchanged. [03](03-feasibility.md) Part 1 |
 | Direct bremsstrahlung is ~260x before collection in the working chain, and 2.04x in the isotropic cell reference | **Conditional model in §6.4.** Actual collection is awaiting calculation |
-| Production shortfall is 10⁹ to 10¹¹ | Unchanged. That range is the feasibility bound. The isotropic bremsstrahlung reference is 1.28 x 10¹¹ short |
+| Production shortfall for inverse Compton scattering | Unchanged. The canonical conditional shortfall is 2.7 × 10¹¹. The optimistic stress test gives 2.7 × 10⁹. The separate isotropic bremsstrahlung reference at 5 kW is 1.31 x 10¹¹ short |
 | The array and its control problem are worth building | Unchanged, and better supported than before |
 
 ---
@@ -376,9 +387,8 @@ The production mission is closed, and the isotropic reference rate is still shor
 ## Open questions
 
 - [ ] **The converter's energy-resolved collection is awaiting calculation.** Specify its material, thickness and position, the incident electron energy, position and angular distributions, and the window geometry; then transport the photons into the documented cell and fold their paths with σ(E). The 7.83 x 10⁻³ isotropic point-source reference is not that calculation.
-- **Route (b) capital cost remains unknown.** The systems in §3.1 are priced to order. The supplier-quotation work was dropped on 24 November 2026, and the architecture choice remains open.
 - [ ] **The 0.6 combining efficiency is inherited, not derived for thin-disk beams.** It comes from [04-laser-array](04-laser-array.md) §3.2 for a fibre array with small beamlets. A 100-element array of 1.5 cm beams has a different fill factor and a different pointing-stability budget, and the number should be recomputed rather than carried across.
 - [ ] **The tritium ratio in §6.5 is not an integral over measured excitation functions.** It uses the p-wave factors of [02-nuclear-physics](02-nuclear-physics.md) §2.2 and a 10 MeV envelope. Evaluated curves would replace the 1.15; the midpoint sum is what this section can check.
 - [ ] **Whether 100 thin-disk amplifiers can be phase-locked at all is unestablished.** Every demonstration in the record, including the 107-beam result that holds the channel-count record, is a fibre array. Thin-disk amplifiers have no equivalent of a fibre stretcher and their thermal lensing is a different problem. This is the assumption most likely to be wrong in this section.
-- [ ] **The Wilks versus ponderomotive factor of two is unresolved here** and has been handled by quoting the conservative form. It should be settled against the laser-solid interaction literature for the specific case of a tiled array at normal incidence.
+- [ ] **Which scaling best describes a tiled array at normal incidence?** Compare both forms with laser-solid interaction studies for that geometry. The factor of two applies to the a₀² term inside the square root (§5.1). The Wilks temperature is about 42% higher in both catalogue cases in §5.2.
 - [ ] **T_hot is a scaling law, not a simulation.** Every temperature in §5.2 comes from an analytic formula with no particle-in-cell run behind it, which is the standing warning for this repository applied to the one number this section is built on.

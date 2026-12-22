@@ -1,8 +1,8 @@
 # He-3 Programme - 13 Neutron-Free Routes
 
-The reaction this programme is built on, ⁴He(γ,n)³He, produces a free 20 MeV-class neutron **by construction**. That is not an engineering side effect to be shielded away: helium-3 has one fewer neutron than helium-4, so removing a neutron is the reaction, and the neutron has to go somewhere. Every surface it reaches accumulates activation, and the facility becomes a radiological object with a decommissioning liability rather than an optical instrument.
+The reference reaction, ⁴He(γ,n)³He, releases one free neutron per reaction. Shielding, activation and decommissioning therefore form part of the facility assessment.
 
-This section asks whether the mission can be met without ever making a free neutron. **It can**, by two independent routes, and the better of the two is also about 360 times more productive than the route the set currently designs around and deletes the GeV accelerator entirely.
+Could the programme avoid producing free neutrons? **Two candidate reactions emit no neutron directly.** Neither establishes neutron-free operation. The lithium-7 photon window remains unverified, and competing reactions in the proton target could still produce neutrons.
 
 It does not change the production verdict. Nothing does; see [03-feasibility](03-feasibility.md) and §5 below.
 
@@ -23,7 +23,7 @@ The neutron yield is one per reaction by definition. At the canonical rate of 4.
 
 ---
 
-## 2. The clean photonuclear window: lithium-7
+## 2. A possible photonuclear window in lithium-7
 
 The values below are separation energies computed from AME atomic masses, not stationary-target photon thresholds. Recoil raises the photon threshold; a precision source plan must calculate it for each channel. The values reproduce the helium-4 separation energies in [00-summary](00-summary.md) §2.
 
@@ -36,13 +36,13 @@ The values below are separation energies computed from AME atomic masses, not st
 
 **Between the 2.468 and 7.251 MeV separation-energy values, the triton channel is the only particle channel listed as energetically available by this mass comparison.** Those values do not define exact incident-photon operating endpoints: recoil-corrected thresholds are higher and are not tabulated here. The triton beta-decays to helium-3 with a 12.32 year half-life. A neutron-free operating window requires a channel-by-channel threshold and source-spectrum calculation before it can be claimed.
 
-That is a 4.78 MeV wide window, which is wide enough to sit comfortably inside with a Compton source of a few percent bandwidth.
+The separation energies differ by about 4.78 MeV. The usable bandwidth remains unknown.
 
-Three further advantages, and one condition.
+The comparison raises three points.
 
 - **The separation energies differ.** The comparison uses 20.578 MeV and 2.468 MeV as energy scales. Stationary-target photon thresholds also include recoil. A lower energy scale alone does not establish the feasibility of this variant.
 - **It uses the cheap isotope.** Lithium-7 is 92.4% of natural lithium and is the residue left over after lithium-6 enrichment, which the [11-alternative-routes](11-alternative-routes.md) breeding route consumes. The two routes in this repository want opposite ends of the same separation plant.
-- **The condition: the source must be band-limited.** Above 7.251 MeV the neutron channel opens and the window closes. This **disqualifies the bremsstrahlung route costed in [12-intensity-limits](12-intensity-limits.md) §6**, which produces a continuum spanning zero to the hot-electron energy and would drive every open channel at once. Neutron-free operation requires a quasi-monochromatic source, which is inverse Compton scattering, which is the programme's surviving justification anyway. **The operator's neutron requirement and the programme's remaining mission point the same way**, which is the most useful thing in this section.
+- **Source spectrum.** The neutron channel opens at its recoil-corrected photon threshold, above the 7.251 MeV separation energy. The broad spectrum considered in [section 12](12-intensity-limits.md) §6 extends into the neutron channel. A narrower source would still need a check of its full spectrum against all neutron-producing channels.
 
 If a recoil-corrected photon window is confirmed, the product is tritium, so it would require decay storage and recovery. This is the same general route considered in [11-alternative-routes](11-alternative-routes.md); no operating process is specified here.
 
@@ -74,7 +74,7 @@ Recorded here rather than omitted because it is the obvious thing to try and the
 
 ## 4. The better answer: stop using photons
 
-The strongest neutron-free route abandons photodisintegration altogether.
+The higher-yielding candidate in this comparison uses protons instead of photons.
 
 ```
   6Li + p  ->  4He + 3He        Q = +4.020 MeV
@@ -222,14 +222,14 @@ What does change:
 
 | Claim | Status |
 |---|---|
-| A neutron-free route to helium-3 exists | **Yes, two.** ⁷Li(γ,t) in a 2.468 to 7.251 MeV window, and ⁶Li(p,α) |
+| Two reactions emit no neutron directly | ⁷Li(γ,t) and ⁶Li(p,α). The photon window and the neutron yield from competing proton reactions remain unverified. |
 | The best of them needs no GeV accelerator | **Yes.** ⁶Li(p,α)³He is proton-driven and exothermic |
 | It is the highest laser-route rate in the repository | **Yes**, 364x the canonical inverse Compton figure |
-| Neutron-free operation forbids a bremsstrahlung continuum | **Yes**, which reverses [12](12-intensity-limits.md) §6 for this mission |
+| The continuum in [section 12](12-intensity-limits.md) §6 meets the neutron constraint | **No.** It extends above the neutron threshold. |
 | The array's design focus suits this route | **No**, §4.5. It is 60x too intense and three protons in four exceed the ⁶Li(p,n)⁶Be threshold |
 | Coherent combining is required by this route | **No**, §4.6. It buys radiance, which this route discards; the gamma-source mission still requires it |
 | A laser is the natural proton source for this route | **No**, §4.6. A 1 mA accelerator outproduces the whole array, and the verdict moves either way |
-| The reaction channel decision in [00-summary](00-summary.md) §11 | **Now open.** It is a scope decision and is not taken here |
+| The reaction channel decision in [00-summary](00-summary.md) §11 | **Retired** when the production mission closed on 2026-09-11. Neither alternative was adopted. |
 | The production verdict | **Unchanged.** Short by 10⁷ to 10⁹ |
 
 ---
@@ -237,10 +237,9 @@ What does change:
 ## Open questions
 
 - [ ] **The ⁶Li(p,α)³He excitation function has been extrapolated, not read.** Measurements exist across 1.0 to 2.6 MeV and below 0.5 MeV. The measured curve should replace the S-factor extrapolation in §4.2 before any rate here is quoted elsewhere, and it is the single largest uncertainty in this section.
-- [ ] **The ⁷Li(γ,t)⁴He cross-section in the 2.468 to 7.251 MeV window is not established here at all.** It sits below the giant dipole resonance so it is expected to be small, possibly below the 1.3 mb working value of the helium-4 route, which would cost the window most of its attraction. Nothing in §2 should be relied on until this number exists.
+- [ ] **The ⁷Li(γ,t)⁴He cross-section in the proposed photon window is not established here at all.** It sits below the giant dipole resonance so it is expected to be small, possibly below the 1.3 mb working value of the helium-4 route, which would cost the window most of its attraction. Nothing in §2 should be relied on until this number exists.
 - [ ] **TNSA conversion efficiency at 1 kHz remains unknown.** Repetition rate, intensity and averaging conditions must match before comparing measurements with this scenario.
 - [ ] **The neutron floor set by residual ⁷Li has not been computed.** It is the number that decides whether "neutron-free" is literal or merely "a few orders of magnitude better", and it follows directly from the enrichment fraction and the ⁷Li(p,n)⁷Be cross-section.
 - [ ] **Conversion efficiency at the proposed operating point is unknown.** The illustrative rates assume a conversion fraction and proton spectrum that have yet to be measured together.
-- [ ] **Whether a conventional proton accelerator is the correct instrument has not been assessed.** §4.6 shows a 1 mA radio-frequency quadrupole outproducing the hundred-channel array. That is a comparison, not a costing, and it has to be one before the reaction channel is decided.
+- [ ] **Whether a conventional proton accelerator is the correct instrument has not been assessed.** §4.6 shows a 1 mA radio-frequency quadrupole outproducing the hundred-channel array. The comparison covers output only. Costs remain unknown.
 - [ ] **Helium-3 extraction from a solid lithium target is undesigned.** [06-target-and-capture](06-target-and-capture.md) designs for a cryogenic helium fluid, which is a different problem from recovering helium implanted in a metal at a few hundred micrometres depth.
-- [ ] **Whether the programme adopts any of this is not decided here.** The reaction channel is a Key Decision in [00-summary](00-summary.md) §11 and changing it restages sections 02, 05, 06 and 09. That is a scope decision for the operator.

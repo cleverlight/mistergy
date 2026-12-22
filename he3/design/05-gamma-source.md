@@ -54,7 +54,7 @@ The two Doppler shifts, one into the electron frame and one back out, each contr
   γ = √( E_γ / 4E_L )
   E_e = γ · m_e c²    with  m_e c² = 0.511 MeV
 
-  For E_γ = 20.578 MeV:
+  For E_γ = 20.578 MeV (separation-energy approximation):
     γ   = √( 20.578e6 / (4 × 1.204) ) = √( 4.274 × 10⁶ ) = 2,067
     E_e = 2,067 × 0.511 MeV = 1,056 MeV = 1.06 GeV
 
@@ -62,6 +62,8 @@ The two Doppler shifts, one into the electron frame and one back out, each contr
     γ   = √( 27e6 / (4 × 1.204) ) = √( 5.607 × 10⁶ ) = 2,368
     E_e = 2,368 × 0.511 MeV = 1,210 MeV = 1.21 GeV
 ```
+
+The 20.578 MeV separation energy gives γ ≈ 2,067 and the characteristic angle 1/γ ≈ 484 µrad used in §2.2. Nuclear recoil raises the stationary-target photon threshold to about 20.635 MeV. At that threshold the same Thomson relation gives γ ≈ 2,070, as in [00-summary](00-summary.md) §7. Both electron energies round to 1.06 GeV.
 
 **Recoil correction.** The Thomson limit is not exact. The full on-axis expression carries a recoil term in the denominator:
 
@@ -71,7 +73,7 @@ The two Doppler shifts, one into the electron frame and one back out, each contr
   At γ = 2,067:  4γE_L = 9,955 eV,  and  9,955 / 511,000 = 0.0195
 ```
 
-At γ = 2,067 the inverse-Compton recoil correction is about 2% of the scattered photon energy. This is distinct from nuclear recoil in the helium target, which raises the stationary-target threshold above the 20.578 MeV separation energy. The idealised accelerator figures in [00-summary](00-summary.md) §7 use the Thomson relation for consistency; the delivered beam-energy requirement depends on the selected photon energy and source geometry and remains an estimate.
+At γ = 2,067 the inverse-Compton recoil correction is about 2% of the scattered photon energy. This correction concerns the electron in the source and is separate from nuclear recoil in the helium target. The delivered beam-energy requirement depends on the selected photon energy and source geometry and remains an estimate.
 
 **The reference energy envelope, and its limits.** The ideal Thomson estimates are about **1.06 GeV near the stationary-target threshold and 1.21 GeV at 27 MeV**. The inverse-Compton recoil term raises the latter to about 1.22 GeV. The recommended 25-27 MeV band is an engineering target, not demonstrated performance; a 1.25 GeV specification is a preliminary allowance pending a complete source and beam-quality design. The 20.578 MeV value elsewhere is a separation energy, not the stationary-target photon threshold.
 
@@ -135,8 +137,8 @@ This is why established narrow-band gamma facilities use well-characterised elec
 | | **Conventional RF linac** | **Laser-wakefield acceleration (LWFA)** |
 |---|---|---|
 | Accelerating gradient | 20-40 MV/m (normal conducting), up to ~30 MV/m superconducting | 10-100 GV/m |
-| Length for 1.1 GeV | 30-50 m of structure, plus injector and beam transport | **1-10 cm** of plasma |
-| Total footprint | a shielded tunnel, a klystron gallery, a building | a room, if the driver is the array |
+| Accelerating length for 1.1 GeV | 30-50 m of structure | **1-10 cm** of plasma |
+| Total footprint | unknown, allow for the injector, beam transport, RF gallery, shielding and beam dump | unknown, allow for the laser array, beam transport, shielding and beam dump |
 | Energy spread | 0.1% or better, routinely | 1-10%, a few percent in the best results |
 | Shot-to-shot energy stability | sub-percent | percent to tens of percent |
 | Pointing stability | µrad, well controlled | mrad-class fluctuations are normal |
@@ -144,16 +146,13 @@ This is why established narrow-band gamma facilities use well-characterised elec
 | Normalised emittance | ~1 mm·mrad, controlled and measured | can be sub-mm·mrad at source, degrades on extraction |
 | Repetition rate | kHz to continuous | set entirely by the driving laser |
 | Maturity | decades of routine operation | roughly two decades of research |
-| Relevant examples | **HIgS** (storage ring, Duke), **NewSUBARU BL01** (storage ring) | **BELLA** (wakefield accelerator research) |
-| Designed gamma source | ELI-NP VEGA storage-ring design, up to 19.5 MeV; earlier EuroGammaS linac design is distinct | no equivalent user-facility performance established here |
+| Relevant examples | **EuroGammaS** (earlier linac design for ELI-NP) | **BELLA** (wakefield accelerator research) |
 | Capital cost | tens of millions, plus tunnel and shielding | dominated by the laser system |
-| What drives the laser array | nothing: the array is not needed | **the array is the accelerator** |
+| Role of the laser array | none required | drives the plasma wake |
 
-**For an initial cross-section measurement, assess access to an existing facility first.** The beam needs a characterised, sufficiently narrow and reproducible spectrum. A several-percent LWFA electron energy spread produces a broad photon spectrum that may not suit a precision scan. HIgS and NewSUBARU are storage-ring facilities. ELI-NP VEGA is a storage-ring design specified up to 19.5 MeV, below this reaction's threshold; the earlier EuroGammaS linac design is distinct. Compare facilities only with matched photon energy, bandwidth, flux definition, acceptance and duty conditions.
+**For an initial cross-section measurement, assess access to an existing facility first.** HIgS and NewSUBARU BL01 use storage rings. Neither has been verified here to offer the required beam time, target support or reproducible narrow spectrum. Compare photon energy, bandwidth, flux definition, acceptance and duty conditions on the same basis. The separate ELI-NP VEGA storage-ring design specifies a maximum of 19.5 MeV, below this reaction's threshold.
 
-**The wakefield route is the option that uses this programme's proposed laser array as an accelerator driver.** A conventional linac could use a separate scattering laser and would not depend on the array. The wakefield option gives the array a role, but the required beam quality, performance and system-level feasibility remain unverified.
-
-The honest recommendation is therefore both, in order: **use a linac (or a partner's) to get the physics, and build the wakefield stage as the research contribution.** They are not competing designs so much as different answers to different questions, and [09-roadmap](09-roadmap.md) should carry them as separate lines rather than as a choice.
+**Developing the array-driven wakefield stage is a separate research goal.** A several-percent electron energy spread may produce too broad a photon spectrum for a precision scan. The [stage 3 roadmap](09-roadmap.md) reserves a conventional GeV linac as a fallback only if the wakefield stage cannot deliver the required beam quality or repetition rate. A linac could use a separate scattering laser. The stage 3 totals exclude the linac fallback.
 
 ---
 
@@ -379,10 +378,10 @@ The three figures now on the record, and what each is for:
 | Figure | What it is | Where |
 |---|---|---|
 | **10⁻⁴** | Canonical conditional assumption for the production comparison | [00-summary](00-summary.md) §4.2 and §4.4 |
-| **~10⁻⁵** | this section's illustrative calculation for this specific machine | §6.2 above |
-| 10⁻⁴ to 10⁻³ | this section's own ceiling, with all three improvements below applied at once | end of §6.3 |
+| **~10⁻⁵** | Illustrative fraction of the full-array pulse energy converted to gamma rays | §6.2 photon count and §6.3 energy calculation |
+| 10⁻⁴ to 10⁻³ | Illustrative extrapolation assuming all three improvements below work together | end of §6.3 |
 
-So 10⁻⁴ should be read as the best defensible case rather than an expectation, and this calculation as evidence that the true figure is more likely an order of magnitude below it. Nothing in [03-feasibility](03-feasibility.md)'s verdict moves, because the correction runs in the pessimistic direction: at 10⁻⁵ the output falls from the canonical conditional 68 ng/yr to 6.8 ng/yr and the shortfall against the 50 g/day target rises from 2.7 × 10¹¹ to 2.7 × 10¹². [00-summary](00-summary.md) §4.4 records which figure is canonical and carries the 10⁻⁵ row for sections that need the pessimistic case.
+The production comparison uses 10⁻⁴ as the canonical conditional conversion assumption. The illustrative calculation for this machine gives about 10⁻⁵. Neither efficiency has been demonstrated. At 10⁻⁵ the estimated output falls from 68 ng/yr to 6.8 ng/yr and the shortfall against the 50 g/day target rises from 2.7 × 10¹¹ to 2.7 × 10¹². The verdict in [03-feasibility](03-feasibility.md) is unchanged. See [00-summary](00-summary.md) §4.4 for the assumptions behind both cases.
 
 **The reason it is so low is the Thomson cross-section, and the number that shows it is P_L above: about two laser photons in every trillion scatter at all.** The electron is a very small target. At 6.652 × 10⁻²⁵ cm², an electron presents an area roughly 10⁻²⁰ of the 74 µm spot the light is spread across, and even 6 × 10⁸ of them together intercept only a couple of parts per trillion of the beam. Essentially all of the laser light passes straight through the electron bunch and continues into the beam dump, unchanged and unused.
 

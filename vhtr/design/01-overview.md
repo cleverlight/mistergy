@@ -6,7 +6,7 @@ This document records targets and working assumptions for an unvalidated concept
 
 Deliver **grid-connected AC electricity** from a self-contained, factory-built nuclear power unit no larger than **20 m × 20 m × 20 m**. The entire reactor and power conversion system ships as a unit with minimal site preparation.
 
-**Secondary capability:** carbon-free hydrogen production via high-temperature electrolysis, using generator output when hydrogen demand exists. The nuclear island is identical in both modes.
+**Secondary capability:** the design aims to produce carbon-free hydrogen by diverting generator output to high-temperature electrolysis when demand exists. With an electrical connection alone, the design assumes the nuclear island stays unchanged. [Optional precooler heat recovery](09-hydrogen.md#waste-heat-recovery-optional-enhancement) requires separate analysis of power conversion and plant interfaces.
 
 ## Top-Level Requirements
 
@@ -58,7 +58,7 @@ The preliminary 20 m × 20 m × 20 m envelope spans below and above grade. Appro
 
 ![20m envelope elevation cross-section](../diagrams/envelope-elevation.svg)
 
-The below-grade depth is a layout assumption. Its effects on RCCS draft, seismic response, shielding, security and civil works are unanalysed. See [§11 · Siting](11-siting.md).
+The below-grade depth is a layout assumption. Its effects on RCCS draught, seismic response, shielding, security and civil works are unanalysed. See [§11 · Siting](11-siting.md).
 
 ## Open Design Decisions
 
@@ -68,7 +68,7 @@ The below-grade depth is a layout assumption. Its effects on RCCS draft, seismic
 - [x] **Turbine rotor: proposed phased strategy** - first unit: nickel-alloy turbine at 850 °C; later target: SiC/SiC CMC rotor at 950 °C, subject to design, qualification and manufacturing demonstration
 - [x] **Physical envelope: 20 m × 20 m × 20 m**
 - [ ] Thermal power rating: optimise for engineering margins within envelope — scaling is a later concern
-- [x] **Hydrogen: HTE (SOEC) as electrical secondary** — reactor unchanged; electrolyzer modules consume generator output; S–I rejected (requires IHX, contradicts simplicity)
+- [x] **Hydrogen: HTE (SOEC) as electrical secondary** — reactor unchanged; electrolyser modules consume generator output; S–I rejected (requires IHX, contradicts simplicity)
 - [x] **Precooler: air-cooled concept** - avoids a cooling-water supply; hot-weather performance and site conditions remain to be assessed
 - [x] **Refuelling interval: 12 months** - proposed interval, subject to fuel-cycle analysis and a licensed handling and storage design
 - [x] **Below-grade installation** — reactor vessel sited ~12 m below grade; 20 m envelope spans total depth + above-grade height

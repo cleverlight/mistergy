@@ -101,14 +101,14 @@ This part sets Part 1 aside entirely and assumes a perfectly working single-phot
 
 ### Step 2: the absolute ceiling
 
-Assume every watt of laser light becomes a gamma at the 20.578 MeV separation-energy scale, and every gamma causes a reaction. Neither is approachable; this is an optimistic bound rather than an estimate of output. Using the actual stationary-target threshold would slightly reduce this bound. Reaction rate is power divided by energy per reaction, and the mass follows from Avogadro's number and the 3.016 g/mol molar mass of helium-3:
+Assume every watt of laser light becomes a gamma at the 20.578 MeV separation-energy scale, and every gamma causes a reaction. These assumptions give an **unreachable upper bound**. Using the actual stationary-target threshold would slightly reduce this bound. Reaction rate is power divided by energy per reaction, and the mass follows from Avogadro's number and the 3.016 g/mol molar mass of helium-3:
 
 ```
   R      = P / E_reaction
   m/day  = R × 86,400 × 3.016 / 6.022 × 10²³
 ```
 
-| Gamma power at threshold | Reactions/s | He-3 per day | He-3 per year |
+| Gamma power at 20.578 MeV per photon | Reactions/s | He-3 per day | He-3 per year |
 |---|---|---|---|
 | 1 kW | 3.03 × 10¹⁴ | 0.131 mg | 0.048 g |
 | 5 kW | 1.52 × 10¹⁵ | 0.656 mg | 0.240 g |
@@ -138,7 +138,7 @@ It is worth pausing on what 381 MW of absorbed gamma power means. It is not a be
 
 Two multiplicative losses stand between laser light and reactions, and both are severe.
 
-**Laser to gamma conversion by inverse Compton scattering: of order 10⁻⁴ or worse.** The mechanism is elastic scattering of laser photons off relativistic electrons, and the reason the efficiency is so low is simply that most laser photons never scatter at all. The Thomson cross-section is 6.65 × 10⁻²⁵ cm², and an electron bunch presents an areal density many orders of magnitude short of what would be needed for a laser photon to have an appreciable chance of interacting on a single pass. Demonstrated inverse Compton sources convert a very small fraction of drive-laser energy into gamma-ray energy; 10⁻⁴ is an optimistic round number, not a measured system efficiency, and it also silently assumes the electron beam itself is free, which it is not. [05-gamma-source](05-gamma-source.md) §6.2 has since worked an illustrative calculation for this specific machine and landed near **10⁻⁵**, an order of magnitude worse, so 10⁻⁴ should be read throughout as the best defensible case rather than an expectation. It is retained as the canonical figure because [00-summary](00-summary.md) §4.4 makes it the canonical optimistic bound, and because using the pessimistic figure would only deepen a verdict that is already decided.
+**Laser to gamma conversion by inverse Compton scattering.** [00-summary](00-summary.md) §4.4 uses **10⁻⁴** as the canonical conditional conversion assumption. This compares gamma power with the whole array's optical power and includes no separate accelerator power budget for generating the electron beam. Most laser photons pass through the electron bunch without scattering. The Thomson cross-section is 6.65 × 10⁻²⁵ cm², and the bunch presents too few electrons per unit area for appreciable scattering in a single pass. [05-gamma-source](05-gamma-source.md) §6.3 converts the illustrative photon count in §6.2 to about **10⁻⁵** of the full array's pulse energy, an order of magnitude below 10⁻⁴. Neither figure is a measured system efficiency.
 
 **Fraction of gammas that react in the target: 3.14 × 10⁻⁶ to 2.83 × 10⁻³.** Computed as n·σ·L at the working value σ = 1.3 mb:
 
@@ -154,15 +154,15 @@ Liquid helium over a metre buys three orders of magnitude over the gas cell in t
 | Case | Laser avg power | Laser to gamma | Gammas reacting | Reactions/s | He-3 output | Shortfall vs 50 g/day |
 |---|---|---|---|---|---|---|
 | Thermodynamic floor | 5 kW | 1 (impossible) | 1 (impossible) | 1.52 × 10¹⁵ | 0.656 mg/day | 7.6 × 10⁴ |
-| Upper bound on the argument | 5 kW | 10⁻² | 2.83 × 10⁻³ (liquid) | 4.3 × 10¹⁰ | 6.8 µg/yr | 2.7 × 10⁹ |
+| Optimistic stress test (upper bound on the argument) | 5 kW | 10⁻² | 2.83 × 10⁻³ (liquid) | 4.3 × 10¹⁰ | 6.8 µg/yr | 2.7 × 10⁹ |
 | **Canonical conditional case** | **5 kW** | **10⁻⁴** | **2.83 × 10⁻³ (liquid)** | **4.3 × 10⁸** | **68 ng/yr** | **2.7 × 10¹¹** |
 | Concept-note architecture | 1 kW | 10⁻⁴ | 3.14 × 10⁻⁶ (10 bar gas) | 9.5 × 10⁴ | 15 pg/yr | 1.2 × 10¹⁵ |
 
 **The canonical conditional row** gives 4.29 × 10⁸ reactions/s and 6.78 × 10⁻⁸ g/yr, from [00-summary](00-summary.md) §4.2. It assumes the listed cross-section, target fraction, conversion and separation-energy photon basis; it is not a measured or expected operating rate. Relative to the 5 kW ceiling in Step 2, this is **2.83 × 10⁻⁷ of the ceiling**. The earlier ~10⁻⁹ figure incorrectly applied the target shortfall to the ceiling. The separate 10⁻² stress-test row is the clearly labelled optimistic case, with a shortfall of 2.7 × 10⁹.
 
-**The 10⁻² row is an upper bound on the argument, not a physical estimate, and it is labelled that way deliberately.** [05-gamma-source](05-gamma-source.md) §6.3 puts the ceiling on laser-to-gamma conversion at 10⁻⁴ to 10⁻³ with every available improvement applied simultaneously - more charge, a tighter focus, and a recirculating scattering cavity - so 10⁻² sits an order of magnitude above what that section believes is reachable at all. It is retained because the argument is stronger for granting it: even at a conversion efficiency nobody can build, the shortfall is 2.7 × 10⁹. See [00-summary](00-summary.md) §4.4, which records which figure is canonical and why.
+**The optimistic 10⁻² conversion is a stress test.** [05-gamma-source](05-gamma-source.md) §6.3 extrapolates an illustrative range of 10⁻⁴ to 10⁻³ if more charge, a tighter focus and a recirculating scattering cavity can be combined. The stress test assumes 10 times the upper end of that extrapolation (10⁻³) and 100 times the canonical conditional assumption (10⁻⁴) in [00-summary](00-summary.md) §4.4. None of these efficiencies has been demonstrated for the proposed instrument.
 
-These two scenarios must not be presented as a range: 2.7 × 10¹¹ is the canonical conditional shortfall and 2.7 × 10⁹ is the deliberately optimistic stress test. At the 26 MeV design point, replacing the separation-energy photon count by 26 MeV gives 68 ng/yr × 20.578 / 26 = **53.7 ng/yr** and 18,250 g/yr ÷ 53.7 ng/yr = **about 3.4 × 10¹¹** against the 50 g/day target. This is an energy sensitivity, not a replacement canonical case. The concept note's gas-target, 1 kW architecture is a separate case and is worse still.
+These two scenarios must not be presented as a range: 2.7 × 10¹¹ is the canonical conditional shortfall and 2.7 × 10⁹ is the deliberately optimistic stress test. Using 26 MeV per photon in place of the separation energy gives 67.8 ng/yr × 20.578 / 26 = **53.7 ng/yr** and 18,250 g/yr ÷ 53.7 ng/yr = **about 3.4 × 10¹¹** against the 50 g/day target. This is an energy sensitivity, not a replacement canonical case. The concept note's gas-target, 1 kW architecture is a separate case and is worse still.
 
 Expressed as annual output rather than as a ratio, the canonical conditional case produces about **68 nanograms of helium-3 per year**. A year of continuous operation of the facility yields an amount of helium-3 that would be difficult to weigh.
 
@@ -199,7 +199,9 @@ The right way to test a negative result is to ask what would have to change, by 
 
 Three of the four are physically bounded and one is merely ridiculous, which is what makes the combination decisive.
 
-**Cross-section.** The canonical rate uses the working value 1.3 mb. The measured central values in the 26-28 MeV window run from 0.8 mb (EXFOR M0680003, Shima et al. 2005, at 26.5 MeV) to 2.26 mb (EXFOR K2755002, Murata et al. 2023, at 26.5 MeV). The rate scales linearly with σ. The labelled optimistic row is a conversion efficiency two orders of magnitude better than anything [05-gamma-source](05-gamma-source.md) believes is reachable. The 2.76 mb line adds Murata's statistical 0.25 mb and positive systematic 0.25 mb in a straight line as a sensitivity envelope, not a combined confidence interval. The last line is the factor from 2.26 mb up to the 1.3 b the lever table asks for.
+**Cross-section.** The canonical rate uses the working value 1.3 mb. The measured central values in the 26-28 MeV window run from 0.8 mb (EXFOR M0680003, Shima et al. 2005, at 26.5 MeV) to 2.26 mb (EXFOR K2755002, Murata et al. 2023, at 26.5 MeV). The rate scales linearly with σ.
+
+Each pair of shortfalls below uses the canonical conditional conversion of 10⁻⁴ first, then the optimistic 10⁻². The latter is 100 times the canonical assumption and 10 times the illustrative upper extrapolation of 10⁻³ in [05-gamma-source](05-gamma-source.md) §6.3. The 2.76 mb line adds Murata's statistical 0.25 mb and positive systematic 0.25 mb in a straight line as a sensitivity envelope, not a combined confidence interval. The last line is the factor from 2.26 mb up to the 1.3 b the lever table asks for.
 
 ```
   2.26 / 0.8 = 2.825
@@ -257,14 +259,14 @@ This matters because [00-summary](00-summary.md) §7 identifies the missing subs
 
 ### The gamma source has real users
 
-The proposal is an inverse Compton source driven by a 1.06-1.21 GeV wakefield beam, intended to produce a tunable, quasi-monochromatic, polarised gamma beam in the 1-30 MeV range. That target overlaps some operating facility capabilities, though ELI-NP VEGA's storage-ring design is specified only up to 19.5 MeV and the earlier EuroGammaS linac design is distinct. The applications below are candidate uses; demand and access are not established here. Ranked by fit to the proposed instrument:
+The proposed wakefield-driven inverse Compton source aims to produce a tunable, quasi-monochromatic, polarised gamma beam. The wider 1-30 MeV tuning target remains unverified. That target overlaps some operating facility capabilities, though ELI-NP VEGA's storage-ring design is specified only up to 19.5 MeV and the earlier EuroGammaS linac design is distinct. The applications below are candidate uses. Demand and access are unconfirmed.
 
 | Rank | Application | Energy range | What the hardware gives it | Binding constraint |
 |---|---|---|---|---|
 | 1 | **Photonuclear cross-section measurement** | 8-30 MeV | tunability and narrow bandwidth matter far more than average flux; this is the natural home for a first-of-kind source | none serious; it is what the instrument is for |
 | 2 | **Nuclear resonance fluorescence assay** for cargo and waste screening | 2-8 MeV | isotope-specific signatures need exactly the narrow bandwidth an ICS source provides, and the energy is reached by *lowering* the electron energy, which is easier | average flux limits throughput; excellent for method development, marginal for a deployed portal |
 | 3 | **Photofission studies** | 6-20 MeV | energetically a clean match; fission-fragment and delayed-neutron work benefits from a monochromatic probe | actinide handling and licensing, not the beam |
-| 4 | **Medical isotope production**, e.g. ¹⁰⁰Mo(γ,n)⁹⁹Mo | 12-25 MeV | correct energy, wrong scale | production e-linacs run 10-40 kW of beam power; this system delivers watts of gamma power at 10⁻⁴ conversion, roughly five orders short |
+| 4 | **Medical isotope production**, e.g. ¹⁰⁰Mo(γ,n)⁹⁹Mo | 12-25 MeV | within the proposed energy range | throughput and economics require an isotope-specific comparison with matched beam power, target geometry, enrichment, irradiation and processing losses |
 
 The first entry has a pleasing recursive quality that should be stated openly: **this assessment had to rely on the 1.3 mb working value, while the measured central values at 26.5 MeV differ by 2.26 / 0.8 = 2.825, and the instrument the programme would build is the right instrument to measure it.** The gap in the data is real, the measurement is a legitimate contribution, and the facility is well suited to making it.
 
@@ -278,14 +280,14 @@ A minor additional product: any (γ,n) target is also a photoneutron source. The
 |---|---|---|
 | **AI-driven coherent alignment, PoC** | **Go for software and bill of materials** | The planned simulation and training address a control problem genuinely unsolved at 100+ elements and relevant to every laser array. The $16,700 reference bench estimate falls below the $20,000 cap. See [00-summary](00-summary.md) §9 for the estimate |
 | **Scaling to 20 and 100 beams** | **Reference stages gated on PoC results** | The reference path retains the go/no-go structure and success criteria, with beam quality and wakefield drive performance as the 100-beam milestone |
-| **Gamma source design** | **Go** | Single-photon inverse Compton off a 1.06-1.21 GeV wakefield beam. This is the correct use of 100-500 TW at 100 Hz and it is what the programme should be about |
+| **Gamma source design** | **Go** | The proposed inverse Compton source uses the 100-500 TW array at 100 Hz to drive a wakefield accelerator. [05-gamma-source](05-gamma-source.md) §2 gives an ideal electron energy envelope of about 1.06-1.21 GeV and a preliminary design allowance of 1.25 GeV. |
 | **Multi-photon absorption** | **No-go, permanently** | Rejected on nuclear structure in Part 1. Not an engineering difficulty, not addressable by intensity, not worth a line item |
-| **Helium-3 production by this route** | **Do not fund** | Short by 10⁹ to 10¹¹ for thermodynamic reasons. No combination of the four available levers reaches the target |
+| **Helium-3 production by this route** | **Do not fund** | The canonical conditional case falls short by a factor of 2.7 × 10¹¹. Even the optimistic stress test falls short by a factor of 2.7 × 10⁹. Thermodynamic limits prevent any combination of the four available levers from reaching the target |
 | **Helium-3 production mission** | **Closed** | Assessed here, reassigned to the lithium-6 route in [11-alternative-routes](11-alternative-routes.md), and closed outright by operator decision 2026-09-11. The lithium-6 analysis stands as a finding; this programme does not carry the requirement |
 
 ### On the reassignment
 
-The ⁶Li(n,α)T route in a 100 MW(th) VHTR yields 12.0 g/yr of helium-3 at 1% neutron capture and 59.9 g/yr at 5%, from 3.12 × 10¹⁸ fissions/s and 7.58 × 10¹⁸ neutrons/s, with tritium decaying to helium-3 at a 12.32 year half-life. Against this route's figures:
+For the ⁶Li(n,α)T route in a 100 MW(th) VHTR, the model estimates 12.0 g/yr of helium-3 assuming 1% neutron capture and 59.9 g/yr assuming 5%. Neither capture fraction has been demonstrated here. The calculation uses 3.12 × 10¹⁸ fissions/s and 7.58 × 10¹⁸ neutrons/s, with tritium decaying to helium-3 at a 12.32 year half-life. The comparisons below use those conditional estimates.
 
 | Comparison | Ratio |
 |---|---|
@@ -311,7 +313,7 @@ These are the things that could genuinely change some part of this verdict, stat
 - [ ] **Is there a resonant enhancement mechanism nobody has identified?** The honest answer is that none is known, and it is worth being specific about what one would have to look like: a narrow state at or near an integer multiple of the drive photon energy, or a nuclear analogue of a dressed-state ladder. Helium-4's level structure offers neither. This is the one place where the argument in Part 1 is an absence-of-evidence claim rather than a positive bound, and it is recorded as such.
 - [ ] **Does the two-photon 0⁺ to 0⁺₂ channel deserve a rate estimate?** Named in Part 1 as the only structural loophole. Two photons of roughly 10.1 MeV can reach a state that a single E1 photon cannot, which is a real selection-rule fact rather than a hand-wave. It is expected to be irrelevant for three independent reasons (it needs the same GeV accelerator, the second-order rate is minute, and the resonance decays predominantly to p + t giving tritium), but "expected" is doing work in that sentence and a second-order estimate has not been done. Awaiting calculation.
 - [ ] **Could coherent or collective nuclear effects at solid density change the picture?** Collective enhancement of nuclear transitions is established at keV energies in Mössbauer-regime systems. There is no established analogue at 20 MeV, and the mechanism as usually formulated requires a long-lived excited state to build coherence in, which helium-4 does not have. Recorded because dismissing it without stating the reason would be the wrong kind of confidence.
-- [X] **What is the actual achievable laser-to-gamma conversion efficiency for a fibre-array-driven wakefield ICS source?** **Calculated in [05-gamma-source](05-gamma-source.md) §6.2, and the answer is worse than the figure used here.** An illustrative calculation for this machine - a 100 pC bunch, the 2 J scattering arm, defocused to 74 µm by the a₀ ≲ 0.3 constraint, with perfect overlap assumed - gives 2.5 × 10⁹ photons/s into the 1/γ cone, which is roughly **10⁻⁵** of the array pulse energy, an order of magnitude below the 10⁻⁴ used throughout this section. Section 05's own ceiling, with more charge, a tighter focus and a recirculating cavity all applied at once, is 10⁻⁴ to 10⁻³. So 10⁻⁴ is the optimistic end of the achievable range and not the middle of it. The verdict is unaffected, since the lever is bounded at ×10⁴ and Part 3 shows that saturating it still leaves 7.6 × 10⁴ - and the correction moves in the pessimistic direction. It does sharpen the flux specification for the gamma source, and therefore which of the four applications in Part 4 are reachable: the medical-isotope row, already five orders short at 10⁻⁴, is six orders short at 10⁻⁵.
+- [ ] **What laser-to-gamma conversion efficiency can the proposed source achieve?** [05-gamma-source](05-gamma-source.md) §6.2 assumes perfect overlap and estimates 2.5 × 10⁹ photons/s in the full cone at 100 Hz. Section 6.3 converts that to about 10⁻⁵ of the full array's pulse energy. Its 10⁻⁴ to 10⁻³ extrapolation assumes several improvements work together. Actual efficiency remains unmeasured. Even perfect conversion and absorption leave a shortfall of 7.6 × 10⁴ at 5 kW. The effect on medical isotope production requires the matched comparison in [section 14](14-surviving-mission.md) §4.5.
 - [X] **Does the per-laser 0.10 J pulse energy requirement survive contact with fibre CPA limits?** [04-laser-array](04-laser-array.md) §2.4 estimates the B-integral and facet-damage limits near 0.6 mJ per channel, about 100× below the reference case. The recommendation is route (a): hold total average power at 1-5 kW and total pulse energy at 10-50 J, with channel count of order 10⁴ at ~1 mJ each. This is a design estimate, not a demonstrated limit. The programme retains the 100-500-channel case as an unpriced roadmap budget basis. [00-summary](00-summary.md) §3 records both scenarios.
 
 ---

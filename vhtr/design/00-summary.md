@@ -14,6 +14,8 @@ A proposed **Very High Temperature Reactor (VHTR)** - helium-cooled, graphite-mo
 
 ### Power and Efficiency
 
+The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outputs of 55 MW(e) for FOAK and 60 MW(e) for the target case, as in [§09](09-hydrogen.md#hydrogen-output-estimate) and [§12](12-economics.md#capital-cost-estimate).
+
 | Parameter | FOAK (850 °C) | Target (950 °C) | Source |
 |---|---|---|---|
 | Thermal power | ~100–150 MW(th) | ~100–150 MW(th) | [§03](03-core.md) |
@@ -160,7 +162,7 @@ A proposed **Very High Temperature Reactor (VHTR)** - helium-cooled, graphite-mo
 | Mechanism 3 | Air-cooled RCCS is a proposed decay-heat-removal system; capacity unverified | [§07](07-safety.md) |
 | RCCS type | Natural-convection air cooling concept | [§07](07-safety.md) |
 | Nominal vertical span | ~20 m from cavity floor to exhaust | Effective stack height awaits calculation [§07](07-safety.md), [§11](11-siting.md) |
-| Illustrative vessel-to-liner radiation | ~14.8 kW/m² over 200 m², or ~2.96 MW | Assumed surfaces at 773 K and 473 K, effective emissivity 0.85. RCCS capacity remains unknown [§05](05-thermal-hydraulics.md) |
+| Illustrative vessel-to-liner radiation | ~14.8 kW/m² over 200 m², or ~2.96 MW | [§05](05-thermal-hydraulics.md) assumes surfaces at 773 K and 473 K and an effective emissivity of 0.85 for the pair. [§07](07-safety.md) specifies ε > 0.85 for each coating separately. RCCS capacity remains unknown |
 | Decay heat at shutdown (t = 0) | 6.5 MW (6.5% of rated) | [§05](05-thermal-hydraulics.md) |
 | Decay heat at t = 1 hour | ~1.8 MW | [§05](05-thermal-hydraulics.md) |
 | Decay heat at t = 24 hours | ~0.6 MW | [§05](05-thermal-hydraulics.md) |
@@ -211,7 +213,7 @@ A proposed **Very High Temperature Reactor (VHTR)** - helium-cooled, graphite-mo
 | Precooler | Air-cooled concept | Avoids cooling-water use for power conversion; output depends on ambient conditions |
 | RCCS | Natural-convection air-cooling concept | Decay-heat capacity and accident performance remain to be demonstrated analytically and experimentally |
 | Installation | Below-grade, modular pre-cast cavity | Factory-made segments. Effects on natural draught, seismic response and security await analysis |
-| Hydrogen | HTE/SOEC electrical secondary | Nuclear island unchanged; S-I rejected (requires IHX) |
+| Hydrogen | HTE/SOEC electrical secondary | Assumes the electrical connection alone leaves the nuclear island unchanged. S-I rejected (requires IHX) |
 | Graphite specification | Li < 0.1 ppm target | Limits the graphite lithium contribution only, see [§06](06-materials.md) |
 
 ---

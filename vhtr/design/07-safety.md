@@ -4,7 +4,7 @@
 
 The concept identifies several potential barriers. Their independence, performance and contribution to release limitation have not been demonstrated for this design:
 
-![Defence in depth — five independent barriers](../diagrams/defence-in-depth.svg)
+![Defence in depth - five proposed fission-product barriers](../diagrams/defence-in-depth.svg)
 
 The five barriers, from innermost to outermost:
 
@@ -54,7 +54,7 @@ In the proposed circuit, ambient air enters through louvres at grade, warms as i
 
 ### Chimney Height and Siting
 
-The natural-draft driving head depends on the system height, temperature difference, flow resistance and boundary conditions.
+The natural-draught driving head depends on the system height, temperature difference, flow resistance and boundary conditions.
 
 The proposed geometry places the cavity floor about 12 m below grade and the exhaust about 8 m above grade, for a nominal 20 m vertical span. This is not a calculated effective stack height or evidence of adequate RCCS performance.
 
@@ -78,7 +78,7 @@ The listed decay-heat values are approximate estimates for a 100 MW(th) core, no
 
 - Annular gap width between reactor vessel and cavity liner: drives airflow velocity and heat transfer area
 - Cavity liner emissivity: high-emissivity coating (ε > 0.85) on both surfaces maximises radiation heat transfer across the gap
-- Riser duct cross-section and height: must support the natural draft flow rate at peak decay heat without excessive pressure drop
+- Riser duct cross-section and height: must support the natural draught flow rate at peak decay heat without excessive pressure drop
 - Inlet area: sized to match riser flow without choking
 
 Detailed sizing requires coupled thermal-hydraulic, neutronics and structural analyses (§04, §05). Results from other reactor layouts may inform methods but do not establish performance for this geometry.

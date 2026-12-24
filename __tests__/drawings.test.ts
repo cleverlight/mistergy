@@ -722,3 +722,58 @@ describe('VHTR flow paths and board captions', () => {
         }
     });
 });
+
+/** Depth of the cooling header's centre below grade, a drawing convention in vhtr/diagrams/HOUSE-STYLE.md, in metres. */
+const HEADER_DEPTH = 1;
+
+/** Drawings that show the cooling air, per vhtr/diagrams/HOUSE-STYLE.md section 8. */
+const AIR_DRAWINGS = [...SCALED.map((view) => view.name), 'defence-in-depth'];
+
+/** Drawings that draw the vented confinement; the others only label it. */
+const VENTED = ['master-cutaway-section', 'master-cutaway-section-portrait', 'defence-in-depth'];
+
+describe('VHTR sealed cooling ducts and vented confinement', () => {
+    it('says the cooling air is in sealed ducts on every drawing that shows it', () => {
+        for (const name of AIR_DRAWINGS) {
+            const text = labels(drawing(name)).map((label) => label.text).join(' ');
+            assert.match(text, /sealed ducts/i, name);
+        }
+    });
+
+    it('runs the cooling header at one depth below grade on the scaled sections', () => {
+        for (const { name } of SCALED.filter((view) => !view.name.includes('board') && !view.name.includes('isometric'))) {
+            const all = labels(drawing(name));
+            const [header, grade] = ['rccs-header', 'grade-line'].map((id) => all.find((element) => element.id === id));
+            assert.ok(header && grade, `${name}: header or grade line not found`);
+            near((header.y + header.height / 2 - grade.y) / pixelsPerMetre(drawing(name), (id) => all.find((element) => element.id === id)!), HEADER_DEPTH, `${name}: cooling header below grade`);
+        }
+    });
+
+    it('keeps the open air path out of drawings and design text', () => {
+        const open_path = /annular gap|air gap|air annulus|vessel-to-liner|air[^.|]{0,60}between (the )?(reactor )?vessel and (the )?(cavity )?liner|RCCS riser/i;
+        const drawings = svgFiles().filter((file) => file.includes('vhtr')).map((file) => ({ file, text: readFile(file) }));
+        for (const { file, text } of [...designDocuments(), ...drawings]) {
+            assert.doesNotMatch(text, open_path, file);
+        }
+    });
+
+    it('draws the relief opening, building vent, filter and cooling exhaust as separate items', () => {
+        for (const name of VENTED) {
+            const svg = drawing(name);
+            const all = labels(svg);
+            const [, vent, , exhaust] = ['relief-opening', 'building-vent', 'vent-filter', 'cooling-exhaust'].map((id) => {
+                assert.equal(svg.split(`id="${id}"`).length, 2, `${name}: one ${id}`);
+                return all.find((element) => element.id === id);
+            });
+            assert.ok(vent && exhaust, `${name}: vent or cooling exhaust not found`);
+            assert.ok(vent.x + vent.width <= exhaust.x || exhaust.x + exhaust.width <= vent.x, `${name}: vent and cooling exhaust share an opening`);
+            const text = all.map((label) => label.text).join(' ');
+            for (const caption of [/relief opening/i, /RCCS exhaust/i]) {
+                assert.match(text, caption, name);
+            }
+            for (const caption of [/^building vent\b/i, /^filter\b/i]) {
+                assert.ok(all.some((label) => caption.test(label.text)), `${name}: no label ${caption}`);
+            }
+        }
+    });
+});

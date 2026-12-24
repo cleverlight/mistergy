@@ -121,6 +121,7 @@
 <path d="M 40.9 -101.2 L -0.7 -77.2 L -0.7 -93.2 L 40.9 -117.2 Z" fill="#586878" stroke="#96abbe" stroke-width="0.9"/>
 <path d="M -24.2 -90.8 L -0.7 -77.2 L -0.7 -93.2 L -24.2 -106.8 Z" fill="#3e4b59" stroke="#96abbe" stroke-width="0.9"/>
 <path d="M 40.9 -117.2 L -0.7 -93.2 L -24.2 -106.8 L 17.3 -130.8 Z" fill="url(#top0)" stroke="#96abbe" stroke-width="0.9"/>
+<rect id="cooling-exhaust" x="-24.2" y="-130.8" width="65.1" height="53.6" fill="none" stroke="none"/>
 <line x1="8.3" y1="-96" x2="8.3" y2="-36.8" stroke="#9fb3c6" stroke-width="1" stroke-dasharray="4 3"/>
 <path d="M 0 -160 L 277.1 0 L 277.1 -128 L 0 -288 Z" fill="#16212d" fill-opacity="0.3" stroke="#405568" stroke-width="0.8" stroke-dasharray="5 4"/>
 <path d="M -277.1 0 L 0 -160 L 0 -288 L -277.1 -128 Z" fill="#16212d" fill-opacity="0.3" stroke="#405568" stroke-width="0.8" stroke-dasharray="5 4"/>
@@ -188,20 +189,21 @@
 <text x="102" y="36" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a2b5c8" text-anchor="start">precooler louvres</text>
 </g>
 <g id="rccs">
-<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#3FD8B0" stroke-width="22" opacity="0.05" stroke-linecap="round"/>
-<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#3FD8B0" stroke-width="15" opacity="0.09" stroke-linecap="round"/>
-<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#3FD8B0" stroke-width="9" opacity="0.15" stroke-linecap="round"/>
-<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#3FD8B0" stroke-width="4.2" opacity="0.3" stroke-linecap="round"/>
-<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#3FD8B0" stroke-width="1.4" opacity="0.7" stroke-dasharray="10 8"/>
-<path d="M 210 1206 L 210 1187" stroke="#3FD8B0" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 213.2 1187 L 206.8 1187 L 210 1180 Z" fill="#3FD8B0" opacity="0.85"/>
-<path d="M 210 1066 L 210 1047" stroke="#3FD8B0" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 213.2 1047 L 206.8 1047 L 210 1040 Z" fill="#3FD8B0" opacity="0.85"/>
-<path d="M 210 926 L 210 907" stroke="#3FD8B0" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 213.2 907 L 206.8 907 L 210 900 Z" fill="#3FD8B0" opacity="0.85"/>
-<path d="M 210 786 L 210 767" stroke="#3FD8B0" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 213.2 767 L 206.8 767 L 210 760 Z" fill="#3FD8B0" opacity="0.85"/>
-<path d="M 210 686 L 210 667" stroke="#3FD8B0" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 213.2 667 L 206.8 667 L 210 660 Z" fill="#3FD8B0" opacity="0.85"/>
-<path d="M 268 548 L 274.9 502.9" stroke="#3FD8B0" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 278 503.4 L 271.8 502.4 L 276 496 Z" fill="#3FD8B0" opacity="0.85"/>
-<path d="M 300 330 L 342.5 296.3" stroke="#3FD8B0" stroke-width="1.5" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 344.5 298.8 L 340.6 293.9 L 348 292 Z" fill="#3FD8B0" opacity="0.85"/>
+<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#6EE1C3" stroke-width="12"/>
+<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#0D1117" stroke-width="9.6"/>
+<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#3FD8B0" stroke-width="9.6" opacity="0.16"/>
+<path d="M 341 1400 C 268 1352 210 1318 210 1246 L 210 646 C 210 566 254 520 272 476 L 288 352 C 302 316 384 296 447 278" fill="none" stroke="#3FD8B0" stroke-width="2"/>
+<path d="M 445.4 272.2 L 448.7 283.8" fill="none" stroke="#6EE1C3" stroke-width="1.4"/>
+<path d="M 213.2 1187 L 206.8 1187 L 210 1180 Z" fill="#3FD8B0" opacity="0.85"/>
+<path d="M 210.0 1052.0 L 213.8 1060.0 L 206.2 1060.0 Z" fill="#3FD8B0"/>
+<path d="M 210.0 911.0 L 213.8 919.0 L 206.2 919.0 Z" fill="#3FD8B0"/>
+<path d="M 210.0 771.5 L 213.8 779.5 L 206.2 779.5 Z" fill="#3FD8B0"/>
+<path d="M 210.0 671.0 L 213.8 679.0 L 206.2 679.0 Z" fill="#3FD8B0"/>
+<path d="M 254.6 510.1 L 253.9 519.0 L 247.3 515.2 Z" fill="#3FD8B0"/>
+<path d="M 328.8 317.0 L 323.4 324.0 L 319.9 317.3 Z" fill="#3FD8B0"/>
 <text x="238" y="962" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#3FD8B0" text-anchor="start" letter-spacing="0.6">RCCS air</text>
-<text x="238" y="977" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#7fa9ae" text-anchor="start">proposed air path</text>
+<text x="238" y="977" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#7fa9ae" text-anchor="start">in sealed ducts, proposed</text>
+<text x="453" y="204" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="600" fill="#6EE1C3" text-anchor="end"><tspan x="453" y="193">RCCS</tspan> <tspan x="453" y="204">exhaust</tspan></text>
 </g>
 <g id="L2-head" transform="translate(460,688)">
 <path d="M -53.9 0 A 53.9 31.1 0 0 0 53.9 0 L 53.9 10.4 A 53.9 31.1 0 0 1 -53.9 10.4 Z" fill="url(#cylSteel)" stroke="#9db2c5" stroke-width="1.2"/>
@@ -623,10 +625,6 @@
 <path d="M -53.9 51.2 A 53.9 31.1 0 0 1 53.9 51.2 L 53.9 121.6 A 53.9 31.1 0 0 1 -53.9 121.6 Z" fill="#16222e" fill-opacity="0.62" stroke="#9ab6cc" stroke-width="1.1" stroke-dasharray="6 4"/>
 <text x="0" y="86.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#a3b8cb" text-anchor="middle">reactor vessel</text>
 <text x="0" y="98.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#7a8fa4" text-anchor="middle">shown in place</text>
-<path d="M -48.5 109.6 L -48.5 53.2" stroke="#3FD8B0" stroke-width="1.4" fill="none" opacity="0.8" stroke-linecap="round"/><path d="M -45.8 53.2 L -51.2 53.2 L -48.5 47.2 Z" fill="#3FD8B0" opacity="0.8"/>
-<path d="M -63.7 109.6 L -63.7 53.2" stroke="#3FD8B0" stroke-width="1.4" fill="none" opacity="0.8" stroke-linecap="round"/><path d="M -61 53.2 L -66.4 53.2 L -63.7 47.2 Z" fill="#3FD8B0" opacity="0.8"/>
-<path d="M 48.5 109.6 L 48.5 53.2" stroke="#3FD8B0" stroke-width="1.4" fill="none" opacity="0.8" stroke-linecap="round"/><path d="M 51.2 53.2 L 45.8 53.2 L 48.5 47.2 Z" fill="#3FD8B0" opacity="0.8"/>
-<path d="M 63.7 109.6 L 63.7 53.2" stroke="#3FD8B0" stroke-width="1.4" fill="none" opacity="0.8" stroke-linecap="round"/><path d="M 66.4 53.2 L 61 53.2 L 63.7 47.2 Z" fill="#3FD8B0" opacity="0.8"/>
 <path d="M -104.8 54.4 A 104.8 60.5 0 0 1 104.8 54.4 L 104.8 124.8 A 104.8 60.5 0 0 0 -104.8 124.8 Z" fill="url(#cylInner)" stroke="none"/>
 <path d="M -104.8 54.4 A 104.8 60.5 0 0 1 104.8 54.4 L 104.8 57 A 104.8 60.5 0 0 0 -104.8 57 Z" fill="#c3d2df" opacity="0.55" stroke="none"/>
 <path d="M -85.9 104 A 121.5 70.1 0 0 1 -121.5 54.4 L -121.5 124.8 A 121.5 70.1 0 0 0 -85.9 174.4 Z" fill="url(#cylConc)" stroke="#96a1b0" stroke-width="1.3"/>
@@ -661,14 +659,19 @@
 <path d="M 85.9 49.6 L 99.8 57.6 L 99.8 92.8 L 85.9 84.8 Z" fill="url(#cutHatch)" opacity="0.30"/>
 <path d="M -85.9 49.6 L -99.8 57.6 L -99.8 92.8 L -85.9 84.8 Z" fill="url(#cutHatch)" opacity="0.30"/>
 <text x="211.5" y="4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#9c8465" text-anchor="start" letter-spacing="0.8">GRADE  EL. 0.0 m</text>
-<path d="M -103.5 7.4 L -103.5 18.4" stroke="#3FD8B0" stroke-width="1.3" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M -105.8 18.4 L -101.3 18.4 L -103.5 23.4 Z" fill="#3FD8B0" opacity="0.75"/>
-<path d="M -126.3 -31.9 L -126.3 -20.9" stroke="#3FD8B0" stroke-width="1.3" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M -128.5 -20.9 L -124 -20.9 L -126.3 -15.9 Z" fill="#3FD8B0" opacity="0.75"/>
-<path d="M -108.3 -72 L -108.3 -61" stroke="#3FD8B0" stroke-width="1.3" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M -110.6 -61 L -106.1 -61 L -108.3 -56 Z" fill="#3FD8B0" opacity="0.75"/>
-<path d="M -55.4 -100 L -55.4 -89" stroke="#3FD8B0" stroke-width="1.3" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M -57.6 -89 L -53.1 -89 L -55.4 -84 Z" fill="#3FD8B0" opacity="0.75"/>
-<path d="M 15.4 -106.8 L 15.4 -95.8" stroke="#3FD8B0" stroke-width="1.3" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M 13.1 -95.8 L 17.6 -95.8 L 15.4 -90.8 Z" fill="#3FD8B0" opacity="0.75"/>
-<path d="M 81.2 -90.3 L 81.2 -79.3" stroke="#3FD8B0" stroke-width="1.3" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M 79 -79.3 L 83.5 -79.3 L 81.2 -74.3 Z" fill="#3FD8B0" opacity="0.75"/>
-<path d="M 120.8 -55.7 L 120.8 -44.7" stroke="#3FD8B0" stroke-width="1.3" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M 118.6 -44.7 L 123.1 -44.7 L 120.8 -39.7 Z" fill="#3FD8B0" opacity="0.75"/>
-<path d="M 121.5 -14.3 L 121.5 -3.3" stroke="#3FD8B0" stroke-width="1.3" fill="none" opacity="0.75" stroke-linecap="round"/><path d="M 119.2 -3.3 L 123.7 -3.3 L 121.5 1.7 Z" fill="#3FD8B0" opacity="0.75"/>
+<!-- closed ducts and panels round the vessel: air down the outer duct, up the inner panel; the reactor cavity is the gap inside them -->
+<path d="M -62 32 L -83.0 32 L -83.0 96 L -62 96 Z" fill="#0D1117"/>
+<path d="M -62 32 L -83.0 32 L -83.0 96 L -62 96 Z" fill="#3FD8B0" fill-opacity="0.16" stroke="#6EE1C3" stroke-width="1.2"/>
+<line x1="-72.5" y1="32" x2="-72.5" y2="87" stroke="#6EE1C3" stroke-width="1.2"/>
+<path d="M -77.75 36 L -77.75 91.5 L -67.25 91.5 L -67.25 36" fill="none" stroke="#3FD8B0" stroke-width="2"/>
+<path d="M -80.75 61.0 L -74.75 61.0 L -77.75 68.0 Z" fill="#3FD8B0"/>
+<path d="M -70.25 67.0 L -64.25 67.0 L -67.25 60.0 Z" fill="#3FD8B0"/>
+<path d="M 62 32 L 83.0 32 L 83.0 96 L 62 96 Z" fill="#0D1117"/>
+<path d="M 62 32 L 83.0 32 L 83.0 96 L 62 96 Z" fill="#3FD8B0" fill-opacity="0.16" stroke="#6EE1C3" stroke-width="1.2"/>
+<line x1="72.5" y1="32" x2="72.5" y2="87" stroke="#6EE1C3" stroke-width="1.2"/>
+<path d="M 77.75 36 L 77.75 91.5 L 67.25 91.5 L 67.25 36" fill="none" stroke="#3FD8B0" stroke-width="2"/>
+<path d="M 74.75 61.0 L 80.75 61.0 L 77.75 68.0 Z" fill="#3FD8B0"/>
+<path d="M 64.25 67.0 L 70.25 67.0 L 67.25 60.0 Z" fill="#3FD8B0"/>
 </g>
 <g id="helium">
 <path d="M 590 921 C 660 945 735 1000 770 1079.8" fill="none" stroke="#F2582A" stroke-width="22.0" opacity="0.055" stroke-linecap="round" stroke-linejoin="round"/>
@@ -895,12 +898,12 @@
 <circle cx="939.4" cy="969.9" r="2.1" fill="#cdd94f" stroke="#0e161e" stroke-width="0.7"/>
 <text x="1035" y="905" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">UO₂ kernel</text>
 <text x="1035" y="918" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">500 µm diameter</text>
-<path d="M 965.3 961.2 L 1020 939 L 1030 939" fill="none" stroke="#65798d" stroke-width="0.9"/>
-<circle cx="965.3" cy="961.2" r="2.1" fill="#4a5058" stroke="#0e161e" stroke-width="0.7"/>
+<path d="M 972.5 988 L 1020 939 L 1030 939" fill="none" stroke="#65798d" stroke-width="0.9"/>
+<circle cx="972.5" cy="988" r="2.1" fill="#4a5058" stroke="#0e161e" stroke-width="0.7"/>
 <text x="1035" y="937" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">Buffer PyC</text>
 <text x="1035" y="950" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">100 µm · gas void</text>
-<path d="M 981.4 974.1 L 1020 971 L 1030 971" fill="none" stroke="#65798d" stroke-width="0.9"/>
-<circle cx="981.4" cy="974.1" r="2.1" fill="#6b7480" stroke="#0e161e" stroke-width="0.7"/>
+<path d="M 982.5 985 L 1020 971 L 1030 971" fill="none" stroke="#65798d" stroke-width="0.9"/>
+<circle cx="982.5" cy="985" r="2.1" fill="#6b7480" stroke="#0e161e" stroke-width="0.7"/>
 <text x="1035" y="969" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="600" fill="#e8eff7" text-anchor="start">IPyC</text>
 <text x="1035" y="982" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">40 µm</text>
 <path d="M 986.6 997 L 1020 1007 L 1030 1007" fill="none" stroke="#65798d" stroke-width="0.9"/>
@@ -1015,16 +1018,16 @@
 <path d="M 769.3 1500.1 A 6.7 3.8 0 0 0 782.7 1500.1 L 782.7 1674.7 A 6.7 3.8 0 0 1 769.3 1674.7 Z" fill="#cfdeeb" stroke="#f2f8fd" stroke-width="0.7"/>
 <ellipse cx="776" cy="1499.8" rx="6.7" ry="3.8" fill="#eef5fb"/>
 <path d="M 776 1489.6 L 810.6 1509.6 A 49 28.3 0 1 0 741.4 1509.6 Z" fill="url(#top0)" stroke="#d4e3f0" stroke-width="1.1"/>
-<line x1="816.6" y1="1503.6" x2="826" y2="1503.6" stroke="#526677" stroke-width="0.8"/>
+<line x1="800" y1="1517" x2="826" y2="1503.6" stroke="#526677" stroke-width="0.8"/>
 <text x="830" y="1506.8" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fe6f4" text-anchor="start">proposed <tspan x="830" dy="12">magnetic bearing</tspan></text>
-<line x1="816.6" y1="1533.2" x2="826" y2="1533.2" stroke="#526677" stroke-width="0.8"/>
+<line x1="803" y1="1533.2" x2="826" y2="1533.2" stroke="#526677" stroke-width="0.8"/>
 <text x="830" y="1536.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#ffc18a" text-anchor="start">turbine</text>
 <text x="830" y="1549.4" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#ffc18a" text-anchor="start">SiC/SiC CMC blisk</text>
-<line x1="816.6" y1="1587.1" x2="826" y2="1587.1" stroke="#526677" stroke-width="0.8"/>
+<line x1="803" y1="1587.1" x2="826" y2="1587.1" stroke="#526677" stroke-width="0.8"/>
 <text x="830" y="1590.2" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#c3d2df" text-anchor="start">generator</text>
-<line x1="816.6" y1="1640.9" x2="826" y2="1640.9" stroke="#526677" stroke-width="0.8"/>
+<line x1="803" y1="1640.9" x2="826" y2="1640.9" stroke="#526677" stroke-width="0.8"/>
 <text x="830" y="1644.1" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#9fc9ff" text-anchor="start">compressor</text>
-<line x1="816.6" y1="1670.5" x2="826" y2="1670.5" stroke="#526677" stroke-width="0.8"/>
+<line x1="800" y1="1684.6" x2="826" y2="1670.5" stroke="#526677" stroke-width="0.8"/>
 <text x="830" y="1673.7" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fe6f4" text-anchor="start">proposed <tspan x="830" dy="12">magnetic bearing</tspan></text>
 <text x="698" y="1722" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">single vertical shaft · no gearbox</text>
 <text x="698" y="1735" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">~2.5 m OD · 3,000-6,000 rpm · 4-6 stages</text>
@@ -1032,7 +1035,7 @@
 </g>
 <g id="detail-links">
 <path d="M 524 782 L 765.3 708.1" stroke="#8fa9c0" stroke-width="1.2" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 766.2 711.1 L 764.4 705 L 772 706 Z" fill="#8fa9c0" opacity="0.85"/>
-<text x="650" y="726" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="middle">one block of the fuel annulus</text>
+<text x="650" y="704" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="middle">one block of the fuel annulus</text>
 <path d="M 892 600 L 979 600" stroke="#8fa9c0" stroke-width="1.2" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 979 603.1 L 979 596.9 L 986 600 Z" fill="#8fa9c0" opacity="0.85"/>
 <path d="M 1006 748 L 965.6 917.2" stroke="#8fa9c0" stroke-width="1.2" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 962.6 916.5 L 968.7 917.9 L 964 924 Z" fill="#8fa9c0" opacity="0.85"/>
 </g>
@@ -1078,16 +1081,17 @@
 <text x="280" y="1557.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">0</text>
 <line x1="270" y1="1662" x2="278" y2="1662" stroke="#6d8197" stroke-width="0.8"/>
 <text x="280" y="1665.5" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">−12 m</text>
-<path d="M 310 1662 L 310 1489" stroke="#3FD8B0" stroke-width="1.4" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 313.2 1489 L 306.8 1489 L 310 1482 Z" fill="#3FD8B0" opacity="0.85"/>
-<text x="70" y="1672" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9" font-weight="400" fill="#6d8197" text-anchor="start">dashed: envelope · solid: building, both 20 m wide</text>
-<line x1="70" y1="1676" x2="314" y2="1676" stroke="#26333f" stroke-width="1"/>
+<path d="M 318 1662 L 318 1489" stroke="#3FD8B0" stroke-width="1.4" fill="none" opacity="0.85" stroke-linecap="round"/><path d="M 321.2 1489 L 314.8 1489 L 318 1482 Z" fill="#3FD8B0" opacity="0.85"/>
+<text x="70" y="1675" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="9" font-weight="400" fill="#6d8197" text-anchor="start">dashed: envelope · solid: building, both 20 m wide</text>
+<line x1="70" y1="1680" x2="314" y2="1680" stroke="#26333f" stroke-width="1"/>
 <text x="70" y="1692" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11" font-weight="700" fill="#3FD8B0" text-anchor="start" letter-spacing="0.7">RCCS AIR - the other circuit</text>
-<text x="70" y="1709" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">Air would enter by wall louvres, rise between vessel and</text>
-<text x="70" y="1722" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">liner and leave through the roof louvres. The air</text>
-<text x="70" y="1735" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">and helium circuits are separate. Isolation</text>
-<text x="70" y="1748" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">requirements remain open. Assumed plot ~30 × 30 m.</text>
+<text x="70" y="1709" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">Sealed ducts run down from wall louvres, closed</text>
+<text x="70" y="1722" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#8fa5ac" text-anchor="start">panels rise round the vessel to the RCCS exhaust.</text>
+<text x="70" y="1735" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">No outside air enters the reactor cavity.</text>
+<text x="70" y="1748" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">Airflow unproven. Assumed plot ~30 × 30 m.</text>
 </g>
 <g id="callout-markers">
+<text x="460" y="1381" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="700" fill="#E8EFF7" text-anchor="middle">reactor cavity</text>
 <line x1="204" y1="292" x2="240" y2="328" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="240" cy="328" r="2.1" fill="#dbe8f4"/>
 <circle cx="204" cy="292" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
@@ -1096,8 +1100,8 @@
 <circle cx="478" cy="252" r="2.1" fill="#dbe8f4"/>
 <circle cx="602" cy="196" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="602" y="200" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">2</text>
-<line x1="742" y1="272" x2="646" y2="356" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="646" cy="356" r="2.1" fill="#dbe8f4"/>
+<line x1="742" y1="272" x2="622" y2="354.5" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="622" cy="354.5" r="2.1" fill="#dbe8f4"/>
 <circle cx="742" cy="272" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="742" y="276" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">3</text>
 <line x1="196" y1="506" x2="330" y2="440" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
@@ -1108,40 +1112,40 @@
 <circle cx="500" cy="512" r="2.1" fill="#dbe8f4"/>
 <circle cx="610" cy="562" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="610" y="566" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">5</text>
-<line x1="582" y1="664" x2="484" y2="642" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="484" cy="642" r="2.1" fill="#dbe8f4"/>
+<line x1="582" y1="664" x2="474" y2="642" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="474" cy="642" r="2.1" fill="#dbe8f4"/>
 <circle cx="582" cy="664" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="582" y="668" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">6</text>
-<line x1="300" y1="718" x2="400" y2="706" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="400" cy="706" r="2.1" fill="#dbe8f4"/>
+<line x1="300" y1="718" x2="412" y2="708" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="412" cy="708" r="2.1" fill="#dbe8f4"/>
 <circle cx="300" cy="718" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="300" y="722" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">7</text>
-<line x1="300" y1="754" x2="406" y2="766" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="406" cy="766" r="2.1" fill="#dbe8f4"/>
+<line x1="300" y1="754" x2="409" y2="766" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="409" cy="766" r="2.1" fill="#dbe8f4"/>
 <circle cx="300" cy="754" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="300" y="758" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">8</text>
-<line x1="612" y1="862" x2="480" y2="852" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="480" cy="852" r="2.1" fill="#dbe8f4"/>
+<line x1="612" y1="862" x2="478" y2="846" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="478" cy="846" r="2.1" fill="#dbe8f4"/>
 <circle cx="612" cy="862" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="612" y="866" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">9</text>
 <line x1="604" y1="800" x2="468" y2="824" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="468" cy="824" r="2.1" fill="#dbe8f4"/>
 <circle cx="604" cy="800" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="604" y="804" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">10</text>
-<line x1="620" y1="924" x2="489" y2="900" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="489" cy="900" r="2.1" fill="#dbe8f4"/>
-<circle cx="620" cy="924" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
-<text x="620" y="928" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">11</text>
-<line x1="730" y1="560" x2="783" y2="571" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="783" cy="571" r="2.1" fill="#dbe8f4"/>
+<line x1="340" y1="890" x2="431.2" y2="874" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="431.2" cy="874" r="2.1" fill="#dbe8f4"/>
+<circle cx="340" cy="890" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
+<text x="340" y="894" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">11</text>
+<line x1="730" y1="560" x2="807" y2="584" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="807" cy="584" r="2.1" fill="#dbe8f4"/>
 <circle cx="730" cy="560" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="730" y="564" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">12</text>
 <line x1="940" y1="736" x2="856" y2="720" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
 <circle cx="856" cy="720" r="2.1" fill="#dbe8f4"/>
 <circle cx="940" cy="736" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="940" y="740" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">13</text>
-<line x1="1094" y1="566" x2="1026" y2="588" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="1026" cy="588" r="2.1" fill="#dbe8f4"/>
+<line x1="1094" y1="566" x2="1018" y2="597" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="1018" cy="597" r="2.1" fill="#dbe8f4"/>
 <circle cx="1094" cy="566" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="1094" y="570" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">14</text>
 <line x1="790" y1="1000" x2="866" y2="990" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
@@ -1160,36 +1164,37 @@
 <circle cx="568" cy="1194" r="2.1" fill="#dbe8f4"/>
 <circle cx="556" cy="1216" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="556" y="1220" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">18</text>
-<line x1="300" y1="1112" x2="332" y2="1126" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="332" cy="1126" r="2.1" fill="#dbe8f4"/>
+<line x1="300" y1="1112" x2="336" y2="1130" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="336" cy="1130" r="2.1" fill="#dbe8f4"/>
 <circle cx="300" cy="1112" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="300" y="1116" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">19</text>
-<line x1="640" y1="1620" x2="582" y2="1606" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="582" cy="1606" r="2.1" fill="#dbe8f4"/>
+<line x1="640" y1="1620" x2="574" y2="1604" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="574" cy="1604" r="2.1" fill="#dbe8f4"/>
 <circle cx="640" cy="1620" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="640" y="1624" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">20</text>
-<line x1="636" y1="1420" x2="524" y2="1450" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="524" cy="1450" r="2.1" fill="#dbe8f4"/>
+<line x1="636" y1="1420" x2="532" y2="1448" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="532" cy="1448" r="2.1" fill="#dbe8f4"/>
 <circle cx="636" cy="1420" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="636" y="1424" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">21</text>
-<line x1="700" y1="1298" x2="624" y2="1342" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
-<circle cx="624" cy="1342" r="2.1" fill="#dbe8f4"/>
+<line x1="700" y1="1298" x2="624" y2="1362" stroke="#7d97ad" stroke-width="0.9" opacity="0.9"/>
+<circle cx="624" cy="1362" r="2.1" fill="#dbe8f4"/>
 <circle cx="700" cy="1298" r="11" fill="#0d1620" stroke="#8fb4d0" stroke-width="1.2"/>
 <text x="700" y="1302" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="11.5" font-weight="700" fill="#cfe4f5" text-anchor="middle">22</text>
 </g>
 <g id="rail">
 <line x1="1148" y1="196" x2="1148" y2="1600" stroke="#26333f" stroke-width="1"/>
 <text x="1166" y="214" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="700" fill="#a2b5c8" text-anchor="start" letter-spacing="1.6">KEYED CALLOUTS</text>
-<circle cx="1174" cy="240" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
-<text x="1174" y="244" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">1</text>
-<text x="1192" y="244" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Confinement building shell</text>
-<text x="1192" y="259" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">At least 20 × 20 m plan, 8 m tall. Roof exhaust shown</text>
-<text x="1192" y="272" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">schematically. Visible emissions remain unassessed.</text>
+<circle cx="1174" cy="231" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
+<text x="1174" y="235" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">1</text>
+<text x="1192" y="235" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Confinement building shell</text>
+<text x="1192" y="250" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">At least 20 × 20 m plan, 8 m tall. Vented confinement (not</text>
+<text x="1192" y="263" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">drawn): relief opening, building vent and filter. Not a safety</text>
+<text x="1192" y="276" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">case; leakage, filter duty and setpoints open.</text>
 <circle cx="1174" cy="295" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
 <text x="1174" y="299" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">2</text>
-<text x="1192" y="299" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Reactor Cavity Cooling System (RCCS) louvred roof exhaust</text>
-<text x="1192" y="314" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Nominal span ~20 m from cavity floor to exhaust.</text>
-<text x="1192" y="327" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Effective stack height awaits calculation.</text>
+<text x="1192" y="299" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Reactor Cavity Cooling System (RCCS) exhaust</text>
+<text x="1192" y="314" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Own roof opening, not the building vent. Nominal ~20 m from</text>
+<text x="1192" y="327" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">cavity floor; stack height and visible emissions unassessed.</text>
 <circle cx="1174" cy="350" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
 <text x="1174" y="354" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">3</text>
 <text x="1192" y="354" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Maintenance hatch + crane rail</text>
@@ -1282,9 +1287,9 @@
 <text x="1192" y="1317" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Assembly time unknown.</text>
 <circle cx="1174" cy="1340" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
 <text x="1174" y="1344" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">21</text>
-<text x="1192" y="1344" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">RCCS annular gap and wall inlets</text>
-<text x="1192" y="1359" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Wall inlets; air path between vessel and liner.</text>
-<text x="1192" y="1372" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Airflow and blockage risks await analysis.</text>
+<text x="1192" y="1344" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">RCCS sealed ducts and panels</text>
+<text x="1192" y="1359" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">Ducts down from wall inlets, panels up round the vessel,</text>
+<text x="1192" y="1372" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="400" fill="#6d8197" text-anchor="start">apart from the reactor cavity. Airflow and blockage unassessed.</text>
 <circle cx="1174" cy="1395" r="9.5" fill="#101c27" stroke="#4d6a83" stroke-width="1"/>
 <text x="1174" y="1399" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10.5" font-weight="700" fill="#9fc4de" text-anchor="middle">22</text>
 <text x="1192" y="1399" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="12" font-weight="600" fill="#e8eff7" text-anchor="start">Earth section</text>
@@ -1311,7 +1316,7 @@
 <rect x="1166" y="1555" width="20" height="8" rx="2" fill="#FF9A33" opacity="0.9"/>
 <text x="1194" y="1563" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">helium - the primary circuit and the working fluid</text>
 <rect x="1166" y="1571" width="20" height="8" rx="2" fill="#3FD8B0" opacity="0.9"/>
-<text x="1194" y="1579" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">Proposed separate RCCS air path. Isolation undecided.</text>
+<text x="1194" y="1579" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">RCCS air in sealed ducts. Isolation undecided.</text>
 <rect x="1166" y="1587" width="20" height="8" rx="2" fill="#c8d7e4" opacity="0.9"/>
 <text x="1194" y="1595" font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif" font-size="10" font-weight="400" fill="#6d8197" text-anchor="start">sectioned faces carry a white cross-hatch</text>
 <rect x="1166" y="1603" width="20" height="8" rx="2" fill="#828d9b" opacity="0.9"/>

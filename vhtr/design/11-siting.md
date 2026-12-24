@@ -10,7 +10,7 @@ The 20 m × 20 m × 20 m envelope spans **total installed height**, split betwee
 
 | Zone | Approximate depth | Contents |
 |---|---|---|
-| Above grade | 0 to +8 m | Turbine (upper turbomachine), RCCS exhaust stack, confinement building |
+| Above grade | 0 to +8 m | Turbine (upper turbomachine), RCCS exhaust stack, building vent and filter, confinement building |
 | Below grade | 0 to −12 m | Reactor vessel including control rod drives, coaxial cross-vessel, lower turbomachine, recuperator, precooler |
 
 The cavity floor sits ~12 m below grade. The tallest above-grade element (RCCS exhaust stack or maintenance crane structure) reaches ~8 m. Total vertical span: 20 m.
@@ -40,7 +40,7 @@ The below-grade cavity is constructed from **factory-produced pre-cast concrete 
 3. Lower pre-cast ring segments by crane; bolt and grout together
 4. Weld steel cavity liner in situ (inner surface of pre-cast rings)
 5. Backfill and compact around the external cavity wall
-6. Install RCCS air ducts in the annular gap between liner and vessel
+6. Install the closed RCCS panels and ducts inside the liner, round the vessel
 
 Each ring segment is assumed to be factory-cast with embedded rebar, lifting points and alignment keys. Assembly time and any comparison with cast-in-place construction have no project-specific basis and are withdrawn pending civil design and supplier quotations.
 
@@ -48,14 +48,15 @@ No cost saving has been established for the pre-cast cavity. Geotechnical work, 
 
 ## Above-Grade Surface Expression
 
-The preliminary above-grade building covers the same footprint as the reactor cavity, at least 20 m × 20 m in plan, and is ~8 m tall. It is called the confinement building here and on the drawings, although its pressure, leakage and filtration functions are not specified (see [§07](07-safety.md#confinement-approach)). The layout and equipment clearances are not validated.
+The preliminary above-grade building covers the same footprint as the reactor cavity, at least 20 m × 20 m in plan, and is ~8 m tall. It is called the confinement building here and on the drawings. It is a vented confinement: relief openings from the reactor cavity and balance-of-plant bay, a building vent that recloses and a filter for later releases ([§07](07-safety.md#confinement-approach)). Their sizes, the leakage rate and the filter duty are not specified. The layout and equipment clearances are not validated.
 
 As a layout assumption, the RCCS air inlets and the precooler louvres sit in the building walls at grade, and the step-up transformer stands outside the building on the plot. Louvre sizes, separation of the two air circuits and transformer clearances have not been analysed.
 
 Proposed functions include:
 
 - Maintenance access hatch and crane over the reactor vessel and turbomachine
-- RCCS exhaust stack (perforated or louvred to allow hot air discharge)
+- RCCS exhaust stack, the outlet of the sealed cooling duct through the roof (perforated or louvred to allow hot air discharge)
+- Building vent and filter, with a roof opening separate from the cooling exhaust
 - Electrical switchgear and grid connection equipment
 - Control room or control cabinet, subject to operating and licensing requirements
 - Helium inventory storage (high-pressure gas cylinders)
@@ -69,14 +70,19 @@ The building appearance and exhaust arrangement are concept illustrations. The p
   AMBIENT AIR
        │
        ▼  [louvred inlets in the building walls at grade, around the cavity perimeter]
-  ANNULAR GAP between reactor vessel and cavity liner
-       │  (air rises, heated by radiation and convection from vessel wall)
+  CLOSED DOWNCOMER DUCTS
+       │
        ▼
-  RISER DUCTS (within the above-grade building walls)
+  CLOSED PANELS standing round the reactor vessel
+       │  (air rises inside, heated through the panel wall)
+       ▼
+  CLOSED RISER DUCT through the building
        │
        ▼  [louvred exhaust at roof level, or dedicated exhaust stack]
   ATMOSPHERE
 ```
+
+The air stays inside ducts from inlet to outlet: it never touches the vessel or mixes with the cavity. The duct walls are part of the confinement boundary ([§07](07-safety.md#operating-principle)).
 
 The diagram is schematic. Inlet and outlet area, screens, duct losses, wind effects, blockage protection and required airflow have not been sized or analysed.
 
@@ -140,7 +146,7 @@ Unit separation, shared services, common-cause hazards, safety-system dependenci
 ## Open Questions
 
 - [ ] How do the proposed depths below grade (10 m vs 12 m vs 14 m) compare in nominal vertical span and excavation cost? The effective stack height still needs to be calculated for each option.
-- [ ] Cavity liner material and emissivity specification
+- [ ] Cavity liner material, and cooling panel material and emissivity specification
 - [ ] Spent fuel bay shielding thickness and container standard
 - [ ] Refuelling machine design: integral to vessel head or removable tool?
 - [ ] Exclusion zone radius: requires source-term calculation from safety analysis (§07)

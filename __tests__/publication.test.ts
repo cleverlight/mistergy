@@ -579,3 +579,51 @@ describe('He-3 optics and measurement claims', () => {
         assert.match(readFile('he3/references.md'), /record for coherent combining[^.]*2020/);
     });
 });
+
+const SAFETY_PATH = 'vhtr/design/07-safety.md';
+
+/** Ideal-gas pressure in Pa after circuit helium mixes with building air, adiabatic, with helium cv 1.5R and air cv 2.5R. */
+function releasePressure(circuit: number, building: number): number {
+    const gas_constant = 8.3145;
+    const helium = 4e6 * circuit / (gas_constant * ((580 + 950) / 2 + 273.15));
+    const air = 101325 * building / (gas_constant * 293.15);
+    const energy = 1.5 * 4e6 * circuit + 2.5 * 101325 * building;
+    const temperature = energy / (gas_constant * (1.5 * helium + 2.5 * air));
+    return (helium + air) * gas_constant * temperature / (circuit + building);
+}
+
+describe('VHTR helium release figures', () => {
+    const safety = readFile(SAFETY_PATH);
+    const summary = readFile(SUMMARY_PATH);
+
+    it('recomputes the unvented pressure table and its summary rows', () => {
+        const section = safety.split('### Pressure Without a Vent')[1]?.split('### Vent Area')[0];
+        assert.ok(section, 'missing pressure section');
+        const gauge: Record<number, number[]> = { 3200: [], 2600: [] };
+        for (const circuit of [50, 100, 150]) {
+            const row = tableRow(section, `| ${circuit} m³ |`);
+            for (const [column, building] of [3200, 2600].entries()) {
+                const expected = Math.round((releasePressure(circuit, building) - 101325) / 1000);
+                assert.equal(row[column + 1], `~${expected} kPa`, `${circuit} m³ in ${building} m³`);
+                gauge[building].push(expected);
+            }
+        }
+        for (const [label, building] of [['| Unvented helium release', 3200], ['| The same, 2,600', 2600]] as const) {
+            assert.equal(tableRow(summary, label)[1], `${gauge[building].map((value) => `~${value}`).join(' / ')} kPa gauge`);
+        }
+    });
+
+    it('recomputes the choked break flow and the vent areas', () => {
+        const [gamma, gas_constant, temperature, upstream] = [5 / 3, 2077, 1223.15, 4e6];
+        const flux = upstream * Math.sqrt(gamma / (gas_constant * temperature)) * (2 / (gamma + 1)) ** ((gamma + 1) / (2 * (gamma - 1)));
+        const [hall, atmosphere] = [151325, 101325];
+        const ratio = atmosphere / hall;
+        const vent_flux = 0.6 * hall * Math.sqrt(2 * gamma / ((gamma - 1) * gas_constant * temperature)
+            * (ratio ** (2 / gamma) - ratio ** ((gamma + 1) / gamma)));
+        const rounded = Math.round(flux / 10) * 10;
+        assert.equal(tableRow(summary, '| Choked break flow')[1], `~${rounded.toLocaleString('en-GB')} kg/s per m² of break`);
+        assert.equal(tableRow(summary, '| Vent area')[1], `~${(flux * 0.01 / vent_flux).toFixed(1)} / ~${Math.round(flux * 0.5 / vent_flux)} m²`);
+        assert.ok(safety.includes(`G_vent ≈ ${vent_flux.toFixed(1)} kg/s per m²`), 'vent flux in the safety section');
+        assert.ok(safety.includes(`≈ ${(40 * vent_flux / flux).toFixed(2)} m². A break needing more stays open`), 'largest break a 40 m² vent covers');
+    });
+});

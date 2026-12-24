@@ -29,7 +29,8 @@ Deliver **grid-connected AC electricity** from a self-contained, factory-built n
 | Target discharge burnup | 80–100 GWd/tHM | Maximise energy extracted per fuel load |
 | Refuelling interval | 12 months | Proposed interval; fuel-cycle and handling analyses are outstanding |
 | Precooler | Air-cooled concept | Avoids a cooling-water circuit; output depends on ambient conditions and heat-exchanger sizing |
-| RCCS | Air-cooled natural-convection concept | Intended to remove decay heat without a water supply; performance is unverified |
+| RCCS | Air-cooled natural-convection concept in sealed ducts | Intended to remove decay heat without a water supply; performance is unverified |
+| Confinement building | Vented: first release unfiltered, then reclosed and filtered | [Not a safety case](07-safety.md#confinement-approach); relies on fuel retention, which is not shown |
 | Passive decay heat removal | Design objective | Accident analyses and component qualification are outstanding |
 
 ## Key Design Philosophy

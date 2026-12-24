@@ -361,29 +361,41 @@
   <line x1="556" y1="154" x2="796" y2="154" stroke="#3d525c" stroke-width="2.6"/>
   <rect x="588" y="154" width="24" height="9" fill="#e6f5f1" stroke="#2fa88c" stroke-width="1"/>
   <g fill="#2FA88C"><polygon points="589,152 592.5,140 596,152"/><polygon points="597,152 600.5,140 604,152"/><polygon points="605,152 608.5,140 612,152"/></g>
-  <text x="618" y="150" class="mut" font-size="10">RCCS exhaust</text>
-  <text x="633" y="175" text-anchor="middle" class="mut b" font-size="10">CONFINEMENT</text>
-  <text x="633" y="186" text-anchor="middle" class="mut b" font-size="10">BUILDING</text>
-  <text x="633" y="198" text-anchor="middle" class="ink b" font-size="10">20 × 20 m · 8 m</text>
-  <text x="633" y="210" text-anchor="middle" class="mut" font-size="9">crane, switchgear</text>
-  <text x="633" y="220" text-anchor="middle" class="mut" font-size="9">He store</text>
-  <text x="633" y="230" text-anchor="middle" class="mut" font-size="9">spent-fuel bay</text>
-  <text x="633" y="241" text-anchor="middle" class="fai" font-size="9">control: TBD</text>
-  <!-- RCCS air, reactor vessel only: in at grade, down the outer channel, up beside the vessel, out at the roof -->
-  <g fill="#e6f5f1"><rect x="565" y="244" width="6" height="148"/><rect x="565" y="389" width="13" height="4"/><rect x="572" y="256" width="6" height="137"/></g>
+  <text x="618" y="150" class="mut" font-size="10">RCCS exhaust · sealed ducts</text>
+  <text x="637" y="173" text-anchor="middle" class="mut b" font-size="10">CONFINEMENT</text>
+  <text x="637" y="183" text-anchor="middle" class="mut b" font-size="10">BUILDING</text>
+  <text x="640" y="193" text-anchor="middle" class="ink" font-size="9">vented confinement</text>
+  <text x="637" y="204" text-anchor="middle" class="ink b" font-size="10">20 × 20 m · 8 m</text>
+  <text x="637" y="214" text-anchor="middle" class="mut" font-size="9">crane, switchgear</text>
+  <text x="637" y="223" text-anchor="middle" class="mut" font-size="9">He store</text>
+  <text x="637" y="232" text-anchor="middle" class="mut" font-size="9">spent-fuel bay</text>
+  <text x="637" y="242" text-anchor="middle" class="fai" font-size="9">control: TBD</text>
+  <!-- RCCS closed ducts, reactor vessel only: in at grade, down, up in a panel beside the vessel, out at the roof; the reactor cavity lies between panel and vessel -->
   <!-- louvred air inlet in the building wall at grade -->
-  <rect x="556" y="242" width="19" height="8" fill="#e6f5f1" stroke="#2fa88c" stroke-width="1"/>
   <rect id="air-inlet" x="552" y="237" width="8" height="13" fill="#e6f5f1" stroke="#2f4048" stroke-width="1.2"/>
   <path d="M553,240.5 h6 M553,244 h6 M553,247.5 h6" fill="none" stroke="#2f4048" stroke-width="0.8"/>
   <polygon points="551,244 543,241 543,247" fill="#2FA88C"/>
-  <polygon points="568,276 565,269 571,269" fill="#2FA88C"/>
-  <polygon points="568,314 565,307 571,307" fill="#2FA88C"/>
-  <polygon points="568,352 565,345 571,345" fill="#2FA88C"/>
-  <polygon points="575,286 572,293 578,293" fill="#2FA88C"/>
-  <polygon points="575,324 572,331 578,331" fill="#2FA88C"/>
-  <polygon points="575,362 572,369 578,369" fill="#2FA88C"/>
-  <path d="M575,256 L575,238 L591,238 L591,164" fill="none" stroke="#2FA88C" stroke-width="1.6" stroke-linejoin="round"/>
-  <polygon points="591,196 588,203 594,203" fill="#2FA88C"/>
+<path d="M560,242 H570 V259 H589 V163 H594 V265 H575 V392 H565 V249 H560 Z" fill="#FFFFFF"/>
+<g fill="#2FA88C" fill-opacity="0.18"><path d="M560,242 H570 V259 H589 V163 H594 V265 H575 V392 H565 V249 H560 Z"/></g>
+<g fill="none" stroke="#1E6D5B" stroke-width="0.9" stroke-linejoin="round">
+  <path d="M560,249 H565 V392 H575 V265"/>
+  <path d="M594,265 V163"/>
+  <path d="M570,259 H589 M575,265 H594" stroke-dasharray="3,2"/>
+  <path d="M560,242 H570 V259"/>
+  <path d="M589,259 V163"/>
+  <rect id="rccs-header" x="570" y="259" width="24" height="6" fill="none" stroke="none"/>
+  <path d="M570,242 V386"/>
+</g>
+<g fill="#2FA88C">
+  <polygon points="569,245.5 564,243 564,248"/>
+  <polygon points="567.5,292 565.5,286 569.5,286"/>
+  <polygon points="567.5,336 565.5,330 569.5,330"/>
+  <polygon points="567.5,372 565.5,366 569.5,366"/>
+  <polygon points="572.5,286 570.5,292 574.5,292"/>
+  <polygon points="572.5,330 570.5,336 574.5,336"/>
+  <polygon points="572.5,366 570.5,372 574.5,372"/>
+  <polygon points="591.5,193 589.5,199 593.5,199"/>
+</g>
   <!-- reactor vessel 5.5 m wide, 11 m tall with rod drives, core 3.0 m -->
   <g fill="#12417F"><rect x="604" y="255" width="3" height="16"/><rect x="610.5" y="255" width="3" height="16"/><rect x="617" y="255" width="3" height="16"/></g>
   <rect id="reactor-vessel" x="579" y="268" width="66" height="122" rx="9" fill="url(#vessel)" stroke="#2f4048" stroke-width="2.4"/>
@@ -395,7 +407,7 @@
   <rect x="589" y="343" width="46" height="20" fill="#D9481A"/>
   <g fill="#12417F"><rect x="604" y="270" width="3" height="27"/><rect x="610.5" y="270" width="3" height="27"/><rect x="617" y="270" width="3" height="27"/></g>
   <text x="612" y="319" text-anchor="middle" class="ink b" font-size="10">CORE</text>
-  <text x="612" y="356" text-anchor="middle" fill="#ffffff" font-size="9">hot plenum</text>
+  <text x="612" y="352" text-anchor="middle" fill="#ffffff" font-size="9">hot</text><text x="612" y="361" text-anchor="middle" fill="#ffffff" font-size="9">plenum</text>
   <text x="612" y="379" text-anchor="middle" class="ink b" font-size="10">⌀5.5 m</text>
   <!-- turbomachine vessel 2.5 m: one vertical shaft, turbine above grade, compressor below -->
   <rect id="turbomachine-vessel" x="688" y="210.4" width="30" height="72" rx="5" fill="url(#steel)" stroke="#2f4048" stroke-width="2"/>
@@ -445,8 +457,9 @@
     <line x1="540" y1="154" x2="554" y2="154"/><line x1="540" y1="250" x2="554" y2="250"/><line x1="540" y1="394" x2="554" y2="394"/>
   </g>
   <g class="fai" font-size="10" text-anchor="end">
-    <text x="538" y="157.5">+8</text><text x="538" y="263.5">0</text><text x="538" y="397.5">−12</text>
+    <text x="538" y="157.5">+8</text><text x="538" y="263.5">0</text><text x="552" y="391.5">−12</text>
   </g>
+  <text x="662" y="290" text-anchor="middle" class="mut" font-size="8" transform="rotate(-90,662,290)">reactor cavity</text>
   <line class="dim" x1="556" y1="412" x2="616" y2="412"/>
   <line class="dim" x1="556" y1="407" x2="556" y2="417"/><line class="dim" x1="616" y1="407" x2="616" y2="417"/>
   <rect x="556" y="409" width="30" height="6" fill="#12242e"/>
@@ -493,17 +506,21 @@
   <line class="div" x1="1010" y1="134" x2="1402" y2="134"/>
 
   <!-- ==== plan view, 36.36 px per metre, centre 1126,258 ==== -->
-  <circle cx="1126" cy="258" r="112" fill="#e6f5f1"/>
+  <circle cx="1126" cy="258" r="112" fill="#FBFCFD"/>
   <circle cx="1126" cy="258" r="100" fill="#6b7f89"/>
   <circle cx="1126" cy="258" r="96" fill="#f3f6f8"/>
   <circle cx="1126" cy="258" r="83.6" fill="url(#graphite)" stroke="#7e8f97" stroke-width="1"/>
   <circle cx="1126" cy="258" r="65.5" fill="#fdf3e0" stroke="#b08a3c" stroke-width="1"/>
-  <!-- RCCS riser arrows in the annular gap -->
-  <g fill="#2FA88C" opacity="0.9">
-    <polygon points="1126,140 1122,150 1130,150"/><polygon points="1050,170 1048,181 1056,177"/>
-    <polygon points="1015,250 1025,246 1025,254"/><polygon points="1050,346 1048,335 1056,339"/>
-    <polygon points="1126,376 1122,366 1130,366"/><polygon points="1202,346 1204,335 1196,339"/>
-    <polygon points="1237,250 1227,246 1227,254"/><polygon points="1202,170 1204,181 1196,177"/>
+  <!-- vessel radiation marks across the reactor cavity -->
+  <g fill="#D9481A" opacity="0.9">
+    <polygon points="1126.00,152.00 1128.40,156.40 1123.60,156.40"/>
+    <polygon points="1200.95,183.05 1199.54,187.86 1196.14,184.46"/>
+    <polygon points="1232.00,258.00 1227.60,260.40 1227.60,255.60"/>
+    <polygon points="1200.95,332.95 1196.14,331.54 1199.54,328.14"/>
+    <polygon points="1126.00,364.00 1123.60,359.60 1128.40,359.60"/>
+    <polygon points="1051.05,332.95 1052.46,328.14 1055.86,331.54"/>
+    <polygon points="1020.00,258.00 1024.40,255.60 1024.40,260.40"/>
+    <polygon points="1051.05,183.05 1055.86,184.46 1052.46,187.86"/>
   </g>
   <!-- fuel block lattice, clipped to the annulus -->
   <g clip-path="url(#cpAnn)"><g transform="translate(0,6)">
@@ -622,13 +639,21 @@
     <circle cx="1052" cy="258" r="2.6"/><circle cx="1062" cy="221" r="2.6"/><circle cx="1089" cy="194" r="2.6"/>
   </g>
   <circle cx="1126" cy="258" r="100" fill="none" stroke="#2f4048" stroke-width="2.6"/>
-  <circle cx="1126" cy="258" r="112" fill="none" stroke="#8fb3cc" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- RCCS panels as a closed annular duct, flow along the vessel axis -->
+  <circle cx="1126" cy="258" r="109.75" fill="none" stroke="#2FA88C" stroke-opacity="0.22" stroke-width="5.5"/>
+  <circle cx="1126" cy="258" r="107" fill="none" stroke="#1E6D5B" stroke-width="0.9"/>
+  <circle cx="1126" cy="258" r="112.5" fill="none" stroke="#1E6D5B" stroke-width="0.9"/>
 
-  <path class="lead" d="M1085,156 L1105,200 L1114,241"/>
-  <circle cx="1114" cy="241" r="2.2" fill="#9db1bb"/>
+  <path class="lead" d="M1070,146 L1085,156 L1105,200 L1109.5,248.5"/>
+  <circle cx="1109.5" cy="248.5" r="2.2" fill="#9db1bb"/>
   <text x="1010" y="149" class="ink b" font-size="10">CTRL RODS</text>
   <text x="1010" y="160" class="mut" font-size="10">count open</text>
-  <text x="1245" y="300" class="mut" font-size="10" transform="rotate(-90,1245,300)">RCCS AIR GAP</text>
+  <path class="lead" d="M1224,166 L1205,180"/>
+  <text x="1262" y="152" text-anchor="end" class="mut b" font-size="10">RCCS</text>
+  <text x="1262" y="163" text-anchor="end" class="mut" font-size="10">sealed ducts</text>
+  <path class="lead" d="M1223,352 L1209,321"/>
+  <circle cx="1209" cy="321" r="1.8" fill="#5a7280"/>
+  <text x="1262" y="363" text-anchor="end" class="mut" font-size="10">reactor cavity</text>
 
   <!-- ==== radial profile bar, 82 px per metre ==== -->
   <text x="1014" y="381" class="mut b sc" font-size="10">RADIUS →</text>
@@ -667,12 +692,12 @@
     <path d="M1300,235 L1300,283"/><path d="M1331,235 L1331,245"/><path d="M1362,235 L1362,283"/>
   </g>
   <g text-anchor="middle" font-size="10">
-    <text x="1331" y="202" fill="#12242e">top plenum · 580 °C</text>
+    <text x="1331" y="202" fill="#12242e" font-size="9">top plenum · 580 °C</text>
     <text x="1331" y="223" fill="#ffffff">top reflector</text>
-    <text x="1331" y="264" fill="#ffffff" class="b">ACTIVE CORE</text>
+    <text x="1331" y="262" fill="#ffffff" class="b"><tspan x="1331" y="262">ACTIVE</tspan> <tspan x="1331" y="273">CORE</tspan></text>
     <text x="1331" y="303" fill="#ffffff">bottom reflector</text>
-    <text x="1331" y="322" fill="#ffffff">hot plenum · 950 °C</text>
-    <text x="1331" y="348" class="mut">core support · outlet</text>
+    <text x="1331" y="322" fill="#ffffff" font-size="9">hot plenum · 950 °C</text>
+    <text x="1331" y="348" class="mut" font-size="9">core support · outlet</text>
   </g>
   <g class="dim">
     <line x1="1266" y1="230" x2="1266" y2="290"/>
@@ -715,7 +740,7 @@
   <text x="960" y="744" text-anchor="middle" class="mut" font-size="10">≈ 20 gyroid unit cells across the block</text>
 
   <!-- ==== elevation of the prism ==== -->
-  <text x="960" y="761" text-anchor="middle" class="mut b sc" font-size="10">ELEVATION</text>
+  <text x="960" y="757" text-anchor="middle" class="mut b sc" font-size="9">ELEVATION</text>
   <g clip-path="url(#cpPrism)">
     <rect x="891.85" y="762" width="136.3" height="260" fill="url(#gyfine)"/>
     <g fill="#2b3941" opacity="0.85">
@@ -754,8 +779,8 @@
   <g stroke="#33454e" stroke-width="0.9" opacity="0.55">
     <line x1="925.93" y1="762" x2="925.93" y2="1022"/><line x1="994.07" y1="762" x2="994.07" y2="1022"/>
   </g>
-  <text x="960" y="777.5" text-anchor="middle" fill="#12242e" font-size="10" class="b">HELIUM IN FROM ABOVE</text>
-  <text x="960" y="1015.5" text-anchor="middle" fill="#12242e" font-size="10" class="b">HELIUM OUT BELOW</text>
+  <text x="960" y="771.5" text-anchor="middle" fill="#12242e" font-size="9" class="b"><tspan x="960" y="771.5">HELIUM IN</tspan> <tspan x="960" y="781.5">FROM ABOVE</tspan></text>
+  <text x="960" y="1009.5" text-anchor="middle" fill="#12242e" font-size="9" class="b"><tspan x="960" y="1009.5">HELIUM OUT</tspan> <tspan x="960" y="1019.5">BELOW</tspan></text>
   <g class="dim">
     <line x1="1040" y1="762" x2="1040" y2="1022"/>
     <line x1="1035" y1="762" x2="1045" y2="762"/><line x1="1035" y1="1022" x2="1045" y2="1022"/>
@@ -772,8 +797,8 @@
     <path d="M987.5,645.5 L1148,604"/><path d="M987.5,664.5 L1148,838"/>
   </g>
   <rect x="968.5" y="645.5" width="19" height="19" fill="none" stroke="#7d8f98" stroke-width="1.6"/>
-  <rect x="1058" y="608" width="34" height="15" rx="3" fill="#ffffff" opacity="0.9"/>
-  <text x="1075" y="619.5" text-anchor="middle" fill="#5a7280" font-size="10" class="b">×12.5</text>
+  <rect x="1058" y="615.5" width="34" height="15" rx="3" fill="#ffffff" opacity="0.9"/>
+  <text x="1075" y="626.5" text-anchor="middle" fill="#5a7280" font-size="10" class="b">×12.5</text>
 
   <!-- ==== gyroid detail: nine z=slices of sin x cos y + sin y cos z + sin z cos x ==== -->
   <rect x="1148" y="604" width="234" height="234" fill="#E3E9EC"/>
@@ -932,8 +957,8 @@
   <text x="72" y="562" class="ink b sc" font-size="14.5">TRISO PARTICLE</text>
   <text x="72" y="577" class="mut" font-size="10.5">930 µm · five layers</text>
   <rect x="300" y="554" width="90" height="7" rx="2" fill="url(#rampHot)"/>
-  <text x="390" y="573" text-anchor="end" class="mut" font-size="10">normal peak ~1,240 °C · AGR-2 test 1,600 °C</text>
-  <text x="390" y="586" text-anchor="end" class="ink b" font-size="10">FIELD 1.0 mm · ×55</text>
+  <text x="390" y="576" text-anchor="end" class="mut" font-size="10">normal peak ~1,240 °C · AGR-2 test 1,600 °C</text>
+  <text x="390" y="588" text-anchor="end" class="ink b" font-size="10">FIELD 1.0 mm · ×55</text>
   <line class="div" x1="38" y1="592" x2="390" y2="592"/>
 
   <!-- concentric layers, 0.2366 px per µm, centre 150,714 -->
@@ -966,8 +991,8 @@
 
   <!-- layer leaders -->
   <g class="lead">
-    <path d="M253.4,676.4 L270,618"/><path d="M250.1,705.2 L270,660"/><path d="M240.9,730.0 L270,702"/>
-    <path d="M225.0,749.0 L270,744"/><path d="M191.8,755.8 L270,786"/>
+    <path d="M248.9,678.0 L270,618"/><path d="M246.0,705.6 L270,660"/><path d="M236.2,729.2 L270,702"/>
+    <path d="M214.3,744.0 L270,744"/><path d="M191.0,742.7 L270,786"/>
   </g>
   <g>
     <text x="272" y="618" class="ink b" font-size="11">OPyC 40 µm</text>

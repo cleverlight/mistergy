@@ -25,7 +25,7 @@ This section uses standard power-industry cost terminology:
 | Cooling towers / circulating-water system | Common in water-cooled steam plants | Air-cooled precooler proposed; site-specific output and water use remain unassessed |
 | Feedwater system (pumps, heaters, deaerator) | Yes | No water in cycle |
 | Moisture separator reheaters | Yes | No wet steam |
-| Containment or confinement | Plant and licensing dependent | Building classification and release-control function are unresolved |
+| Containment or confinement | Plant and licensing dependent | [Vented confinement](07-safety.md#confinement-approach) is proposed; building classification and licensing basis are unresolved |
 | Emergency core cooling (ECCS) | Design dependent | No water-based ECCS is proposed; accident response has not been demonstrated |
 | Emergency power | Design dependent | Safety-related loads and backup-power requirements remain to be determined |
 | Secondary loop piping | Yes | No secondary loop |
@@ -72,7 +72,7 @@ The table shows three hypothetical configurations: a first unit at 850 °C with 
 | **Net output (MWe)** | **~55** | **~60** | **~60** | Same thermal power; efficiency differs |
 | **$/kW(e)** | **~5,900** | **~5,800** | **~3,600** | |
 
-The confinement building line has not been re-estimated for the larger building of at least 20 m × 20 m in plan ([§11](11-siting.md#above-grade-surface-expression)).
+The confinement building line has not been re-estimated for the larger building of at least 20 m × 20 m in plan ([§11](11-siting.md#above-grade-surface-expression)). The building vent, filter and sealed cooling ducts are not costed; the cost lines are unchanged.
 
 These totals are arithmetic sums of the assumed line items. They do not establish that either configuration can be procured at these values or that the turbine at 850 °C is qualified for the stated helium service.
 

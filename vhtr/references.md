@@ -12,6 +12,11 @@ These sources document specific programmes, experiments, methods or targets. The
 - International Atomic Energy Agency, [Advanced Reactors Information System publication](https://aris.iaea.org/publications/smr_book_2020.pdf). Includes programme descriptions and design data with project-specific boundaries.
 - Idaho National Laboratory, [NGNP Project 2011 Status and Path Forward](https://digital.library.unt.edu/ark:/67531/metadc835535/). Project status and planning record.
 
+## Reactor building and cavity cooling
+
+- General Atomics, [Reactor Containment, Embedment Depth, and Building Functions Study](https://web.archive.org/web/20250501062145/https://art.inl.gov/NGNP/Subcontractors%20Documents/General%20Atomics/911128r0.pdf), 911128 Rev. 0 (2008), prepared for Battelle Energy Alliance. Describes a vented low-pressure containment for the NGNP: dampers open to relieve the pressure pulse of a helium or steam line break, releases are filtered or contained in the long term, and the cavity cooling panels are part of the boundary. Its building, pressures, leak rate and dose results are not those of this concept.
+- Lisowski et al., [Final Project Report on RCCS Testing with the Air-based Natural convection Shutdown heat removal Test Facility (NSTF)](https://www.osti.gov/servlets/purl/1350591), Argonne National Laboratory ANL-ART-47 (2016), executive summary, pp. i to ii. Half-scale tests of a ducted, natural-circulation, air-cooled cavity cooling design for the General Atomics MHTGR, including cases where cold air flowing down a chimney degraded heat removal. Its measured performance does not apply to this geometry.
+
 ## Standards and safety guidance
 
 - International Atomic Energy Agency, [IAEA-TECDOC-1198](https://www-pub.iaea.org/MTCD/Publications/PDF/te_1198_prn.pdf). Modular high-temperature gas-cooled reactor technology status and development context.

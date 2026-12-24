@@ -259,13 +259,13 @@
   <text x="234" y="131" text-anchor="end" class="ink" font-size="9.5">FIELD 30 m · ×1 base scale</text>
   <line class="div" x1="28" y1="136" x2="234" y2="136"/>
   <rect x="28" y="142" width="206" height="206" fill="url(#ground)" stroke="#9fae8c" stroke-width="1.4" stroke-dasharray="7 5"/>
-  <text x="131" y="158" text-anchor="middle" class="mut b sc" font-size="10">ASSUMED PLOT · ~30 × 30 m</text>
+  <text x="131" y="155.5" text-anchor="middle" class="mut b sc" font-size="10">ASSUMED PLOT · ~30 × 30 m</text>
   <!-- the building stands over the cavity: solid fill for the building, dashed line on top for the cavity below it -->
   <rect x="62.33" y="176.33" width="137.33" height="137.33" fill="url(#bldg)" stroke="#3d525c" stroke-width="3"/>
   <rect x="62.33" y="176.33" width="137.33" height="137.33" fill="none" stroke="#e7edf0" stroke-width="1.3" stroke-dasharray="7 4"/>
   <text x="131" y="192" text-anchor="middle" fill="#66808d" font-size="10">CAVITY 20 × 20 m</text>
   <text x="131" y="204" text-anchor="middle" fill="#66808d" font-size="10">12 m deep</text>
-  <text x="131" y="168.5" text-anchor="middle" class="mut" font-size="9.5">roof exhaust concept</text>
+  <text x="127" y="166.3" text-anchor="middle" class="mut" font-size="9.5">roof exhaust concept</text>
   <g class="air" opacity="0.9">
     <line x1="76.07" y1="170.33" x2="76.07" y2="176.33"/><line x1="76.07" y1="313.67" x2="76.07" y2="319.67"/><line x1="92.55" y1="170.33" x2="92.55" y2="176.33"/><line x1="92.55" y1="313.67" x2="92.55" y2="319.67"/><line x1="109.03" y1="170.33" x2="109.03" y2="176.33"/><line x1="109.03" y1="313.67" x2="109.03" y2="319.67"/><line x1="152.97" y1="170.33" x2="152.97" y2="176.33"/><line x1="152.97" y1="313.67" x2="152.97" y2="319.67"/><line x1="169.45" y1="170.33" x2="169.45" y2="176.33"/><line x1="169.45" y1="313.67" x2="169.45" y2="319.67"/><line x1="185.93" y1="170.33" x2="185.93" y2="176.33"/><line x1="185.93" y1="313.67" x2="185.93" y2="319.67"/><line x1="56.33" y1="192.81" x2="62.33" y2="192.81"/><line x1="199.67" y1="192.81" x2="205.67" y2="192.81"/><line x1="56.33" y1="212.04" x2="62.33" y2="212.04"/><line x1="199.67" y1="212.04" x2="205.67" y2="212.04"/><line x1="56.33" y1="277.96" x2="62.33" y2="277.96"/><line x1="199.67" y1="277.96" x2="205.67" y2="277.96"/><line x1="56.33" y1="297.19" x2="62.33" y2="297.19"/><line x1="199.67" y1="297.19" x2="205.67" y2="297.19"/>
   </g>
@@ -286,7 +286,7 @@
   <g stroke="#5b4ea8" stroke-width="1.6" fill="none">
     <path d="M38,340 L44,318 L50,340 M39.5,334 L48.5,334 M41,328 L47,328"/>
   </g>
-  <text x="50" y="346" class="mut" font-size="9">HV grid</text>
+  <text x="54" y="344.5" class="mut" font-size="9">HV grid</text>
   <rect x="62.33" y="176.33" width="137.33" height="137.33" class="loupe"/>
   <g class="dim">
     <line x1="28" y1="368" x2="96.67" y2="368"/>
@@ -333,12 +333,12 @@
     <line x1="29" y1="812.78" x2="39" y2="812.78" stroke="#dbe4e9" stroke-width="1"/>
     <text x="43" y="816.18">10 mm</text>
     <line x1="29" y1="887.78" x2="39" y2="887.78" stroke="#dbe4e9" stroke-width="1"/>
-    <text x="43" y="891.18">1 mm</text>
+    <text x="43" y="883.5">1 mm</text>
   </g>
-  <line x1="34" y1="552" x2="86" y2="552" stroke="#dbe4e9" stroke-width="0.9"/>
+  <line x1="34" y1="552" x2="70" y2="552" stroke="#dbe4e9" stroke-width="0.9"/>
   <circle cx="34" cy="552" r="3.4" fill="#12242e"/>
-  <circle cx="96" cy="552" r="7.5" fill="#12242e"/>
-  <text x="96" y="555.3" text-anchor="middle" fill="#ffffff" font-size="10" class="b">1</text>
+  <circle cx="80" cy="552" r="7.5" fill="#12242e"/>
+  <text x="80" y="555.3" text-anchor="middle" fill="#ffffff" font-size="10" class="b">1</text>
   <text x="108" y="555.4" class="ink b" font-size="10">30 m</text>
   <text x="148" y="555.4" class="mut" font-size="10">SITE</text>
   <line x1="34" y1="565.21" x2="86" y2="565.21" stroke="#dbe4e9" stroke-width="0.9"/>
@@ -408,32 +408,42 @@
   <line x1="305" y1="152" x2="605" y2="152" stroke="#3d525c" stroke-width="2.6"/>
   <rect x="344" y="152" width="30" height="10" fill="#e6f5f1" stroke="#2fa88c" stroke-width="1"/>
   <g fill="#2fa88c"><polygon points="346,150 349.5,138 353,150"/><polygon points="355.5,150 359,138 362.5,150"/><polygon points="365,150 368.5,138 372,150"/></g>
-  <text x="380" y="150" class="mut" font-size="9.5">RCCS exhaust</text>
+  <text x="380" y="147" class="mut" font-size="9.5">RCCS exhaust · sealed ducts</text>
   <text x="408" y="178" text-anchor="middle" class="mut b" font-size="9.5">CONFINEMENT</text>
   <text x="408" y="190" text-anchor="middle" class="mut b" font-size="9.5">BUILDING</text>
-  <text x="408" y="204" text-anchor="middle" class="mut" font-size="9.5">crane · switchgear</text>
-  <text x="408" y="216" text-anchor="middle" class="mut" font-size="9.5">He store</text>
-  <text x="408" y="228" text-anchor="middle" class="mut" font-size="9.5">spent-fuel bay</text>
-  <text x="408" y="242" text-anchor="middle" class="fai" font-size="9.5">control room or</text>
-  <text x="408" y="252" text-anchor="middle" class="fai" font-size="9.5">cabinet TBD</text>
+  <text x="408" y="202" text-anchor="middle" class="ink" font-size="9.5">vented confinement</text>
+  <text x="408" y="214" text-anchor="middle" class="mut" font-size="9.5">crane · switchgear</text>
+  <text x="408" y="224" text-anchor="middle" class="mut" font-size="9.5">He store</text>
+  <text x="408" y="234" text-anchor="middle" class="mut" font-size="9.5">spent-fuel bay</text>
+  <text x="408" y="244" text-anchor="middle" class="fai" font-size="9.5">control room or</text>
+  <text x="408" y="253" text-anchor="middle" class="fai" font-size="9.5">cabinet TBD</text>
   <text x="408" y="266" text-anchor="middle" class="ink b" font-size="10">20 × 20 m · 8 m tall</text>
-  <!-- RCCS air, reactor vessel only: in at grade, down the outer channel, up beside the vessel, out at the roof -->
-  <g fill="#e6f5f1"><rect x="316" y="264" width="9" height="185"/><rect x="316" y="441" width="27" height="8"/><rect x="334" y="284" width="9" height="165"/></g>
+  <!-- RCCS closed ducts, reactor vessel only: in at grade, down, up in a panel beside the vessel, out at the roof; the reactor cavity lies between panel and vessel -->
   <!-- louvred air inlet in the building wall at grade -->
-  <rect x="305" y="262" width="20" height="9" fill="#e6f5f1" stroke="#2fa88c" stroke-width="1"/>
   <rect id="air-inlet" x="301" y="257" width="8" height="15" fill="#e6f5f1" stroke="#2f4048" stroke-width="1.2"/>
   <path d="M302,261 h6 M302,265 h6 M302,269 h6" fill="none" stroke="#2f4048" stroke-width="0.8"/>
   <polygon points="300,265 293,262 293,268" fill="#2FA88C"/>
-  <polygon points="320.5,296 317.5,289 323.5,289" fill="#2FA88C"/>
-  <polygon points="320.5,334 317.5,327 323.5,327" fill="#2FA88C"/>
-  <polygon points="320.5,372 317.5,365 323.5,365" fill="#2FA88C"/>
-  <polygon points="320.5,410 317.5,403 323.5,403" fill="#2FA88C"/>
-  <polygon points="338.5,306 335.5,313 341.5,313" fill="#2FA88C"/>
-  <polygon points="338.5,344 335.5,351 341.5,351" fill="#2FA88C"/>
-  <polygon points="338.5,382 335.5,389 341.5,389" fill="#2FA88C"/>
-  <polygon points="338.5,420 335.5,427 341.5,427" fill="#2FA88C"/>
-  <path d="M338.5,284 L338.5,266 L346,266 L346,164" fill="none" stroke="#2FA88C" stroke-width="1.8" stroke-linejoin="round"/>
-  <polygon points="346,208 343,215 349,215" fill="#2FA88C"/>
+<path d="M309,262 H324 V283 H345 V162 H353 V291 H333 V449 H316 V271 H309 Z" fill="#FFFFFF"/>
+<g fill="#2FA88C" fill-opacity="0.18"><path d="M309,262 H324 V283 H345 V162 H353 V291 H333 V449 H316 V271 H309 Z"/></g>
+<g fill="none" stroke="#1E6D5B" stroke-width="1.1" stroke-linejoin="round">
+  <path d="M309,271 H316 V449 H333 V291"/>
+  <path d="M353,291 V162"/>
+  <path d="M324,283 H345 M333,291 H353" stroke-dasharray="3,2"/>
+  <path d="M309,262 H324 V283"/>
+  <path d="M345,283 V162"/>
+  <rect id="rccs-header" x="324" y="283" width="29" height="8" fill="none" stroke="none"/>
+  <path d="M324,262 V440"/>
+</g>
+<g fill="#2FA88C">
+  <polygon points="322,266.5 316,263.5 316,269.5"/>
+  <polygon points="320,300 317,293 323,293"/>
+  <polygon points="320,348 317,341 323,341"/>
+  <polygon points="320,396 317,389 323,389"/>
+  <polygon points="328.5,300 325.5,307 331.5,307"/>
+  <polygon points="328.5,348 325.5,355 331.5,355"/>
+  <polygon points="328.5,396 325.5,403 331.5,403"/>
+  <polygon points="349,200 346,207 352,207"/>
+</g>
   <!-- reactor vessel 5.5 m wide, 11 m tall with rod drives, core 3.0 m -->
   <g stroke="#12417F" stroke-width="1" fill="#12417F">
     <rect x="377" y="282" width="3.5" height="52"/><rect x="384.5" y="282" width="3.5" height="52"/><rect x="392" y="282" width="3.5" height="52"/></g>
@@ -497,10 +507,11 @@
   <path class="lead" d="M440,414 L462,432"/>
   <text x="464" y="442" text-anchor="start" class="mut" font-size="9.5">cross-vessel</text>
   <g stroke="#b0bec5" stroke-width="0.9">
-    <line x1="296" y1="152" x2="306" y2="152"/><line x1="296" y1="272" x2="306" y2="272"/><line x1="296" y1="452" x2="306" y2="452"/></g>
+    <line x1="286" y1="152" x2="306" y2="152"/><line x1="286" y1="272" x2="306" y2="272"/><line x1="286" y1="452" x2="306" y2="452"/></g>
   <g class="fai" font-size="9" text-anchor="end">
-    <text x="294" y="155.5">+8</text><text x="294" y="285.5">0</text><text x="294" y="455.5">−12</text></g>
+    <text x="302" y="149.5">+8</text><text x="302" y="282">0</text><text x="302" y="449.5">−12</text></g>
   <rect x="341.25" y="300" width="90" height="90" class="loupe"/>
+  <text x="426" y="285" text-anchor="middle" class="mut" font-size="9.5">reactor</text><text x="426" y="295" text-anchor="middle" class="mut" font-size="9.5">cavity</text>
   <g class="dim">
     <line x1="305" y1="474" x2="380" y2="474"/>
     <line x1="305" y1="471" x2="305" y2="477"/>
@@ -515,7 +526,7 @@
   <line class="div" x1="284" y1="518" x2="626" y2="518"/>
   <text x="284" y="536" class="ink b sc" font-size="11">BRAYTON RING - SCHEMATIC, NOT TO SCALE</text>
   <g id="ring">
-    <path d="M330,834 L330,763" fill="none" stroke="#12417F" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+    <path d="M340,834 L340,819 L330,819 L330,763" fill="none" stroke="#12417F" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M330,717 L330,666" fill="none" stroke="#1D76B8" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M330,614 L330,580 L394,580" fill="none" stroke="#E8A31E" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
     <path d="M526,580 L590,580 L590,613" fill="none" stroke="#D9481A" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
@@ -537,10 +548,10 @@
     <text x="330" y="637" text-anchor="middle" fill="#ffffff" font-size="10" class="b">RECUP</text>
     <text x="330" y="650" text-anchor="middle" fill="#ffffff" font-size="10">cold side</text>
     <rect x="294" y="717" width="72" height="46" rx="4" fill="#12417F" stroke="#0b2a54" stroke-width="1.5"/>
-    <text x="330" y="743.5" text-anchor="middle" fill="#ffffff" font-size="10" class="b">COMPRESSOR</text>
+    <text x="330" y="743.5" text-anchor="middle" fill="#ffffff" font-size="9" class="b">COMPRESSOR</text>
     <rect x="332" y="834" width="116" height="44" rx="4" fill="#1D76B8" stroke="#12417F" stroke-width="1.5"/>
     <text x="390" y="853" text-anchor="middle" fill="#ffffff" font-size="10" class="b">PRECOOLER</text>
-    <text x="390" y="866" text-anchor="middle" fill="#ffffff" font-size="10">air-cooled heat rejection</text>
+    <text x="390" y="866" text-anchor="middle" fill="#ffffff" font-size="9">air-cooled heat rejection</text>
     <rect x="554" y="613" width="72" height="46" rx="4" fill="#c33f16" stroke="#8e2c0f" stroke-width="1.5"/>
     <text x="590" y="639.5" text-anchor="middle" fill="#ffffff" font-size="10" class="b">TURBINE</text>
     <rect x="554" y="724" width="72" height="52" rx="4" fill="#0c6b60" stroke="#064a42" stroke-width="1.5"/>
@@ -549,7 +560,7 @@
     <rect x="476" y="618" width="72" height="36" rx="4" fill="#5b4ea8" stroke="#3b336d" stroke-width="1.5"/>
     <text x="512" y="640" text-anchor="middle" fill="#ffffff" font-size="10" class="b">GENERATOR</text>
     <line x1="548" y1="636" x2="554" y2="636" stroke="#3d4b53" stroke-width="3"/>
-    <text x="512" y="668" text-anchor="middle" class="mut" font-size="9.5">one shaft: turbine · gen · compressor</text>
+    <text x="500" y="668" text-anchor="middle" class="mut" font-size="9.5">one shaft: turbine · gen · compressor</text>
     <path d="M366,640 L380,640 L380,695 L540,695 L540,750 L554,750" fill="none" stroke="#0c6b60" stroke-width="1" stroke-dasharray="4 3" opacity="0.8"/>
     <text x="460" y="690" text-anchor="middle" font-size="10" fill="#0c6b60">ONE COUNTER-FLOW UNIT</text>
     <text x="460" y="730" text-anchor="middle" class="ink b" font-size="10">direct helium · 4 MPa</text>
@@ -601,26 +612,27 @@
   <circle cx="684" cy="99" r="8" fill="#12242e"/>
   <text x="684" y="102.5" text-anchor="middle" fill="#ffffff" font-size="10" class="b">3</text>
   <text x="698" y="103.3" class="ink b sc" font-size="12">CORE</text>
-  <text x="676" y="117" class="mut" font-size="9.5">Annular prismatic core</text>
-  <text x="676" y="127" class="mut" font-size="9.5">column count awaiting calculation</text>
+  <text x="676" y="118.5" class="mut" font-size="9.5">Annular prismatic core</text>
+  <text x="676" y="128.5" class="mut" font-size="9.5">column count awaiting calculation</text>
   <rect id="whole-core-3" x="676" y="132" width="58" height="7" rx="2" fill="url(#rampCore)"/>
   <text x="740" y="138.5" class="mut" font-size="9.5">580 → 950 °C over the whole core</text>
   <text x="898" y="149" text-anchor="end" class="ink" font-size="9.5">FIELD 6 m · ×3.3</text>
   <line class="div" x1="676" y1="154" x2="898" y2="154"/>
-  <circle cx="787" cy="272" r="110" fill="#e6f5f1"/>
+  <circle cx="787" cy="272" r="110" fill="#FBFCFD"/>
   <circle cx="787" cy="272" r="100.83" fill="#8fa3b0"/>
   <circle cx="787" cy="272" r="97.23" fill="#f3f6f8"/>
   <circle cx="787" cy="272" r="84.33" fill="url(#graphite)" stroke="#7e8f97" stroke-width="1"/>
   <circle cx="787" cy="272" r="66" fill="#fdf3e0" stroke="#b08a3c" stroke-width="1"/>
+  <!-- vessel radiation marks across the reactor cavity -->
   <g fill="#D9481A" opacity="0.9">
-    <polygon points="787,161.58 791,170.08 783,170.08"/>
-    <polygon points="708.92,193.92 717.76,197.11 712.11,202.76"/>
-    <polygon points="676.58,272 685.08,268 685.08,276"/>
-    <polygon points="708.92,350.08 712.11,341.24 717.76,346.89"/>
-    <polygon points="787,382.42 783,373.92 791,373.92"/>
-    <polygon points="865.08,350.08 856.24,346.89 861.89,341.24"/>
-    <polygon points="897.42,272 888.92,276 888.92,268"/>
-    <polygon points="865.08,193.92 861.89,202.76 856.24,197.11"/>
+    <polygon points="787.00,166.40 789.40,169.70 784.60,169.70"/>
+    <polygon points="861.67,197.33 861.03,201.36 857.64,197.97"/>
+    <polygon points="892.60,272.00 889.30,274.40 889.30,269.60"/>
+    <polygon points="861.67,346.67 857.64,346.03 861.03,342.64"/>
+    <polygon points="787.00,377.60 784.60,374.30 789.40,374.30"/>
+    <polygon points="712.33,346.67 712.97,342.64 716.36,346.03"/>
+    <polygon points="681.40,272.00 684.70,269.60 684.70,274.40"/>
+    <polygon points="712.33,197.33 716.36,197.97 712.97,201.36"/>
   </g>
   <g clip-path="url(#cpAnn)">
     <path class="fb2" d="M780.4,199.6 780.4,207.22 773.8,211.03 767.2,207.22 767.2,199.6 773.8,195.79 Z"/>
@@ -749,15 +761,20 @@
     <circle cx="824.58" cy="206.9" r="2.6"/>
   </g>
   <circle cx="787" cy="272" r="100.83" fill="none" stroke="#2f4048" stroke-width="2.6"/>
-  <circle cx="787" cy="272" r="110" fill="none" stroke="#2fa88c" stroke-width="2" stroke-dasharray="4 3"/>
+  <!-- RCCS panels as a closed annular duct, flow along the vessel axis -->
+  <circle cx="787" cy="272" r="108.2" fill="none" stroke="#2FA88C" stroke-opacity="0.22" stroke-width="4.400000000000006"/>
+  <circle cx="787" cy="272" r="106" fill="none" stroke="#1E6D5B" stroke-width="0.9"/>
+  <circle cx="787" cy="272" r="110.4" fill="none" stroke="#1E6D5B" stroke-width="0.9"/>
   <rect x="677" y="162" width="220" height="220" class="fld"/>
-  <path class="lead" d="M715,186 L740,215 L775,246"/>
-  <circle cx="775" cy="246" r="2.2" fill="#5a7280"/>
-  <text x="678" y="170" class="ink b" font-size="10">CTRL RODS</text>
-  <text x="678" y="181" class="mut" font-size="9.5">count open</text>
-  <path class="lead" d="M866,181 L861,198"/>
-  <text x="897" y="169" text-anchor="end" class="mut b sc" font-size="10">RCCS AIR</text>
-  <text x="897" y="180" text-anchor="end" class="mut b sc" font-size="10">GAP</text>
+  <path class="lead" d="M712,152 L740,215 L771.12,262.83"/>
+  <circle cx="771.12" cy="262.83" r="2.2" fill="#5a7280"/>
+  <text x="677" y="148.5" class="ink b" font-size="10">CTRL RODS</text>
+  <text x="739" y="148.5" class="mut" font-size="9.5">count open</text>
+  <path class="lead" d="M718,384 L732.9,365.7"/>
+  <text x="677" y="395" class="mut b" font-size="9.5">RCCS · sealed ducts</text>
+  <path class="lead" d="M866,385 L839,362"/>
+  <circle cx="839" cy="362" r="1.8" fill="#5a7280"/>
+  <text x="897" y="395" text-anchor="end" class="mut" font-size="9.5">reactor cavity</text>
   <rect x="832.1" y="264.3" width="15.4" height="15.4" class="loupe"/>
   <path d="M846.4,268.19 846.4,275.81 839.8,279.62 833.2,275.81 833.2,268.19 839.8,264.38 Z" fill="none" stroke="#ffffff" stroke-width="1.6"/>
   <text x="677" y="412" class="mut b sc" font-size="10">RADIAL BUILD →</text>
@@ -803,8 +820,8 @@
   <g class="dim"><line x1="692" y1="600" x2="692" y2="693"/>
     <line x1="689" y1="600" x2="695" y2="600"/><line x1="689" y1="693" x2="695" y2="693"/></g>
   <text x="685" y="646.5" text-anchor="middle" class="ink b" font-size="10" transform="rotate(-90,685,646.5)">3.0 m</text>
-  <text x="787" y="857" text-anchor="middle" class="mut" font-size="9.5">100 MW(th) case · top-down flow</text>
-  <text x="787" y="868" text-anchor="middle" class="mut" font-size="9.5">580 °C return rises beside the core</text>
+  <text x="787" y="854" text-anchor="middle" class="mut" font-size="9.5">100 MW(th) case · top-down flow</text>
+  <text x="787" y="865" text-anchor="middle" class="mut" font-size="9.5">580 °C return rises beside the core</text>
   <line class="div" x1="677" y1="872" x2="897" y2="872"/>
   <text x="677" y="892" class="mut" font-size="9.5">Graphite thermal flywheel: 150–250 t,</text>
   <text x="677" y="905" class="mut" font-size="9.5">3.6 × 10⁸ J/°C — 6.5 MW of decay heat</text>
@@ -822,8 +839,8 @@
   <text x="948" y="145.5" class="mut" font-size="9.5">one block of the column · wall ΔT ≈ 60 °C</text>
   <text x="1416" y="158" text-anchor="end" class="ink" font-size="9.5">FIELD 0.42 m · ×14</text>
   <line class="div" x1="948" y1="163" x2="1416" y2="163"/>
-  <text x="1042.85" y="172" text-anchor="middle" class="mut b sc" font-size="10">PLAN SECTION</text>
-  <text x="1336.02" y="172" text-anchor="middle" class="mut b sc" font-size="10">ELEVATION</text>
+  <text x="1042.85" y="173.2" text-anchor="middle" class="mut b sc" font-size="9">PLAN SECTION</text>
+  <text x="1336.02" y="173.2" text-anchor="middle" class="mut b sc" font-size="9">ELEVATION</text>
   <rect x="962" y="176" width="161.7" height="161.7" class="fld"/>
   <g clip-path="url(#cpHexBlkP)">
     <rect x="960.83" y="185.55" width="164.04" height="142.6" fill="url(#gyfine)"/>
@@ -836,7 +853,7 @@
     <line x1="1133" y1="187.55" x2="1139" y2="187.55"/>
     <line x1="1133" y1="326.15" x2="1139" y2="326.15"/>
   </g>
-  <text x="1128" y="256.85" text-anchor="middle" class="ink b" font-size="10" transform="rotate(-90,1128,256.85)">360 mm A/F</text>
+  <text x="1150" y="256.85" text-anchor="middle" class="ink b" font-size="10" transform="rotate(-90,1150,256.85)">360 mm A/F</text>
   <text x="962" y="360" class="mut" font-size="9.5">≈ 20 gyroid unit cells across the block —</text>
   <text x="962" y="373" class="mut" font-size="9.5">17.5 mm pitch, drawn at true density.</text>
   <text x="962" y="398" class="mut" font-size="9.5">793 × 360 mm hexagonal prism, IG-110 nuclear</text>
@@ -926,8 +943,8 @@
   <rect x="1256" y="176" width="160.04" height="305.31" fill="none" stroke="#33454e" stroke-width="2"/>
   <g stroke="#33454e" stroke-width="0.9" opacity="0.55">
     <line x1="1296.01" y1="176" x2="1296.01" y2="481.31"/><line x1="1376.03" y1="176" x2="1376.03" y2="481.31"/></g>
-  <text x="1336.02" y="191" text-anchor="middle" class="ink b" font-size="11.5">HELIUM IN FROM ABOVE</text>
-  <text x="1336.02" y="474.31" text-anchor="middle" fill="#12242e" font-size="11.5" class="b">HELIUM OUT BELOW</text>
+  <text x="1336.02" y="186" text-anchor="middle" class="ink b" font-size="10.5"><tspan x="1336.02" y="186">HELIUM IN</tspan> <tspan x="1336.02" y="196">FROM ABOVE</tspan></text>
+  <text x="1336.02" y="469.3" text-anchor="middle" fill="#12242e" font-size="10.5" class="b"><tspan x="1336.02" y="469.3">HELIUM OUT</tspan> <tspan x="1336.02" y="479.3">BELOW</tspan></text>
   <g class="dim"><line x1="1244" y1="176" x2="1244" y2="481.31"/>
     <line x1="1241" y1="176" x2="1247" y2="176"/><line x1="1241" y1="481.31" x2="1247" y2="481.31"/></g>
   <text x="1236" y="328.65" text-anchor="middle" class="ink b" font-size="10" transform="rotate(-90,1236,328.65)">793 mm</text>
@@ -1084,8 +1101,8 @@
   <text x="1682" y="129.5" text-anchor="middle" fill="#ffffff" font-size="10" class="b">6</text>
   <text x="1696" y="130.3" class="ink b sc" font-size="12">TRISO PARTICLE</text>
   <text x="1674" y="151" class="mut" font-size="9.5">930 µm · five layers</text>
-  <rect x="1674" y="157" width="58" height="7" rx="2" fill="url(#rampHot)"/>
-  <text x="1738" y="163.5" class="mut" font-size="9.5">peak ~1,240 °C · AGR-2 test 1,600 °C</text>
+  <rect x="1674" y="157" width="50" height="7" rx="2" fill="url(#rampHot)"/>
+  <text x="1729" y="163.5" class="mut" font-size="9.5">peak ~1,240 °C · AGR-2 test 1,600 °C</text>
   <text x="1892" y="176" text-anchor="end" class="ink" font-size="9.5">FIELD 1.0 mm · ×55</text>
   <line class="div" x1="1674" y1="181" x2="1892" y2="181"/>
   <rect x="1674" y="188" width="218" height="218" class="fld"/>
@@ -1107,8 +1124,8 @@
   </g>
   <circle cx="1783" cy="297" r="101.37" fill="url(#sphere3d)"/>
   <circle cx="1783" cy="297" r="101.37" fill="none" stroke="#33454e" stroke-width="1.6"/>
-  <text x="1783" y="301" text-anchor="middle" fill="#ffffff" font-size="12" class="b">UO₂</text>
-  <text x="1783" y="317" text-anchor="middle" fill="#ffd6c4" font-size="10">4.8 % ²³⁵U</text>
+  <text x="1783" y="312" text-anchor="middle" fill="#ffffff" font-size="12" class="b">UO₂</text>
+  <text x="1783" y="326" text-anchor="middle" fill="#ffd6c4" font-size="10">4.8 % ²³⁵U</text>
   <text x="1783" y="424" text-anchor="middle" class="mut" font-size="9.5">⌀930 µm · sectioned to the kernel</text>
   <text x="1674" y="446" class="ink b sc" font-size="11">FIVE LAYERS, OUTSIDE IN</text>
   <rect x="1674" y="456" width="13" height="13" rx="2" fill="#56707c" stroke="#5a7280" stroke-width="0.8"/>
@@ -1124,8 +1141,8 @@
   <text x="1694" y="562" class="b" font-size="11" fill="#12242e">Buffer 100 µm</text>
   <text x="1694" y="575" class="mut" font-size="9.5">porous — takes the fission gas</text>
   <rect x="1674" y="584" width="13" height="13" rx="2" fill="#bf360c" stroke="#5a7280" stroke-width="0.8"/>
-  <text x="1694" y="594" class="b" font-size="11" fill="#12242e">Kernel ⌀500 µm</text>
-  <text x="1694" y="607" class="mut" font-size="9.5">UO₂, 4.8 % ²³⁵U</text>
+  <text x="1694" y="592" class="b" font-size="11" fill="#12242e">Kernel ⌀500 µm</text>
+  <text x="1694" y="604" class="mut" font-size="9.5">UO₂, 4.8 % ²³⁵U</text>
   <line class="div" x1="1674" y1="612" x2="1892" y2="612"/>
   <text x="1674" y="630" class="mut b sc" font-size="10">LAYER STACK — TRUE PROPORTION</text>
   <rect x="1674" y="638" width="117.2" height="26" fill="url(#kernelG)"/>

@@ -193,6 +193,8 @@ Compared to an indirect cycle with an IHX:
 
 The precooler rejects heat from the helium stream before it enters the compressor. Compressor inlet temperature is the primary variable — the colder the inlet, the lower the compression work and the higher the net cycle efficiency.
 
+It holds primary helium in tubes cooled by outside air, so a tube leak goes straight outdoors, past the [confinement building](07-safety.md#bypasses-the-sealed-ducts-do-not-close). This is an open design problem.
+
 **Baseline model assumption:** 15 °C ambient air. A site envelope, hot-weather rating and plant output curve have not been calculated.
 
 **Hot-climate variant:** Higher ambient temperature can constrain air-cooled heat rejection and affect compressor inlet conditions. A larger precooler is one option to study; its footprint, output, auxiliary load and effect on the integrated plant are unknown.
@@ -206,6 +208,7 @@ The hot-climate module is an uncosted option. Its effect on footprint, output, p
 - [x] **Precooler: air-cooled** — baseline for ISO conditions; hot-climate bolt-on defined
 - [ ] Magnetic bearing design and redundancy for safety case
 - [ ] Partial-load control strategy: bypass valve, variable speed, or inventory control?
+- [ ] Precooler tube leak: it bypasses the confinement building. Isolation valves and an intermediate loop are options; neither is chosen
 
 ---
 

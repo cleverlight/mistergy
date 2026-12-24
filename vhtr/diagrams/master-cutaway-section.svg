@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-labelledby="ttl desc">
 <title id="ttl">VHTR 100-150 MW(th) - Annotated Engineering Cutaway</title>
-<desc id="desc">Widescreen general-arrangement plate. Vertical section through a helium-cooled, graphite-moderated very high temperature reactor installed in a below-grade pre-cast concrete cavity, with direct Brayton turbomachine, recuperator, air-cooled precooler and passive air-cooled reactor cavity cooling system. Enlarged details of the TPMS gyroid fuel block and the TRISO particle, the primary-circuit state chain, key numbers and legends.</desc>
+<desc id="desc">Widescreen general-arrangement plate. Vertical section through a helium-cooled, graphite-moderated very high temperature reactor installed in a below-grade pre-cast concrete cavity, with direct Brayton turbomachine, recuperator, air-cooled precooler and a Reactor Cavity Cooling System of sealed ducts and panels, inside a vented confinement building with relief openings, a building vent and a filter, all schematic. Enlarged details of the TPMS gyroid fuel block and the TRISO particle, the primary-circuit state chain, key numbers and legends.</desc>
 <defs>
   <!-- ============ MATERIAL GRADIENTS ============ -->
   <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1">
@@ -236,7 +236,7 @@
   <line x1="836" y1="20" x2="836" y2="86" stroke="#CCD8DE" stroke-width="1"/>
   <text x="860" y="32" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">WHAT THE SECTION SHOWS</text>
   <g font-size="9.5" fill="#5A7280">
-    <text x="860" y="49">The nominal vertical span is 20 m, with 12 m below grade. The design proposes natural draught for cavity cooling.</text>
+    <text x="860" y="49">The nominal vertical span is 20 m, with 12 m below grade. The design proposes natural draught in sealed ducts for cavity cooling.</text>
     <text x="860" y="63">Helium at 4 MPa leaves the core at 950 °C, turns the turbine directly, and comes back through a recuperator to that same core: no intermediate</text>
     <text x="860" y="77">heat exchanger, no secondary loop, dry-cooled heat rejection; RCCS performance requires design-specific analysis.</text>
   </g>
@@ -350,7 +350,7 @@
   <!-- internal partition: reactor cavity | balance-of-plant bay -->
   <rect x="726" y="645" width="8" height="399" fill="url(#gConcH)" stroke="#66625A" stroke-width="1"/>
   <rect x="726" y="645" width="8" height="399" fill="url(#pConcrete)"/>
-  <rect x="724" y="651" width="12" height="70" fill="#FBFAF7"/>
+  <rect x="724" y="646" width="12" height="80" fill="#FBFAF7"/>
   <text x="730" y="686" font-size="10" fill="#5A7280" letter-spacing="0.8" text-anchor="middle" transform="translate(3,0) rotate(-90,730,686)">SHIELD WALL</text>
 
   <!-- base slab embedded services -->
@@ -381,11 +381,11 @@
     <line x1="668" y1="342" x2="668" y2="616"/><line x1="742" y1="342" x2="742" y2="616"/>
     <line x1="860" y1="342" x2="860" y2="616"/><line x1="978" y1="342" x2="978" y2="616"/>
   </g>
-  <text x="762" y="368" font-size="9" fill="#5A7280" text-anchor="middle" letter-spacing="0">PROPOSED CONFINEMENT BUILDING - FUNCTIONS AND LICENSING BASIS OPEN</text>
+  <g font-size="9" fill="#5A7280" text-anchor="middle"><text x="955" y="357">PROPOSED VENTED CONFINEMENT BUILDING</text><text x="955" y="369">NOT A SAFETY CASE - LEAKAGE, FILTER</text><text x="955" y="381">DUTY AND SETPOINTS OPEN</text></g>
 
   <!-- ===== RCCS exhaust stack ===== -->
   <g>
-    <rect x="428" y="338" width="62" height="32" fill="#E4E2DC" stroke="#12242E" stroke-width="1.8"/>
+    <rect id="cooling-exhaust" x="428" y="338" width="62" height="32" fill="#E4E2DC" stroke="#12242E" stroke-width="1.8"/>
     <rect x="431" y="341" width="56" height="26" fill="url(#pLouvre)"/>
     <rect id="rccs-exhaust-cap" x="424" y="330" width="70" height="8" fill="#5A7280" stroke="#12242E" stroke-width="1"/>
   </g>
@@ -450,7 +450,7 @@
     <g stroke="#2FA88C" stroke-width="1.1" fill="none" opacity="0.9">
       <path d="M682,452 l6,-9 l6,5 l7,-13 l6,10 l5,-6 l6,8"/>
     </g>
-    <g fill="#8FA3B0"><rect x="678" y="466" width="54" height="4"/><rect x="678" y="474" width="34" height="4"/></g>
+    <g fill="#8FA3B0"><rect x="678" y="463" width="54" height="3"/><rect x="678" y="469" width="34" height="3"/></g>
     <text transform="translate(705,483) scale(0.72,1)" font-size="8.5" fill="#12242E" text-anchor="middle">CONTROL: TBD</text>
   </g>
 
@@ -511,7 +511,7 @@
     </g>
     <path d="M1100,572 V346" fill="none" stroke="#5B4EA8" stroke-width="1.6" marker-end="url(#mArrow)"/>
     <text x="1088" y="323" font-size="10" fill="#5B4EA8" text-anchor="middle" font-weight="700">TO GRID</text>
-    <text x="1094" y="584" font-size="8.5" fill="#12242E" text-anchor="middle">STEP-UP</text>
+    <text transform="translate(1095,584) scale(0.9,1)" font-size="8.5" fill="#12242E" text-anchor="middle">STEP-UP</text>
   </g>
 </g>
 <!-- ==================== REACTOR VESSEL &amp; CORE ==================== -->
@@ -632,8 +632,9 @@
           <rect x="569" y="798" width="7" height="40" rx="2"/>
         </g>
       </g>
-      <text x="555" y="885" font-size="9.5" fill="#E8EFF7" text-anchor="middle" letter-spacing="0.7">INNER REFL.</text>
-      <text x="555" y="897" font-size="9.5" fill="#E8EFF7" text-anchor="middle" letter-spacing="0.7">r = 0.8 m</text>
+      <rect x="527" y="874" width="56" height="27" fill="#3F454B"/>
+      <text x="555" y="885" font-size="9" fill="#E8EFF7" text-anchor="middle" letter-spacing="0">INNER REFL.</text>
+      <text x="555" y="897" font-size="9" fill="#E8EFF7" text-anchor="middle" letter-spacing="0">r = 0.8 m</text>
     </g>
   </g>
 
@@ -653,7 +654,7 @@
   <g>
     <path d="M464,952 H646 V966 A91,34 0 0 1 464,966 Z" fill="url(#gHotDuct)" opacity="0.95"/>
     <g stroke="#F2582A" stroke-width="1.9" fill="none" marker-end="url(#mArrow)" opacity="0.95">
-      <path d="M486,972 H524"/><path d="M624,972 H586"/><path d="M556,986 V962"/>
+      <path d="M486,972 H524"/><path d="M624,972 H586"/><path d="M556,992 V971"/>
     </g>
     <text x="555" y="963" font-size="10" fill="#E8EFF7" text-anchor="middle" font-weight="700" letter-spacing="0.8">HOT PLENUM  950 °C</text>
   </g>
@@ -744,6 +745,7 @@
       <path d="M810,520 l14,5 l-14,5 z"/><path d="M810,534 l14,5 l-14,5 z"/><path d="M810,548 l14,5 l-14,5 z"/>
       <path d="M852,520 l-14,5 l14,5 z"/><path d="M852,534 l-14,5 l14,5 z"/><path d="M852,548 l-14,5 l14,5 z"/>
     </g>
+    <rect x="806" y="567" width="50" height="12" fill="#292E32"/>
     <text x="831" y="576" font-size="10" fill="#E8EFF7" text-anchor="middle" font-weight="700" letter-spacing="0.6">TURBINE</text>
   </g>
   <!-- GENERATOR -->
@@ -753,16 +755,17 @@
       <path d="M806,600 h50 M806,610 h50 M806,620 h50 M806,630 h50 M806,638 h50"/>
     </g>
     <rect x="820" y="592" width="22" height="52" fill="#5B4EA8" opacity="0.85"/>
+    <rect x="803" y="648" width="56" height="11" fill="#292E32"/>
     <text x="831" y="656" font-size="8.5" fill="#E8EFF7" text-anchor="middle" font-weight="700" letter-spacing="0">GENERATOR</text>
   </g>
   <!-- COMPRESSOR (cold, bottom) -->
   <g>
     <rect x="800" y="666" width="62" height="38" rx="3" fill="#12417F" stroke="#0D2E59" stroke-width="1.2"/>
     <g fill="#3D8FD4">
-      <path d="M810,672 l12,4 l-12,4 z"/><path d="M810,684 l12,4 l-12,4 z"/><path d="M810,694 l12,4 l-12,4 z"/>
-      <path d="M852,672 l-12,4 l12,4 z"/><path d="M852,684 l-12,4 l12,4 z"/><path d="M852,694 l-12,4 l12,4 z"/>
+      <path d="M810,668 l12,4 l-12,4 z"/><path d="M810,694 l12,4 l-12,4 z"/>
+      <path d="M852,668 l-12,4 l12,4 z"/><path d="M852,694 l-12,4 l12,4 z"/>
     </g>
-    <text transform="translate(831,689) scale(0.9,1)" font-size="8.5" fill="#E8EFF7" text-anchor="middle" font-weight="700" letter-spacing="0">COMPRESSOR</text>
+    <text transform="translate(831,688) scale(0.9,1)" font-size="8.5" fill="#E8EFF7" text-anchor="middle" font-weight="700" letter-spacing="0">COMPRESSOR</text>
   </g>
   <!-- compressor inlet from precooler -->
   <rect x="776" y="670" width="26" height="18" fill="url(#gColdDuct)" stroke="#12242E" stroke-width="1.3"/>
@@ -835,9 +838,9 @@
     <g stroke="#2E8FB4" stroke-width="2.2" fill="none" opacity="0.85">
       <path d="M914,864 H992 M914,892 H992 M914,920 H992 M914,948 H992"/>
     </g>
-    <rect x="903" y="896" width="100" height="30" rx="2" fill="#FFFFFF" stroke="#90A4AE" stroke-width="0.9"/>
-    <text x="953" y="908" font-size="10" fill="#12242E" text-anchor="middle" font-weight="700" letter-spacing="0.4">PRECOOLER</text>
-    <text x="953" y="921" font-size="9.5" fill="#5A7280" text-anchor="middle">air-cooled · → 35 °C</text>
+    <rect x="903" y="904" width="100" height="30" rx="2" fill="#FFFFFF" stroke="#90A4AE" stroke-width="0.9"/>
+    <text x="953" y="916" font-size="10" fill="#12242E" text-anchor="middle" font-weight="700" letter-spacing="0.4">PRECOOLER</text>
+    <text x="953" y="929" font-size="9.5" fill="#5A7280" text-anchor="middle">air-cooled · → 35 °C</text>
     <!-- air rising through the fin stack -->
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAir)" opacity="0.85">
       <path d="M924,978 V944"/><path d="M953,978 V944"/><path d="M982,978 V944"/>
@@ -884,59 +887,48 @@
 <g id="rccs">
   <!-- louvred inlets in the building walls at grade, around the cavity perimeter -->
   <g>
-    <path d="M362,578 H411 V646 H387 V610 H362 Z" fill="#E3F0EA" stroke="#2FA88C" stroke-width="1.2"/>
+    <path d="M362,578 H405 V646 H387 V610 H362 Z" fill="#E3F0EA" stroke="#1E6D5B" stroke-width="1.4"/>
     <rect id="air-inlet" x="350" y="572" width="14" height="44" fill="#E4E2DC" stroke="#12242E" stroke-width="1.6"/>
     <rect x="351" y="573" width="12" height="42" fill="url(#pLouvre)"/>
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAir)">
-      <path d="M322,600 H346"/><path d="M366,594 H399 V640"/>
+      <path d="M322,600 H346"/><path d="M366,594 H396 V640"/>
     </g>
     <text x="324" y="590" font-size="10" fill="#1E6D5B" text-anchor="middle" font-weight="700">AIR IN</text>
   </g>
 
-  <!-- descending cold legs, hugging the cavity liner -->
+  <!-- sealed circuit: down closed ducts, up closed panels round the vessel, joined by a closed header; the reactor cavity lies between the panels -->
   <g>
-    <rect x="387" y="645" width="24" height="399" fill="#E3F0EA" stroke="#2FA88C" stroke-width="1"/>
-    <rect x="700" y="645" width="24" height="399" fill="#E3F0EA" stroke="#2FA88C" stroke-width="1"/>
+    <path d="M474,646 H408 V1022 H405 V645 H387 V1040 H428 V662 H474" fill="#D6EBE4" stroke="#1E6D5B" stroke-width="1.4" stroke-linejoin="miter"/>
+    <path d="M682,662 V1040 H724 V645 H706 V1022 H702 V646 H682" fill="#D6EBE4" stroke="#1E6D5B" stroke-width="1.4" stroke-linejoin="miter"/>
+    <rect id="rccs-header" x="474" y="646" width="208" height="16" fill="#D6EBE4" opacity="0.55"/>
+    <path d="M474,646 H682 M474,662 H682" fill="none" stroke="#1E6D5B" stroke-width="1.2" stroke-dasharray="6,3"/>
+    <text x="494" y="674" font-size="8.5" fill="#1E6D5B" text-anchor="middle">header behind</text>
+    <text x="494" y="684" font-size="8.5" fill="#1E6D5B" text-anchor="middle">the section</text>
+    <rect x="387.8" y="643" width="16.4" height="4" fill="#D6EBE4"/>
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAir)">
-      <path d="M399,660 V706"/><path d="M399,752 V798"/><path d="M399,844 V890"/><path d="M399,930 V972"/><path d="M399,984 V1018"/>
-      <path d="M712,660 V706"/><path d="M712,752 V798"/><path d="M712,844 V890"/><path d="M712,896 V932"/>
+      <path d="M396,668 V712"/><path d="M396,756 V800"/><path d="M396,844 V888"/><path d="M396,932 V976"/>
+      <path d="M715,668 V712"/><path d="M715,756 V800"/><path d="M715,844 V888"/><path d="M715,898 V940"/>
+      <path d="M399,1031 H420"/><path d="M712,1031 H690"/>
     </g>
-    <!-- floor turn -->
-    <rect x="387" y="1026" width="70" height="18" fill="#E3F0EA" stroke="#2FA88C" stroke-width="1"/>
-    <rect x="654" y="1026" width="70" height="18" fill="#E3F0EA" stroke="#2FA88C" stroke-width="1"/>
-    <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAir)">
-      <path d="M406,1035 H446"/><path d="M706,1035 H666"/>
-    </g>
-  </g>
-
-  <!-- rising annular gap between vessel and cavity liner -->
-  <g>
-    <rect x="413" y="645" width="43" height="381" fill="#D6EBE4"/>
-    <rect x="654" y="645" width="44" height="381" fill="#D6EBE4"/>
-    <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAir)"><path d="M434,1016 V968"/><path d="M434,952 V904"/><path d="M676,952 V920"/></g>
-    <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)"><path d="M434,888 V846"/><path d="M676,900 V852"/></g>
-    <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)"><path d="M434,832 V784"/><path d="M676,832 V784"/></g>
-    <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)"><path d="M434,764 V716"/><path d="M676,764 V716"/></g>
-    <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)"><path d="M434,700 V668"/><path d="M676,700 V668"/></g>
-    <!-- radiation across the gap: vessel wall to high-emissivity liner -->
-    <g stroke="#5A7280" stroke-width="0.9" opacity="0.6" fill="none">
-      <path d="M418,760 q6,-5 12,0 q6,5 12,0 q6,-5 12,0"/>
-      <path d="M418,808 q6,-5 12,0 q6,5 12,0 q6,-5 12,0"/>
-      <path d="M418,876 q6,-5 12,0 q6,5 12,0 q6,-5 12,0"/>
-      <path d="M656,760 q6,-5 12,0 q6,5 12,0 q6,-5 12,0"/>
-      <path d="M656,808 q6,-5 12,0 q6,5 12,0 q6,-5 12,0"/>
-      <path d="M656,876 q6,-5 12,0 q6,5 12,0 q6,-5 12,0"/>
-    </g>
-  </g>
-
-  <!-- top collector plenum, feeding the riser -->
-  <g>
-    <rect x="413" y="646" width="311" height="16" fill="#D6EBE4" stroke="#2FA88C" stroke-width="1"/>
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)">
-      <path d="M700,654 H660"/><path d="M624,654 H584"/><path d="M520,654 H480"/>
+      <path d="M418,1010 V968"/><path d="M418,936 V894"/><path d="M418,862 V820"/><path d="M418,788 V746"/><path d="M418,714 V672"/>
+      <path d="M692,940 V898"/><path d="M692,862 V820"/><path d="M692,788 V746"/><path d="M692,714 V672"/>
+      <path d="M678,654 H668"/><path d="M628,654 H588"/><path d="M522,654 H482"/>
     </g>
   </g>
-  <!-- CRD housings redrawn over the plenum -->
+
+  <!-- radiation across the reactor cavity: vessel wall to the cooling panels -->
+  <g stroke="#5A7280" stroke-width="0.9" opacity="0.75" fill="none">
+    <path d="M430,760 q3,-5 6,0 q3,5 6,0 q3,-5 6,0 q3,5 6,0"/>
+    <path d="M430,808 q3,-5 6,0 q3,5 6,0 q3,-5 6,0 q3,5 6,0"/>
+    <path d="M430,842 q3,-5 6,0 q3,5 6,0 q3,-5 6,0 q3,5 6,0"/>
+    <path d="M656,760 q3,-5 6,0 q3,5 6,0 q3,-5 6,0 q3,5 6,0"/>
+    <path d="M656,808 q3,-5 6,0 q3,5 6,0 q3,-5 6,0 q3,5 6,0"/>
+    <path d="M656,876 q3,-5 6,0 q3,5 6,0 q3,-5 6,0 q3,5 6,0"/>
+  </g>
+  <text x="446" y="972" font-size="9" font-weight="700" fill="#12242E" text-anchor="middle" letter-spacing="0.4" transform="rotate(-90,446,972)">REACTOR CAVITY</text>
+
+  <!-- CRD housings redrawn over the header -->
   <g transform="translate(0,24)" fill="url(#gSteelV)" stroke="#12242E" stroke-width="1.3">
     <rect x="531" y="616" width="11" height="52" rx="2"/>
     <rect x="549" y="612" width="11" height="56" rx="2"/>
@@ -945,18 +937,21 @@
 
   <!-- riser duct through the grade slab and up inside the building -->
   <g>
-    <rect x="428" y="618" width="46" height="28" fill="#D6EBE4" stroke="#2FA88C" stroke-width="1.2"/>
-    <rect x="428" y="370" width="46" height="248" fill="#D6EBE4" stroke="#2FA88C" stroke-width="1.4"/>
+    <rect x="428" y="370" width="46" height="280" fill="#D6EBE4"/>
+    <path d="M428,370 V647 M474,370 V647" fill="none" stroke="#1E6D5B" stroke-width="1.4"/>
     <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)">
-      <path d="M451,610 V566"/><path d="M451,540 V496"/><path d="M451,470 V426"/><path d="M451,406 V374"/>
+      <path d="M451,646 V624"/><path d="M451,610 V566"/><path d="M451,540 V496"/><path d="M451,470 V426"/><path d="M451,406 V374"/>
     </g>
-    <text x="442" y="500" font-size="10" fill="#1E6D5B" text-anchor="middle" font-weight="700" letter-spacing="1.1" transform="rotate(-90,442,500)">PROPOSED RCCS RISER</text>
+    <text x="442" y="500" font-size="10" fill="#1E6D5B" text-anchor="middle" font-weight="700" letter-spacing="1.1" transform="rotate(-90,442,500)">RCCS SEALED DUCTS</text>
   </g>
   <!-- exhaust at the stack -->
   <g stroke="#2FA88C" stroke-width="2" fill="none" marker-end="url(#mArrowAirH)">
     <path d="M438,330 V318"/><path d="M459,330 V314"/><path d="M479,332 V320"/>
   </g>
   <text x="504" y="322" font-size="10" fill="#1E6D5B" font-weight="700" letter-spacing="0.4">RCCS EXHAUST</text>
+  <rect x="672" y="621" width="68" height="23" rx="2" fill="#ffffff" opacity="0.92"/>
+  <text x="706" y="630" font-size="7.5" fill="#1E6D5B" text-anchor="middle">from a wall inlet</text>
+  <text x="706" y="640" font-size="7.5" fill="#1E6D5B" text-anchor="middle">out of section</text>
   <!-- coaxial cross-vessel redrawn over the RCCS bay: helium passes in front of the air duct -->
   <g>
     <rect x="650" y="962" width="112" height="46" rx="5" fill="url(#gSteel)" stroke="#12242E" stroke-width="2"/>
@@ -968,9 +963,39 @@
     <path d="M672,986 H716" stroke="#F2582A" stroke-width="2" fill="none" marker-end="url(#mArrow)"/>
   </g>
 </g>
+<!-- ==================== VENTED CONFINEMENT, SCHEMATIC ==================== -->
+<g id="vent">
+  <!-- relief openings through the grade slab: the cavity sleeve passes through the cooling header without joining it -->
+  <rect id="relief-opening" x="636" y="618" width="28" height="48" fill="#FBFAF7" stroke="#53504A" stroke-width="1.4"/>
+  <rect x="966" y="618" width="28" height="27" fill="#FBFAF7" stroke="#53504A" stroke-width="1.4"/>
+  <g fill="none" stroke="#A0306E" stroke-width="1.6" stroke-dasharray="3,3">
+    <path d="M650,682 V346"/><path d="M980,668 V596"/>
+    <path d="M724,410 H760"/><path d="M822,396 V319"/>
+  </g>
+  <g fill="#A0306E">
+    <polygon points="650,590 646,599 654,599"/><polygon points="650,450 646,459 654,459"/><polygon points="980,590 976,599 984,599"/>
+    <polygon points="760,410 751,406 751,414"/><polygon points="822,311 818,320 826,320"/><polygon points="650,311 646,320 654,320"/>
+  </g>
+  <!-- building vent: a hinged flap that opens for the first release and recloses -->
+  <rect id="building-vent" x="632" y="328" width="36" height="16" fill="#FBFAF7" stroke="#A0306E" stroke-width="1.6"/>
+  <path d="M632,328 L662,319" fill="none" stroke="#A0306E" stroke-width="1.8"/>
+  <path d="M650,328 V318" fill="none" stroke="#A0306E" stroke-width="1.6" stroke-dasharray="3,3"/>
+  <!-- filter and its own small outlet -->
+  <rect id="vent-filter" x="760" y="396" width="80" height="28" rx="2" fill="#FBFAF7" stroke="#A0306E" stroke-width="1.6"/>
+  <rect x="815" y="329" width="14" height="14" fill="#FBFAF7" stroke="#A0306E" stroke-width="1.6"/>
+  <path d="M822,344 V329" fill="none" stroke="#A0306E" stroke-width="1.6" stroke-dasharray="3,3"/>
+  <g font-size="9" font-weight="700" fill="#A0306E">
+    <text x="800" y="408" text-anchor="middle">FILTER</text>
+    <text x="800" y="419" font-weight="400" text-anchor="middle">later releases</text>
+    <text x="674" y="322">BUILDING VENT · schematic</text>
+    <text x="834" y="322">FILTER OUTLET</text>
+    <g text-anchor="end" stroke="#FBFAF7" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><text x="643" y="564">RELIEF OPENING</text><text x="643" y="575" font-weight="400">schematic</text></g>
+    <g transform="translate(196,0) scale(0.8,1)" text-anchor="middle" stroke="#FBFAF7" stroke-width="3" paint-order="stroke" stroke-linejoin="round"><text x="980" y="572">RELIEF</text><text x="980" y="583">OPENING</text></g>
+  </g>
+</g>
 <!-- ==================== DATUM LADDER &amp; DIMENSIONS ==================== -->
 <g id="datums">
-  <line x1="292" y1="316" x2="292" y2="1062" stroke="#5A7280" stroke-width="1.1"/>
+  <line x1="292" y1="326" x2="292" y2="1062" stroke="#5A7280" stroke-width="1.1"/>
   <g stroke="#5A7280" stroke-width="1.1">
     <path d="M284,330 h16 M284,402 h16 M284,474 h16 M284,546 h16 M282,618 h20 M284,690 h16 M284,762 h16 M284,834 h16 M284,906 h16 M284,978 h16 M284,1050 h16"/>
   </g>
@@ -993,7 +1018,7 @@
     <rect x="302" y="608" width="46" height="16" fill="#6D4C41"/>
     <text x="306" y="620" font-size="9" fill="#FBFAF7" font-weight="700">0.0 GL</text>
   </g>
-  <text x="284" y="322" font-size="9" fill="#5A7280" text-anchor="end" letter-spacing="0.8">EL. (m)</text>
+  <text x="292" y="320" font-size="9" fill="#5A7280" text-anchor="middle" letter-spacing="0.8">EL. (m)</text>
 
   <!-- envelope dimension strings, over the backfill on the right -->
   <g stroke="#12242E" stroke-width="1" fill="none">
@@ -1070,9 +1095,9 @@
     <path d="M245,488 H320 L350,478"/>
     <path d="M245,564 H296 L352,576"/>
     <path d="M245,648 H318 L360,706"/>
-    <path d="M245,724 H316 L416,748"/>
+    <path d="M245,724 H316 L418,748"/>
     <path d="M245,800 H300 L458,776"/>
-    <path d="M245,876 H300 L490,858"/>
+    <path d="M245,876 H300 L508,880"/>
     <path d="M245,952 H300 L479,896"/>
     <path d="M245,1024 H330 L396,1060"/>
   </g>
@@ -1082,9 +1107,9 @@
     <path d="M245,488 H320 L350,478" marker-end="url(#mDot)"/>
     <path d="M245,564 H296 L352,576" marker-end="url(#mDot)"/>
     <path d="M245,648 H318 L360,706" marker-end="url(#mDot)"/>
-    <path d="M245,724 H316 L416,748" marker-end="url(#mDot)"/>
+    <path d="M245,724 H316 L418,748" marker-end="url(#mDot)"/>
     <path d="M245,800 H300 L458,776" marker-end="url(#mDot)"/>
-    <path d="M245,876 H300 L490,858" marker-end="url(#mDot)"/>
+    <path d="M245,876 H300 L508,880" marker-end="url(#mDot)"/>
     <path d="M245,952 H300 L479,896" marker-end="url(#mDot)"/>
     <path d="M245,1024 H330 L396,1060" marker-end="url(#mDot)"/>
   </g>
@@ -1107,8 +1132,8 @@
   <g text-anchor="end" fill="#5A7280">
     <g><text x="210" y="332" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">RCCS EXHAUST</text>
        <text x="210" y="345" font-size="9.5">Reactor Cavity Cooling System.</text>
-       <text x="210" y="357" font-size="9.5">Louvred discharge at EL. +8.0 m,</text>
-       <text x="210" y="369" font-size="9.5">open to atmosphere.</text></g>
+       <text x="210" y="357" font-size="9.5">Closed duct, own roof opening at</text>
+       <text x="210" y="369" font-size="9.5">EL. +8.0 m, apart from the vent.</text></g>
 
     <g><text x="210" y="393" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">HATCH &amp; SERVICE CRANE</text>
        <text x="210" y="406" font-size="9.5">Shield plug over the vessel head;</text>
@@ -1116,8 +1141,11 @@
        <text x="210" y="430" font-size="9.5">the closure — not shipped to site.</text></g>
 
     <g><text x="210" y="475" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">CONFINEMENT BUILDING</text>
-       <text x="210" y="488" font-size="9.5">Leakage and pressure functions open.</text>
-       <text x="210" y="500" font-size="9.5">Intended fifth fission-product barrier.</text></g>
+       <text x="210" y="487" font-size="9.5">Vented, schematic: relief openings,</text>
+       <text x="210" y="498" font-size="9.5">building vent that recloses, filter.</text>
+       <text x="210" y="509" font-size="9.5">First release leaves unfiltered.</text>
+       <text x="210" y="520" font-size="9.5">Not a safety case; leakage, filter</text>
+       <text x="210" y="531" font-size="9.5">duty and setpoints open.</text></g>
 
     <g><text x="210" y="551" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">AIR INLETS AT GRADE</text>
        <text x="210" y="564" font-size="9.5">Louvred, screened, in the building</text>
@@ -1128,10 +1156,11 @@
        <text x="210" y="654" font-size="9.5">grouted, keyed; steel liner welded</text>
        <text x="210" y="666" font-size="9.5">in situ. Assembly time unknown.</text></g>
 
-    <g><text x="210" y="705" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">RCCS ANNULAR GAP</text>
-       <text x="210" y="718" font-size="9.5">Decay heat at shutdown ~6.5 MW</text>
-       <text x="210" y="730" font-size="9.5">for a 100 MW(th) core.</text>
-       <text x="210" y="742" font-size="9.5">RCCS capacity awaits analysis.</text></g>
+    <g><text x="210" y="705" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">RCCS SEALED DUCTS</text>
+       <text x="210" y="718" font-size="9.5">Closed panels, apart from the cavity.</text>
+       <text x="210" y="730" font-size="9.5">Right duct: wall inlet out of section.</text>
+       <text x="210" y="742" font-size="9.5">Cross-vessel passes in front of it.</text>
+       <text x="210" y="754" font-size="9.5">~6.5 MW decay heat, capacity uncalculated.</text></g>
 
     <g><text x="210" y="781" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">REACTOR VESSEL</text>
        <text x="210" y="794" font-size="9.5">5.5 m OD × ~11 m with rod drives.</text>
@@ -1163,24 +1192,24 @@
     <path d="M1156,420 H1050 L958,426"/>
     <path d="M1156,496 H1060 L956,518"/>
     <path d="M1156,572 H1134 L1110,540 L1063,554"/>
-    <path d="M1156,656 H1090 L1036,698"/>
-    <path d="M1156,732 H1060 L880,700"/>
+    <path d="M1156,656 H1090 L1030,697"/>
+    <path d="M1156,732 H1060 L873.5,699"/>
     <path d="M1156,808 H1060 L994,760"/>
-    <path d="M1156,884 H1060 L1000,878"/>
-    <path d="M1156,956 H1060 L918,962"/>
-    <path d="M1156,1024 H1080 L1036,998"/>
+    <path d="M1156,884 H1060 L997,878"/>
+    <path d="M1156,956 H1060 L898,959"/>
+    <path d="M1156,1024 H1080 L1044,1032 H884"/>
   </g>
   <g fill="none" stroke="#5A7280" stroke-width="0.8" stroke-linecap="round">
     <path d="M1156,344 H1132 L1100,372" marker-end="url(#mDot)"/>
     <path d="M1156,420 H1050 L958,426" marker-end="url(#mDot)"/>
     <path d="M1156,496 H1060 L956,518" marker-end="url(#mDot)"/>
     <path d="M1156,572 H1134 L1110,540 L1063,554" marker-end="url(#mDot)"/>
-    <path d="M1156,656 H1090 L1036,698" marker-end="url(#mDot)"/>
-    <path d="M1156,732 H1060 L880,700" marker-end="url(#mDot)"/>
+    <path d="M1156,656 H1090 L1030,697" marker-end="url(#mDot)"/>
+    <path d="M1156,732 H1060 L873.5,699" marker-end="url(#mDot)"/>
     <path d="M1156,808 H1060 L994,760" marker-end="url(#mDot)"/>
-    <path d="M1156,884 H1060 L1000,878" marker-end="url(#mDot)"/>
-    <path d="M1156,956 H1060 L918,962" marker-end="url(#mDot)"/>
-    <path d="M1156,1024 H1080 L1036,998" marker-end="url(#mDot)"/>
+    <path d="M1156,884 H1060 L997,878" marker-end="url(#mDot)"/>
+    <path d="M1156,956 H1060 L898,959" marker-end="url(#mDot)"/>
+    <path d="M1156,1024 H1080 L1044,1032 H884" marker-end="url(#mDot)"/>
   </g>
 
   <g>
@@ -1248,9 +1277,9 @@
 
     <g><text x="1186" y="1006" font-size="11" font-weight="700" fill="#12242E" letter-spacing="0.2">BALANCE-OF-PLANT BAY</text>
        <text x="1186" y="1019" font-size="9.5">Shielded from the reactor cavity.</text>
-       <text x="1186" y="1031" font-size="9.5">Separate RCCS and precooler air</text>
-       <text x="1186" y="1043" font-size="9.5">circuits proposed. Valve, damper</text>
-       <text x="1186" y="1055" font-size="9.5">and isolation needs remain open.</text></g>
+       <text x="1186" y="1031" font-size="9.5">Relief opening to the hall, schematic.</text>
+       <text x="1186" y="1043" font-size="9.5">Separate RCCS and precooler air.</text>
+       <text x="1186" y="1055" font-size="9.5">Valve and damper needs remain open.</text></g>
   </g>
 </g>
 <!-- ==================== DETAIL MARKS ==================== -->
@@ -1306,7 +1335,7 @@
   <!-- leaders onto the two features they name -->
   <g fill="none" stroke="#5A7280" stroke-width="0.8">
     <path d="M1610,162 L1570,178 L1530.8,183.5" marker-end="url(#mDotSm)"/>
-    <path d="M1610,182 L1566,204 L1538,228" marker-end="url(#mDotSm)"/>
+    <path d="M1610,182 L1566,196 L1539.5,203.5" marker-end="url(#mDotSm)"/>
   </g>
 
   <g fill="#5A7280" font-size="9.5">
@@ -1357,20 +1386,20 @@
     <text x="1494" y="471" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">UO₂</text>
   </g>
 
-  <!-- one leader per coating boundary, each starting on its own circle -->
+  <!-- one leader per layer, each starting inside the layer it names -->
   <g fill="none" stroke="#FBFAF7" stroke-width="3">
-    <path d="M1548.9,405.1 L1580,394 H1606"/>
-    <path d="M1562.5,435.5 L1584,430 H1606"/>
-    <path d="M1563.0,463.6 L1584,466 H1606"/>
-    <path d="M1552.3,487.2 L1582,502 H1606"/>
-    <path d="M1526.7,495.4 L1576,538 H1606"/>
+    <path d="M1546.6,407.7 L1580,394 H1606"/>
+    <path d="M1559.8,436.7 L1584,430 H1606"/>
+    <path d="M1559.3,463.7 L1584,466 H1606"/>
+    <path d="M1543.8,484.1 L1582,502 H1606"/>
+    <path d="M1520.8,490.1 L1576,538 H1606"/>
   </g>
   <g fill="none" stroke="#5A7280" stroke-width="0.8">
-    <path d="M1548.9,405.1 L1580,394 H1606" marker-start="url(#mDotSm)"/>
-    <path d="M1562.5,435.5 L1584,430 H1606" marker-start="url(#mDotSm)"/>
-    <path d="M1563.0,463.6 L1584,466 H1606" marker-start="url(#mDotSm)"/>
-    <path d="M1552.3,487.2 L1582,502 H1606" marker-start="url(#mDotSm)"/>
-    <path d="M1526.7,495.4 L1576,538 H1606" marker-start="url(#mDotSm)"/>
+    <path d="M1546.6,407.7 L1580,394 H1606" marker-start="url(#mDotSm)"/>
+    <path d="M1559.8,436.7 L1584,430 H1606" marker-start="url(#mDotSm)"/>
+    <path d="M1559.3,463.7 L1584,466 H1606" marker-start="url(#mDotSm)"/>
+    <path d="M1543.8,484.1 L1582,502 H1606" marker-start="url(#mDotSm)"/>
+    <path d="M1520.8,490.1 L1576,538 H1606" marker-start="url(#mDotSm)"/>
   </g>
   <g font-size="9.5" fill="#5A7280">
     <text x="1612" y="391" font-weight="700" fill="#12242E">OPyC 40 µm</text><text x="1612" y="404">dense PyC → 930 µm OD</text>
@@ -1555,16 +1584,20 @@
     <text x="260.4" y="1000">580</text><text x="401.0" y="1000">950</text>
   </g>
   <g font-size="9.5" fill="#5A7280">
-    <rect x="40" y="1008" width="20" height="11" fill="#E3F0EA" stroke="#2FA88C" stroke-width="1.2"/>
-    <rect x="40" y="1008" width="5" height="11" fill="#2FA88C"/>
-    <text x="66" y="1017">RCCS air, drawn in at grade</text>
-    <rect x="212" y="1008" width="20" height="11" fill="#D6EBE4" stroke="#2FA88C" stroke-width="1.2"/>
-    <rect x="212" y="1008" width="5" height="11" fill="#2FA88C"/>
-    <text x="238" y="1017">RCCS air heated by the vessel, rising</text>
-    <path d="M41,1030 H59" stroke="#12242E" stroke-width="1.4" stroke-dasharray="6,4" fill="none"/>
-    <text x="66" y="1033">refuelling route</text>
-    <path d="M213,1030 H231" stroke="#5B4EA8" stroke-width="1.6" fill="none"/>
-    <text x="238" y="1033">electrical, generator to grid</text>
+    <rect x="40" y="1005" width="20" height="9" fill="#E3F0EA" stroke="#1E6D5B" stroke-width="1.2"/>
+    <rect x="40" y="1005" width="5" height="9" fill="#2FA88C"/>
+    <text x="66" y="1013">RCCS air, drawn in at grade</text>
+    <rect x="212" y="1005" width="20" height="9" fill="#D6EBE4" stroke="#1E6D5B" stroke-width="1.2"/>
+    <rect x="212" y="1005" width="5" height="9" fill="#2FA88C"/>
+    <text x="238" y="1013">RCCS air rising in sealed ducts</text>
+    <path d="M41,1022 H59" stroke="#1E6D5B" stroke-width="1.8" fill="none"/>
+    <text x="66" y="1025">duct and panel walls</text>
+    <path d="M213,1022 H231" stroke="#A0306E" stroke-width="1.6" stroke-dasharray="3,3" fill="none"/>
+    <text x="238" y="1025">vent path and filter, schematic</text>
+    <path d="M41,1035 H59" stroke="#12242E" stroke-width="1.4" stroke-dasharray="6,4" fill="none"/>
+    <text x="66" y="1038">refuelling route</text>
+    <path d="M213,1035 H231" stroke="#5B4EA8" stroke-width="1.6" fill="none"/>
+    <text x="238" y="1038">electrical, generator to grid</text>
   </g>
 
   <!-- materials -->

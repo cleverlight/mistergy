@@ -168,15 +168,27 @@ The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outp
 | Safety objective | Calculate fuel temperature and radionuclide release for defined accidents; operator actions and support systems TBD | [§07](07-safety.md) |
 | Mechanism 1 | Temperature feedback and shutdown response require neutronics analysis | [§04](04-neutronics.md) |
 | Mechanism 2 | Graphite thermal storage and transient response require calculation | [§05](05-thermal-hydraulics.md) |
-| Mechanism 3 | Air-cooled RCCS is a proposed decay-heat-removal system; capacity unverified | [§07](07-safety.md) |
-| RCCS type | Natural-convection air cooling concept | [§07](07-safety.md) |
+| Mechanism 3 | Air-cooled RCCS with sealed ducts is a proposed decay-heat-removal system; capacity unverified | [§07](07-safety.md) |
+| RCCS type | Natural-convection air cooling concept; air stays in sealed ducts, apart from the reactor cavity | [§07](07-safety.md#operating-principle) |
 | Nominal vertical span | ~20 m from cavity floor to exhaust | Effective stack height awaits calculation [§07](07-safety.md), [§11](11-siting.md) |
-| Illustrative vessel-to-liner radiation | ~14.8 kW/m² over 200 m², or ~2.96 MW | [§05](05-thermal-hydraulics.md) assumes surfaces at 773 K and 473 K and an effective emissivity of 0.85 for the pair. [§07](07-safety.md) specifies ε > 0.85 for each coating separately. RCCS capacity remains unknown |
+| Illustrative vessel-to-panel radiation | ~14.8 kW/m² over 200 m², or ~2.96 MW | [§05](05-thermal-hydraulics.md) assumes surfaces at 773 K and 473 K and an effective emissivity of 0.85 for the pair. [§07](07-safety.md) specifies ε > 0.85 for each coating separately. RCCS capacity remains unknown |
 | Decay heat at shutdown (t = 0) | 6.5 MW (6.5% of rated) | [§05](05-thermal-hydraulics.md) |
 | Decay heat at t = 1 hour | ~1.8 MW | [§05](05-thermal-hydraulics.md) |
 | Decay heat at t = 24 hours | ~0.6 MW | [§05](05-thermal-hydraulics.md) |
 | Graphite thermal capacitance | ~3.6 × 10⁸ J/°C | [§05](05-thermal-hydraulics.md) |
 | Illustrative graphite-only time for a 100 °C rise at initial decay heat | ~1.5 hours | Constant initial heat input and no heat removal; not a transient prediction; [§05](05-thermal-hydraulics.md) |
+
+### Vented Confinement
+
+| Parameter | Value | Source |
+|---|---|---|
+| Building function | Vented confinement: the first release leaves through a vent unfiltered, the vent recloses, later releases pass through a filter; not a safety case | [§07](07-safety.md#confinement-approach) |
+| Unvented helium release, 50 / 100 / 150 m³ circuit (assumed), 3,200 m³ building | ~44 / ~89 / ~135 kPa gauge | [§07](07-safety.md#pressure-without-a-vent) |
+| The same, 2,600 m³ building (assumed) | ~54 / ~111 / ~167 kPa gauge | [§07](07-safety.md#pressure-without-a-vent) |
+| Hall design target | 50 kPa gauge, not a validated rating | [§07](07-safety.md#vent-area) |
+| Choked break flow, 4 MPa and 950 °C | ~1,820 kg/s per m² of break | [§07](07-safety.md#vent-area) |
+| Vent area, 0.01 / 0.5 m² break (assumed sizes), first estimate not shown to hold the target | ~0.5 / ~24 m² | [§07](07-safety.md#vent-area) |
+| Open bypasses | Precooler tube leak; hot-climate add-on outside the building | [§07](07-safety.md#bypasses-the-sealed-ducts-do-not-close) |
 
 ---
 
@@ -237,7 +249,8 @@ The drawings show the 100 MW(th) case and label it. Headline ranges remain the 1
 | Turbine rotor | Proposed phases: nickel-alloy first unit / CMC later target | Requires integrated turbomachine design and qualification |
 | Fuel management | 6–10 batch, 12-month cycle | High burnup with annual site visits |
 | Precooler | Air-cooled concept | Avoids cooling-water use for power conversion; output depends on ambient conditions |
-| RCCS | Natural-convection air-cooling concept | Decay-heat capacity and accident performance remain to be demonstrated analytically and experimentally |
+| RCCS | Natural-convection air-cooling concept in sealed ducts | Keeps outside air apart from the reactor cavity. Decay-heat capacity and accident performance remain to be demonstrated analytically and experimentally |
+| Building | Vented confinement, not a pressure-retaining containment | Relies on the fuel holding most of the activity, which is not shown for this design |
 | Installation | Below-grade, modular pre-cast cavity | Factory-made segments. Effects on natural draught, seismic response and security await analysis |
 | Hydrogen | HTE/SOEC electrical secondary | Assumes the electrical connection alone leaves the nuclear island unchanged. S-I rejected (requires IHX) |
 | Graphite specification | Li < 0.1 ppm target | Limits the graphite lithium contribution only, see [§06](06-materials.md) |

@@ -25,7 +25,7 @@
 <text x="112" y="430" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#757575" transform="rotate(-90,112,430)">PRE-CAST CONCRETE SEGMENTS</text>
 <!-- shield wall between reactor cavity and balance-of-plant bay -->
 <rect x="382" y="268" width="10" height="312" rx="0" fill="#cfd8dc" stroke="#90a4ae" stroke-width="1"/>
-<text x="387" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#546e7a" transform="rotate(-90,387,340)">SHIELD WALL</text>
+<text x="390" y="340" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" fill="#546e7a" transform="rotate(-90,390,340)">SHIELD WALL</text>
 <!-- confinement building, 20 m wide on the cavity footprint, 8 m tall -->
 <rect id="building" x="130" y="60" width="520" height="208" rx="0" fill="none" stroke="#546e7a" stroke-width="2.5"/>
 <line x1="130" y1="60" x2="650" y2="60" stroke="#37474f" stroke-width="3.5"/>
@@ -33,55 +33,12 @@
 <text x="360" y="128" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">At least 20 × 20 m plan · ~8 m tall</text>
 <text x="360" y="143" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#78909c">Fuel handling · Maintenance crane</text>
 <text x="360" y="157" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#78909c">Control room or cabinet · Switchgear · He storage</text>
-<!-- RCCS: reactor vessel only; cool air down beside the liner, heated air up beside the vessel -->
-<rect x="143" y="274" width="37" height="300" rx="0" fill="#e3f2fd" stroke="none" stroke-width="1" opacity="0.6"/>
-<rect x="323" y="274" width="55" height="300" rx="0" fill="#e3f2fd" stroke="none" stroke-width="1" opacity="0.6"/>
 <!-- cool air inlet louvre in the building wall at grade -->
 <rect id="air-inlet" x="123" y="244" width="14" height="22" rx="0" fill="#eceff1" stroke="#546e7a" stroke-width="1.2"/>
 <line x1="126" y1="249" x2="134" y2="249" stroke="#546e7a" stroke-width="1"/>
 <line x1="126" y1="255" x2="134" y2="255" stroke="#546e7a" stroke-width="1"/>
 <line x1="126" y1="261" x2="134" y2="261" stroke="#546e7a" stroke-width="1"/>
-<text x="95" y="248" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1565c0">COOL</text>
-<text x="95" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#1565c0">AIR IN</text>
-<path d="M 112 253 L 118 255" fill="none" stroke="#1565c0" stroke-width="1.2"/>
-<polygon points="123,256 115,251 114,258" fill="#1565c0"/>
-<path d="M 137 256 L 153 256 L 153 566 L 171 566" fill="none" stroke="#42a5f5" stroke-width="1.2" stroke-dasharray="4,3"/>
-<path d="M 367 270 L 367 566 L 336 566" fill="none" stroke="#42a5f5" stroke-width="1.2" stroke-dasharray="4,3"/>
-<polygon points="150,306 156,306 153,314" fill="#1565c0"/>
-<polygon points="150,356 156,356 153,364" fill="#1565c0"/>
-<polygon points="150,406 156,406 153,414" fill="#1565c0"/>
-<polygon points="150,456 156,456 153,464" fill="#1565c0"/>
-<polygon points="150,506 156,506 153,514" fill="#1565c0"/>
-<polygon points="168,344 174,344 171,336" fill="#ef5350"/>
-<polygon points="168,394 174,394 171,386" fill="#ef5350"/>
-<polygon points="168,444 174,444 171,436" fill="#ef5350"/>
-<polygon points="168,494 174,494 171,486" fill="#ef5350"/>
-<polygon points="168,544 174,544 171,536" fill="#ef5350"/>
-<polygon points="364,306 370,306 367,314" fill="#1565c0"/>
-<polygon points="364,356 370,356 367,364" fill="#1565c0"/>
-<polygon points="364,406 370,406 367,414" fill="#1565c0"/>
-<polygon points="364,456 370,456 367,464" fill="#1565c0"/>
-<polygon points="333,344 339,344 336,336" fill="#ef5350"/>
-<polygon points="333,394 339,394 336,386" fill="#ef5350"/>
-<polygon points="333,444 339,444 336,436" fill="#ef5350"/>
-<polygon points="333,494 339,494 336,486" fill="#ef5350"/>
-<path d="M 171 560 L 171 274 L 215 274 L 215 86" fill="none" stroke="#ef5350" stroke-width="2" stroke-dasharray="5,3"/>
-<path d="M 336 560 L 336 274 L 215 274" fill="none" stroke="#ef5350" stroke-width="2" stroke-dasharray="5,3"/>
-<polygon points="212,234 218,234 215,226" fill="#ef5350"/>
-<polygon points="212,174 218,174 215,166" fill="#ef5350"/>
-<polygon points="212,124 218,124 215,116" fill="#ef5350"/>
-<rect x="196" y="61" width="40" height="22" rx="0" fill="#eceff1" stroke="#546e7a" stroke-width="1.5"/>
-<line x1="200" y1="67" x2="232" y2="67" stroke="#546e7a" stroke-width="1"/>
-<line x1="200" y1="72" x2="232" y2="72" stroke="#546e7a" stroke-width="1"/>
-<line x1="200" y1="77" x2="232" y2="77" stroke="#546e7a" stroke-width="1"/>
-<polygon points="200,58 204,48 208,58" fill="#ef5350"/>
-<polygon points="212,58 216,48 220,58" fill="#ef5350"/>
-<polygon points="224,58 228,48 232,58" fill="#ef5350"/>
-<text x="244" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#546e7a">RCCS EXHAUST</text>
 <!-- reactor vessel: 5.5 m OD (143 px), 11 m including rod drives (286 px), top at EL. -0.5 m -->
-<rect x="236" y="281" width="8" height="72" rx="2" fill="#1565c0" stroke="#0d47a1" stroke-width="1"/>
-<rect x="250" y="281" width="8" height="72" rx="2" fill="#1565c0" stroke="#0d47a1" stroke-width="1"/>
-<rect x="264" y="281" width="8" height="72" rx="2" fill="#1565c0" stroke="#0d47a1" stroke-width="1"/>
 <rect id="reactor-vessel" x="180" y="350" width="143" height="217" rx="26" fill="#b0bec5" stroke="#37474f" stroke-width="3.5"/>
 <text x="212" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1565c0">CRDs</text>
   <text x="212" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1565c0">count open</text>
@@ -98,17 +55,6 @@
 <text x="251" y="517" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#ffffff">bottom reflector</text>
 <rect x="192" y="528" width="119" height="30" rx="0" fill="#D9481A" stroke="none" stroke-width="1"/>
 <text x="251" y="547" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">hot plenum 950 °C</text>
-<!-- coaxial cross-vessel at the bottom hot plenum: 950 inside, 580 in the outer passage -->
-<rect id="cross-vessel" x="323" y="531" width="109" height="28" rx="4" fill="#E8A31E" stroke="#546e7a" stroke-width="1.5"/>
-<path id="core-return" d="M 326 535 L 318 535 L 318 378 L 311 378" fill="none" stroke="#E8A31E" stroke-width="4"/>
-<rect id="hot-duct" x="311" y="540" width="112" height="10" rx="0" fill="#D9481A" stroke="none" stroke-width="1"/>
-<text x="500" y="573" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#37474f">CROSS-VESSEL: 950 °C inside, 580 °C outer</text>
-<!-- 950 °C up to the turbine inlet -->
-<path id="hot-riser" d="M 420 550 L 420 205 L 455 205" fill="none" stroke="#D9481A" stroke-width="6"/>
-<text x="412" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#D9481A" transform="rotate(-90,412,318)">950 °C</text>
-<!-- recuperator cold outlet, 580 °C, down to the cross-vessel outer passage -->
-<path id="cold-riser" d="M 540 440 L 446 440 L 446 535 L 431 535" fill="none" stroke="#E8A31E" stroke-width="5"/>
-<text x="494" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#b07c10">580 °C</text>
 <!-- turbomachine vessel: 2.5 m OD (65 px); turbine above grade, compressor below -->
 <rect id="turbomachine-vessel" x="455" y="182" width="65" height="156" rx="8" fill="#b0bec5" stroke="#37474f" stroke-width="2.5"/>
 <rect x="459" y="191" width="57" height="46" rx="3" fill="#e65100" stroke="#bf360c" stroke-width="1"/>
@@ -116,7 +62,7 @@
 <rect x="459" y="241" width="57" height="44" rx="3" fill="#4527a0" stroke="#311b92" stroke-width="1"/>
 <text x="487.5" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">GENERATOR</text>
 <rect x="459" y="289" width="57" height="44" rx="3" fill="#0277bd" stroke="#01579b" stroke-width="1"/>
-<text x="487.5" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#ffffff">COMPRESSOR</text>
+<text x="487.5" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">COMPRESSOR</text>
 <text x="487.5" y="177" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#37474f">turbomachine ~2.5 m OD</text>
 <!-- recuperator and precooler beside the turbomachine vessel, below grade -->
 <path d="M 516 215 L 570 215 L 570 360" fill="none" stroke="#EF8B1F" stroke-width="4"/>
@@ -139,6 +85,71 @@
 <polygon points="720,268 730,256 740,268" fill="#6d4c41"/>
 <text x="748" y="272" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#6d4c41">GRADE</text>
 <text x="748" y="286" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#8d6e63">EL. 0.0 m</text>
+<!-- RCCS: closed ducts down from the wall inlets, closed panels up round the reactor vessel, closed duct out through the roof -->
+<path d="M 137 250 H 156 V 564 H 160 V 289 H 210 V 83 H 220 V 289 H 344 V 564 H 360 V 289 H 370 V 574 H 334 V 299 H 170 V 574 H 146 V 260 H 137 Z" fill="#ffffff" stroke="none"/>
+<path id="rccs-ducts" d="M 137 250 H 156 V 564 H 160 V 289 H 210 V 83 H 220 V 289 H 344 V 564 H 360 V 289 H 370 V 574 H 334 V 299 H 170 V 574 H 146 V 260 H 137 Z" fill="#2FA88C" fill-opacity="0.16" stroke="none"/>
+<path d="M 137 250 H 156 V 564 H 160 V 289 H 170 M 210 289 V 83 H 220 V 289 M 334 289 H 344 V 564 H 360 V 289 H 370 V 574 H 334 V 299 M 170 299 V 574 H 146 V 260 H 137" fill="none" stroke="#1E6D5B" stroke-width="1.3"/>
+<path d="M 170 289 H 210 M 220 289 H 334 M 170 299 H 334" fill="none" stroke="#1E6D5B" stroke-width="1.1" stroke-dasharray="4,2"/>
+<rect id="rccs-header" x="170" y="289" width="164" height="10" fill="none"/>
+<path d="M 137 255 H 151 V 569 H 165 V 294 H 215 V 84" fill="none" stroke="#2FA88C" stroke-width="2"/>
+<path d="M 365 291 V 569 H 339 V 294 H 215" fill="none" stroke="#2FA88C" stroke-width="2"/>
+<polygon points="147.5,326 154.5,326 151,334" fill="#2FA88C"/>
+<polygon points="161.5,334 168.5,334 165,326" fill="#2FA88C"/>
+<polygon points="361.5,326 368.5,326 365,334" fill="#2FA88C"/>
+<polygon points="335.5,334 342.5,334 339,326" fill="#2FA88C"/>
+<polygon points="147.5,416 154.5,416 151,424" fill="#2FA88C"/>
+<polygon points="161.5,424 168.5,424 165,416" fill="#2FA88C"/>
+<polygon points="361.5,416 368.5,416 365,424" fill="#2FA88C"/>
+<polygon points="335.5,424 342.5,424 339,416" fill="#2FA88C"/>
+<polygon points="147.5,496 154.5,496 151,504" fill="#2FA88C"/>
+<polygon points="161.5,504 168.5,504 165,496" fill="#2FA88C"/>
+<polygon points="361.5,496 368.5,496 365,504" fill="#2FA88C"/>
+<polygon points="335.5,504 342.5,504 339,496" fill="#2FA88C"/>
+<polygon points="211.5,204 218.5,204 215,196" fill="#2FA88C"/>
+<polygon points="211.5,144 218.5,144 215,136" fill="#2FA88C"/>
+<polygon points="211.5,104 218.5,104 215,96" fill="#2FA88C"/>
+<polygon points="284,290.5 284,297.5 276,294" fill="#2FA88C"/>
+<polygon points="186,290.5 186,297.5 194,294" fill="#2FA88C"/>
+<polygon points="141,251.5 141,258.5 149,255" fill="#2FA88C"/>
+<text x="95" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E6D5B">COOL</text>
+<text x="95" y="258" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="bold" fill="#1E6D5B">AIR IN</text>
+<path d="M 112 255 L 116 255" fill="none" stroke="#2FA88C" stroke-width="2"/>
+<polygon points="115,251.5 115,258.5 123,255" fill="#2FA88C"/>
+<text x="228" y="208" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1E6D5B">RCCS air in sealed ducts</text>
+<text x="228" y="219" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#1E6D5B">and closed panels</text>
+<text x="400" y="232" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="8.5" fill="#1E6D5B">from a wall inlet out of section</text>
+<line x1="365" y1="234" x2="365" y2="288" stroke="#5A7280" stroke-width="0.8"/>
+<text x="304" y="328" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#37474f">reactor</text>
+<text x="304" y="339" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#37474f">cavity</text>
+<rect x="236" y="281" width="8" height="72" rx="2" fill="#1565c0" stroke="#0d47a1" stroke-width="1"/>
+<rect x="250" y="281" width="8" height="72" rx="2" fill="#1565c0" stroke="#0d47a1" stroke-width="1"/>
+<rect x="264" y="281" width="8" height="72" rx="2" fill="#1565c0" stroke="#0d47a1" stroke-width="1"/>
+<!-- coaxial cross-vessel at the bottom hot plenum: 950 inside, 580 in the outer passage -->
+<rect id="cross-vessel" x="323" y="531" width="109" height="28" rx="4" fill="#E8A31E" stroke="#546e7a" stroke-width="1.5"/>
+<path id="core-return" d="M 326 535 L 318 535 L 318 378 L 311 378" fill="none" stroke="#E8A31E" stroke-width="4"/>
+<rect id="hot-duct" x="311" y="540" width="112" height="10" rx="0" fill="#D9481A" stroke="none" stroke-width="1"/>
+<text x="500" y="573" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#37474f">CROSS-VESSEL: 950 °C inside, 580 °C outer</text>
+<!-- 950 °C up to the turbine inlet -->
+<path id="hot-riser" d="M 420 550 L 420 205 L 455 205" fill="none" stroke="#D9481A" stroke-width="6"/>
+<text x="412" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#D9481A" transform="rotate(-90,412,318)">950 °C</text>
+<!-- recuperator cold outlet, 580 °C, down to the cross-vessel outer passage -->
+<path id="cold-riser" d="M 540 440 L 446 440 L 446 535 L 431 535" fill="none" stroke="#E8A31E" stroke-width="5"/>
+<text x="494" y="434" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="bold" fill="#b07c10">580 °C</text>
+<text x="304" y="309" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#1E6D5B">header behind</text>
+<text x="304" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7.5" fill="#1E6D5B">the section</text>
+<g id="cooling-exhaust">
+<rect x="196" y="61" width="40" height="22" rx="0" fill="#eceff1" stroke="#546e7a" stroke-width="1.5"/>
+<line x1="200" y1="67" x2="232" y2="67" stroke="#546e7a" stroke-width="1"/>
+<line x1="200" y1="72" x2="232" y2="72" stroke="#546e7a" stroke-width="1"/>
+<line x1="200" y1="77" x2="232" y2="77" stroke="#546e7a" stroke-width="1"/>
+</g>
+<polygon points="200,58 204,48 208,58" fill="#2FA88C"/>
+<polygon points="212,58 216,48 220,58" fill="#2FA88C"/>
+<polygon points="224,58 228,48 232,58" fill="#2FA88C"/>
+<text x="244" y="75" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="bold" fill="#1E6D5B">RCCS exhaust</text>
+<text x="330" y="171" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">Vented confinement: relief opening, building vent</text>
+<text x="330" y="182" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">and filter (not drawn). Not a safety case;</text>
+<text x="330" y="193" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">leakage, filter duty and setpoints open.</text>
 <!-- dimensions -->
 <line x1="708" y1="60" x2="708" y2="580" stroke="#24292f" stroke-width="1"/>
 <line x1="702" y1="60" x2="714" y2="60" stroke="#24292f" stroke-width="1.3"/>
@@ -147,11 +158,11 @@
 <line x1="672" y1="60" x2="672" y2="268" stroke="#57606a" stroke-width="1"/>
 <line x1="666" y1="60" x2="678" y2="60" stroke="#57606a" stroke-width="1.3"/>
 <line x1="666" y1="268" x2="678" y2="268" stroke="#57606a" stroke-width="1.3"/>
-<text x="686" y="164.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#57606a" transform="rotate(90,686,164.0)">~8 m above</text>
+<text x="678" y="164.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#57606a" transform="rotate(90,678,164.0)">~8 m above</text>
 <line x1="672" y1="268" x2="672" y2="580" stroke="#57606a" stroke-width="1"/>
 <line x1="666" y1="268" x2="678" y2="268" stroke="#57606a" stroke-width="1.3"/>
 <line x1="666" y1="580" x2="678" y2="580" stroke="#57606a" stroke-width="1.3"/>
-<text x="686" y="424.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#57606a" transform="rotate(90,686,424.0)">~12 m below</text>
+<text x="678" y="424.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#57606a" transform="rotate(90,678,424.0)">~12 m below</text>
 <line x1="60" y1="60" x2="125" y2="60" stroke="#9e9e9e" stroke-width="0.5" stroke-dasharray="3,3"/>
 <text x="62" y="56" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#78909c">EL. +8 m</text>
 <line x1="60" y1="580" x2="125" y2="580" stroke="#9e9e9e" stroke-width="0.5" stroke-dasharray="3,3"/>

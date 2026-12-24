@@ -1,6 +1,109 @@
 # Todo
 
 
+### Give the VHTR a vented confinement building [](?received_from=session:ask-2f2c6e1a&tokens_estimated=18.0&status=code-review)
+
+The building over the reactor now covers it but has no stated job in an accident, and the drawings let a leak bypass it: outside air is drawn past the reactor vessel and out of the roof, so escaping helium would go the same way. Once done, the design says how the building takes the first helium release, vents it and filters what follows, what pressure that puts on it, and which sealed ducts keep the cooling air apart. Every drawing shows the same arrangement.
+
+#### Questions
+
++ decision 2026-12-26 (operator): the name stays "confinement building", described as a vented confinement; the published term "vented low-pressure containment" appears once in `07-safety.md` as the name others use
++ decision 2026-12-26 (operator): the first helium release is vented unfiltered, then the vent recloses and later releases pass through a filter
+  + reversing it means filtering the full first flow, which needs a far larger filter
++ decision 2026-12-26 (operator): the precooler bypass below stays recorded as an open design problem and is not solved here
+
+#### Tasks
+
++ [X] calculate the building pressure a helium release causes, in a new section of `07-safety.md`
+  + unvented estimate at stated volumes, not an upper bound: ideal gases, no heat lost to structures, internal energy conserved: U = 1.5 P₁V₁ + 2.5 P₀V₂, then T = U / ΣnCv and P = ΣnRT / (V₁ + V₂)
+  + inputs: P₁ 4 MPa throughout the circuit, mean helium temperature (580 + 950) / 2 = 765 °C, air at 20 °C and 101.325 kPa
+  + V₂: 3,200 m³ gross (20 × 20 × 8), and 2,600 m³ as an assumed case for walls and equipment
+  + the circuit's free volume V₁ is not in the design: show 50, 100 and 150 m³, labelled as an assumed bracket, and list the real volume as an open question
+  + say what is left out and which way each omission pushes the answer: cavity free volume, heat lost to structures, the 1.6 MPa low side
+  + expected gauge pressures: about 44, 89 and 135 kPa at 3,200 m³, and 54, 111 and 168 kPa at 2,600 m³; recompute them, do not copy them
++ [X] calculate the vent area that holds the building to a chosen pressure, in the same section
+  + choked helium flow at 4 MPa and 950 °C is about 1,820 kg/s per m² of break, before any discharge coefficient
+  + cover a small break of 0.01 m² and a large break of 0.5 m², both labelled as assumed sizes because no duct is sized
+  + target 50 kPa gauge in the hall as a design target, not a validated rating
+  + method: vent flow equals the initial break flow; 950 °C helium leaves through the vent; discharge coefficient 1 at the break and 0.6 at the vent, both assumed; the vent opens instantly
+  + expected vent areas: about 0.5 m² for the small break and 24 m² for the large one; recompute them
+  + say that matching the initial flow is conservative for the hall, that a real vent opens late, and that no vent is needed to stay under 50 kPa in the 50 m³ case at 3,200 m³
+  + treat up to 10% of the 400 m² roof as the assumed limit for a vent; a break needing more stays open
++ [X] rewrite the confinement approach in `07-safety.md` as vented confinement
+  + sequence: helium enters the reactor cavity or balance-of-plant bay, relief openings pass it to the hall (a break above grade goes straight to the hall), the vent opens, the vent recloses, later releases go through the filter
+  + say that this relies on the fuel holding most of the activity, which is not shown for this design
+  + keep leakage rate, filter duty, vent setpoints and licensing basis as open questions
+  + keep the existing statement that there is no safety case, and update barrier 5 and the `11-siting.md` sentence that no functions are specified
++ [X] replace the open cooling air path with sealed ducts in `07-safety.md`, `11-siting.md` and `05-thermal-hydraulics.md`
+  + air enters by the wall louvres, goes down closed ducts, rises in closed panels standing round the reactor vessel and leaves by a closed duct through the roof
+  + the vessel heats the panels by radiation, and by convection of the cavity gas; outside air never touches the vessel or mixes with the cavity
+  + the panels take the liner's place in the section 05 radiation example; keep its assumed 200 °C surface and its 2.96 MW, relabelled
+  + state the cost: heat must cross the duct wall and the direct cooling of the vessel by moving air is lost, so cooling capacity stays uncalculated
+  + state that the duct walls become part of the confinement boundary, so a duct leak reopens the bypass
+  + keep the welded steel cavity liner as the civil lining, with the panels inside it
+  + keep the RCCS name and the headings, so existing anchors still resolve
+  + cover every other mention: `07-safety.md` Sizing Principles, the DLOFC heat path and the gap and coating question; `11-siting.md` construction step 6 and the liner question; the section 05 "RCCS air annulus" text
++ [X] record the bypasses that sealed cooling ducts do not close, as open design problems in `07-safety.md` and `08-power-conversion.md`
+  + the precooler holds primary helium in tubes cooled by outside air, so a tube leak goes straight outdoors
+  + the hot-climate add-on puts primary helium outside the building altogether (`11-siting.md`)
+  + name isolation valves and an intermediate loop as options; choose neither
++ [X] record the other loads on the building as open questions in `07-safety.md`
+  + hydrogen and carbon monoxide from water or air reaching hot graphite
+  + pressure in the cavity or bay, which peaks above the hall pressure before the relief openings equalise it
+  + that pressure acting from outside on the cooling ducts and panels, which are open to the atmosphere inside
+  + the high-pressure helium cylinders stored in the building, a second release source
+  + turbine fragments, since the turbine stands in the hall (`08-power-conversion.md`)
++ [X] carry the results into `00-summary.md`, `01-overview.md`, `12-economics.md` and `vhtr/README.md`
+  + the cost lines stay, with a note that vent, filter and sealed ducts are not costed
++ [X] redraw the cooling air as closed ducts on every drawing that shows it
+  + both cutaways, both boards, both cascades, both isometrics, `envelope-elevation.svg` and `defence-in-depth.svg`
+  + show the reactor cavity as a separate space from the duct, with no air arrow in it
+  + fix the captions that describe air rising between vessel and liner, the "RCCS annular gap" callouts and the "vessel-to-liner radiation" captions on both boards
++ [X] show the relief opening from the cavity, the building vent and the filter on both cutaways and `defence-in-depth.svg`
+  + the vent and the cooling air exhaust are separate roof openings with separate labels
+  + mark them as schematic; elsewhere a label is enough
++ [X] add the arrangement to `HOUSE-STYLE.md` section 8 and give the vent path one line style
++ [X] cite published practice in `vhtr/references.md`, after opening each source
+  + the General Atomics reactor building study for NGNP, 911128 Rev. 0, on the vented low-pressure containment
+  + an Argonne NSTF report on the ducted air-cooled cavity cooling system
+  + cite only what the opened page supports, and do not carry their performance over to this design
+  + leave a source out, and say so in the review line, if it cannot be opened
++ [X] add checks for the pressure table, the flow figure and the sealed duct wording on the drawings
++ [X] render every changed drawing, compare them side by side, then run `pnpm run lint` and `pnpm run test-jest`
++ [X] move the three stranded comments in `envelope-elevation.svg` above the cross-vessel, hot riser and cold riser they describe
++ [X] clear the labels that lines, outlines or arrows cross on both scale cascades, changing no figure, wording or plant geometry
++ [X] replace the stale quotes and line references in [Check the VHTR unit-cell neutronics with OpenMC](?nt_ref=check-the-vhtr-unit-cell-neutronics-with-openmc)
++ [X] Clear every crossed or overrunning label on all 13 sheets
++ [X] End every leader on the part it names
++ [X] Replace the line-number references in the two OpenMC stories with section and test names
+
+#### Review
+
++ acceptance: no drawing or sentence lets outside air touch the reactor vessel or mix with the reactor cavity
++ acceptance: a reader can repeat the pressure and vent figures from the inputs beside them
++ acceptance: every assumed input is labelled as assumed, and nothing claims the building or cooling is shown to work
++ manual: look at both cutaways and confirm the vent, filter and sealed ducts are the arrangement you intend
++ measured 2026-12-24: 150 m³ in 2,600 m³ comes to ~167 kPa, not the 168 in the task; the other pressures and both vent areas agree
++ review 2026-12-24: GA 911128 (from the Internet Archive copy) and Argonne ANL-ART-47 were both opened and cited
++ review 2026-12-24: overseer, applied 1, disproved 1: the stranded comments are moved, as their elements had been redrawn further down; the snake_case test locals stay, as `NAMING.md` in the workspace standards requires snake_case for local variables
++ review 2026-12-24: the vent areas are now called a first estimate not shown to hold 50 kPa, because the hall starts full of cool air and the method vents hot helium; a transient vent calculation is an open question in `07-safety.md`
++ choice 2026-12-24: one duct header runs 1 m below grade with one riser, dashed where it passes behind the section; the cascades' small views dash it without a label, and the elevation's right-hand pair runs to the cavity floor
+
+#### Background
+
++ decision 2026-12-24 (operator): vented confinement, not a full pressure-retaining containment
++ decision 2026-12-24 (operator): both follow-ups, the crossed cascade labels and the stale OpenMC story references, are approved and folded into this story's unpushed commit
++ decision 2026-12-26 (operator): labels may be moved, resized or re-broken and leaders and flow arrows re-routed, with no figure or meaning changed
++ cleared 2026-12-26: on the landscape cascade "COMPRESSOR" was as wide as its box and touched the outline at both ends; a smaller font cleared it, 9 instead of 10
++ builds on: [Make the VHTR drawings show one reactor](?nt_ref=make-the-vhtr-drawings-show-one-reactor), whose arrangement and 20 m building stay as they are
++ PATTERNS.md: none
++ evidence: the open air path is described in `07-safety.md` (Operating Principle) and `11-siting.md` (RCCS Air Circuit)
++ evidence: no design section gives the helium free volume; `06-materials.md` says the inventory is not established
++ note: `__tests__/drawings.test.ts` pins `air-inlet`, `building` and `precooler-louvre-N` ids at the walls, and bans the former building size in design text and drawings
++ review 2026-12-24: readiness check by a fresh agent, applied 10, disproved 0, rejected 0
++ measured 2026-12-24: the same calculation gives about 202 kPa at 100 m³ for the former 15 x 12 x 8 m building, against 89 kPa now
+
+
 ### Make the VHTR drawings show one reactor [](?received_from=session:ask-2f2c6e1a&tokens_estimated=30.0&status=code-review)
 
 The 13 drawings in `vhtr/diagrams/` agree on most headline numbers but not on the plant they depict: where the turbomachine sits, how the hot and return helium travel, how tall the vessel is and how the cycle points are numbered. Once done, every drawing shows the same arrangement, each figure on a drawing traces to the design documents, and no drawing claims more than the text supports.
@@ -719,7 +822,7 @@ Every VHTR neutronics number is an estimate awaiting calculation. The C/U ratio,
 + [ ] compute k-infinity across that sweep at 4.8% enrichment, 35% packing and 4 MPa helium, across the packing sensitivity, and across the coolant fraction and graphite density sensitivities
 + [ ] record the cell pitch and the compact volume fraction of the cell at C/U 100, 125 and 150, as the hand-off figures for [Check the VHTR full-core k-effective and burnup with OpenMC](?nt_ref=check-the-vhtr-full-core-k-effective-and-burnup-with-openmc), with 125 as the headline
 + [ ] compute the fuel temperature coefficient by a fuel temperature sweep over 600 to 1300 C and compare it with -2 to -5 x 10^-5 dk/k per C
-+ [ ] compute the helium void response between 4 MPa and vacuum density, and record it against the "about zero" claim
++ [ ] compute the helium void response between 4 MPa and vacuum density, and record it against the "close to zero" void-only estimate
 + [ ] record every result in `vhtr/design/04-neutronics.md` beside the existing estimate rather than over it, with the inputs, the assumptions, the versions, the library hash and the derivation
 + [ ] add each new headline figure to `vhtr/design/00-summary.md` in the same change, and reword any estimate the result contradicts as a stated discrepancy
 + [ ] run `pnpm run lint` and `pnpm run test-jest`, then re-read each edited section in full
@@ -728,36 +831,36 @@ Every VHTR neutronics number is an estimate awaiting calculation. The C/U ratio,
 #### Background
 
 + PATTERNS.md: none
-+ builds on: the calculation table at `vhtr/design/04-neutronics.md:224` (row "Lattice k-infinity"), which names OpenMC and ENDF/B-VIII.0 or JEFF-3.3
-+ evidence (measured): the claims under test are the C/U estimates at `04-neutronics.md:38-44` (compact ~15-20, block ~100-150, core-average ~180-250, also `00-summary.md:131`), the Doppler range -2 to -5 x 10^-5 dk/k per C (`:58`) and a helium void coefficient of about zero (`:75`)
++ builds on: the calculation table in `vhtr/design/04-neutronics.md` > Calculation Requirements (row "Lattice k-infinity"), which names OpenMC and ENDF/B-VIII.0 or JEFF-3.3
++ evidence (measured): the claims under test are the C/U estimates in `04-neutronics.md` > LEU Implication (compact ~15-20, block ~100-150, core-average ~180-250, the last also in `00-summary.md` > Core), the Doppler range -2 to -5 x 10^-5 dk/k per C (`04-neutronics.md` > Doppler Coefficient) and a void-only helium estimate of ≈ 0 (`04-neutronics.md` > Helium Void Coefficient)
 + evidence (measured): the unit-cell inputs in `vhtr/design/02-fuel.md` are the 500 um kernel, 930 um particle, 4.8% enrichment, 12.5 mm by 49 mm compacts at 35% packing and about 3.0 g U per compact; it states no material density
 + evidence (measured): `03-core.md` open questions list channel geometry and the number of fuel columns, so block channel counts and diameters are not specified, and the Gen 1 coolant is gyroid-shaped (`02-fuel.md`), which a drilled-hole model does not reproduce
-+ evidence (measured): the ~180-250 row is "core-average, reflector-augmented" (`04-neutronics.md:42-44`), which a unit cell without inter-block graphite or reflector cannot reach
-+ evidence (inferred by arithmetic, re-checked 2026-11-23): the "within fuel compact alone ~15-20" row (`:40`) looks low, since the 3.0 g U per compact gives about 44 C per U from the matrix alone and about 55-60 with the particle coatings, so expect a discrepancy there too
-+ correction: the earlier story text called the void coefficient "a safety argument"; `04-neutronics.md:75` says the safety case does not depend on it, so the check confirms a stated property and is not load-bearing
++ evidence (measured): the ~180-250 row is "core-average, reflector-augmented" (`04-neutronics.md` > LEU Implication), which a unit cell without inter-block graphite or reflector cannot reach
++ evidence (inferred by arithmetic, re-checked 2026-11-23): the "within fuel compact alone ~15-20" row (`04-neutronics.md` > LEU Implication) looks low, since the 3.0 g U per compact gives about 44 C per U from the matrix alone and about 55-60 with the particle coatings, so expect a discrepancy there too
++ correction: `04-neutronics.md` > Helium Void Coefficient calls its ≈ 0 a void-only screening estimate, not the response to a loss of cooling, and > Contrast with Historic Graphite-Moderated Reactors says "The feedbacks and safety case remain to be calculated", so this check tests the void-only estimate alone
 + evidence (inferred, from the code's public licence, not measured here): OpenMC is open source with freely distributed evaluated data, so the earlier "needs a licensed code" premise probably does not hold; `openmc` is not installed on this host (`which openmc` empty)
 + decision 2026-11-23 (agent's call, within the 3.0 g U per compact in `02-fuel.md`): two material densities are stated assumptions because the set gives none: UO2 kernel 10.4 g/cc and graphite matrix 1.7 g/cc
   + 10.4 g/cc is consistent with the set: 5,000 kernels of 500 um are 0.327 cc, which at 10.4 g/cc and 88.2% uranium by mass gives 3.0 g U per compact
   + record both in the results as assumptions, and run the graphite at 1.7 and 1.77 g/cc as a sensitivity on C/U
-+ decision 2026-11-23 (agent's call, within the repository): model one compact and its share of graphite and coolant as a hexagonal unit cell; the gyroid is represented by an equivalent coolant volume fraction, labelled an approximation, since helium is neutronically inert (`04-neutronics.md:111`)
++ decision 2026-11-23 (agent's call, within the repository): model one compact and its share of graphite and coolant as a hexagonal unit cell; the gyroid is represented by an equivalent coolant volume fraction, labelled an approximation; helium has "low neutron absorption compared with many coolant materials" (`04-neutronics.md` > Contrast with Historic Graphite-Moderated Reactors), which does not make its effect in this core zero
 + decision 2026-11-23 (agent's call, within `03-core.md` and `02-fuel.md`): no document fixes the coolant fraction, so the base case is a stated assumption of 10% of the cell volume, with 5% and 20% as labelled sensitivities and no source claimed
-  + helium is inert, so the coolant fraction acts through the graphite share of the cell and the void response; the sensitivity shows how much it moves k-infinity and C/U
+  + helium absorbs little, so the coolant fraction acts through the graphite share of the cell and the void response; the sensitivity shows how much it moves k-infinity and C/U
 + decision 2026-11-23 (agent's call, within the numbers in `02-fuel.md`): the swept variable is the cell pitch, which sets the graphite share of the cell, while the 35% compact packing and the 10% coolant fraction stay fixed; the C/U rows then follow from the pitch
   + a second sweep of packing at 25, 35 and 45% at the pitch that matches the block row shows the sensitivity, because the compact C/U depends on packing and not on pitch
   + the block row is a range (C/U 100-150), so the pitch is not unique: find the pitch for C/U 100, 125 and 150 and record the compact volume fraction at each as its own result, the figures [Check the VHTR full-core k-effective and burnup with OpenMC](?nt_ref=check-the-vhtr-full-core-k-effective-and-burnup-with-openmc) uses
   + 125 is the midpoint and is the one reported as the headline hand-off, with 100 and 150 always given beside it
-+ decision 2026-11-23 (agent's call, within `04-neutronics.md:36-44`): the unit cell result is compared only with the compact-alone and fuel-block rows, and the ~180-250 row is left as untested until [Check the VHTR full-core k-effective and burnup with OpenMC](?nt_ref=check-the-vhtr-full-core-k-effective-and-burnup-with-openmc) supplies inter-block graphite and reflector
-+ decision 2026-11-23 (agent's call, within `02-fuel.md:114-116`): the Doppler sweep runs over fuel temperatures of 600 to 1300 C, which brackets the 1,140-1,240 C peak fuel temperature that `02-fuel.md` gives, and the coefficient is quoted between 900 and 1,240 C
++ decision 2026-11-23 (agent's call, within `04-neutronics.md` > LEU Implication): the unit cell result is compared only with the compact-alone and fuel-block rows, and the ~180-250 row is left as untested until [Check the VHTR full-core k-effective and burnup with OpenMC](?nt_ref=check-the-vhtr-full-core-k-effective-and-burnup-with-openmc) supplies inter-block graphite and reflector
++ decision 2026-11-23 (agent's call, within `02-fuel.md` > Fission Product Retention): the Doppler sweep runs over fuel temperatures of 600 to 1300 C, which brackets the 1,140-1,240 C peak fuel temperature that `02-fuel.md` gives, and the coefficient is quoted between 900 and 1,240 C
   + the set gives no average fuel temperature, so 900 C is the sweep's own stated lower reference, an assumption and not a document figure
 + decision 2026-11-23 (agent's call, within the repository): keep the OpenMC input scripts under a new `vhtr/calc/` directory with no package added and no markdown file in it; the checks read only markdown and SVG (`__tests__/helpers.ts`)
-  + every script there, `install.sh` included, stays non-executable and is run as `bash vhtr/calc/install.sh`, because `__tests__/structure.test.ts:64-77` fails test-jest if any file other than `sh/dash-baseline.sh`, `sh/lint.sh` and `sh/git/merge-main.sh` has an executable bit
+  + every script there, `install.sh` included, stays non-executable and is run as `bash vhtr/calc/install.sh`, because the test `keeps the merge script the only executable it ships` in `__tests__/structure.test.ts` fails test-jest if any file other than `sh/dash-baseline.sh`, `sh/lint.sh` and `sh/git/merge-main.sh` has an executable bit
 + decision 2026-11-23 (agent's call, within the host's disk): install route is a Python venv under the scratchpad with `pip install openmc` first, then conda or micromamba, then a source build; the ENDF/B-VIII.0 HDF5 library comes from the OpenMC data downloads; disk budget 5 GB; stop after two failed routes
   + the working install commands are kept as `vhtr/calc/install.sh`, so [Check the VHTR full-core k-effective and burnup with OpenMC](?nt_ref=check-the-vhtr-full-core-k-effective-and-burnup-with-openmc) can reinstall if the scratchpad is wiped
 
 
 ### Check the VHTR full-core k-effective and burnup with OpenMC [](?tokens_estimated=26.0)
 
-The VHTR sets its beginning-of-life k-effective target at 1.05 or more (`vhtr/design/04-neutronics.md:123`) and a 12-month cycle, and neither is calculated. This story models the annular core and the cycle once the lattice result exists.
+The VHTR sets its beginning-of-life k-effective target at 1.05 or more (`vhtr/design/04-neutronics.md` > k-effective and Criticality) and a 12-month cycle, and neither is calculated. This story models the annular core and the cycle once the lattice result exists.
 
 #### Tasks
 
@@ -765,7 +868,7 @@ The VHTR sets its beginning-of-life k-effective target at 1.05 or more (`vhtr/de
 + [ ] model the annulus, inner and outer reflectors and the B4C rods in the inner reflector at the stated dimensions
 + [ ] compute beginning-of-life k-effective and compare it with the 1.05 target, at each of the three base f_c values and the three sensitivity values
 + [ ] compute shutdown margin with all rods in and the worst rod stuck out, and cold shutdown margin, against the 1% and 8-10% criteria
-+ [ ] compute xenon equilibrium worth and compare it with ~3-5% dk/k (`00-summary.md:145`)
++ [ ] compute xenon equilibrium worth and compare it with ~3-5% dk/k (`00-summary.md` > Neutronics)
 + [ ] compute the heavy-metal inventory and the specific power it implies at 100 MW(th), and record it against the 20 MW(th)/tHM assumption
 + [ ] compute the burnup reactivity swing and discharge burnup over the cycle under the multi-batch decision above, and compare them with ~3-6% dk/k, the 80-100 GWd/tHM target and the 12-month claim
 + [ ] record results beside the estimates in `04-neutronics.md` and `00-summary.md`, with inputs and derivation
@@ -776,19 +879,19 @@ The VHTR sets its beginning-of-life k-effective target at 1.05 or more (`vhtr/de
 + PATTERNS.md: none
 + builds on: the unit-cell model and results of [Check the VHTR unit-cell neutronics with OpenMC](?nt_ref=check-the-vhtr-unit-cell-neutronics-with-openmc)
 + depends on: [Check the VHTR unit-cell neutronics with OpenMC](?nt_ref=check-the-vhtr-unit-cell-neutronics-with-openmc)
-+ evidence (measured): core dimensions are in `vhtr/design/00-summary.md:120-128`: inner reflector radius 0.8 m, fuel annulus 1.0 m, outer reflector 0.5 m, active height ~3.0 m at 100 MW(th)
++ evidence (measured): core dimensions are in `vhtr/design/00-summary.md` > Core: inner reflector radius 0.8 m, fuel annulus 1.0 m, outer reflector 0.5 m, active height ~3.0 m at 100 MW(th)
 + evidence (measured): the control rod count and the number of fuel columns are open questions in `03-core.md`, so the model needs a stated choice
-+ evidence (measured): `04-neutronics.md:156-175` argues that 3-batch management gives ~22 GWd/tHM and that 80-100 GWd/tHM needs 6-10 batches at ~20 MW(th)/tHM, so a single-batch depletion cannot test the claim
-+ evidence (measured): the pass criteria are in the control rod section at `04-neutronics.md:211-212`: shutdown margin of at least 1% with the worst rod stuck out, and cold shutdown of about 8-10%
-+ evidence (inferred by arithmetic from the set): the fuel annulus volume is pi x (1.8^2 - 0.8^2) x 3.0, about 24.5 m3, and `00-summary.md:130` gives ~4 MW(th)/m3 over it, which matches 100 MW(th); a compact holds 3.0 g U in 6.0 cc (`02-fuel.md`), so the heavy-metal inventory is about 12.2 tHM times the compact volume fraction f_c of the annulus
-  + the specific power is then about 8.2 / f_c MW(th)/tHM, and the 20 MW(th)/tHM of `04-neutronics.md:169` needs f_c of about 0.41
++ evidence (measured): `04-neutronics.md` > Confirming the 12-Month Cycle argues that 3-batch management gives ~22 GWd/tHM at 20 MW(th)/tHM and that 80-100 GWd/tHM likely needs 6-10 batches, 10 reaching 73 GWd/tHM at that specific power and 80 or more at a slightly higher one, so a single-batch depletion cannot test the claim
++ evidence (measured): the pass criteria are in `04-neutronics.md` > Control Rod System: shutdown margin of at least 1% with the worst rod stuck out, and cold shutdown of about 8-10%
++ evidence (inferred by arithmetic from the set): the fuel annulus volume is pi x (1.8^2 - 0.8^2) x 3.0, about 24.5 m3, and `00-summary.md` > Core gives ~4 MW(th)/m3 over it, which matches 100 MW(th); a compact holds 3.0 g U in 6.0 cc (`02-fuel.md`), so the heavy-metal inventory is about 12.2 tHM times the compact volume fraction f_c of the annulus
+  + the specific power is then about 8.2 / f_c MW(th)/tHM, and the 20 MW(th)/tHM of `04-neutronics.md` > Confirming the 12-Month Cycle needs f_c of about 0.41
   + no document fixes f_c (`03-core.md` leaves channel counts and diameters open), so it is the input that decides specific power, discharge burnup and whether the 6-batch base case holds
 + decision 2026-11-23 (agent's call, within the inputs above): f_c is derived from the documents and not assumed; the base values are the compact volume fractions that [Check the VHTR unit-cell neutronics with OpenMC](?nt_ref=check-the-vhtr-unit-cell-neutronics-with-openmc) records at C/U 100, 125 and 150, the block row of 100-150 being a range and not a point
   + all three base cases are run and reported side by side, so specific power (8.2 / f_c MW(th)/tHM), discharge burnup and the 12-month verdict each carry a range; the headline uses the C/U 125 case, the midpoint, and states whether the verdict differs at 100 and 150
   + sensitivity cases at f_c = 0.15, 0.24 and 0.30 are labelled assumptions, none sourced from the set; the 0.24 point is an unverified recollection of heritage prismatic-block hole counts, and is dropped if the first task cannot support it
   + each case reports specific power, discharge burnup and the 12-month claim, so the dependence on f_c is shown and not hidden
-+ decision 2026-11-23 (agent's call, within `00-summary.md:120-128`): model the core as concentric cylindrical rings with the fuel annulus homogenised from the lattice result at the 35% packing and each base f_c, and choose a reference rod count in the inner reflector, labelled an assumption and reported with its worth per rod
-+ decision 2026-11-23 (agent's call, within `04-neutronics.md:156-175`): burnup is an equilibrium multi-batch depletion with 6 batches as the base case and 10 as a sensitivity, using the ENDF/B-VIII.0 depletion chain that matches the cross-section library recorded by [Check the VHTR unit-cell neutronics with OpenMC](?nt_ref=check-the-vhtr-unit-cell-neutronics-with-openmc)
-+ decision 2026-11-23 (agent's call, within `00-summary.md:127`): the core power of 100 MW(th) is fixed, so the specific power is the output of the homogenised heavy-metal inventory and not an input
-  + run the depletion at that computed specific power, and report the 20 MW(th)/tHM of `04-neutronics.md:169` as a labelled sensitivity beside it
++ decision 2026-11-23 (agent's call, within `00-summary.md` > Core): model the core as concentric cylindrical rings with the fuel annulus homogenised from the lattice result at the 35% packing and each base f_c, and choose a reference rod count in the inner reflector, labelled an assumption and reported with its worth per rod
++ decision 2026-11-23 (agent's call, within `04-neutronics.md` > Confirming the 12-Month Cycle): burnup is an equilibrium multi-batch depletion with 6 batches as the base case and 10 as a sensitivity, using the ENDF/B-VIII.0 depletion chain that matches the cross-section library recorded by [Check the VHTR unit-cell neutronics with OpenMC](?nt_ref=check-the-vhtr-unit-cell-neutronics-with-openmc)
++ decision 2026-11-23 (agent's call, within `00-summary.md` > Drawn Case and Arrangement): the core power of 100 MW(th) is fixed, so the specific power is the output of the homogenised heavy-metal inventory and not an input
+  + run the depletion at that computed specific power, and report the 20 MW(th)/tHM of `04-neutronics.md` > Confirming the 12-Month Cycle as a labelled sensitivity beside it
   + state the discharge burnup and the 12-month cycle claim at the computed figure first, since a mismatch with 20 changes both

@@ -38,7 +38,7 @@ A thumbnail of every sheet in [`diagrams/`](diagrams/). Each image links to the 
 | 04 | [Neutronics](design/04-neutronics.md) | Draft | C/U ratio, reactivity coefficients, burnup, power distribution, calculation requirements |
 | 05 | [Thermal-Hydraulics](design/05-thermal-hydraulics.md) | Draft | Flow circuit, TPMS heat transfer, peak fuel temp, DLOFC analysis |
 | 06 | [Materials](design/06-materials.md) | Draft | Helium chemistry, purification system, impurity limits, material stubs |
-| 07 | [Safety](design/07-safety.md) | Draft | Safety objectives, air-cooled RCCS concept, DLOFC analysis, confinement |
+| 07 | [Safety](design/07-safety.md) | Draft | Safety objectives, air-cooled RCCS concept, DLOFC analysis, vented confinement |
 | 08 | [Power Conversion](design/08-power-conversion.md) | Draft | Direct Brayton cycle, phased turbine strategy, precooler |
 | 09 | [Hydrogen Production](design/09-hydrogen.md) | Draft | HTE secondary capability via SOEC |
 | 10 | [Fuel Cycle](design/10-fuel-cycle.md) | Draft | LEU, burnup strategy, spent fuel composition, proliferation assessment |
@@ -59,7 +59,8 @@ A thumbnail of every sheet in [`diagrams/`](diagrams/). Each image links to the 
 | Fuel enrichment | LEU < 5% ²³⁵U |
 | Fuel management | 6–10 batch, 12-month cycle, target 80–100 GWd/tHM |
 | Precooler | Air-cooled baseline; hot-climate bolt-on module |
-| RCCS | Natural draught proposed over a nominal ~20 m vertical span. [Effective stack height and capacity await calculation](design/07-safety.md#chimney-height-and-siting). |
+| Confinement | Vented confinement building, not a pressure-retaining containment; [not a safety case](design/07-safety.md#confinement-approach) |
+| RCCS | Sealed air ducts apart from the reactor cavity. Natural draught proposed over a nominal ~20 m vertical span. [Effective stack height and capacity await calculation](design/07-safety.md#chimney-height-and-siting). |
 | Installation | Below-grade; ~12 m cavity, ~8 m above-grade building of at least 20 m × 20 m in plan |
 | Hydrogen | HTE/SOEC electrical secondary |
 

@@ -224,17 +224,17 @@ This constant-input, graphite-only estimate is not a transient calculation. It n
 
 ### RCCS Heat Removal in DLOFC
 
-The proposed RCCS has several coupled heat-transfer paths. Heat transferred from the vessel to the liner still has to reach the environment.
+The proposed RCCS has several coupled heat-transfer paths. Heat transferred from the vessel to the cooling panels still has to cross the duct wall into the air and reach the environment.
 
-1. **Thermal radiation from the reactor vessel to the cavity liner.** For illustration, assume a vessel surface at 500 °C (773 K), a liner at 200 °C (473 K) and a radiating area of 200 m². The calculation assumes an effective emissivity of 0.85 for the vessel and liner together. The coating specification in [§07](07-safety.md) applies to each surface separately and does not establish this effective value. Using the [Stefan-Boltzmann constant](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf) rounded to 5.67 × 10⁻⁸ W/(m²·K⁴) gives
+1. **Thermal radiation from the reactor vessel to the cooling panels.** The closed [RCCS panels](07-safety.md#operating-principle) stand between the vessel and the cavity liner. For illustration, assume a vessel surface at 500 °C (773 K), a panel surface at 200 °C (473 K) and a radiating area of 200 m². The calculation assumes an effective emissivity of 0.85 for the vessel and panel together. The coating specification in [§07](07-safety.md) applies to each surface separately and does not establish this effective value. Using the [Stefan-Boltzmann constant](https://physics.nist.gov/cuu/pdf/wallet_2022.pdf) rounded to 5.67 × 10⁻⁸ W/(m²·K⁴) gives
    ```
-   q_rad = σ × ε_eff × (T_vessel⁴ − T_liner⁴)
+   q_rad = σ × ε_eff × (T_vessel⁴ − T_panel⁴)
          = 5.67 × 10⁻⁸ × 0.85 × (773⁴ − 473⁴) W/m² ≈ 14.8 kW/m²
    Q_rad = q_rad × A_vessel ≈ 14.8 kW/m² × 200 m² = 2,960 kW ≈ 2.96 MW
    ```
    This illustrates net radiation across the gap at fixed temperatures. It gives no estimate of RCCS heat rejection to air.
 
-2. **Natural convection in the RCCS air annulus.** The proposed layout spans about 20 m from the cavity floor to the exhaust. Effective stack height and airflow remain to be calculated (see [§07](07-safety.md) and [§11](11-siting.md)).
+2. **Natural convection of air inside the sealed RCCS panels and ducts.** The vessel also heats the panels by convection of the cavity gas. The proposed layout spans about 20 m from the cavity floor to the exhaust. Effective stack height and airflow remain to be calculated (see [§07](07-safety.md) and [§11](11-siting.md)).
 
 3. **Conduction** through the vessel wall — limited by graphite thermal resistance
 

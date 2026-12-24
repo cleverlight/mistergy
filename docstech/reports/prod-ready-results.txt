@@ -1,26 +1,28 @@
 # Prod-ready Results
-# Version: 0.0.19
-# Date: 2026-12-24T19:45:10Z
-# Tree: HEAD 0530387 plus AGENTS.md, CODING_STANDARDS.md, __tests__/maths.test.ts, __tests__/structure.test.ts, he3/references.md, docstech/users/cleverlight/todo.md and docstech/reports/
-# Stories: Audit design citations and figure traceability, doing -> code-review
+# Version: 0.0.20
+# Date: 2026-12-26T16:48:08Z
+# Tree: HEAD 2503c44 plus the 13 VHTR drawings, docstech/users/cleverlight/todo.md and docstech/reports/
+# Stories: give-the-vhtr-a-vented-confinement-building=doing->code-review
 # Ship verdict: ready to ship by story state; the publication hold still stands, so nothing is pushed
 # ---
-Story-state intake | passed | 1 story at doing | fresh
-Story reconciliation | passed | all tasks ticked | fresh
+Story-state intake | passed | 1 story at doing (run scoped to this story) | fresh
+Story reconciliation | passed | label and leader tasks ticked from the diff and renders; all tasks ticked | fresh
 Build | not applicable | no build script | skipped
 Lint | passed | 17 SVG files parse | fresh
 Project guards | not applicable | covered by lint and test-jest | skipped
 Dependency audit | not applicable | no dependencies declared | skipped
-CODING_STANDARDS | passed | mechanical checks and one inline pass, no findings | fresh
+CODING_STANDARDS | passed | drawing geometry and board only; no added dash glyph | fresh
+Drawings | passed | all 13 sheets rendered and read; label words unchanged from HEAD, only order differs on the two systems boards | fresh
+Story references | passed | openmc stories cite section and test names that exist; no design line references left | fresh
 Exposure | passed | public: scan and reading clean | fresh
 Fleet fix check | passed | no hit | fresh
-Jest | passed | 151/151 (32 suites), 0 skipped | fresh
+Jest | passed | 157/157 (34 suites), 0 skipped | fresh
 Playwright | not applicable | no Playwright tests | skipped
 Todo/Done | passed | board format check for this story | fresh
 Story-state advance | passed | doing -> code-review, move to done.md rehearsed | fresh
-Version bump | not applicable | fold into 0530387 keeps 0.0.19 | skipped
-Overseer inbox | pending | review in flight, answered later via /oversee-inbox | skipped
+Version bump | not applicable | fold into 2503c44 keeps 0.0.20 | skipped
+Overseer inbox | passed | previous ship review answered: its one shortfall is applied; a new request is filed after the last edit | fresh
 # --- Fixed during review ---
 none
 # --- Open ---
-The per-litre price test reads an amount followed by its unit; a price written with the unit first, such as "per-litre price of $3,000", is not read.
+No transient vent calculation exists, so the vent areas are not shown to hold 50 kPa; 07-safety.md says so and lists it as an open question.

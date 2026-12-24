@@ -63,7 +63,7 @@ The isomer sits two million times higher than one laser photon. Piling up infrar
 
 **The spin gap.** The isomer has spin 16 and the ground state spin 0. A photon carries one unit of angular momentum in a dipole transition and two in a quadrupole one, and each further unit of angular momentum a transition must carry suppresses it by orders of magnitude. So even a gamma photon of exactly the right energy cannot place a ground-state nucleus into the isomer.
 
-The array can make photons of the right energy: [05-gamma-source](05-gamma-source.md) produces MeV gammas by inverse Compton scattering. That closes only the first gap. The second is closed by the selection rules, not by the source.
+The proposed source could make photons of the right energy: [05-gamma-source](05-gamma-source.md) models MeV gammas from inverse Compton scattering, with its accelerator driver unverified. Even a working source would close only the first gap. The second is closed by the selection rules, not by the source.
 
 **How the isomer is actually made.** It is populated in nuclear reactions that bring in large angular momentum, such as ¹⁷⁶Yb(α,2n) or the spallation of tantalum by high-energy protons, and only a small fraction of the products land in the isomer. The samples used in the triggering experiments of §4.1 were under a microgram, and the inventory has never been more than a laboratory quantity. Making it costs far more energy than it stores, because the accelerator that drives the reaction is inefficient and the isomer is a small branch of the reaction output, so it is an energy store that is charged at a heavy loss before any question of release arises.
 
@@ -154,7 +154,7 @@ The canonical gamma source of this programme shows the same point at laboratory 
 
 ## 6. What Orion actually teaches
 
-Orion did not work because its explosions were aimed. It worked because their energy was **put into mass**: bomb debris and a slab of propellant packed around each charge struck the pusher plate, and the plate turned that massive, relatively slow material into momentum. The radiation pattern of the explosion barely mattered, because the plate did the steering.
+Project Orion was a proposed design, and it did not depend on aiming its explosions. Their energy was to be **put into mass**: bomb debris and a slab of propellant packed around each charge would strike the pusher plate, and the plate would turn that massive, relatively slow material into momentum. The radiation pattern of each explosion would barely matter, because the plate did the steering. The study cited in §5.1 is historical context, and this section cites no test of a nuclear pulse drive.
 
 That is the lesson for any nuclear energy source, and it inverts the hafnium idea. The goal is not to make the energy leave in one direction. It is to deposit the energy in a working mass and let a nozzle or plate direct the mass. §5.1 gives the reason in one line: at a given power, matter at 10 km/s delivers 6.0 × 10⁴ times the thrust of light.
 
@@ -190,7 +190,7 @@ The result is a radioisotope thermal rocket concept. Its exhaust speed would dep
 
 ## 8. What this does not touch
 
-**The verdict is on the nuclear endpoint, not on the laser work.** It is the same distinction [03-feasibility](03-feasibility.md) draws for helium-3 production. The coherently combined array, its learned alignment control and the gamma source it drives are unaffected, and the gamma source does have the property this idea wanted: it is naturally collimated into a cone of half-angle about 1/γ, 0.48 mrad at threshold ([14-surviving-mission](14-surviving-mission.md)). That makes it a good instrument for photonuclear measurement, including measurement on isomers, and a negligible thruster (§5.1).
+**The verdict is on the nuclear endpoint, not on the laser work.** It is the same distinction [03-feasibility](03-feasibility.md) draws for helium-3 production. The verdict does not bear on the coherently combined array, its learned alignment control or the proposed gamma source. An inverse Compton source would have the property this idea wanted: its emission falls naturally into a cone of half-angle about 1/γ, 0.48 mrad at threshold ([14-surviving-mission](14-surviving-mission.md)). That would suit photonuclear measurement, including measurement on isomers, and make a negligible thruster (§5.1).
 
 ---
 

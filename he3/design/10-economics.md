@@ -13,7 +13,7 @@ The planned proof of concept is limited to stage 0. It calls for building the si
 | Stage | Hardware | Personnel | Other | **Total** | Status of the estimate |
 |---|---|---|---|---|---|
 | **0** Simulation, training and bill of materials | $0 | folded into the reference stage 1 estimate | $0 | **staff time only** | Concept note, retained. Open-source tooling throughout |
-| **1** Reference proof-of-concept bench, 10 beams | $16.7k | $150k (1 FTE × 6 mo) | $3k misc | **~$170k** | **Corrected.** Concept note said ~$12k; its rows sum to $12,200 and omit fine phase actuation. Itemised estimate in [08-proof-of-concept](08-proof-of-concept.md) §5 |
+| **1** Reference proof-of-concept bench, 10 beams | $16.7k (ten-source allowance; about $16.9k split-seed) | $150k (1 FTE × 6 mo) | $3k misc | **~$170k** | **Corrected.** Concept note said ~$12k; its rows sum to $12,200 and omit fine phase actuation. Itemised estimate in [08-proof-of-concept](08-proof-of-concept.md) §5 |
 | **2** 20-beam prototype | $25k | $300k (2 FTE × 6 mo) | - | **~$325k** | Concept note, retained |
 | **3** 100 beams + wakefield stage, hosted | $7-14M | $6-12M | hosted fit-out $2-5M, licensing $2-6M, cryogenic target $1-3M, diagnostics $1-3M | **$19-43M** | Reconciled to [09-roadmap](09-roadmap.md); excludes the conventional linac fallback |
 | **3** 100 beams + wakefield stage, standalone | $7-14M | $6-12M | new facility $10-30M, licensing $2-6M, cryogenic target $1-3M, diagnostics $1-3M | **$27-68M** | Reconciled to [09-roadmap](09-roadmap.md); excludes the conventional linac fallback |
@@ -26,7 +26,7 @@ The planned proof of concept is limited to stage 0. It calls for building the si
 The concept note's $3.075M for the 100-beam stage broke down as $1.9M of optics and integration, $500k for a "Compton backscatter converter", and $675k of personnel. The optics figure is the right order. The other two are not.
 
 - **The converter is a GeV-class particle accelerator.** Reaching the approximately 20.635 MeV stationary-target photon threshold by inverse Compton scattering off 1.03 µm light requires an electron beam at about **1.06 GeV**, and about 1.21 GeV for the 26-28 MeV measurement region ([00-summary](00-summary.md), [05-gamma-source](05-gamma-source.md)). The 20.578 MeV figure is the neutron separation energy before recoil. A wakefield stage is a proposed accelerator concept, not a demonstrated cost reduction for this system.
-- **Nothing was costed for the facility.** A GeV electron beam, a photon field above 20 MeV and the photoneutrons that come with it need a shielded vault, interlocks, area monitoring, a beam dump, a radiation protection programme and a licence. The 12-24 months allowed for licensing before construction are an unverified planning assumption. The wakefield approach does not reduce any of these. This is the term that dominates, and it is the reason [09-roadmap](09-roadmap.md) puts a decision gate in front of stage 3 rather than a milestone.
+- **Nothing was costed for the facility.** A GeV electron beam, a photon field above 20 MeV and the photoneutrons that come with it need a shielded vault, interlocks, area monitoring, a beam dump, a radiation protection programme and a licence. The 12-24 months allowed for licensing before construction are an unverified planning assumption. The wakefield approach does not reduce any of these. Its share of the capital has not been established by a quotation, and it is one reason [09-roadmap](09-roadmap.md) puts a decision gate in front of stage 3 rather than a milestone.
 - **Three FTE for 18 months does not staff a facility.** Health physics, accelerator operations and cryogenics are additional to the optical and software team, and they are continuing costs, not build costs.
 
 **The stage 3 and stage 4 totals are planning ranges, not cost floors.** They use a $4-8M array allowance for the originating reference case of 100-500 channels at 0.10 J each. [04-laser-array](04-laser-array.md) §2.4 rejects that as a fibre architecture - 0.10 J in 100 fs is roughly 100× beyond fibre chirped-pulse amplification, with the B-integral and facet-damage limits landing near a ~0.6 mJ ceiling independently - and recommends about **10,000-50,000 channels at ~1 mJ** instead, at the same 1-5 kW total average power. **Nothing in the helium-3 verdict moves**, because that rests on average power and average power is identical in both cases. The capital allowance for that recommended architecture is not established by these estimates. [00-summary](00-summary.md) §3 records the decision to retain the reference case for budget comparisons. Stage 3 totals include the array, wakefield stage, facility scope, licensing, target, diagnostics and personnel; they exclude the conventional linac fallback and any alternative accelerator. The standalone row replaces the hosted fit-out with a new facility allowance. These categories are additive planning allowances, not overlapping quotes.
@@ -106,7 +106,7 @@ The ceiling calculation in [section 2.3](#23-the-annualised-cost) already sets t
 - At an assumed 1% laser-to-gamma efficiency and perfect absorption, 381 MW of absorbed gamma power requires about **38 GW** of average laser output. Applying an illustrative fibre laser cost of $50 per watt of optical output gives roughly **$2 trillion** for the lasers alone, before the accelerator, facility or electricity costs.
 - At the *canonical conditional* efficiencies (10⁻⁴ conversion, 2.83 × 10⁻³ absorption), 381 MW absorbed requires 381 × 10⁶ / (10⁻⁴ × 2.83 × 10⁻³) = **1.35 × 10¹⁵ W**, or about 1,350 TW of average laser power under these assumptions. No global-generation comparison is made here.
 
-That is a thermodynamic statement, not a technological one. There is no manufacturing curve, no supply chain maturation and no clever optical architecture that closes a gap of that shape. The comparison in [section 3](#3-the-comparison-the-lithium-6-route) is not "a better version of the same idea"; it is a different physical mechanism with an entirely different energy budget.
+Two statements need separating. At a fixed 5 kW, energy conservation alone caps output at 0.240 g/yr, a factor of 7.6 × 10⁴ short of 50 g/day, whatever the technology. The 38 GW and 1,350 TW figures are conditional: they are the power needed under the efficiencies assumed for each, not thermodynamic results. The comparison in [section 3](#3-the-comparison-the-lithium-6-route) is not "a better version of the same idea"; it is a different physical mechanism with an entirely different energy budget.
 
 ### 2.6 Two commercial targets from the concept note, withdrawn
 
@@ -131,7 +131,7 @@ In a 100 MW(th) VHTR of the kind specified in [`../../vhtr/design/00-summary.md`
 Two features of that number are easy to miss:
 
 - **It is a steady-state figure.** Tritium decays to helium-3 with a 12.32-year half-life, so the yield equals the tritium production rate only once the held inventory has saturated. Inventory at steady state is N = P/λ with λ = ln2 / 12.32 yr = 0.0563/yr, giving **213 g of tritium** at 1% capture and **1,067 g** at 5%. Reaching half the steady-state yield takes one half-life, about 12 years; reaching 90% takes about 41 years. **The lithium route has a decade-scale ramp**, which is a working-capital problem rather than a physics one, and it is a real cost that belongs in any honest comparison.
-- **That inventory is the licensing driver.** At 9.6 kCi per gram, 213 g of tritium is roughly 2 MCi and 1,067 g is roughly 10 MCi. This is a substantial licensed inventory and it, not the reactor, is what makes the route a regulatory undertaking.
+- **That inventory bears on licensing.** At 9.6 kCi per gram, 213 g of tritium is roughly 2 MCi and 1,067 g is roughly 10 MCi. This is a substantial inventory to license. No licensing assessment has been made, so whether the inventory or the reactor dominates the regulatory work is not established.
 
 ### 3.2 The economic structure, which is the actual point
 
@@ -145,8 +145,8 @@ Two features of that number are easy to miss:
 | Marginal annual cost of the isotope | $6-28M/yr | order $10-15M/yr for a single unit |
 | Modelled cost per gram | $25-118M at the idealised ceiling; ~10¹⁴ at the canonical conditional output | order $10⁵-10⁶ for one unit and order $10⁵ for a fleet under placeholder costs |
 | Ratio to the historical 2011 commercial-price reference | thousands-fold at the idealised ceiling; no current price comparison | not established; modelled costs and historical allocations are not current market data |
-| Improves with scale? | no, the gap is thermodynamic | yes, the extraction plant is largely a fixed cost |
-| Maturity | concept | established physics, engineering problem |
+| Improves with scale? | output rises with array power, but 50 g/day needs at least 381 MW absorbed | yes in the scenario, which assumes a largely fixed extraction plant |
+| Maturity | concept | reaction established; reactor modification and capture yield unvalidated |
 
 **The electricity line is a revenue scenario, not a measured sale.** It assumes 47 MW(e), a 90% capacity factor and $50/MWh from [11-alternative-routes](11-alternative-routes.md) §2.7. The [VHTR first-of-a-kind (FOAK) 850 °C scenario](../../vhtr/design/12-economics.md#lcoe-breakdown) gives a modelled levelised cost of electricity of $87.59/MWh at an 8% discount rate. Whether the assumed sale price or generation applies to a modified plant has not been established.
 
@@ -234,7 +234,7 @@ The alignment controller is the highest-confidence asset in the programme, and i
 ### 5.1 Why the confidence is high
 
 - The planned simulator would generate synthetic data for training the phase-prediction network. The bill of materials for the reference bench still needs finalising. The controller itself is software, with no manufacturing cost, supply chain or unit economics.
-- The reference bench demonstration is estimated at **$16,700 of hardware and one FTE for six months** ([08-proof-of-concept](08-proof-of-concept.md) §5).
+- The reference bench demonstration is estimated at **$16,700 of hardware on the original ten-source allowance** (about $16,900 with one seed split ten ways) and **one FTE for six months** ([08-proof-of-concept](08-proof-of-concept.md) §5).
 - The applications exist and are funded today, independently of this programme.
 - Success is unambiguous and measurable: the criteria in [09-roadmap](09-roadmap.md) are numeric.
 
@@ -278,7 +278,7 @@ Which uncertainties actually move which conclusion. The striking feature of this
 
 ### The standing caveat
 
-**Every figure in this section is an estimate awaiting proper costing.** The stage 0 to 2 numbers are solid in the sense that they are ordinary laboratory procurement and salary, and they came from the originating concept note where they were realistic. The stage 3 and stage 4 numbers are ranges constructed to span plausible siting and technology outcomes, not quotes, and the accelerator and facility terms dominate them. The marginal cost of the lithium route in [section 3.3](#33-the-marginal-cost-worked) is an indicative structure with placeholder values for the extraction plant and the target assemblies. Nothing here has been costed by a supplier, and none of the efficiencies has been measured.
+**Every figure in this section is an estimate awaiting proper costing.** The stage 0 to 2 numbers are solid in the sense that they are ordinary laboratory procurement and salary, and they came from the originating concept note where they were realistic. The stage 3 and stage 4 numbers are ranges constructed to span plausible siting and technology outcomes, not quotes, and they do not establish which term is the largest. The marginal cost of the lithium route in [section 3.3](#33-the-marginal-cost-worked) is an indicative structure with placeholder values for the extraction plant and the target assemblies. Nothing here has been costed by a supplier, and none of the efficiencies has been measured.
 
 What that caveat does *not* touch is the central verdict. The helium-3 conclusion rests on the reaction threshold, the cross-section and the energy per reaction, which are nuclear data, and on arithmetic that anyone can repeat from [00-summary](00-summary.md). Better costing would move the numbers in [section 2.3](#23-the-annualised-cost) by a factor of a few. It would not move a factor of 10¹⁰.
 
@@ -296,10 +296,10 @@ What that caveat does *not* touch is the central verdict. The helium-3 conclusio
 | Historical price comparison | **~$7,400/g** implied by a $1,000/L 2011 commercial allocation price reported by GAO; not a current price |
 | Cost per gram by the lithium-6 route, single unit | **~$210k to $1.0M**, capture-dependent |
 | Cost per gram by the lithium-6 route, ten-unit fleet | **~$84k to $420k** |
-| Highest-confidence asset | the alignment controller, with reference bench hardware estimated at $16,700 |
+| Highest-confidence asset | the alignment controller, with bench hardware estimated at $16,700 on the original ten-source allowance, about $16,900 with one seed split ten ways |
 | Honest commercial framing | a gamma-source instrument, sold as beam time and systems |
 
-The programme's economics invert the concept note's. In the note, the cheap early stages were a means to the expensive productive one. In fact **the cheap early stages are where nearly all the realisable value sits**, the expensive stage buys a scientific instrument rather than a product, and the production mission belongs to a different technology entirely. That is a better programme than the one originally described. The reference stage 1 bench would cost about a five-hundredth of stage 4 and could test the central control claim in hardware.
+The programme's economics invert the concept note's. In the note, the cheap early stages were a means to the expensive productive one. In fact **the cheap early stages are where nearly all the realisable value sits**, the expensive stage buys a scientific instrument rather than a product, and the production mission is closed, with the lithium-6 figures kept as a conditional comparison. That is a better programme than the one originally described. The reference stage 1 bench would cost about a five-hundredth of stage 4 and could test the central control claim in hardware.
 
 ---
 
@@ -309,7 +309,7 @@ The programme's economics invert the concept note's. In the note, the cheap earl
 - **Hosted or standalone for stage 3?** The planning ranges are $19-43M hosted and $27-68M standalone. Site-specific scopes and quotes are required; the current arithmetic does not support a factor-of-four difference or a month-one answer.
 - **Is there an agency buyer with a fleet requirement for NRF assay?** This is condition 4 in [section 4.3](#43-what-would-have-to-be-true-for-it-to-pay-back) and it is the only thing that turns the gamma source from infrastructure into a business. Nobody has asked.
 - **What does a tritium extraction plant for a 100 MW(th) VHTR actually cost?** The $20-60M in [section 3](#3-the-comparison-the-lithium-6-route) is a placeholder, and it is the dominant term in the lithium route's marginal cost.
-- **What is the reactivity penalty of a 1-5% lithium-6 capture fraction in the VHTR core**, expressed as lost generation? The 1-4% used in [section 3.3](#33-the-marginal-cost-worked) is an assumption, and it needs a neutronics calculation against the actual core design. It is now the smallest line in the marginal-cost table (~$0.5M/yr against ~$18.5M/yr of electricity), so it is unlikely to change the cost per gram; what it decides is whether the 5% capture case is available at all, and section 11 already says it is not.
+- **What is the reactivity penalty of a 1-5% lithium-6 capture fraction in the VHTR core**, expressed as lost generation? The 1-4% used in [section 3.3](#33-the-marginal-cost-worked) is an assumption, and it needs a neutronics calculation against the actual core design. It is now the smallest line in the marginal-cost table (~$0.5M/yr against ~$18.5M/yr of electricity), so it is unlikely to change the cost per gram; what it decides is whether the 5% capture case is available at all, and section 11 leaves that open until a neutron balance exists.
 - **Is tritium sale relevant to the scenario?** A historical ~$30,000/g allowance appears in the underlying model but lacks a dated quotation, seller and transaction basis; no sale revenue is included.
 - **What is the current helium-3 market by segment?** The sources used here do not establish present global consumption or demand for neutron detection, cryogenics or research.
 - **Would an open-source release of the controller foreclose the licensing route?** The recommendation in [section 5.3](#53-how-the-value-would-be-captured) assumes licence income is not worth protecting. That assumption should be tested before the controller code is published, because it is not reversible.

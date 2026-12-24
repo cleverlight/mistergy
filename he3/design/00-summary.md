@@ -10,7 +10,7 @@ Companion to the VHTR set's [`../../vhtr/design/00-summary.md`](../../vhtr/desig
 
 **It is a gamma-ray source and photonuclear instrument programme, built on a coherently combined laser array whose alignment is maintained by a learned controller.**
 
-It did not start that way. It began as a scheme to produce helium-3 by photodisintegrating helium-4, and that mission has been assessed, reassigned and then closed outright on 2026-09-11: the energy balance does not close, by a margin that is thermodynamic rather than technological. [03-feasibility](03-feasibility.md) carries the argument and [11-alternative-routes](11-alternative-routes.md) carries the route that would work, which is now a recorded finding rather than work this programme takes on. The production claim is the thing that failed; the array, the control problem and the gamma source it can drive are what the programme is now for, and none of them are weakened by the failure.
+It did not start that way. It began as a scheme to produce helium-3 by photodisintegrating helium-4, and that mission has been assessed, reassigned and then closed outright on 2026-09-11. At the array's power the energy balance does not close: even with every efficiency at its physical maximum, 5 kW leaves a factor of 7.6 × 10⁴. [03-feasibility](03-feasibility.md) carries the argument and [11-alternative-routes](11-alternative-routes.md) carries the lithium-6 scenario, which is now a recorded finding rather than work this programme takes on. The production claim is the thing that failed; the array, the control problem and the gamma source it can drive are what the programme is now for, and none of them are weakened by the failure.
 
 Ranked by confidence that the work is worth doing:
 
@@ -52,7 +52,7 @@ Ranked by confidence that the work is worth doing:
 | Pulse duration | 100 fs | 100 fs |
 | Array pulse energy | 10 J (100 ch) / 50 J (500 ch) | 10 J (10,000 ch) / 50 J (50,000 ch) |
 | Peak power | 100 TW / 500 TW | 100 TW / 500 TW |
-| Fibre feasibility | **Beyond per-channel limits** | Per-channel pulse energy is in the range assessed for fibre. Array arrangement and alignment remain unverified |
+| Fibre feasibility | **Above the estimated per-channel limit** | Per-channel pulse energy is in the range assessed for fibre. Array arrangement and alignment remain unverified |
 
 The recommended range is the channel count [04](04-laser-array.md) §2.3 already gives for the two array energies. At the nominal ~1 mJ per channel and 100 Hz, 10,000 channels supply 1 kW, not 5 kW:
 
@@ -63,7 +63,7 @@ The recommended range is the channel count [04](04-laser-array.md) §2.3 already
   50 J × 100 Hz = 5,000 W
 ```
 
-**Why the reference case fails.** 0.10 J in 100 fs per element is roughly 100× more pulse energy than fibre chirped-pulse amplification delivers. Section 04 works the B-integral and facet-damage limits independently and both land near a ~0.6 mJ ceiling, so the mJ scale is a physical bound rather than an effort problem. Both cases have the same total average power and give the same feasibility figures. Channel count dominates capital cost, and the alignment problem gets harder at 10⁴ independent phases, which makes the control work more valuable.
+**Why the reference case fails.** 0.10 J in 100 fs per element is roughly 100× more pulse energy than fibre chirped-pulse amplification delivers. Section 04 works the B-integral and facet-damage limits independently and both land near ~0.6 mJ. That is a design estimate, not a demonstrated physical ceiling. Both cases have the same total average power and give the same feasibility figures. Channel count is expected to be a major capital driver, though neither case is priced, and the alignment problem gets harder at 10⁴ independent phases, which makes the control work more valuable.
 
 Section 04 also records that the obvious escape - lengthening the compressed pulse - does not work: the amplifier sees the stretched nanosecond pulse, so it relieves only the compressor, and it hurts the wakefield stage by forcing lower plasma density and higher matched power.
 
@@ -164,11 +164,11 @@ Reaching 20-27 MeV photons from a 1.03 µm laser by inverse Compton scattering n
 
 These are idealised two-body estimates. The stationary-target threshold includes nuclear recoil; the separate inverse-Compton recoil correction raises the required electron energy by about 1% near the top of the band. **The reference envelope is about 1.06-1.21 GeV ideal, and 1.25 GeV is a preliminary accelerator design allowance**, not a validated specification. The recommended 25-27 MeV operating band is about 1.16-1.21 GeV before the inverse-Compton recoil correction.
 
-The originating architecture diagram showed the infrared-to-gamma step as a single block labelled "Compton backscatter converter", as though it were an optical component. It is a GeV-class particle accelerator, and it dominates the cost, footprint and complexity of the whole system.
+The originating architecture diagram showed the infrared-to-gamma step as a single block labelled "Compton backscatter converter", as though it were an optical component. It is a GeV-class particle accelerator, with its own beam transport, shielding and beam dump. Its share of the system's cost and footprint has not been established.
 
-**This is also where the programme's strongest idea lives.** The array's 100-500 TW peak power is squarely in laser-wakefield-acceleration territory, and a laser-wakefield stage can reach 1 GeV in centimetres rather than the tens of metres a conventional linac needs. That makes the coherently combined fibre array not an incidental power source but the correct driver, which is precisely the rationale of the ICAN and XCAN programmes.
+**This is also where the programme's strongest idea lives.** The array's 100-500 TW peak power is squarely in laser-wakefield-acceleration territory, and a laser-wakefield stage can reach 1 GeV in centimetres rather than the tens of metres a conventional linac needs. That makes the coherently combined fibre array a candidate driver rather than an incidental power source, which is the rationale of the ICAN and XCAN programmes. Whether this array can supply the beam conditions remains unverified.
 
-## 8. Comparison: the route that actually works
+## 8. Comparison with the lithium-6 scenario
 
 All laser figures below are the **5 kW** case, for consistency.
 
@@ -191,7 +191,7 @@ One set of figures, so sections 10 and 11 cannot tell different stories.
 |---|---|---|
 | Historical US He-3 allocation price | $1,000/L in 2011 for commercial and nonfederal customers | [GAO, table 3](https://www.gao.gov/assets/gao-11-472.pdf#page=19). About $7,400/g at the [assumed gas conditions](10-economics.md). Current price unknown. |
 | Electricity sale scenario | $50/MWh, 47 MW(e), 90% capacity factor | Revenue illustration in [section 11](11-alternative-routes.md), independent of the VHTR cost cases |
-| Reference proof-of-concept bench | **$16,700** hardware | The estimate in [section 08](08-proof-of-concept.md) includes the piezo stage. The bill of materials remains open and the study excludes hardware purchases. |
+| Reference proof-of-concept bench | **$16,700** hardware on the original ten-source allowance; about $16,900 with one seed split ten ways | The estimate in [section 08](08-proof-of-concept.md) includes the piezo stage. The bill of materials remains open and the study excludes hardware purchases. |
 | Stage 3 facility | $19-43M hosted, $27-68M standalone | [Section 09](09-roadmap.md) includes personnel and the wakefield stage. The conventional accelerator alternative is excluded. |
 | Lunar regolith grade assumption | 4-10 ppb by mass | **100-250 t of regolith per gram** at full recovery |
 
@@ -207,9 +207,11 @@ Phase and delay are **separate quantities with separate bars**, and the sensor t
 |---|---|---|
 | **Full-system combining requirement** | **λ/20 RMS** (51.5 nm at 1.03 µm), target λ/40 | the 100-500 or 10⁴ channel array; gives 0.91 combining efficiency |
 | **Reference bench acceptance** | **< 1 rad RMS, target π/4 rad (λ/8)** | the 5-10 beam bench in [08](08-proof-of-concept.md) |
-| **Per-edge sensing requirement** | **0.222 rad RMS (λ/28)** | each pairwise interferogram in the two-tier sensing graph of [07](07-ai-control.md) §9.4 |
+| **Per-edge sensing requirement, two-edge idealisation** | **0.222 rad RMS (λ/28)** | one top-tier edge and one local edge, [07](07-ai-control.md) §9.4; not established for the built two-tier graph |
 
-The third bar is derived from the first, not independent of it. Measurement errors accumulate as √d along a sensing graph of depth d, so the topology sets how good each individual measurement has to be: a depth-2 hierarchy needs λ/28 per edge, a single-reference star needs λ/20, and a chain of 500 would need λ/447, which is why [07](07-ai-control.md) §9.4 disqualifies chaining outright.
+The third bar is derived from the first, not independent of it. Measurement errors accumulate as √d along a sensing graph of depth d, so the topology sets how good each individual measurement has to be: an idealised two-edge path needs λ/28 per edge, a single-reference star needs λ/20, and a chain of 500 would need λ/447, which is why [07](07-ai-control.md) §9.4 disqualifies chaining outright.
+
+**The two-edge idealisation is shallower than the recommended graph.** With nearest-neighbour links inside each cluster, even the most favourable tree of 26 routed edges leaves 299 of the 500 sites three hops from the reference, and no tree gives a smaller maximum. On a single path the same √d rule then gives 0.181 rad per edge. A phase estimator that weighs the redundant edges could relax this, and none has been chosen or analysed, so neither figure is an established requirement for the built graph. The photon, pick-off, read-noise and advantage figures below that start from 0.222 rad, or from its 20.3-photon count, are conditional on the two-edge idealisation.
 
 **The sensing topology and its photon budget**, from [07](07-ai-control.md) §9. These are the figures the per-edge bar above depends on, so they belong here rather than only in the section.
 
@@ -225,7 +227,7 @@ The third bar is derived from the first, not independent of it. Measurement erro
 | Candidate sensor full-frame rate | **93 frames/s** at 14 bits | §9.7; pinned v6 brochure below |
 | Candidate sensor minimum full well | **38,000 electrons** | §9.7; pinned v6 brochure below |
 | Advantage over a global metric at N = 500 | **1.5 x 10⁶** | §9.1 |
-| Recommended topology | **14 clusters of 19 and 13 of 18, graph depth 2**, 1,121 edges instrumented | §9.4, §9.6 |
+| Recommended topology | **14 clusters of 19 and 13 of 18, at least three hops deep**, 1,121 edges instrumented | §9.4, §9.6 |
 | Routed top-tier edges carrying non-common-path error | **26** | §9.6 |
 | All-neighbour edges on the compact 500-site aperture | **1,422** (923 closure loops) | §9.5 |
 
@@ -244,7 +246,7 @@ Two delay requirements, both of order **10 fs RMS**, both equal to **3 µm of op
 
 **Group delay is not a looser version of the piston bar.** It is 60× looser in absolute path terms, and that comparison misleads: piston is the carrier phase modulo 2π, group delay is the absolute envelope arrival time. A channel can be perfectly piston-locked and still be 500 fs late.
 
-The companion figure to both is the **68.0 µm synthetic wavelength** of the pulse spectrum's two edges, which is the unambiguous range of the dispersed pairwise read proposed in [07](07-ai-control.md) §9.7. It exceeds the 30 µm envelope length, so it covers the fringe-order ambiguity. It is a proposal rather than a specification, and it does **not** substitute for the 10 fs RMS requirement: it says which fringe order you are in, not that the envelopes have been brought together.
+The companion figure to both is the **68.0 µm synthetic wavelength** of the pulse spectrum's two edges, which is the unambiguous range of the dispersed pairwise read proposed in [07](07-ai-control.md) §9.7. It exceeds the 30 µm envelope length, so it covers the fringe-order ambiguity while the envelopes overlap. It is a proposal rather than a specification, and it does **not** substitute for the 10 fs RMS requirement: it says which fringe order you are in, not that the envelopes have been brought together.
 
 ## 11. Key decisions made
 
@@ -272,9 +274,9 @@ From [12-intensity-limits](12-intensity-limits.md). These are the figures that s
 
 | Benchmark | Value |
 |---|---|
-| World intensity record (CoReLS, 2021) | (1.1 ± 0.2) x 10²³ W/cm², f/1.1, 1.1 µm FWHM, **at 0.1 Hz** |
+| Reported focused intensity (CoReLS, 2021) | (1.1 ± 0.2) x 10²³ W/cm², f/1.1, 1.1 µm FWHM, **at 0.1 Hz** |
 | Schwinger intensity (single plane wave) | 2.32 x 10²⁹ W/cm² |
-| Record as a fraction of Schwinger | 4.7 x 10⁻⁷ |
+| That result as a fraction of Schwinger | 4.7 x 10⁻⁷ |
 
 **Illustrative array configuration.** 100 x TRUMPF Dira 1000-1 at 500 mJ and 1 kHz, tiled aperture, f/1, combining efficiency 0.6. This is [04-laser-array](04-laser-array.md) route (b) quantified. A system-level design, integration and performance have not been demonstrated.
 
@@ -284,7 +286,7 @@ From [12-intensity-limits](12-intensity-limits.md). These are the figures that s
 | **Focused intensity** | **3.7 x 10²¹ W/cm²** |
 | Array average power | 50 kW |
 | Array aperture | 36 to 53 cm, focused by an OAP of the same diameter |
-| Against the 2021 record | **30x lower intensity, 10⁴x higher shot rate** |
+| Against the 2021 reported result | **30x lower intensity, 10⁴x higher shot rate** |
 
 **Temperature at the focus.** The table uses a₀ = 0.854 sqrt(I λ² / 10¹⁸) and the more conservative of the two forms in [12](12-intensity-limits.md) §5, T_pond = m_e c² [sqrt(1 + a₀²/2) - 1].
 
@@ -346,15 +348,16 @@ Correcting it is optically free, being a longer focal length, and costs about 30
 
 **Expressed as a current the array is a sub-milliamp proton source**, 83 µA at 5 kW and 833 µA at 50 kW, against 61.7 kA at 3 MeV needed for 50 g/day. A 1 mA radio-frequency quadrupole reaches 2.96 x 10⁻⁴ g/yr and so outproduces the 50 kW array. The route costs 10 GeV of beam energy per helium-3 atom whatever supplies the protons, which is why the source choice moves the instrument and not the verdict.
 
-**Array electrical supply.** The pulsed-power question is decided by pulse period divided by upper-state lifetime (Yb:YAG, 0.95 ms). At 1 kHz that ratio is 1.05, so CW diode pumping is near-optimal and the mains load is smooth.
+**Array electrical supply.** The pulsed-power question is decided by pulse period divided by upper-state lifetime (Yb:YAG, 0.95 ms). The thin-disk example (100 × Dira 1000-1) runs at 1 kHz, where that ratio is 1.05, so CW diode pumping is near-optimal and the mains load is smooth. The fibre reference case and route (a) run at 100 Hz, where the same screening lifetime gives 10.5, so they need pulsed pumping whose driver storage and mains draw are not designed. The facility and energy figures below belong to the thin-disk example only.
 
 | | Value |
 |---|---|
-| Ratio for the array at 1 kHz | 1.05, **no capacitor bank** |
+| Ratio for the thin-disk example at 1 kHz | 1.05, **no capacitor bank** |
+| Ratio for the fibre cases at 100 Hz | 10.5, pulsed pumping, not designed |
 | Ratio for NIF | 3.8 x 10⁶, ~400 MJ bank |
-| Wall-plug efficiency, thin-disk CPA | 10 to 16.5% |
-| **100-channel facility, heads plus chillers** | **387 to 650 kW**, 559 to 938 A at 400 V three-phase |
-| Optical energy stored per channel | ~1.7 J in the Yb:YAG upper level, refilled by ~1.7 kW of pump |
+| Wall-plug efficiency, thin-disk CPA example | 10 to 16.5% |
+| **100-channel thin-disk facility, heads plus chillers** | **387 to 650 kW**, 559 to 938 A at 400 V three-phase |
+| Optical energy stored per thin-disk channel | ~1.7 J in the Yb:YAG upper level, refilled by ~1.7 kW of pump |
 
 The binding requirement is power **quality**, not quantity: pump current ripple feeds directly into optical phase against a λ/20 = 51.5 nm budget.
 
@@ -386,7 +389,7 @@ Potential users include nuclear data programmes, university groups and safeguard
 
 ## 15. Kilogram-scale closure
 
-The figures that close the production question at fusion-fuel scale, from [15-kilogram-scale-closure](15-kilogram-scale-closure.md). Section 8 compares the routes with each other; this compares the best of them with what a customer actually needs.
+The figures behind the assessment at fusion-fuel scale, from [15-kilogram-scale-closure](15-kilogram-scale-closure.md). Section 8 compares the routes with each other; this compares the cases assessed there with what a customer actually needs.
 
 | Quantity | Canonical value | Note |
 |---|---|---|
@@ -442,7 +445,7 @@ The figures that close the hafnium-178m2 rocket, a considered idea recorded as d
 | 12 | [Intensity Limits](12-intensity-limits.md) | What superposition buys, the focusing ceiling, the commercial laser survey, the temperature question |
 | 13 | [Neutron-Free Routes](13-neutron-free-routes.md) | Why the current route cannot be clean, the Li-7 window, and the proton route that needs no accelerator |
 | 14 | [The Surviving Mission](14-surviving-mission.md) | What the gamma source is for, why inverse Compton, the applications and the market |
-| 15 | [Kilogram-Scale Closure](15-kilogram-scale-closure.md) | The 3-30 kg/yr mission, the four origins of a helium-3 nucleus, and why none of them reaches it |
+| 15 | [Kilogram-Scale Closure](15-kilogram-scale-closure.md) | The 3-30 kg/yr mission, the four origins of a helium-3 nucleus, and why none is shown to reach it |
 | 16 | [Hafnium Isomer Propulsion](16-hafnium-isomer-propulsion.md) | A considered idea, disproved: why a laser-triggered hafnium-178m2 gamma rocket fails three times over |
 | - | [References](../references.md) | Nuclear data, coherent combining, wakefield sources |
 

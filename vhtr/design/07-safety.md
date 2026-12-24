@@ -50,7 +50,7 @@ The proposed heat path uses conduction, radiation and natural convection. Its ca
   RISER DUCTS → ATMOSPHERE
 ```
 
-In the proposed circuit, ambient air enters through louvres at grade, warms as it rises between the reactor vessel and the cavity liner, and leaves through riser ducts at roof level. The design relies on natural draught. The need for dampers and isolation remains open (see [§11](11-siting.md#rccs-air-circuit)).
+In the proposed circuit, ambient air enters through louvres in the building walls at grade, warms as it rises between the reactor vessel and the cavity liner, and leaves through riser ducts at roof level. The design relies on natural draught. The need for dampers and isolation remains open (see [§11](11-siting.md#rccs-air-circuit)).
 
 ### Chimney Height and Siting
 

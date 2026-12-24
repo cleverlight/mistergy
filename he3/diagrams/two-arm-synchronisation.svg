@@ -32,7 +32,7 @@
   <rect width="1600" height="1060" fill="#FBFAF7"/>
 
   <text class="title" x="40" y="52">He-3 Programme - Two-Arm Split and Synchronisation</text>
-  <text class="subtitle" x="40" y="74">One pulse train becomes two arms that must meet again inside ten femtoseconds. This is a constraint that reads as a detail in prose.</text>
+  <text class="subtitle" x="40" y="74">One seed drives two channel groups whose pulses must meet inside ten femtoseconds. This is a constraint that reads as a detail in prose.</text>
   <text class="marker" x="1560" y="52" text-anchor="end">HE-3 PROGRAMME · SYSTEM SET · SHEET 2 OF 3</text>
   <line x1="40" y1="88" x2="1560" y2="88" stroke="#DBE4E9" stroke-width="1"/>
 
@@ -51,27 +51,32 @@
   <g>
     <rect x="40" y="196" width="740" height="410" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
     <rect x="40" y="196" width="740" height="22" rx="3" fill="#F2F6F8"/>
-    <text class="panelhdr" x="50" y="212">THE SPLIT, AS OPTICS</text>
+    <text class="panelhdr" x="50" y="212">THE SPLIT, BY CHANNEL GROUP</text>
     <text class="panelnote" x="770" y="212" text-anchor="end">05-gamma-source §5.4</text>
 
-    <rect x="66" y="286" width="110" height="60" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
-    <text class="callhdr" x="78" y="312">COMBINED</text>
-    <text class="callhdr" x="78" y="328">ARRAY</text>
-    <line x1="176" y1="316" x2="212" y2="316" stroke="#B3261E" stroke-width="3" marker-end="url(#arrIR2)"/>
+    <rect x="60" y="284" width="130" height="64" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
+    <text class="callhdr" x="70" y="310">ONE SEED</text>
+    <text class="callbody" x="70" y="330">no beamsplitter</text>
 
-    <polygon points="222,300 250,316 222,332" fill="#FFFFFF" stroke="#12242E" stroke-width="1.4"/>
-    <text class="callbody" x="206" y="356">splitter</text>
+    <path d="M190,304 L212,304 L212,250 L232,250" fill="none" stroke="#B3261E" stroke-width="3" marker-end="url(#arrIR2)"/>
+    <path d="M190,328 L212,328 L212,470 L232,470" fill="none" stroke="#B3261E" stroke-width="2" marker-end="url(#arrIR2)"/>
 
-    <path d="M240,308 L300,308 L300,250 L420,250" fill="none" stroke="#B3261E" stroke-width="3" marker-end="url(#arrIR2)"/>
-    <text class="callbody" x="306" y="242">DRIVE ARM</text>
-    <path d="M240,326 L300,326 L300,470 L620,470 L620,392" fill="none" stroke="#B3261E" stroke-width="2" marker-end="url(#arrIR2)"/>
-    <text class="callbody" x="306" y="462">SCATTERING ARM</text>
+    <rect x="234" y="224" width="150" height="52" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
+    <text class="callhdr" x="244" y="246">DRIVE ARM</text>
+    <text class="callbody" x="244" y="264">channel group, ~80%</text>
+
+    <rect x="234" y="444" width="150" height="52" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
+    <text class="callhdr" x="244" y="466">SCATTERING ARM</text>
+    <text class="callbody" x="244" y="484">channel group, ~20%</text>
+
+    <path d="M384,250 L420,250" fill="none" stroke="#B3261E" stroke-width="3" marker-end="url(#arrIR2)"/>
+    <path d="M384,470 L620,470 L620,392" fill="none" stroke="#B3261E" stroke-width="2" marker-end="url(#arrIR2)"/>
 
     <rect x="424" y="216" width="180" height="70" rx="3" fill="#FFFFFF" stroke="#E8701A" stroke-width="2.2"/>
     <rect x="424" y="216" width="180" height="20" rx="3" fill="#FDEDE0"/>
     <text class="panelhdr" x="434" y="231" fill="#E8701A">WAKEFIELD STAGE</text>
     <text class="callbody" x="434" y="254">plasma, centimetres</text>
-    <text class="dvalue" x="434" y="272">out: 1.06-1.21 GeV e⁻</text>
+    <text class="dvalue" x="434" y="272">target: 1.06-1.21 GeV e⁻</text>
 
     <path d="M604,250 L640,250 L640,300" fill="none" stroke="#4B3F9E" stroke-width="3" marker-end="url(#arrE2)"/>
     <text class="callbody" x="648" y="268" fill="#4B3F9E">electron bunch</text>
@@ -83,8 +88,9 @@
     <line x1="646" y1="330" x2="700" y2="330" stroke="#2F6FD0" stroke-width="3" marker-end="url(#arrG2)"/>
     <text class="callbody" x="654" y="320" fill="#2F6FD0">γ</text>
 
-    <path d="M300,308 L300,326" fill="none" stroke="#C2410C" stroke-width="1.4" stroke-dasharray="4,3"/>
-    <text class="callbody" x="60" y="530" fill="#C2410C">The two arms leave together and must arrive together. Everything between them,</text>
+    <path d="M309,276 L309,444" fill="none" stroke="#C2410C" stroke-width="1.4" stroke-dasharray="4,3"/>
+    <text class="callbody" x="318" y="364" fill="#C2410C">timing link, ~10 fs RMS</text>
+    <text class="callbody" x="60" y="530" fill="#C2410C">The two arms share one seed and must arrive together. Everything between them,</text>
     <text class="callbody" x="60" y="546" fill="#C2410C">every mirror mount and every metre of air, is a term in the timing error budget.</text>
     <text class="callbody muted" x="60" y="574">The drive arm passes through the plasma stage and the scattering arm goes around it, so the two</text>
     <text class="callbody muted" x="60" y="590">path lengths are set by different physics and drift independently.</text>
@@ -153,10 +159,10 @@
     <text class="callbody" x="580" y="802">its own measurement.</text>
     <text class="callbody" x="580" y="834">07-ai-control §9.7 proposes a dispersed pairwise read with a</text>
     <text class="callbody" x="580" y="850">68.0 µm synthetic wavelength, which exceeds the 30 µm envelope</text>
-    <text class="callbody" x="580" y="866">length and so resolves the fringe order.</text>
+    <text class="callbody" x="580" y="866">length, so the order is clear while the envelopes overlap.</text>
     <text class="callbody muted" x="580" y="898">That is a proposal, not a specification. It says which fringe you are</text>
     <text class="callbody muted" x="580" y="914">in, not that the envelopes have been brought together.</text>
-    <text class="callbody muted" x="580" y="940">Photon-budget and fringe-visibility bounds are illustrative, with bench performance unverified.</text>
+    <text class="callbody muted" x="580" y="940">Photon bounds assume a two-edge idealisation (0.222 rad per edge); bench performance unverified.</text>
   </g>
 
   <g>
@@ -171,8 +177,8 @@
     <text class="callbody" x="1110" y="796">instrument is just quietly worth less than it was.</text>
     <line x1="1110" y1="820" x2="1540" y2="820" stroke="#DBE4E9" stroke-width="1"/>
     <text class="callhdr" x="1110" y="844">Same shape as the silent failure in 04-laser-array §6.2</text>
-    <text class="callbody" x="1110" y="866">A closure residual across a redundant sensing graph is the one</text>
-    <text class="callbody" x="1110" y="882">observable that separates a sensing fault from a real drift.</text>
+    <text class="callbody" x="1110" y="866">A closure residual can tell a sensing fault from a real drift,</text>
+    <text class="callbody" x="1110" y="882">but only on edges that lie on a loop of the sensing graph.</text>
     <text class="callbody muted" x="1110" y="912">Whatever holds the arms together needs the same property, and</text>
     <text class="callbody muted" x="1110" y="928">no section of this set has yet specified it.</text>
   </g>

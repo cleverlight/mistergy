@@ -4,7 +4,7 @@
 
 Hydrogen production is a **secondary capability**. The reactor and Brayton cycle are designed for electricity. The baseline diverts generator output to electrolysis when hydrogen demand exists and sends the full output to the grid otherwise. Precooler heat recovery is a separate option.
 
-**Why not sulfur–iodine (S–I) thermochemical cycle:** S–I requires delivering ~850 °C heat to a corrosive acid process plant via an intermediate heat exchanger. We eliminated the IHX precisely because it adds a high-temperature, high-complexity component. Adding it back in for hydrogen contradicts the design philosophy. S–I also operates at much lower technology readiness than SOEC. It is not pursued further here.
+**Why not the sulfur-iodine (S-I) thermochemical cycle:** S-I needs high-temperature process heat delivered to a corrosive acid process plant through an intermediate heat exchanger. We eliminated the IHX precisely because it adds a high-temperature, high-complexity component. Adding it back in for hydrogen contradicts the design philosophy. The alternatives have their own interfaces: electrolysis takes generator output, and any heat recovery needs a heat exchanger and process loop that are not yet designed. S-I is not pursued further here.
 
 ## High-Temperature Electrolysis (HTE)
 
@@ -64,7 +64,7 @@ These are upper-bound arithmetic scenarios using all net generation for electrol
 
 ## Technology Readiness
 
-SOEC technology is maturing rapidly. Key comparison:
+Neither option's readiness for this plant has been assessed. Key comparison:
 
 | Topic | SOEC concept | S-I concept |
 |---|---|---|

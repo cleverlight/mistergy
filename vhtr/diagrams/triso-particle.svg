@@ -38,7 +38,7 @@
   <circle cx="275" cy="188" r="2.5" fill="#9e9e9e"/>
   <text x="453" y="72" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#bf360c">UO₂ Kernel</text>
   <text x="453" y="88" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a">500 μm diameter</text>
-  <text x="453" y="103" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#78909c" font-style="italic">Retains most fission products in ceramic</text>
+  <text x="453" y="103" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#78909c" font-style="italic">May retain some fission products</text>
 
   <!-- Buffer -->
   <line x1="308" y1="172" x2="448" y2="135" stroke="#9e9e9e" stroke-width="1"/>
@@ -52,14 +52,14 @@
   <circle cx="322" cy="198" r="2.5" fill="#9e9e9e"/>
   <text x="453" y="188" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#607d8b">IPyC</text>
   <text x="453" y="204" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a">40 μm · Dense PyC</text>
-  <text x="453" y="219" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#78909c" font-style="italic">Gas-tight seal; structural support for SiC</text>
+  <text x="453" y="219" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#78909c" font-style="italic">Intended seal; structural support for SiC</text>
 
   <!-- SiC — emphasized -->
   <line x1="342" y1="220" x2="448" y2="250" stroke="#00695c" stroke-width="1.5"/>
   <circle cx="342" cy="220" r="3" fill="#00695c"/>
   <text x="453" y="248" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" fill="#00695c">SiC ★</text>
   <text x="453" y="265" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#57606a">35 μm · β-SiC (CVD)</text>
-  <text x="453" y="280" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#00695c" font-style="italic">Primary fission product pressure vessel</text>
+  <text x="453" y="280" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#00695c" font-style="italic">Intended primary fission-product barrier</text>
 
   <!-- OPyC -->
   <line x1="355" y1="280" x2="448" y2="310" stroke="#9e9e9e" stroke-width="1"/>

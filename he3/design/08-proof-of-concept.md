@@ -240,9 +240,9 @@ This is an unquoted planning budget inherited from the concept note, with the pi
 | Miscellaneous (cables, brackets, power supplies) | 1 | $500 | $500 |
 | **Piezo actuators (10 µm stack, one per channel)** | **10** | **$250** | **$2,500** |
 | **Piezo drive electronics (10-channel HV amplifier + DAC board)** | **1** | **$2,000** | **$2,000** |
-| | | **TOTAL** | **$16,700** |
+| | | **TOTAL, ten-source allowance** | **$16,700** |
 
-The concept note rounded its eight rows to "~$12,000"; they in fact sum to $12,200, and the piezo stage adds $4,500 for a revised total of **$16,700**. That leaves $3,300 of margin against the under-$20k success metric in section 7.
+The concept note rounded its eight rows to "~$12,000"; they in fact sum to $12,200, and the piezo stage adds $4,500 for a ten-source allowance of **$16,700**. That leaves $3,300 of margin against the under-$20k success metric in section 7; the split-seed estimate below, about $16,900, leaves about $3,100.
 
 Three notes on the lines that move; all prices below remain budget assumptions, not quotations:
 
@@ -296,7 +296,7 @@ The go/no-go set, preserved from the concept note with the two new hardware-driv
 | 1 | Autonomous alignment time | < 10 minutes for a 10-beam system, from a scrambled start | wall clock from loop start to sustained fringe contrast above target |
 | 2 | Coherence maintenance | > 30 minutes continuous, no manual input | contrast logged every second, no excursion below target for more than 5 s |
 | 3 | Robustness | recovers from induced disturbance (mirror nudge, thermal step) | time to re-acquire, over 10 repeats |
-| 4 | Cost | total hardware < $20,000 | $16,700 as budgeted, section 5 |
+| 4 | Cost | total hardware < $20,000 | $16,700 on the original ten-source allowance, about $16,900 with one seed split ten ways, section 5 |
 | 5 | Reproducibility | works 4 attempts out of 5 without retraining | cold start on five separate days |
 | 6 | Fringe contrast | > 0.7, target > 0.8 | (I_max - I_min) / (I_max + I_min) over the central lobe |
 | 7 | Phase stability | < 1 rad RMS, target < π/4 rad (λ/8) | residual from the network estimate, cross-checked by FFT phase extraction |
@@ -323,7 +323,7 @@ A proof of concept that cannot fail informatively is not one. Each of the follow
 | Holds for minutes then loses lock abruptly and repeatedly | piezo range exhaustion | log commanded piezo positions; a saw-tooth ending at a rail is diagnostic | thermal stabilisation or longer-travel stacks, section 4.3 |
 | Works at 5 beams, degrades sharply at 10 | **the scaling hypothesis is in trouble** | fit convergence iterations against N over the Phase 3 sweep; super-linear growth points at the single global reward | the fix is per-channel sensing, not a better network; see [07-ai-control](07-ai-control.md) section 8 |
 
-The last row is the informative failure and it is worth stating what it would and would not refute. A super-linear scaling result would **not** show that learned control cannot align a large array. It would show that a single scalar metric built from the whole array carries a 1/N share of the information about each channel, which is the quantitative argument in [07-ai-control](07-ai-control.md) section 8.2, and that the 100-channel system therefore needs per-channel sensing rather than a camera watching one combined pattern. [07-ai-control](07-ai-control.md) §9 develops that specification into pairwise pick-off sensing on a two-tier graph. The bench itself stays camera-only, which is the whole point of it. That is a specification for the next machine, extracted for $16,700 instead of discovered at $3,000,000. It is the most valuable thing this bench can produce short of outright success.
+The last row is the informative failure and it is worth stating what it would and would not refute. A super-linear scaling result would **not** show that learned control cannot align a large array. It would show that a single scalar metric built from the whole array carries a 1/N share of the information about each channel, which is the quantitative argument in [07-ai-control](07-ai-control.md) section 8.2, and that the 100-channel system therefore needs per-channel sensing rather than a camera watching one combined pattern. [07-ai-control](07-ai-control.md) §9 develops that specification into pairwise pick-off sensing on a two-tier graph. The bench itself stays camera-only, which is the whole point of it. That is a specification for the next machine, extracted for $16,700 on the ten-source allowance (about $16,900 with one seed split ten ways) instead of discovered at $3,000,000. It is the most valuable thing this bench can produce short of outright success.
 
 Conversely, a negative result here says nothing at all about [03-feasibility](03-feasibility.md), and a positive one does not rescue it. The two hypotheses are independent and should stay that way in every report written about this work.
 

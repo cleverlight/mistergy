@@ -6,17 +6,17 @@
 
 ## 1. The routes, side by side
 
-Every route to helium-3 is either a neutron route (make tritium, wait for it to decay), a fusion route (make helium-3 directly in a plasma), or an extraction route (find helium-3 that already exists and concentrate it). There is no fourth category, and the laser route is a very inefficient member of the first two hybridised.
+This section sorts routes by where the helium-3 nucleus comes from, using the four origins of [section 15](15-kilogram-scale-closure.md) §2: **A**, tritium decay; **B**, direct neutron removal from helium-4; **C**, direct production in another nuclear reaction; **D**, helium-3 that already exists. A route with two branches can carry two letters. The laser route is a very inefficient member of B, and its competing proton channel makes tritium, which belongs to A.
 
-| Route | Yield | Maturity | Capital character |
-|---|---|---|---|
-| **Laser photodisintegration** (this programme) | ≤ 0.240 g/yr at an unreachable 100% efficiency (5 kW array); **6.78 × 10⁻⁸ g/yr (68 ng/yr)** in the canonical conditional case | concept | moderate capital, no saleable product |
-| **Li-6(n,α)T in a 100 MW(th) VHTR** | **12 to 60 g/yr** in the model at 1 to 5% neutron capture | reaction established; reactor modification and capture yield unvalidated | assumes a plant built and paid for by electricity sales |
-| Dedicated tritium production reactor | potentially kg/yr; no current output estimate here | historical US production documented; present capacity not assessed | state-scale capability; cost and licensing not assessed |
-| Accelerator-driven spallation + Li blanket | ~14 g/yr from a 1.4 MW proton beam | proven components, never built for this | large capital, consumes ~5 MW rather than exporting any |
-| D-D fusion, He-3 branch | ~1 kg/yr from ~3.7 MW of fusion power | no net-energy reactor exists | circular: needs the thing the helium-3 was for |
-| Lunar regolith mining | 18 to 45 kg per km² stripped to 3 m | speculative | extreme logistics; a mining problem, not a physics one |
-| Separation from terrestrial helium | not quantified; depends on field-specific isotope abundance and recoverable flow | process and global supply not established here | requires isotope and process data |
+| Route | Origin | Yield | Maturity | Capital character |
+|---|---|---|---|---|
+| **Laser photodisintegration** (this programme) | B | ≤ 0.240 g/yr at an unreachable 100% efficiency (5 kW array); **6.78 × 10⁻⁸ g/yr (68 ng/yr)** in the canonical conditional case | concept | moderate capital, no saleable product |
+| **Li-6(n,α)T in a 100 MW(th) VHTR** | A | **12 to 60 g/yr** in the model at 1 to 5% neutron capture | reaction established; reactor modification and capture yield unvalidated | assumes a plant built and paid for by electricity sales |
+| Dedicated tritium production reactor | A | potentially kg/yr; no current output estimate here | historical US production documented; present capacity not assessed | state-scale capability; cost and licensing not assessed |
+| Accelerator-driven spallation + Li blanket | A | ~14 g/yr from a 1.4 MW proton beam | proven components, never built for this | large capital, consumes ~5 MW rather than exporting any |
+| D-D fusion, both branches | A, C | ~1 kg/yr from ~3.7 MW of fusion power, if the tritium is kept to decay | no net-energy reactor exists | circular: needs the thing the helium-3 was for |
+| Lunar regolith mining | D | 18 to 45 kg per km² stripped to 3 m | speculative | extreme logistics; a mining problem, not a physics one |
+| Separation from terrestrial helium | D | not quantified; depends on field-specific isotope abundance and recoverable flow | process and global supply not established here | requires isotope and process data |
 
 Historical US government supply has included helium-3 recovered from tritium produced for weapons programmes, as documented by [GAO](https://www.gao.gov/assets/gao-11-472.pdf). That history does not establish present global supply, annual consumption or source mix. The route comparison below is therefore not a current market inventory. The laser route's modelled output remains extremely small under its stated assumptions.
 
@@ -104,7 +104,7 @@ Of the 2.43 neutrons produced per fission, exactly 1.000 must go on to cause the
 | 1% | 0.0243 | up to 2,430 pcm |
 | 5% | 0.1215 | up to 12,150 pcm |
 
-The worst case assumes every diverted neutron would otherwise have sustained the chain. Against the VHTR's stated budget - k-effective ≥ 1.05 at beginning of life, about 4% Δk/k of xenon to override and a 3 to 6% burnup swing to accommodate - a worst-case 2,430 pcm is affordable but not free, and a worst-case 12,150 pcm is flatly unaffordable.
+The worst case assumes every diverted neutron would otherwise have sustained the chain. Against the VHTR's stated budget - k-effective ≥ 1.05 at beginning of life, about 4% Δk/k of xenon to override and a 3 to 6% burnup swing to accommodate - the worst-case 12,150 pcm is more than twice the excess reactivity at the stated minimum k-effective, about 4,800 pcm. The 2,430 pcm bound is smaller than that excess, but the xenon and burnup terms already call on it, and no core calculation shows that any is free for breeding.
 
 **The 59.9 g/yr result at 5% capture is conditional on neutron balance.** Whether targets could use neutrons otherwise lost to capture or leakage requires a specified-core calculation. The 1% case and its 12.0 g/yr output are planning assumptions, not a validated yield.
 
@@ -115,7 +115,7 @@ Two secondary costs, both quantifiable and neither alarming:
 
 ### 2.5 Target form and placement
 
-**Form: lithium aluminate or a similar ceramic in clad pins.** LiAlO₂ is the material used in the tritium-producing burnable absorber rods at Watts Bar and is a long-standing fusion breeder-blanket candidate alongside Li₂TiO₃ and Li₄SiO₄. It melts near 1700 °C, so it survives VHTR core temperatures with margin, and it retains tritium chemically rather than releasing it all promptly.
+**Form: lithium aluminate or a similar ceramic in clad pins.** LiAlO₂ is the material used in the tritium-producing burnable absorber rods at Watts Bar and is a long-standing fusion breeder-blanket candidate alongside Li₂TiO₃ and Li₄SiO₄. Its melting point, near 1700 °C, is above the reactor's modelled temperatures. Whether pins of it survive irradiation and retain enough tritium in this application is untested.
 
 **How much lithium.** Capture rate is N·σ·φ. Assuming a reflector thermal flux of 10¹³ n/cm²/s, which is a placeholder awaiting the neutronics calculation:
 
@@ -134,22 +134,22 @@ Under the unpinned 940-barn thermal-cross-section input, the model predicts stro
 
 Natural-lithium loading is considered as a scenario because it avoids a dedicated lithium-6 enrichment requirement. The 13-fold mass and volume comparison follows from the assumed isotope fraction and material density; target performance has not been modelled for an actual core. Any procurement, export-control or environmental claim about enriched lithium requires jurisdiction- and supplier-specific evidence. This section does not select a target material or make a reactor design recommendation.
 
-**Placement: the outer reflector.** Three arguments converge on the same answer:
+**Placement: the outer reflector, as the illustrative case.** Three considerations suggest it. None has been calculated for this core, and no positions have been ranked by calculation:
 
-1. **Neutronics.** The reflector is where neutrons are lost to graphite capture and leakage, so capture there is the cheapest available in reactivity terms (§2.4). The thermal flux in a graphite reflector is high and the neutron importance is low, which is exactly the combination wanted.
-2. **Temperature.** [06-materials](../../vhtr/design/06-materials.md) notes that outer reflector blocks run at lower temperatures than the core. Tritium permeation through any cladding is strongly Arrhenius, so every hundred degrees is worth an order of magnitude, and this is the single largest technical objection to the whole scheme (§2.6).
-3. **Access.** The outer reflector already carries channels for the reserve shutdown system, and reflector blocks are already a replaceable item on a defined schedule.
+1. **Neutronics.** The reflector is where neutrons are lost to graphite capture and leakage, so capture there is expected to cost less reactivity than capture in the core (§2.4). A high thermal flux with low neutron importance is the combination wanted.
+2. **Temperature.** [06-materials](../../vhtr/design/06-materials.md) notes that outer reflector blocks run at lower temperatures than the core. Tritium permeation through cladding is strongly Arrhenius, so a cooler position would reduce it. The amount is uncalculated, and permeation is a major technical objection to the scheme (§2.6).
+3. **Access.** The proposed outer reflector has channels for the reserve shutdown system. A replacement schedule for reflector blocks has not been defined.
 
-**Exchange cadence.** The VHTR refuels annually, one batch per visit ([10-fuel-cycle](../../vhtr/design/10-fuel-cycle.md)). Target pins exchange on the same visit and add no new outage. Lithium-6 burnout over a 12 month exposure needs checking against the flux, but at these capture fractions the fractional burnup of the lithium inventory per year is small.
+**Exchange cadence.** The VHTR proposes annual refuelling, one batch per visit ([10-fuel-cycle](../../vhtr/design/10-fuel-cycle.md)). Target pins would be exchanged on the same visit. Whether handling them adds outage time is unassessed. Lithium-6 burnout cannot be neglected: the sizing above has 3.97 mol consumed in a year from 13.4 mol held, about 30%.
 
-**Sealed pins, not a purge loop.** Fusion breeder blankets sweep tritium out continuously with a low-pressure helium purge. That is the wrong choice here, and the reason is the VHTR's own architecture: a purge line is a tritium-bearing penetration through the primary boundary and it implies a tritium extraction plant inside the reactor building. Sealed pins removed at the annual outage and shipped to a central facility with the spent fuel keep the tritium inside cladding for its whole time on site, and match the annual-removal, central-processing model the fuel cycle already uses. The cost is that the pins must contain their own gas generation:
+**Sealed pins, not a purge loop.** Fusion breeder blankets sweep tritium out continuously with a low-pressure helium purge. This scenario assumes sealed pins instead, because of the VHTR's own architecture: a purge line is a tritium-bearing penetration through the primary boundary and it implies a tritium extraction plant inside the reactor building. Sealed pins removed at the annual outage and shipped to a central facility with the spent fuel are intended to hold the tritium inside cladding for its time on site, although §2.6 requires a leak fraction to be assumed. This assumes annual removal and central processing, which the [fuel cycle chapter](../../vhtr/design/10-fuel-cycle.md) leaves open. The cost is that the pins must contain their own gas generation:
 
 ```
   1% capture: 3.97 mol/yr of He-4  +  3.97 mol/yr of tritium
   8 mol total in 20 L of plenum at 900 K:  P = nRT/V = 3.0 × 10⁶ Pa = 30 bar
 ```
 
-Sizing roughly 20 litres of free volume across the target set keeps end-of-cycle internal pressure below the 4 MPa primary circuit pressure, so the pins sit in external compression rather than internal tension for their whole life. That is structurally the favourable direction and it is a direct benefit of the VHTR's decision to run at 4 MPa rather than 7.
+At this illustrative 1% point, 20 litres of free volume gives 3 MPa, below the 4 MPa primary circuit pressure, so the pins would be in external compression at normal circuit pressure. At 5% capture the same volume would give about 15 MPa, above it. Depressurisation, temperature transients and other loadings are not assessed.
 
 ### 2.6 Tritium management in the VHTR
 
@@ -172,9 +172,9 @@ The [VHTR materials chapter](../../vhtr/design/06-materials.md#specification-low
 
 The VHTR exists to sell grid AC: 100 MW(th), direct Brayton, roughly 47% net cycle efficiency, annual service visits. Breeding targets touch that mission in four places.
 
-**Electricity output: essentially unaffected.** The reactivity cost shows up as a shorter cycle or a higher fissile loading, not as reduced power. At 1% capture it is manageable within the stated reactivity budget; at 5% it is not, unless the neutrons come from losses (§2.4).
+**Electricity output: not calculated.** The scenario supposes that the reactivity cost is met by a shorter cycle or a higher fissile loading rather than by reduced power. No core calculation supports that, and [section 10](10-economics.md) §3.3 assumes 1-4% of generation is lost. Neither capture case has been shown to fit the reactivity budget (§2.4).
 
-**Outage cadence: unaffected.** Target exchange rides the existing annual refuelling visit.
+**Outage cadence: assumed unchanged.** Target exchange is proposed for the annual refuelling visit. No outage plan exists.
 
 [GAO, table 3](https://www.gao.gov/assets/gao-11-472.pdf#page=19) reports a 2011 US allocation price of $1,000 per litre for commercial and nonfederal customers, about $7,400/g under [section 10's gas assumptions](10-economics.md). The table applies this historical price to an illustrative case alongside a 47 MW(e) plant selling electricity at $50/MWh. The [VHTR scenarios](../../vhtr/design/12-economics.md) calculate generation cost separately.
 
@@ -188,7 +188,7 @@ At the historical price and assumed electricity revenue, the modelled product re
 
 **Regulatory category: this is the real cost, and it is not financial.** Producing tritium in a civil power reactor is precedented, and the precedent is Watts Bar producing tritium for the United States weapons stockpile. That is precisely why it attracts scrutiny. The material bred here is intended to decay into fusion fuel and never to be used as tritium, but while it is being held it is indistinguishable from the other thing, and safeguards are applied to material rather than to intentions.
 
-This sits directly against the VHTR's own non-proliferation case, which is not incidental to that design but load-bearing: LEU below 5%, TRISO's intrinsic resistance, no special-access supply chains, annual removal to a central facility. Adding a bred-tritium inventory to that plant partially undercuts a story the design is otherwise unusually good at telling. Choosing natural rather than enriched lithium (§2.5) removes the most sensitive single element of it, and that is a strong argument for accepting the extra ceramic volume. The residual tension is real and cannot be engineered away; it is a decision, and it belongs to whoever owns the reactor programme rather than to this one.
+This bears directly on the VHTR's own fuel cycle. That design specifies LEU below 5%, but its [fuel cycle chapter](../../vhtr/design/10-fuel-cycle.md) leaves the proliferation assessment, the process resistance of spent TRISO fuel, the supply chain and the annual-removal arrangements open. A bred-tritium inventory adds a further safeguards question to that open set. Choosing natural rather than enriched lithium (§2.5) removes the most sensitive single element of it, and that is a strong argument for accepting the extra ceramic volume. The residual tension is real and cannot be engineered away; it is a decision, and it belongs to whoever owns the reactor programme rather than to this one.
 
 ## 3. The other routes
 
@@ -226,7 +226,7 @@ Deuterium-deuterium fusion has two branches of roughly equal probability:
   D + D  →  T   + p   (Q = 4.03 MeV)
 ```
 
-**Both branches yield helium-3**, one directly and one via tritium decay, so a D-D plasma produces one helium-3 equivalent per reaction. Averaging the branch energies at 3.65 MeV:
+**Both branches yield helium-3**, one directly and one via tritium decay, so a D-D plasma produces one helium-3 equivalent per reaction if the triton is recovered and kept to decay rather than burnt. Averaging the branch energies at 3.65 MeV:
 
 ```
   1 kg/yr of He-3 = 331.6 mol/yr = 6.33 × 10¹⁸ atoms/s
@@ -281,7 +281,7 @@ The route is not sized to supply a fusion plant under the scenario in this docum
 
 The scenario has material unresolved engineering, safety and economic questions. Its 213 g and 1.07 kg equilibrium tritium inventories follow from the assumed production rates and decay constant; they are not facility inventories or licensing determinations. The assumed capture competes with neutron balance, but the proposed core modification has no neutronics calculation. Tritium handling, permeation and regulatory classification are also unassessed. The model does not use a current helium-3 price or establish a revenue case.
 
-**And the laser programme should stop claiming the production mission.** It is a good gamma source, a real control-systems problem and a legitimate route to a disputed cross-section measurement ([00-summary](00-summary.md) §8). It is not a way to make helium-3, and continuing to describe it as one costs the credibility of the parts that are genuinely sound.
+**And the laser programme should stop claiming the production mission.** It remains a proposed gamma source, a real control-systems problem and a legitimate route to a disputed cross-section measurement ([00-summary](00-summary.md) §8). It is not a way to make helium-3, and continuing to describe it as one costs the credibility of the parts that are genuinely sound.
 
 This section is a route comparison, not an implementation recommendation for the current programme. The VHTR case remains a conditional scenario; [14-surviving-mission](14-surviving-mission.md) describes the current gamma-source mission.
 

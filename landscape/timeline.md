@@ -22,7 +22,7 @@ A technology is commercial when a plant is **financed at a competitive cost of e
 |---|---|---|
 | Financed | it reaches financial close (final investment decision with funding committed) | it has a permit, a site or a power contract only |
 | On market terms | most capital is private, at a market cost of capital; a carbon price, a buyer's carbon-free requirement and any support open to every firm low-carbon source count as market conditions | support reserved for that technology, state equity, or equity held by the buyer in the seller carries it |
-| Competitive | its expected cost of electricity is no higher than the cheapest alternative the same buyer could contract in that market for the same product: firm output, carbon-free, delivered at that place by that date | it is justified only as a demonstration, or the buyer pays it more than it pays other sources of the same product |
+| Competitive | its expected cost of electricity is no higher than the cheapest alternative the same buyer could contract in that market for the same product: firm output delivered at that place by that date, carbon-free in the firm low-carbon scenario and with no carbon condition in the unabated gas scenario | it is justified only as a demonstration, or the buyer pays it more than it pays other sources of the same product |
 
 The commercial date is the date of financial close. The operating date follows by a construction period.
 
@@ -205,7 +205,7 @@ The first grid row can be met by a token delivery, so the first fusion headline 
 - **Exposure and proof.** A learned model interpolates measured data. For 14 MeV neutrons there is no validation set at fusion helium-to-damage ratios and high dose, so a better model raises the quality of a hypothesis, not the confidence a regulator or lender can place in it. The same holds for the years of observed operation lenders require.
 - **Physical time.** Half-lives, burn-up, creep, tritium doubling, concrete, forgings and separative work run on their own clocks.
 - **Few doublings.** A learning rate is per doubling, and nine gigawatt plants are about three doublings. AI may raise the rate; it cannot make a gigawatt plant a small product.
-- **The benchmark moves with AI.** Competing technologies could benefit too. Their relative learning rates remain uncertain.
+- **The benchmark may move with AI.** Competing technologies could benefit too. Their relative learning rates remain uncertain.
 
 ### 2.6 Which fuel
 
@@ -321,7 +321,7 @@ HTTR reached 950 °C outlet coolant temperature at 30 MW(th) in April 2004, and 
 
 **Restarts and the market-terms test.** The federal lending announcements [29], [30] indicate support. The share of private funding, competitive price and availability of equivalent support to other technologies still need evidence. A power contract for an uprate also leaves financing open. Neither row establishes the first commercial close under section 1.
 
-**Light-water small modular reactors.** Lazard's illustrative 214 $/MWh SMR case does not beat its 107 $/MWh firm low-carbon marker where geothermal is available. A 2036 close is a judgement for a market where the buyer's alternative and eligible technology-neutral support differ. A Darlington reassessment that adds more than a year or CAD 2bn moves this estimate to 2038.
+**Light-water small modular reactors.** Lazard's illustrative 214 $/MWh SMR case does not beat its 107 $/MWh firm low-carbon marker where geothermal is available. A 2036 close is a judgement for a market where the buyer's alternative and eligible technology-neutral support differ. The Darlington trigger in section 10 has two success conditions: unit 1 is no more than a year past October 2030 and CAD 2bn over CAD 7.7bn, and units 2 to 4 are at least 20% cheaper than unit 1. Failing either part moves small modular close to 2038, once even if both fail; a part the reassessment does not report stays open.
 
 **Molten salt is two families.** Salt-cooled reactors with solid TRISO fuel arrive earlier in the West than reactors with fuel dissolved in the salt. China reverses that for first output. Passive safety is not particular to either: the gas-cooled and sodium lines above rely on it as well, so it is a direction for the whole field.
 
@@ -412,7 +412,7 @@ OPG reports a CAD 6.1bn budget for Darlington Unit 1 and CAD 1.6bn for shared sy
 
 | Gap | Effect |
 |---|---|
-| Whether the federal loans behind the restarts come from a programme open to every firm low-carbon source was not checked | decides whether restarts are commercial on this test |
+| Whether the federal loans behind the restarts come from a programme open to every firm low-carbon source was not checked | settles one unresolved part of the commercial test for restarts, equal access to the support; the private financing share and competitive delivered price also need evidence |
 | China's 10 MWe thorium salt reactor rests on one secondary source with no named speaker | the fuel-in-salt and thorium electricity rows move by about three years; revert at the December 2027 re-score if unconfirmed |
 | Type One Energy, Tokamak Energy, Pacific Fusion, Xcimer, Zap, Terrestrial Energy and Moltex were researched only from search summaries or not at all | a faster entrant could be missing; stellarator and pulsed-power routes are under-represented |
 | TAE's 2031 target covers a fusion demonstration [74]. The releases read give no first-plant site, fuel choice or first-power date. The 2025 machine results were seen only in secondary or search summaries. | the TAE row in section 2.1 carries no first-power date |
@@ -521,14 +521,14 @@ Re-score every December, or sooner when a trigger below fires. Unless a row says
 | NRC final fusion rule by end 2027, and a Part 30 licence for a plant above 100 MWe by 2030 | regulation is off the critical path | add the slip to the pilot |
 | A fusion project closes non-recourse debt behind an insurer or vendor performance guarantee | commercial close moves earlier by the record years saved | no change |
 | A fusion plant reaches financial close by 2046 under the stated firm low-carbon test | move the near-term judgement earlier and inspect financing and cost evidence | retain the broad range and record the miss |
-| A disclosed price above 150 $/MWh in a firm carbon-free contract with a buyer that holds no equity in the seller | the benchmark for this test rises and commercial dates move earlier | the 107 $/MWh marker stands |
-| Darlington reassessment, mid-2027; units 2 to 4 at least 20% cheaper than unit 1 | confirms the small modular rows and the early-fleet learning rate | small modular close moves to 2038; early-fleet learning is withdrawn |
+| A disclosed price above 150 $/MWh in a firm carbon-free contract with a buyer that holds no equity in the seller, with no cheaper offer or current cost source for the same product, place and date | the benchmark for this test rises to that price and commercial dates move earlier | the 107 $/MWh marker stands; an expensive contract disclosed alongside a cheaper matching offer does not move it |
+| Darlington reassessment, mid-2027: unit 1 is no more than a year past October 2030 and CAD 2bn over CAD 7.7bn, and units 2 to 4 are at least 20% cheaper than unit 1 | confirms the small modular rows and the early-fleet learning rate | failing either part moves small modular close to 2038, once even if both fail; early-fleet learning is withdrawn only if the 20% part fails; a part the reassessment does not report stays open |
 | ANEEL loaded in a commercial power reactor by 2031 | thorium fuel on time | thorium reloads later |
-| A primary Chinese source confirms the 10 MWe thorium salt reactor by end 2027 | the 2032 salt rows hold | revert fuel-in-salt first output to 2035 |
+| A primary Chinese source confirms the 10 MWe thorium salt reactor by end 2027 | the 2032 salt rows hold | revert both thorium salt reactor electricity and fuel-in-salt first output to 2035 |
 | Any salt reactor reports a measured conversion ratio above 0.5 by 2040 | breeding in salt moves earlier | it moves later |
 | Centrus 12 t/yr HALEU capacity operating by end 2029 | HALEU-bound commercial dates hold | they move later by the slip |
 | A p-¹¹B experiment measures fusion power above its bremsstrahlung and synchrotron losses, with electrons measured cooler than ions, by 2035 | add a p-¹¹B line to section 5, dated from that result | p-¹¹B stays outside the forecast |
-| Helion runs D-³He on helium-3 recovered from its own D-D reactions and states its tritium inventory, by 2030 | replace the 667 kg equilibrium in section 2.6 with the reported fuel balance | the self-supplied D-³He case stays a calculation |
+| Helion runs D-³He on helium-3 recovered from its own D-D reactions and states its tritium inventory, by 2030 | report it beside section 2.6, and replace the 667 kg per GWe equilibrium only if power, duty, operating history and fuel balance match its full self-supply at steady state | the self-supplied D-³He case stays a calculation |
 
 ---
 
@@ -557,7 +557,7 @@ The earlier challenge cases used different assumptions about AI, cost and market
 
 ## Open questions
 
-- **How fast will the firm low-carbon benchmark fall?** The 107 $/MWh marker is a 2026 figure and its alternatives learn faster than fusion. A forecast for the 2050s needs a stated value for it then.
+- **How fast will the firm low-carbon benchmark fall?** The 107 $/MWh marker is a 2026 figure. Its alternatives may learn faster than fusion, which Tang et al. place in the slowest class [11], but the relative rates are uncertain. A forecast for the 2050s needs a stated value for it then.
 - **Do the restart loans count as neutral support?** Commercial status also requires evidence of the private financing share and delivered price.
 - **How much tritium does a deuterium-tritium plant hold?** It fixes the helium-3 by-product in section 7 and the fleet growth limit in section 2.3, and is awaiting calculation.
 - **Will lenders pool operating record across units of one design?** The central path assumes that evidence from a supported site can help a later project obtain financing.

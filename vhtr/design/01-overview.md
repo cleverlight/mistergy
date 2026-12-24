@@ -68,7 +68,7 @@ The below-grade depth is a layout assumption. Its effects on RCCS draught, seism
 - [x] **Turbine rotor: proposed phased strategy** - first unit: nickel-alloy turbine at 850 °C; later target: SiC/SiC CMC rotor at 950 °C, subject to design, qualification and manufacturing demonstration
 - [x] **Physical envelope: 20 m × 20 m × 20 m**
 - [ ] Thermal power rating: optimise for engineering margins within envelope — scaling is a later concern
-- [x] **Hydrogen: HTE (SOEC) as electrical secondary** — reactor unchanged; electrolyser modules consume generator output; S–I rejected (requires IHX, contradicts simplicity)
+- [x] **Hydrogen: HTE (SOEC) as electrical secondary** — nuclear island assumed unchanged with an electrical connection alone; electrolyser modules consume generator output; S–I rejected (requires IHX, contradicts simplicity)
 - [x] **Precooler: air-cooled concept** - avoids a cooling-water supply; hot-weather performance and site conditions remain to be assessed
 - [x] **Refuelling interval: 12 months** - proposed interval, subject to fuel-cycle analysis and a licensed handling and storage design
 - [x] **Below-grade installation** — reactor vessel sited ~12 m below grade; 20 m envelope spans total depth + above-grade height

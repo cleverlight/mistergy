@@ -1,70 +1,113 @@
 # Jest Test Results
-# Version: 0.0.18
-# Date: 2026-12-22T10:45:41Z
+# Version: 0.0.19
+# Date: 2026-12-24T19:45:02Z
 # Command: pnpm -C . run test-jest
-# Exit status: 0 (reused green run at 2026-12-22T10:45:41Z)
-# Tree: a1e52f9 plus the audit board, contributor guidance, chart check, He-3 index, summary, reaction table, feasibility, source, mission and architecture, and forecast
+# Exit status: 0
+# Tree: HEAD 0530387 plus reviewed changes
 # ---
+$ bash sh/run-checked.sh test-jest 'bash sh/test-jest.sh'
+▶ VHTR drawings show one reactor
+  ✔ draws one turbomachine vessel outline and grade datum on every scaled view (49.702778ms)
+  ✔ draws both exploded views to the outer rim of each vessel, at one scale with the active core (3.618679ms)
+  ✔ draws the building to its siting width and height on every scaled view (51.499223ms)
+  ✔ states no 15 m by 12 m building in a drawing or a design document (5.759856ms)
+  ✔ sets the cooling-air inlet in a building wall (26.999761ms)
+  ✔ sets the exploded-view louvres at the foot of the building walls, not round the cavity opening (2.444499ms)
+  ✔ says which outline is the envelope where it appears with the building (9.65314ms)
+  ✔ records the turbomachine outline as a convention and names the schematic views (3.502406ms)
+  ✔ builds every temperature ramp from the anchors at their linear positions (5.097474ms)
+  ✔ names the case behind the hydrogen bound on both cutaway strips (0.875241ms)
+  ✔ draws the 580 °C inlet arrows in the dark-ground inlet colour (1.369431ms)
+  ✔ claims no shutdown outcome before the transient is calculated (3.201632ms)
+  ✔ uses one building name and leaves the control arrangement open (3.801435ms)
+  ✔ marks wall, stored energy, pressure drop and rod count as unsettled (6.320816ms)
+  ✔ keeps the cutaways and captions clean (4.193827ms)
+  ✔ numbers each cycle point the same way, with 1 at the core outlet (12.988775ms)
+  ✔ states no fuel column count (1.842784ms)
+  ✔ labels the 100 MW(th) reactor vessel about 11 m tall (2.017796ms)
+  ✔ stands the recuperator beside the turbomachine vessel on the cutaways (3.959679ms)
+✔ VHTR drawings show one reactor (201.019936ms)
+▶ VHTR drawing details
+  ✔ keeps the core temperature rise off single blocks and close-ups (5.280825ms)
+  ✔ labels a fuel block solid as TRISO only where the label says Gen 2 (14.48327ms)
+  ✔ fits both exploded-view core colour scales to the inlet and outlet edges (1.541833ms)
+  ✔ paints each coaxial passage unbroken into its own riser (74.302114ms)
+  ✔ marks the count as open wherever control rods are drawn (4.599824ms)
+  ✔ ends the 195 °C leader inside the compressor discharge passage (0.953964ms)
+  ✔ marks burnup and cycle length as targets (16.665358ms)
+✔ VHTR drawing details (118.165584ms)
+▶ VHTR flow paths and board captions
+  ✔ keeps helium streams of different temperatures apart on both cascades (2.132388ms)
+  ✔ states the board temperature changes as inputs, 47% as a target and no sulfur-iodine temperature (5.672175ms)
+✔ VHTR flow paths and board captions (7.915419ms)
 ▶ dash glyphs
-  ✔ appear in no file that did not already carry them (1.358165ms)
-  ✔ have not increased in any file that already carried them (0.170327ms)
-  ✔ match the recorded baseline exactly, so it cannot go stale (0.235246ms)
-✔ dash glyphs (3.083504ms)
+  ✔ appear in no file that did not already carry them (1.552757ms)
+  ✔ have not increased in any file that already carried them (0.22879ms)
+  ✔ match the recorded baseline exactly, so it cannot go stale (0.261493ms)
+✔ dash glyphs (3.777013ms)
 ▶ British spelling
-  ✔ is used throughout the design documents (0.146584ms)
-✔ British spelling (0.301989ms)
+  ✔ is used throughout the design documents (0.272958ms)
+✔ British spelling (0.429487ms)
 ▶ design sections
-  ✔ exist in both programmes (0.250927ms)
-  ✔ close with an open-questions list (1.784599ms)
-  ✔ do not carry a stale entry in the open-questions exemption list (0.352327ms)
-  ✔ open with a level-one heading naming the section (2.60285ms)
-✔ design sections (5.396094ms)
+  ✔ exist in both programmes (0.592327ms)
+  ✔ close with an open-questions list (1.678008ms)
+  ✔ do not carry a stale entry in the open-questions exemption list (0.323789ms)
+  ✔ open with a level-one heading naming the section (3.929925ms)
+✔ design sections (6.972956ms)
 ▶ SVG diagrams
-  ✔ are well-formed XML (2.776313ms)
-  ✔ are committed as source with no generated companion (0.273585ms)
-✔ SVG diagrams (3.215838ms)
+  ✔ are well-formed XML (4.957923ms)
+  ✔ are committed as source with no generated companion (0.454183ms)
+✔ SVG diagrams (5.652239ms)
 ▶ relative links
-  ✔ discovers the expected document set (0.607499ms)
-  ✔ uses relative paths (0.68341ms)
-  ✔ resolves files inside this checkout (21.826707ms)
-  ✔ resolves cross-document and in-page heading anchors (10.463262ms)
-✔ relative links (34.691041ms)
+  ✔ discovers the expected document set (0.950132ms)
+  ✔ uses relative paths (1.075486ms)
+  ✔ resolves files inside this checkout (34.188412ms)
+  ✔ resolves cross-document and in-page heading anchors (16.826172ms)
+✔ relative links (54.617181ms)
 ▶ report links
-  ✔ discovers the expected document set (0.117646ms)
-  ✔ uses relative paths (0.202626ms)
-  ✔ resolves files inside this checkout (20.493346ms)
-  ✔ resolves cross-document and in-page heading anchors (29.695479ms)
-✔ report links (50.877882ms)
+  ✔ discovers the expected document set (0.10972ms)
+  ✔ uses relative paths (0.188398ms)
+  ✔ resolves files inside this checkout (19.881442ms)
+  ✔ resolves cross-document and in-page heading anchors (29.779936ms)
+✔ report links (50.256958ms)
+▶ gallery thumbnails
+  ✔ shows the linked drawing in every thumbnail of he3/README.md (0.494177ms)
+  ✔ shows the linked drawing in every thumbnail of vhtr/README.md (0.419845ms)
+  ✔ shows every he3 drawing exactly once (0.554365ms)
+  ✔ shows every vhtr drawing exactly once (0.351461ms)
+  ✔ rejects a gallery with a removed or duplicated drawing, ignoring order and other images (0.284509ms)
+  ✔ rejects a broken, mismatched or unlinked source behind a valid outer link (0.341858ms)
+✔ gallery thumbnails (2.676589ms)
 ▶ link resolution
-  ✔ preserves repeated hyphens in GitHub heading slugs (0.258034ms)
-  ✔ distinguishes the repository policy from a sibling file (0.237621ms)
-  ✔ checks symbolic links against the real checkout before validating headings (1.208238ms)
-  ✔ uses the current file for fragment-only links (0.157179ms)
-  ✔ accepts encoded heading anchors in the current file and across documents (0.2159ms)
-  ✔ reports each malformed heading escape with its location and continues checking (0.214117ms)
-✔ link resolution (2.603244ms)
+  ✔ preserves repeated hyphens in GitHub heading slugs (0.065506ms)
+  ✔ distinguishes the repository policy from a sibling file (0.111936ms)
+  ✔ checks symbolic links against the real checkout before validating headings (0.743395ms)
+  ✔ uses the current file for fragment-only links (0.116719ms)
+  ✔ accepts encoded heading anchors in the current file and across documents (0.162363ms)
+  ✔ reports each malformed heading escape with its location and continues checking (0.186955ms)
+✔ link resolution (1.540853ms)
 ▶ number parsing
-  ✔ reads a scientific literal as one value rather than a multiplication (0.837666ms)
-  ✔ binds the exponent tighter than a preceding division (0.173676ms)
-  ✔ reads thousands separators (0.086574ms)
-  ✔ reads a plain exponent (0.09804ms)
-  ✔ derives tolerance from the last quoted significant digit (0.118576ms)
-✔ number parsing (2.516612ms)
+  ✔ reads a scientific literal as one value rather than a multiplication (1.488157ms)
+  ✔ binds the exponent tighter than a preceding division (0.68843ms)
+  ✔ reads thousands separators (0.299148ms)
+  ✔ reads a plain exponent (0.142721ms)
+  ✔ derives tolerance from the last quoted significant digit (0.135951ms)
+✔ number parsing (4.450182ms)
 ▶ unit handling
-  ✔ does not read the solidus in a unit as division (0.161952ms)
-  ✔ checks a product carrying units between its factors (0.101804ms)
-  ✔ strips bold markers around a stated result (0.126115ms)
-✔ unit handling (0.622419ms)
+  ✔ does not read the solidus in a unit as division (0.212709ms)
+  ✔ checks a product carrying units between its factors (0.331999ms)
+  ✔ strips bold markers around a stated result (0.203006ms)
+✔ unit handling (1.087411ms)
 ▶ detection
-  ✔ fails an arithmetic claim that is actually wrong (0.166561ms)
-  ✔ accepts a result rounded to the quoted precision (0.126741ms)
-  ✔ skips a symbolic line rather than guessing at it (0.070384ms)
-  ✔ skips a square root rather than reading half of it (0.041871ms)
-✔ detection (0.568226ms)
+  ✔ fails an arithmetic claim that is actually wrong (0.431948ms)
+  ✔ accepts a result rounded to the quoted precision (0.217317ms)
+  ✔ skips a symbolic line rather than guessing at it (0.117507ms)
+  ✔ skips a square root rather than reading half of it (0.075042ms)
+✔ detection (1.1567ms)
 ▶ the design documents
-  ✔ state arithmetic that checks out (0.054428ms)
-  ✔ are actually being read, so a parser regression cannot pass silently (0.061781ms)
-  ✔ reports arithmetic coverage for every section, including sections with zero matches (0.152069ms)
+  ✔ state arithmetic that checks out (0.097092ms)
+  ✔ are actually being read, so a parser regression cannot pass silently (0.073342ms)
+  ✔ reports arithmetic coverage for every section, including sections with zero matches (0.188665ms)
   ℹ vhtr/design/01-overview.md: 0
   ℹ vhtr/design/02-fuel.md: 0
   ℹ vhtr/design/03-core.md: 0
@@ -81,10 +124,10 @@
   ℹ he3/design/01-overview.md: 1
   ℹ he3/design/02-nuclear-physics.md: 9
   ℹ he3/design/03-feasibility.md: 11
-  ℹ he3/design/04-laser-array.md: 1
-  ℹ he3/design/05-gamma-source.md: 4
-  ℹ he3/design/06-target-and-capture.md: 1
-  ℹ he3/design/07-ai-control.md: 82
+  ℹ he3/design/04-laser-array.md: 3
+  ℹ he3/design/05-gamma-source.md: 6
+  ℹ he3/design/06-target-and-capture.md: 3
+  ℹ he3/design/07-ai-control.md: 85
   ℹ he3/design/08-proof-of-concept.md: 1
   ℹ he3/design/09-roadmap.md: 0
   ℹ he3/design/10-economics.md: 2
@@ -92,57 +135,128 @@
   ℹ he3/design/12-intensity-limits.md: 14
   ℹ he3/design/13-neutron-free-routes.md: 12
   ℹ he3/design/14-surviving-mission.md: 0
-  ℹ he3/design/15-kilogram-scale-closure.md: 6
+  ℹ he3/design/15-kilogram-scale-closure.md: 8
   ℹ he3/design/16-hafnium-isomer-propulsion.md: 11
   ℹ he3/design/00-summary.md: 12
   ℹ landscape/timeline.md: 51
-✔ the design documents (0.540759ms)
-✔ prints usage for both help flags before calling git (10.267495ms)
-✔ refuses unknown arguments even after a recognised option, before calling git (11.60211ms)
-✔ prints the fast-forward and push in a dry run without calling git (4.377357ms)
-✔ fetches remotes, fast-forwards main and pushes main in order on a bare invocation (12.31092ms)
+  ✔ keeps checked arithmetic in every section known to carry it (0.769974ms)
+✔ the design documents (1.500187ms)
+✔ prints usage for both help flags before calling git (11.323516ms)
+✔ refuses unknown arguments even after a recognised option, before calling git (40.62378ms)
+✔ prints the fast-forward and push in a dry run without calling git (6.306221ms)
+✔ fetches remotes, fast-forwards main and pushes main in order on a bare invocation (20.065797ms)
 ▶ publication arithmetic
-  ✔ recomputes all VHTR LCOE scenarios from the economic summary inputs (3.173678ms)
-  ✔ reconciles hosted and standalone stage 3 component sums to both tables (2.160587ms)
-  ✔ keeps the optics comparison distinct for a beamlet, incoherent array and equal aperture (0.507662ms)
-  ✔ derives the canonical conditional shortfall from the target and annual rate (0.592045ms)
-  ✔ checks both isotropic bremsstrahlung shortfalls against the annual target (1.171524ms)
-  ✔ pairs each He-3 production shortfall with its scenario in the verdict and mission summaries (1.490015ms)
-  ✔ keeps the obsolete production shortfall range out of He-3 Markdown (3.511276ms)
-  ✔ places every power bar endpoint and tick on the stated logarithmic SVG scale (1.129838ms)
-✔ publication arithmetic (15.474808ms)
+  ✔ recomputes all VHTR LCOE scenarios from the economic summary inputs (3.186362ms)
+  ✔ reconciles hosted and standalone stage 3 component sums to both tables (2.256443ms)
+  ✔ keeps the optics comparison distinct for a beamlet, incoherent array and equal aperture (0.852795ms)
+  ✔ derives the canonical conditional shortfall from the target and annual rate (0.801893ms)
+  ✔ checks both isotropic bremsstrahlung shortfalls against the annual target (1.708006ms)
+  ✔ pairs each He-3 production shortfall with its scenario in the verdict and mission summaries (2.40989ms)
+  ✔ keeps the obsolete production shortfall range out of He-3 Markdown (5.615348ms)
+  ✔ places every power bar endpoint and tick on the stated logarithmic SVG scale (1.162905ms)
+✔ publication arithmetic (20.41239ms)
+▶ He-3 optics and measurement claims
+  ✔ limits closure diagnostics to the sensing edges that lie on loops (101.945865ms)
+  ✔ keeps detector limits and window fractions conditional and names the comparators (0.659458ms)
+  ✔ states the fixed-power bound apart from the power the verdict would need (2.002344ms)
+  ✔ names the operating point and energy convention behind each gamma-source claim (1.292727ms)
+  ✔ matches the laser catalogue text to its table and keeps the cost rankings conditional (5.214979ms)
+  ✔ keeps the two-edge sensing budget distinct from the depth of the built graph (2.70771ms)
+  ✔ separates the helium-4 separation energy from the photon threshold in the target section (0.18026ms)
+  ✔ names every window threshold that its recoil correction changes or cannot settle at the printed precision (0.699777ms)
+  ✔ treats a recoil bound that crosses a rounding boundary as unresolved (0.054906ms)
+  ✔ keeps the sensing limits beside the overview and array descriptions (1.563391ms)
+  ✔ ranks no unverified accelerator cost or footprint (5.091653ms)
+  ✔ assigns channels to the arms before combining on the architecture drawings (0.311382ms)
+  ✔ describes the array as proposed and the introductory comparisons within their evidence (1.539371ms)
+  ✔ states the basis of the phase and flux multipliers (0.233737ms)
+  ✔ keeps the VHTR connection, pressure loss and temperature statements open (1.057519ms)
+  ✔ labels each pumping example with its own pulse period over lifetime (0.393959ms)
+  ✔ keeps one seed and two actuator stages through the reference roadmap (0.460585ms)
+  ✔ names the source budget behind every bench figure, margin and cash amount (4.33481ms)
+  ✔ states the sulfur-iodine comparison as process interfaces without a temperature or maturity ranking (0.180929ms)
+  ✔ recomputes the manual alignment limit and the controller latency totals (0.347741ms)
+  ✔ describes the two arms as channel groups and keeps the split energies consistent (0.365603ms)
+  ✔ names the heat-load scenario and leaves the detector choice open (2.597649ms)
+  ✔ checks the dipole-sum minimum and the distillation ratio (0.162804ms)
+  ✔ keeps the lithium scenario conditional where the summary, roadmap and reading map cite it (0.243343ms)
+  ✔ dates record claims and leaves the kilogram routes unproven rather than ruled out (0.244983ms)
+✔ He-3 optics and measurement claims (134.754659ms)
+▶ lithium-6 scenario status
+  ✔ makes no unassessed operating or licensing claim (1.353167ms)
+  ✔ leaves the companion fuel-cycle arrangements open (1.162237ms)
+  ✔ states the annual lithium-6 burnout that its own sizing gives (0.988255ms)
+✔ lithium-6 scenario status (4.978149ms)
+▶ neutron and activation qualifications
+  ✔ keeps rates reaction-specific and claims no inventory trend or owned hardware (0.236741ms)
+✔ neutron and activation qualifications (0.409264ms)
+▶ fuel performance and composition status
+  ✔ leaves the Gen 2 temperature and spent fuel composition open (0.276113ms)
+✔ fuel performance and composition status (0.398051ms)
+▶ lithium and neutron scope
+  ✔ ties the lithium assumptions to an illustrative, unbuilt case (0.412437ms)
+  ✔ keeps the primary channel apart from competing channels and names both power cases (0.583574ms)
+✔ lithium and neutron scope (1.400694ms)
+▶ extraction, sensing and power scope
+  ✔ validates nothing by agreement and keeps the routes open (0.328964ms)
+  ✔ does not call an assumed efficiency chain thermodynamic (0.271662ms)
+✔ extraction, sensing and power scope (0.797444ms)
+▶ release instructions
+  ✔ sends a push to the operator-only publication hold (0.268442ms)
+✔ release instructions (0.371667ms)
+▶ route exclusivity
+  ✔ limits direct-route and candidate statements to the cases compared (0.507766ms)
+✔ route exclusivity (0.612242ms)
+▶ kilogram mission
+  ✔ computes both mission endpoints against one annual output (1.358153ms)
+  ✔ sorts the route table of section 11 by the four origins of section 15 (2.283998ms)
+✔ kilogram mission (3.808282ms)
+▶ source, history and demand qualifications
+  ✔ splits the gamma source by channel group and leaves the driver unverified (0.346826ms)
+  ✔ dates the intensity benchmark and asserts no demand or novelty (0.290667ms)
+  ✔ compares charge to mass and counts the shortfall in orders of magnitude (0.473899ms)
+✔ source, history and demand qualifications (1.276952ms)
+▶ forecast triggers
+  ✔ states the product each scenario tests (0.641716ms)
+  ✔ moves the benchmark only without a cheaper matching offer (0.608714ms)
+  ✔ treats loan eligibility as one unresolved part of the commercial test (0.514479ms)
+  ✔ states the Darlington success conditions and the moved rows the same way in prose and table (0.850803ms)
+  ✔ replaces the tritium equilibrium only with a disclosure on the same basis (0.505857ms)
+  ✔ moves both 2032 salt first-output rows by three years on a miss (0.95ms)
+✔ forecast triggers (4.426254ms)
 ▶ the vhtr programme
-  ✔ has the four documents the structure requires (1.606924ms)
-  ✔ has a diagrams directory (0.268343ms)
-  ✔ numbers its design sections contiguously from 01 (3.228909ms)
-  ✔ indexes every design section in its README (1.9294ms)
-  ✔ records the decisions that have been taken (0.477026ms)
-  ✔ names its summary as the canonical source of numbers (0.217475ms)
-✔ the vhtr programme (9.447234ms)
+  ✔ has the four documents the structure requires (1.787477ms)
+  ✔ has a diagrams directory (0.274734ms)
+  ✔ numbers its design sections contiguously from 01 (4.448753ms)
+  ✔ indexes every design section in its README (5.814741ms)
+  ✔ records the decisions that have been taken (0.689782ms)
+  ✔ names its summary as the canonical source of numbers (0.245739ms)
+✔ the vhtr programme (15.180111ms)
 ▶ the he3 programme
-  ✔ has the four documents the structure requires (0.203608ms)
-  ✔ has a diagrams directory (0.368976ms)
-  ✔ numbers its design sections contiguously from 01 (1.523292ms)
-  ✔ indexes every design section in its README (1.336417ms)
-  ✔ records the decisions that have been taken (0.186306ms)
-  ✔ names its summary as the canonical source of numbers (0.331132ms)
-✔ the he3 programme (4.556142ms)
+  ✔ has the four documents the structure requires (0.456697ms)
+  ✔ has a diagrams directory (0.348007ms)
+  ✔ numbers its design sections contiguously from 01 (1.822151ms)
+  ✔ indexes every design section in its README (2.106846ms)
+  ✔ records the decisions that have been taken (0.21808ms)
+  ✔ names its summary as the canonical source of numbers (0.377304ms)
+✔ the he3 programme (6.030514ms)
 ▶ the repository
-  ✔ documents both programmes in the root README (0.181036ms)
-  ✔ keeps the merge script the only executable it ships (3.885642ms)
-✔ the repository (4.227198ms)
+  ✔ documents both programmes in the root README (0.16905ms)
+  ✔ keeps the merge script the only executable it ships (6.014296ms)
+✔ the repository (6.379885ms)
 ▶ the he3 alignment decision
-  ✔ names the full-scale sensing architecture in every key-decision table (0.724541ms)
-✔ the he3 alignment decision (0.796733ms)
+  ✔ names the full-scale sensing architecture in every key-decision table (1.301151ms)
+✔ the he3 alignment decision (1.41509ms)
 ▶ the he3 price
-  ✔ identifies the dated US price and GAO source in each current summary chapter (0.430842ms)
-  ✔ does not carry the unsupported $1,000-2,000 per-litre range into current chapters (2.753266ms)
-✔ the he3 price (3.320469ms)
-ℹ tests 68
-ℹ suites 17
-ℹ pass 68
+  ✔ identifies the dated US price and GAO source in each current summary chapter (1.605492ms)
+  ✔ quotes no per-litre price in current he3 documents other than the $1,000 allocation figure (12.573681ms)
+  ✔ reads the spellings a per-litre price can take, and leaves other prices alone (1.133897ms)
+✔ the he3 price (15.66465ms)
+ℹ tests 151
+ℹ suites 32
+ℹ pass 151
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 261.200617
+ℹ duration_ms 459.270847

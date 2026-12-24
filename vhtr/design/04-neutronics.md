@@ -65,16 +65,16 @@ The combined fuel and moderator temperature coefficient is unknown until calcula
 
 ### Helium Void Coefficient
 
-**Essentially zero. This is a major advantage over every other coolant option.**
+**Void-only estimate: close to zero.** This is a screening estimate for the change in helium density taken by itself. It is not a calculation for this core, and it is not the response of the reactor to a loss of cooling.
 
-Helium at 4 MPa contributes negligibly to neutron moderation (low atomic mass, but very low density and essentially zero neutron absorption cross-section). Loss of helium coolant — whether by depressurisation or loss of flow — produces essentially no reactivity change from the void effect alone.
+Helium at 4 MPa is expected to contribute little to neutron moderation or absorption because its density is low. On that basis, removing the helium by depressurisation should change reactivity little through the void effect alone.
 
 Compare:
 - Water-cooled reactors: loss of water moderator inserts large negative reactivity (generally good) but loss of water coolant at the same time is the LOCA scenario
 - Sodium-cooled fast reactors: positive sodium void coefficient is a fundamental safety concern
-- **This design: helium void coefficient ≈ 0** — neither a safety benefit nor a hazard; the safety case does not depend on it
+- **This design: the void-only estimate is ≈ 0**, which says nothing about the other changes that accompany a loss of cooling
 
-The dominant response to loss of cooling is temperature rise → Doppler feedback → reactor self-shuts down. The helium serves only as the heat transfer medium; the neutron physics is independent of whether it's present.
+A loss of cooling also raises temperatures and may change geometry and leakage. The response of the whole system, including whether and when the reactor shuts down, is open until it has been calculated. A proposed feedback sequence is set out [below](#contrast-with-historic-graphite-moderated-reactors).
 
 ### Contrast with Historic Graphite-Moderated Reactors
 
@@ -97,7 +97,7 @@ Helium has low neutron absorption compared with many coolant materials, but its 
 
 The reactivity response to loss of helium cooling or pressure requires a neutronics calculation coupled to the changing thermal-hydraulic state.
 
-The proposed feedback sequence is:
+The proposed feedback sequence, separate from the void-only estimate, is:
 
 ```
 Coolant flow stops → fuel temperature rises → Doppler broadening of U-238 resonances

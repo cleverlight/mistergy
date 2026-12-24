@@ -97,6 +97,24 @@ describe('the he3 alignment decision', () => {
     });
 });
 
+// a per-litre figure that may differ from the allocation price, each with the reason it is allowed
+const PRICE_EXCEPTIONS: ReadonlyArray<{ file: string; price: string; reason: string }> = [];
+
+const AMOUNT = String.raw`\d[\d,]*(?:\.\d+)?(?:\s?(?:k|thousand|million|M)\b)?`;
+const PER_LITRE = String.raw`\s*(?:\/\s*(?:[Ll]|litre)\b|(?:per|a|each)\s+(?:(?:STP|standard|gas)\s+)?litre\b)`;
+const PER_LITRE_PRICE = new RegExp(String.raw`\$\s?(${AMOUNT})(?:\s*(?:-|to|and)\s*\$?\s?(${AMOUNT}))?${PER_LITRE}`, 'g');
+
+/** Every dollar figure quoted per litre, with both ends of a range as separate amounts. */
+function perLitrePrices(source: string): Array<{ text: string; amounts: number[] }> {
+    return [...source.replace(/[*_]/g, '').matchAll(PER_LITRE_PRICE)].map((match) => ({
+        text: match[0].replace(/\s+/g, ' '),
+        amounts: [match[1], match[2]].filter(Boolean).map((figure) => {
+            const scale = /million|M$/.test(figure) ? 1e6 : /k$|thousand/.test(figure) ? 1e3 : 1;
+            return parseFloat(figure.replace(/,/g, '')) * scale;
+        }),
+    }));
+}
+
 /* Require current price references to retain their date, unit, geography and source. */
 describe('the he3 price', () => {
     const CURRENT_PRICE_REFERENCES = [
@@ -125,11 +143,34 @@ describe('the he3 price', () => {
         assert.deepEqual(offenders, []);
     });
 
-    it('does not carry the unsupported $1,000-2,000 per-litre range into current chapters', () => {
-        const unsupportedRange = /\$1,000\s*(?:-|to)\s*\$?2,000\s*(?:\/\s*L|per litre)/i;
-        const offenders = markdownFiles()
-            .filter((file) => file.startsWith('he3/') && file !== 'he3/origin-note.md')
-            .filter((file) => unsupportedRange.test(readFile(file)));
+    it('quotes no per-litre price in current he3 documents other than the $1,000 allocation figure', () => {
+        const offenders: string[] = [];
+        const current = markdownFiles().filter((file) => file.startsWith('he3/') && file !== 'he3/origin-note.md');
+        for (const file of current) {
+            for (const price of perLitrePrices(readFile(file))) {
+                const excepted = PRICE_EXCEPTIONS.some((e) => e.file === file && e.price === price.text);
+                if (!excepted && price.amounts.some((amount) => amount !== 1000)) offenders.push(`${file}: ${price.text}`);
+            }
+        }
         assert.deepEqual(offenders, []);
+    });
+
+    it('reads the spellings a per-litre price can take, and leaves other prices alone', () => {
+        const samples: ReadonlyArray<readonly [string, number[]]> = [
+            ['$3,000/L', [3000]],
+            ['$3,000 / l', [3000]],
+            ['**$2,500** per litre', [2500]],
+            ['$2,000 a litre', [2000]],
+            ['$2,000 per STP litre', [2000]],
+            ['$3k/L', [3000]],
+            ['$1.5 thousand per litre', [1500]],
+            ['$1,000-2,000/L', [1000, 2000]],
+            ['$1,000 to $2,000 per litre', [1000, 2000]],
+            ['between $1,000 and $2,000 per\nlitre', [1000, 2000]],
+            ['$7,400/g, $0.135 per gram, $50/MWh and $3,000 in total', []],
+        ];
+        for (const [text, amounts] of samples) {
+            assert.deepEqual(perLitrePrices(text).flatMap((price) => price.amounts), amounts, text);
+        }
     });
 });

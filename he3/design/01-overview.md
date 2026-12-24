@@ -39,7 +39,7 @@ The neutron is not merely an inconvenience to be shielded. It sets the material 
 | **Remote maintenance** | activated in-vessel structures cannot be approached | every in-vessel component change becomes a remote-handling operation, which is the dominant driver of plant availability |
 | **Thermal conversion anyway** | 80% of the yield arrives as neutron kinetic energy, which is heat | you are back to a Rankine or Brayton cycle at 35-45%, so the direct-conversion advantage is lost even before the neutron damage is counted |
 
-Removing the neutron removes all five at once. That is why helium-3 is interesting enough to justify a programme aimed at making it.
+All five follow from the neutron. D-³He lowers the neutron yield without removing it (§1.3), so how much of each cost remains depends on plasma operation. The prospect of reducing them is why helium-3 is interesting enough to justify a programme aimed at making it.
 
 ### 1.3 The caveat that has to be stated
 
@@ -48,7 +48,7 @@ D-³He is **low-neutron, not no-neutron**, and honesty about that is load-bearin
 - Any deuterium-bearing plasma also burns D+D, which branches roughly evenly into T (1.01 MeV) + p (3.02 MeV) and ³He (0.82 MeV) + n (2.45 MeV). The tritium from the first branch then burns with deuterium and produces 14.1 MeV neutrons after all. Careful fuel management (³He-rich mixtures, prompt tritium removal) suppresses this to a few percent of the D-T neutron power rather than to zero.
 - The D-³He cross-section peaks near 200 keV of centre-of-mass energy, so the required ion temperature is several times that of D-T, and bremsstrahlung losses scale unfavourably at that temperature. D-³He is a harder plasma-physics problem, not an easier one.
 
-Neither point is this programme's to solve. Both are recorded because they set the value of the product: the customer for helium-3 is buying a large reduction in neutron flux, not its abolition. [02-nuclear-physics](02-nuclear-physics.md) shows that the photodisintegration route emits exactly one neutron per helium-3 atom it makes, which means the route being proposed here moves the neutron from the reactor to the fuel factory rather than eliminating it. That is still a real gain, because a 4-5 MeV neutron does far less damage than a 14.1 MeV one, but it is not the clean story the concept note told.
+Neither point is this programme's to solve. Both are recorded because they set the value of the product: the customer for helium-3 is buying a large reduction in neutron flux, not its abolition. [02-nuclear-physics](02-nuclear-physics.md) shows that the photodisintegration route emits exactly one neutron per helium-3 atom it makes, which means the route being proposed here moves the neutron from the reactor to the fuel factory rather than eliminating it. Those neutrons are born below the 14.1 MeV of D-T, but energy alone does not establish less material damage or activation in the fuel factory, and this is not the clean story the concept note told.
 
 ### 1.4 How much helium-3 would actually be needed
 
@@ -68,7 +68,7 @@ A useful scale, derived from the numbers above rather than quoted:
 
 ## 2. The scarcity problem
 
-### 2.1 There is no natural terrestrial source worth mining
+### 2.1 Natural terrestrial sources are dilute and economic extraction is not established
 
 | Source | ³He/⁴He ratio | What one gram would cost you |
 |---|---|---|
@@ -103,7 +103,7 @@ Other proposed routes include lunar regolith recovery and direct nuclear product
 
 ## 3. The concept, in one paragraph
 
-The concept is to combine many fibre lasers coherently, distributing the source across multiple channels. The proposed learned controller would use a camera observing the combined beam to address array alignment. Whether the hardware can meet the stated channel, pulse-energy and control targets remains unverified. The concept has relevant prior art, but that does not demonstrate this implementation or its performance.
+The concept is to combine many fibre lasers coherently, distributing the source across multiple channels. The proposed learned controller would use a camera observing the combined beam to address array alignment at proof-of-concept scale only. The full array would need pairwise pick-off sensing ([07-ai-control](07-ai-control.md) §9). Its recommended sensing graph is at least three edges deep, the quoted per-edge requirement rests on a two-edge idealisation, no phase estimator has been chosen and nothing has been tested on a bench. Whether the hardware can meet the stated channel, pulse-energy and control targets remains unverified. The concept has relevant prior art, but that does not demonstrate this implementation or its performance.
 
 [00-summary](00-summary.md) §3 records the decision to use the originating reference case of 100-500 elements at 10 W and 0.10 J per pulse as the roadmap's cost-basis scenario. It is not a validated or priced lower bound. [04-laser-array](04-laser-array.md) §2.4 retains its technical recommendation for a fibre array. Both cases carry the same 1-5 kW of total average power, so they give the same conditional feasibility figures.
 
@@ -143,7 +143,7 @@ More than survives: the corrected architecture makes the array *more* necessary,
 
 ## 5. System architecture
 
-The originating architecture diagram had six blocks and showed the infrared-to-gamma conversion as a single box labelled "Compton Backscatter X-ray Converter", positioned as though it were an optical component sitting between two others. It is a GeV-class particle accelerator. It dominates the cost, the footprint, the shielding envelope and the technical risk of the whole system, and its omission was the most consequential gap in the original design.
+The originating architecture diagram had six blocks and showed the infrared-to-gamma conversion as a single box labelled "Compton Backscatter X-ray Converter", positioned as though it were an optical component sitting between two others. It is a GeV-class particle accelerator. It brings cost, a shielding envelope and technical risk that the original design left out, and that omission was its most consequential gap. Its cost and footprint have not been estimated against the rest of the system.
 
 ```
         +-----------------------------------------------------------+
@@ -155,10 +155,11 @@ The originating architecture diagram had six blocks and showed the infrared-to-g
                                   |
                                   v
         +-----------------------------------------------------------+
-   +--->|  2. COHERENT COMBINING STAGE                              |
-   |    |     tiled aperture, actively phase-locked                 |
-   |    |     10 J (100 elements) / 50 J (500) per pulse            |
-   |    |     100 TW / 500 TW peak power                            |
+   +--->|  2. CHANNEL GROUPS, THEN COHERENT COMBINING               |
+   |    |     channels assigned to the two arms first               |
+   |    |     each group combined on its own, actively phase-locked |
+   |    |     whole array: 10 J (100) / 50 J (500) per pulse        |
+   |    |     100 TW / 500 TW peak power across both arms           |
    |    +-----------------------------------------------------------+
    |                              |
    |             +----------------+-----------------+
@@ -166,7 +167,7 @@ The originating architecture diagram had six blocks and showed the infrared-to-g
    |             v                                  v
    |    +--------------------------+   +----------------------------+
    |    |  3. LASER-WAKEFIELD      |   |  scattering arm            |
-   |    |     ELECTRON ACCELERATOR |   |  split before the plasma,  |
+   |    |     ELECTRON ACCELERATOR |   |  its own channel group,    |
    |    |     gas jet / capillary  |   |  delayed to meet the bunch |
    |    |     cm-scale plasma      |   +----------------------------+
    |    |     1.06-1.21 GeV bunch    |                 |
@@ -221,7 +222,7 @@ The originating architecture diagram had six blocks and showed the infrared-to-g
 Two further features of this diagram differ from the original in ways worth stating explicitly.
 
 - **Block 3 is new and it is large.** It is not a component, it is a subsystem with its own vacuum, gas handling, plasma diagnostics, electron spectrometer, beam dump and radiation envelope.
-- **The camera formulation is the proof of concept, not the programme.** Block 8 shows both because they are two different machines. A far-field camera is the correct and sufficient sensor at bench scale, and [07-ai-control](07-ai-control.md) §9 shows it does not survive the scale-up, because a global metric carries only a 1/N share of the information about any one channel. The full array senses pairs directly. See [00-summary](00-summary.md) §11.
+- **The camera formulation is the proof of concept, not the programme.** Block 8 shows both because they are two different machines. A far-field camera is the proposed sensor at bench scale, and whether it is sufficient there awaits the planned validation ([08-proof-of-concept](08-proof-of-concept.md)). The analysis in [07-ai-control](07-ai-control.md) §9 concludes that it does not survive the scale-up, because a global metric carries only a 1/N share of the information about any one channel. The full array senses pairs directly. See [00-summary](00-summary.md) §11.
 - **The control loop closes on the physics output, not just on the optics.** The original loop ran from a camera back to beam alignment. The corrected loop can also use wakefield pointing and measured gamma yield as its objective, which is a far stronger training signal than fringe contrast and is one of the more interesting parts of [07-ai-control](07-ai-control.md).
 
 | Block | Owning section |
@@ -278,7 +279,7 @@ Requirement G-8 is the one that replaces the production claim, and it is worth m
                             =  3.7e13 atoms/day  =  1.9e-10 g/day  =  68 ng/yr
 ```
 
-That is under 200 picograms per day, which is nothing whatsoever as a commodity and an overwhelming signal for a modern noble-gas mass spectrometer, whose detection limits sit around 10⁶ to 10⁸ atoms: one second of beam time makes 4.3 × 10⁸ atoms. **The concept note's "photodisintegration signal detected" success criterion is therefore retained essentially unchanged**; only the "50-100 grams per day" criterion is not.
+That is under 200 picograms per day, which is nothing whatsoever as a commodity. The atom count alone does not make it a measurement. Noble-gas mass spectrometer detection limits of order 10⁶ to 10⁸ atoms are below the 4.3 × 10⁸ atoms one second of beam time makes, but the product sits in ordinary helium that already carries helium-3, and neither product assay nor neutron counting has been demonstrated for this source ([06-target-and-capture](06-target-and-capture.md) §8). **The concept note's "photodisintegration signal detected" success criterion is retained as an aim**; the "50-100 grams per day" criterion is not.
 
 Note the denominator, because this set got it wrong once. The canonical conditional rate is **2.83 × 10⁻⁷ of the ceiling**, not the 10⁻⁹ an earlier draft stated: 10⁻⁹ was the shortfall against the 50-100 g/day *target* misapplied to the ceiling. The correction is recorded in [00-summary](00-summary.md) §4.2 and it changes no verdict. The efficiency chain used here is owned by [03-feasibility](03-feasibility.md).
 
@@ -305,8 +306,8 @@ The laser programme retains no production requirement. Retaining one would be a 
 
 ## Open questions
 
-- [X] Per-element pulse energy. **Answered by [04-laser-array](04-laser-array.md) §2.4: 0.10 J per fibre channel is not achievable.** The B-integral and facet-damage limits are worked independently there and both land near a ~0.6 mJ ceiling, so the mJ scale is a physical bound rather than an effort problem. The recommendation is to hold total average power at 1-5 kW and let the channel count float to of order 10⁴ at ~1 mJ each. [00-summary](00-summary.md) §3 records the decision to retain the 100-500 element reference case as an illustrative budget for the roadmap and [10-economics](10-economics.md).
-- [ ] Whether the wakefield stage is driven by the full combined array or by a subset, and whether the inverse Compton scattering arm is split from the same pulse or supplied by dedicated elements. This determines whether the array is one machine or two.
+- [X] Per-element pulse energy. **Answered by [04-laser-array](04-laser-array.md) §2.4: 0.10 J per fibre channel is above the estimated fibre limit.** The B-integral and facet-damage limits are worked independently there and both land near ~0.6 mJ, a design estimate rather than a demonstrated physical ceiling. The recommendation is to hold total average power at 1-5 kW and let the channel count float to of order 10⁴ at ~1 mJ each. [00-summary](00-summary.md) §3 records the decision to retain the 100-500 element reference case as an illustrative budget for the roadmap and [10-economics](10-economics.md).
+- [ ] Whether the wakefield stage is driven by the full combined array or by a subset, and how many channels each arm needs. [05-gamma-source](05-gamma-source.md) §5.1 proposes splitting by channel group, not by beamsplitter, and that allocation is unverified. This determines whether the array is one machine or two.
 - [ ] Repetition rate compatibility. Laser-wakefield accelerators are typically demonstrated at 1-10 Hz because of gas load and target replenishment; the array specification is 100 Hz. Awaiting assessment in [05-gamma-source](05-gamma-source.md).
 - [ ] Whether the neutron produced alongside each helium-3 atom should be captured in a lithium blanket around the target rather than merely shielded. Capture would roughly double the eventual yield through the tritium decay path, at the cost of a tritium licence.
 - [ ] Whether the gamma-source mission has enough independent demand to fund the programme on its own, absent any helium-3 claim. This is the question that decides whether the rescoping is a rescue or a graceful retirement, and it is a market question rather than a technical one.

@@ -66,7 +66,13 @@ Let `t_c` be the time a skilled operator needs to bring one channel into phase a
   N * t_c  <  tau_drift
 ```
 
-On an unstabilised open bench, a 0.3 m aluminium path (CTE 23 × 10⁻⁶ K⁻¹) drifting at 0.01 K/min moves 69 nm of OPD per minute, so `tau_drift` for a λ/20 budget of 51.5 nm is about 45 s. At an optimistic `t_c` of 30 s that gives N_max ≈ 1.5. Stabilise the bench a further factor of ten, to 0.001 K/min, and N_max ≈ 23. Beyond a few tens of channels a human cannot close the loop at all, no matter how skilled, because the first channels drift out before the last are touched. That is why this is a control problem rather than a technician problem, and it is why the array count is the thing that forces automation.
+On an unstabilised open bench, a 0.3 m aluminium path (CTE 23 × 10⁻⁶ K⁻¹) drifting at 0.01 K/min moves 69 nm of OPD per minute, so `tau_drift` for a λ/20 budget of 51.5 nm is about 45 s. At an optimistic `t_c` of 30 s that gives N_max ≈ 1.5. Stabilise the bench a further factor of ten, to 0.001 K/min, and the drift falls to 6.9 nm/min:
+
+```
+  51.5 / 6.9 × 60 / 30 = 14.9
+```
+
+so N_max ≈ 15. Beyond a few tens of channels a human cannot close the loop at all, no matter how skilled, because the first channels drift out before the last are touched. That is why this is a control problem rather than a technician problem, and it is why the array count is the thing that forces automation.
 
 ### 1.5 This is worth solving on its own merits
 
@@ -401,7 +407,7 @@ Per-image normalisation before the network is acceptable, because fringe visibil
 | DAC write and piezo settle | 5 ms | 5 ms | flexure-mounted stack, first resonance ~1 kHz, damped |
 | **Total** | **116 ms** | **31 ms** | |
 
-The CPU-only ensemble does not fit a 100 ms budget. A single CPU network sums to 36 ms from the stage estimates above (5 + 3 + 2 + 20 + 1 + 5 ms); it fits a 10 Hz loop, but not a 100 Hz loop, and it provides a weaker uncertainty estimate. The full GPU ensemble sums to 31 ms and supports roughly 30 Hz before scheduling jitter and other unbudgeted delays. These are design estimates, not measured end-to-end latencies. Either path is slower than the 100 Hz shot rate, so the reference loop cannot promise one camera update per shot. The loop is camera- and actuator-limited rather than compute-limited under these assumptions.
+The CPU-only ensemble does not fit a 100 ms budget. A single CPU network sums to 36 ms from the stage estimates above (5 + 3 + 2 + 20 + 1 + 5 ms); it fits a 10 Hz loop, but not a 100 Hz loop, and it provides a weaker uncertainty estimate. The full GPU ensemble sums to 31 ms and supports roughly 30 Hz before scheduling jitter and other unbudgeted delays. These are design estimates, not measured end-to-end latencies. Either path is slower than the 100 Hz shot rate, so the reference loop cannot promise one camera update per shot. Which stage limits the loop depends on the timing model. Inference is the longest listed stage in all of them, against 5 ms each for exposure and settling: 100 ms of the CPU ensemble's 116 ms, 20 ms of the single CPU network's 36 ms and 15 ms of the GPU ensemble's 31 ms. The CPU ensemble is inference-limited, and in the two shorter paths no one stage dominates.
 
 The stepper path is deliberately outside this budget. A stepper move takes 0.1-1 s to complete and settle, so it belongs in a slow outer loop running at about 1 Hz, not in the 10 Hz phase loop. That separation is what makes the two-stage actuation of [08-proof-of-concept](08-proof-of-concept.md) work.
 
@@ -502,9 +508,9 @@ That is the sparse-reward problem in physical units. It is not that the reward i
 | **Curriculum over N** | train at increasing channel counts with shared weights | any N | training time only |
 | **Pairwise pick-off sampling** (§9) | split a small fraction of each beam and interfere the pairs directly, so each measurement reads one relative phase at unit visibility rather than a 1/N share of a global intensity | indefinitely, subject to the graph-depth constraint in §9.4 | N beamsplitters, a sensing bench, and the non-common-path problem of §9.6 |
 
-The recommendation for the full array is hierarchical combining with local per-cluster sensing and a permutation-equivariant learned policy shared across clusters. The camera-only architecture proposed for the proof of concept is correct at 10 channels and should not be assumed to scale. The transition point is where the fractional signal in the table above drops below what the sensor can measure in one frame, which on these numbers is somewhere between 30 and 100 channels.
+The recommendation for the full array is hierarchical combining with local per-cluster sensing and a permutation-equivariant learned policy shared across clusters. The camera-only architecture proposed for the proof of concept is intended for 10 channels, where its sufficiency awaits the planned validation, and should not be assumed to scale. The transition point is where the fractional signal in the table above drops below what the sensor can measure in one frame, which on these numbers is somewhere between 30 and 100 channels.
 
-**Section 9 develops the last row of that table into the sensing architecture the full array should use.** It is not an alternative to the rows above it: frequency tagging and nearest-neighbour locking also change the measurement in the way §8.2 demands, and §9.6's recommended intra-cluster form is the nearest-neighbour option. What §9 adds is the composition, pairwise sensing carried on the hierarchical clustering already recommended here. That recommendation survives intact and gains a second justification: §9.4 shows that the clustering chosen for combining reasons is also what keeps the sensing graph shallow enough to meet the phase budget.
+**Section 9 develops the last row of that table into the sensing architecture the full array should use.** It is not an alternative to the rows above it: frequency tagging and nearest-neighbour locking also change the measurement in the way §8.2 demands, and §9.6's recommended intra-cluster form is the nearest-neighbour option. What §9 adds is the composition, pairwise sensing carried on the hierarchical clustering already recommended here. That recommendation survives intact and gains a second justification: §9.4 shows that the clustering chosen for combining reasons is also what keeps the sensing graph shallow. Whether that graph meets the phase budget depends on a phase estimator this section has not chosen.
 
 ### 8.4 Where the learned controller should actually earn its place
 
@@ -534,7 +540,7 @@ For a shot-noise-limited fringe of visibility V, the phase estimate has RMS erro
   sigma_phi  ~  1 / (V sqrt(N_ph))
 ```
 
-so reaching the 0.222 rad per-edge budget derived in §9.4, at V = 1, needs
+so reaching 0.222 rad per edge, the §9.4 budget for a two-edge idealisation rather than for the built graph, at V = 1, needs
 
 ```
   N_ph = 1 / (0.222 × 0.222) = 20.3
@@ -644,7 +650,7 @@ Phases propagate from the reference along paths. With independent per-edge measu
   chain of 500, d = 499, root d = 22.34
   0.314 / 22.34 = 0.01406 rad
 
-  two tiers, d = 2, root d = 1.414
+  two-edge idealisation, d = 2, root d = 1.414
   0.314 / 1.414 = 0.222 rad
 ```
 
@@ -653,10 +659,12 @@ Setting that against the λ/20 combining budget of 0.314 rad from §1.2 gives th
 | Topology | Depth from reference | Required per-edge σ_e | In waves |
 |---|---|---|---|
 | Chain of 500 | up to 499 | 0.01406 rad | λ/447 |
-| Two tiers, 27 clusters of up to 19 | 2 | 0.222 rad | λ/28 |
+| Two-edge idealisation: one top-tier edge and one local edge | 2 | 0.222 rad | λ/28 |
 | Star, one global reference | 1 | 0.314 rad | λ/20 |
 
-**A chain is disqualified outright**, and this is worth stating plainly because a chain is exactly what a naive "align each laser to its neighbour, working along the array" scheme produces. It demands a per-edge measurement thirty times better than the budget it is trying to meet.
+The two-edge row is an idealisation, not the depth of the two-tier graph described below. It counts one measured edge per tier. A radius-2 cluster needs two nearest-neighbour hops from its centre to its outer ring, so the built graph is at least three edges deep, as counted after the edge totals below. The 0.222 rad figure, and every photon and read-noise result here that starts from it, holds only for the two-edge idealisation.
+
+**A chain is disqualified outright**, and this is worth stating plainly because a chain is exactly what a naive "align each laser to its neighbour, working along the array" scheme produces. It demands a per-edge measurement about 22 times finer than the combining budget it is trying to meet (0.314 / 0.01406).
 
 A star is optimal on depth and unacceptable on failure: one reference channel carries every measurement in the array, and [04-laser-array](04-laser-array.md) §6.2 treats a silent single-channel failure as more dangerous than a dead one.
 
@@ -711,9 +719,30 @@ Closure loops sit inside the clusters. With 27 components the cyclomatic count i
   1,095 - 500 + 27 = 622
 ```
 
-and the top-tier tree adds none. The 1,500 figure in §9.5 is a different graph, the all-neighbour ceiling on one flat lattice, and the boundary correction to it is calculated there.
+and the top-tier tree adds none. Every one of the 1,095 intra-cluster edges lies on at least one loop. None of the 26 routed edges does: removing any one of them cuts the graph in two. The 1,500 figure in §9.5 is a different graph, the all-neighbour ceiling on one flat lattice, and the boundary correction to it is calculated there.
 
-### 9.5 Redundancy buys closure, and closure is what makes the graph self-diagnosing
+**The hop distances on this graph exceed two.** The top tier is specified only as a tree of 26 routed edges, without its shape or the sites it joins. The shallowest case puts the reference at the centre of one 19-site cluster and routes all 26 edges from it directly to the centres of the other clusters. No tree and no choice of reference gives a smaller maximum, because a site outside the reference cluster is reached through at least one routed edge and a routed edge lands at best two hops from the far side of its cluster. Counting every site by its fewest hops from the reference:
+
+| Hops from the reference | Sites |
+|---|---|
+| 0 | 1 |
+| 1 | 32 |
+| 2 | 168 |
+| 3 | 299 |
+
+```
+  1 + 32 + 168 + 299 = 500
+```
+
+On a single path the √d rule above then asks for a tighter edge measurement than the idealisation does:
+
+```
+  0.314 / 1.732 = 0.181 rad
+```
+
+A phase estimator that weighs the redundant intra-cluster edges could relax that figure. This section has not chosen an estimator or calculated the covariance of one, so neither 0.181 rad nor 0.222 rad is an established requirement for the built graph.
+
+### 9.5 Redundancy buys closure, which checks the measurements on loops
 
 Around any closed loop in the graph the measured phase differences must sum to zero:
 
@@ -721,7 +750,16 @@ Around any closed loop in the graph the measured phase differences must sum to z
   delta_ij + delta_jk + delta_ki = 0   (mod 2 pi)
 ```
 
-This holds identically whatever the true channel phases are, because each true phase enters twice with opposite sign. So a non-zero closure residual is a statement about the *measurement*, never about the array: a bad edge, a 2π wrap, a dropped sensor, a channel that has silently lost power. It is the only observable in this design that separates a sensing fault from a real drift, and [04-laser-array](04-laser-array.md) §6.2 is explicit that the silent failure is the one that matters.
+This holds identically whatever the true channel phases are, because each true phase enters twice with opposite sign. So a non-zero closure residual, beyond the noise, is a statement about the *measurement* and not about the array: at least one edge on that loop has been read wrongly. It flags the loop, and comparing overlapping loops may narrow it to an edge. A real drift cancels, which is what lets closure tell a sensing fault from a drift.
+
+The test has four blind spots:
+
+- **The 26 routed top-tier edges.** They lie on no loop, so an error on any of them produces no residual, however large. Each one shifts the phase of everything beyond it.
+- **Errors of whole turns.** The sum is taken modulo 2π, so an added 2π leaves the residual unchanged. The branch has to come from another measurement, such as the spectral read of §9.7.
+- **Errors that cancel round every loop.** An offset attributed to a site, and added to each edge at that site with the sign of its direction, sums to zero exactly as a real phase does.
+- **A channel that has lost power.** Its edges lose fringe visibility. Closure alone does not identify the cause.
+
+[04-laser-array](04-laser-array.md) §6.2 is explicit that the silent failure is the one that matters, so these need a separate check, which this section has not specified.
 
 Redundancy is cheap on a near-field lattice. In the interior of a hexagonal lattice each vertex has six neighbours and each edge is shared by two, so the edge count is exactly 3N. Against the N-1 a spanning tree needs, that is a redundancy of about 3. The boundary of a finite aperture lowers it. For N = 500 the interior formula is
 
@@ -780,7 +818,7 @@ A run of 31 that includes three corners instead of two has one fewer edge:
 
 The figure in the table is the compact one, 1,422. Taking the square root of the edge redundancy would give about 1.7, but that is only a count-based heuristic. Least-squares phase covariance depends on the graph Laplacian, the reference constraint and the edge-error covariance. An edge count does not establish the noise improvement. That calculation remains open; the edge and closure counts above do not depend on it.
 
-**So triplets do earn a place in this design, and it is not the one intuition suggests.** They are not a faster way to align. They are a consistency check, a fringe-order disambiguator and the mechanism by which the sensor array detects its own faults, and they are worth having for that alone.
+**So triplets do earn a place in this design, and it is not the one intuition suggests.** They are not a faster way to align. They are a consistency check on the edges that lie on loops, inside each cluster, and they are worth having for that. They do not fix a fringe order by themselves, and they do not watch the routed edges between clusters.
 
 ### 9.6 Non-common-path error is what this architecture costs
 
@@ -807,9 +845,9 @@ The unambiguous range follows from the synthetic wavelength of the two edges of 
   1.0222 × 1.0378 / 0.0156 = 68.0 µm
 ```
 
-against the 30 µm envelope length §2.2 gives. The synthetic wavelength exceeds the envelope, so the fringe order is determined everywhere the envelopes overlap at all, which is exactly the 29-fold ambiguity §2.2 identifies as unresolvable by a single fringe camera.
+against the 30 µm envelope length §2.2 gives. The synthetic wavelength exceeds the envelope, so within the envelope overlap the two band edges leave the fringe order unambiguous, which is the 29-fold ambiguity §2.2 identifies for a single fringe camera, given enough phase precision.
 
-What it does not solve is the other half of §2.2: where the envelopes do not overlap there are still no fringes, and that case still needs mechanical metrology to get within a picosecond first. The layered architecture §2.2 describes is unchanged. This proposal replaces the middle layer's per-channel scan with a parallel read and nothing else.
+Temporal overlap and spectral readout are different limits. A dispersed read does not need the pulses to overlap in time: the delay appears as the fringe spacing across the spectrum, and §2.2 puts the useful range at about 30 fs to 2 ps, far beyond the 100 fs pulse. Combining the beams does need the overlap. Delays beyond the spectral range still need mechanical metrology to get within a picosecond first. The layered architecture §2.2 describes is unchanged. This proposal replaces the middle layer's per-channel scan with a parallel read and nothing else.
 
 Three things settle whether the parallel read works. The photon budget and the visibility are calculations, done here. The sensor is a brochure check, not a measurement on a bench of ours. This is the group-delay layer. [04-laser-array](04-laser-array.md) §3.4 keeps the kHz phase lock on the electro-optic modulator, and this frame does not have to serve that loop.
 
@@ -921,7 +959,7 @@ The 1,024-pixel axis is available for the spectrum. It is finer than the 17.6-el
   1,024 / 17.6 = 58.2
 ```
 
-Use the brochure's maximum read noise of 45 electrons at 20 °C in the same idealised estimator as §9.1. At unit visibility, with n detected electrons and read noise r, it gives
+Use the brochure's maximum read noise of 45 electrons at 20 °C in the same idealised estimator as §9.1, at the 0.222 rad of the §9.4 two-edge idealisation. At unit visibility, with n detected electrons and read noise r, it gives
 
 ```
   sigma_phi = sqrt(n + r^2) / n
@@ -952,8 +990,8 @@ The published pixel count, well and rate therefore identify a sensor candidate f
 Section 8.4 argues that the learned element should target what a classical loop does badly. A dense per-edge error signal sharpens that argument rather than weakening it, because it moves phase-holding firmly into the solved-problem column. What remains:
 
 - **capture from a large excursion**, unchanged from §8.4 and now better posed, because a pairwise fringe carries a valid error signal across a full wave rather than only near the lock point;
-- **wrap resolution**, deciding which 2π branch each edge sits on, informed by the closure residuals of §9.5 and the spectral read of §9.7;
-- **fault classification**, separating a sensing fault from a real drift from a dead channel using closure residuals, which is a labelling problem with a physical ground truth rather than a control problem;
+- **wrap resolution**, deciding which 2π branch each edge sits on, from the spectral read of §9.7. The modulo-2π residuals of §9.5 carry no information about it;
+- **fault classification**, separating a sensing fault from a real drift from a dead channel, using closure residuals where an edge lies on a loop and fringe visibility for a lost channel. The 26 routed edges have no residual and need another check. This is a labelling problem with a physical ground truth rather than a control problem;
 - **non-common-path estimation**, holding a slowly varying model of the sensing bench's own drift, which is exactly the unmodelled non-stationary quantity §8.4 lists and which the classical loop has no handle on at all;
 - **actuator inversion**, hysteresis and creep, unchanged from §8.4.
 
@@ -969,7 +1007,7 @@ Note what has left the list: regressing N phases from one far-field image, which
 - **Is the phase-sign degeneracy of section 2.3 a practical problem or only a theoretical one?** It is cheap to insure against by jittering the layout, so the question is whether the insurance is necessary. Testable in simulation before any hardware exists.
 - **Does the dispersed pick-off array of §9.7 actually multiplex the group-delay measurement?** Resolved as a calculation, not as a bench result. The Nyquist count across the 2 ps range is 17.6 spectral elements. A 0.10 J channel holds 5.185 × 10¹⁷ photons, so each element holds 2.946 × 10¹⁶ × f photons for a pick-off fraction f, and the §9.1 bar of 20.3 photons per element sits at f = 6.89 × 10⁻¹⁶. Visibility survives a fourfold intensity imbalance (the shot-noise count rises from 20.3 to 31.7) and survives half-fringe spectral averaging at 2 ps (it rises to 49.9); both together take it to 78.2. The Princeton Infrared Technologies 1280SCICAM brochure states a 1,280 × 1,024 InGaAs sensor, quantum efficiency above 75% from 1.0 µm to 1.6 µm, 93 frames/s, maximum read noise of 45 electrons at 20 °C and a 38,000-electron minimum well. Its long axis covers the 1,121 edges of the recommended graph, with 159 pixels spare, and is 142 pixels short of the 1,422 ceiling under the one-row-per-edge assumption. At unit visibility the shot-plus-read-noise model wants 213.1 detected electrons, 10.5 times the shot-noise floor. Including 0.75 quantum efficiency, the illustrative detector-input fraction is 5.611 × 10⁻¹³ for 1,024 pixels; optical packing and the full noise budget remain unverified. See [04-laser-array](04-laser-array.md).
 - **What is the residual non-common-path drift of a routed pick-off bench?** This is the number that decides whether §9.6's routed form is usable at all, and unlike most questions here it is a measurement rather than a calculation: build two pick-off paths, interfere them against a common source, and watch. If it exceeds the 51.5 nm budget over the control interval, the shearing form is not merely preferable but mandatory. Awaiting measurement.
-- **What per-edge measurement error does a real bench achieve?** §9.4 derives a requirement of 0.222 rad RMS per edge for the two-tier graph, from the λ/20 budget and a depth of 2. §9.7 moves the shot-noise floor of 20.3 photons to an illustrative 213.1 detected electrons in the shot-plus-read-noise model, and calculates the visibility penalties above. Nothing here shows that a bench meets 0.222 rad. Awaiting measurement.
+- **What per-edge measurement error does a real bench achieve?** §9.4 derives 0.222 rad RMS per edge from the λ/20 budget for a two-edge idealisation. The two-tier graph is at least three edges deep and no phase estimator has been chosen for it, so its requirement is awaiting a graph-covariance calculation. §9.7 moves the shot-noise floor of 20.3 photons to an illustrative 213.1 detected electrons in the shot-plus-read-noise model, and calculates the visibility penalties above. Nothing here shows that a bench meets 0.222 rad. Awaiting measurement.
 - **Does the ~3N nearest-neighbour edge count survive the aperture boundary?** Resolved for the compact aperture. The interior formula is exactly 1,500. The radius-12 hexagon plus a 31-site arc of ring 13 has 1,422 nearest-neighbour edges and 923 closure loops, 78 edges below the interior formula, at a redundancy of 2.85. Edge count alone does not establish the least-squares noise improvement; graph covariance remains awaiting calculation. This remains the all-neighbour ceiling. The recommended 27-cluster graph instruments 1,121 edges (1,095 intra-cluster, 26 on the top-tier tree) and does not use this count.
 - **Does a policy trained at small N genuinely transfer to large N?** The permutation-equivariant argument says it should. Nothing here demonstrates it, and the scaling steps in [09-roadmap](09-roadmap.md) are the place it would be tested.
 - **What is the right fallback when the ensemble reports out-of-distribution?** SPGD dither is the obvious choice, but it is also the slowest thing on the bench, and a controller that falls back frequently is worse than one that never had a network.

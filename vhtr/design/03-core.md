@@ -165,7 +165,7 @@ At a conservative power density of 4 MW(th)/m³:
 | 125 MW(th) | 3.8 m | ~12 m |
 | 150 MW(th) | 4.6 m | ~13 m |
 
-These cylindrical sizing estimates are within the nominal 20 m dimensions, but do not include a detailed layout, shielding, penetrations, construction tolerances or maintainability review. Fit of the integrated plant has not been demonstrated.
+The 100 MW(th) vessel is the case the drawings show. It fits the ~12 m depth below grade on height alone; the ~12 m and ~13 m vessels of the 125 and 150 MW(th) cases do not once supports and a roof slab are added, which is an [open design problem](11-siting.md#open-questions). These cylindrical sizing estimates are each shorter than the nominal 20 m envelope, but do not include a detailed layout, shielding, penetrations, construction tolerances or maintainability review. Fit of the integrated plant has not been demonstrated.
 
 **Working assumption: 100-150 MW(th).** Applying the [summary](00-summary.md) assumptions of 43-47% net cycle efficiency gives a preliminary net electrical output of ~43-70 MW(e) across the two scenarios. Validating this range requires a balance-of-plant calculation that accounts for auxiliary loads.
 

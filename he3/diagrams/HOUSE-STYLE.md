@@ -89,4 +89,4 @@ Preliminary design. See design/00-summary.md and linked sections for measured da
 
 ## 7. The one thing every sheet must get right
 
-The originating concept note drew the infrared-to-gamma step as a single block labelled "Compton backscatter converter", as though it were an optical component. **It is a GeV-class particle accelerator, and it dominates the cost, footprint and complexity of the whole system.** Any sheet in this set that shows the beam chain must draw that stage at true weight relative to everything around it. A sheet that lets it read as an optic has reproduced the error the set exists to correct.
+The originating concept note drew the infrared-to-gamma step as a single block labelled "Compton backscatter converter", as though it were an optical component. **It is a GeV-class particle accelerator, not an optic.** Any sheet in this set that shows the beam chain must draw that stage with the weight of an accelerator, shielding and beam dump included. A sheet that lets it read as an optic has reproduced the error the set exists to correct.

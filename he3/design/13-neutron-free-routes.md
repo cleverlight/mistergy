@@ -17,7 +17,7 @@ It does not change the production verdict. Nothing does; see [03-feasibility](03
 
 The proton channel has a separation energy 0.764 MeV **lower** and its stationary-target photon threshold is also lower after recoil is included. The neutron-channel photon threshold is about 20.635 MeV, rather than its 20.578 MeV separation energy. Thus the proton channel is open whenever the helium-3 channel is open: a helium-4 target has no neutron-free or tritium-free operating window. [00-summary](00-summary.md) §2 records the distinction between separation energy and photon threshold.
 
-The neutron yield is one per reaction by definition. At the canonical rate of 4.29 x 10⁸ reactions/s that is 4.29 x 10⁸ n/s, which [06-target-and-capture](06-target-and-capture.md) treats as a shielding problem. It is a shielding problem, and it is also a permanent one: the activation inventory grows monotonically for the life of the facility.
+The neutron yield is one per reaction by definition. At the canonical rate of 4.29 x 10⁸ reactions/s that is 4.29 x 10⁸ n/s, which [06-target-and-capture](06-target-and-capture.md) treats as a shielding problem. The neutrons can also activate the surrounding structures, and [section 06](06-target-and-capture.md) records that the target rate alone cannot predict the activated inventory.
 
 **So the question is not how to shield the neutron. It is which nucleus to point the machine at.**
 
@@ -72,7 +72,7 @@ Recorded here rather than omitted because it is the obvious thing to try and the
 
 ---
 
-## 4. The better answer: stop using photons
+## 4. The higher-yielding candidate: protons instead of photons
 
 The higher-yielding candidate in this comparison uses protons instead of photons.
 
@@ -80,11 +80,11 @@ The higher-yielding candidate in this comparison uses protons instead of photons
   6Li + p  ->  4He + 3He        Q = +4.020 MeV
 ```
 
-**Exothermic. No neutron. No tritium. Helium-3 directly, in the reaction, not after a decay.** It is the only route in this repository that produces the product without a radioactive intermediate.
+**The wanted reaction is exothermic and emits no neutron or tritium. It gives helium-3 directly, not after a decay.** Competing reactions are a separate matter (§4.4). The other candidate compared here, ⁷Li(γ,t), reaches helium-3 through tritium. Outside this comparison, [section 15](15-kilogram-scale-closure.md) §2 also lists direct routes, including ⁴He(γ,n)³He and the D-D helium-3 branch.
 
 ### 4.1 Why it suits this machine specifically
 
-The array is a poor gamma source and a capable proton source. Target normal sheath acceleration converts a few percent of an ultraintense pulse into multi-MeV protons from a thin foil, it operates across the 10¹⁹ to 10²¹ W/cm² range [12-intensity-limits](12-intensity-limits.md) §3 and §4 show the array covers, and it is among the best demonstrated capabilities in high-intensity laser physics. **It wants the bottom of that range rather than the top**, which is the largest qualification on this route and is §4.5 below.
+On paper the array suits protons better than gammas. Target normal sheath acceleration converts a few percent of an ultraintense pulse into multi-MeV protons from a thin foil, it operates across the 10¹⁹ to 10²¹ W/cm² range [12-intensity-limits](12-intensity-limits.md) §3 and §4 show the array covers, and it is among the best demonstrated capabilities in high-intensity laser physics. **It wants the bottom of that range rather than the top**, which is the largest qualification on this route and is §4.5 below.
 
 **It deletes the whole gamma chain.** No wakefield stage, no GeV electron beam, no scattering laser arm, no femtosecond synchronisation between two arms, no inverse Compton conversion at 10⁻⁴. Section [05-gamma-source](05-gamma-source.md) describes a subsystem this route does not need, and [00-summary](00-summary.md) §7 calls that subsystem the programme's missing piece.
 
@@ -126,7 +126,7 @@ The calculation uses average power, conversion efficiency, mean proton energy an
 
 - **The lithium must be highly enriched in lithium-6, and this is not an efficiency question.** ⁷Li(p,n)⁷Be has a lab threshold of **1.880 MeV** and is one of the standard laboratory neutron sources. Natural lithium is 92.4% ⁷Li, so a natural-lithium target struck by the protons this route needs is not a helium-3 source with a neutron problem, it is a neutron source with a helium-3 contaminant. **Enrichment is the neutron control, and residual ⁷Li sets the neutron floor.**
 - **Proton energy must stay below 5.920 MeV.** ⁶Li(p,n)⁶Be opens there. TNSA spectra are exponential with a high-energy tail, so the tail has to be either suppressed or accepted as a neutron source, and this is a real constraint on the target design rather than a footnote.
-- **⁷Be is produced by ⁶Li(p,γ)⁷Be**, Q = +5.607 MeV, decaying by electron capture with a 53.2 day half-life and a 478 keV gamma. Radiative capture is orders of magnitude weaker than the (p,α) channel, so this is an inventory to account for rather than a hazard, and it decays away in about a year. It is not activation of structure.
+- **⁷Be is produced by ⁶Li(p,γ)⁷Be**, Q = +5.607 MeV, decaying by electron capture with a 53.2 day half-life and a 478 keV gamma. Radiative capture is expected to be much weaker than the (p,α) channel, but no ratio is sourced here. The ⁷Be inventory, the dose from its gamma and the shielding it needs are unassessed.
 - **Deuterium contamination of the TNSA foil** drives ⁶Li(d,n)⁷Be. TNSA protons come from hydrocarbon and water contamination layers, so foil preparation is a neutron-control step.
 
 ### 4.5 The array's design intensity is sixty times too high
@@ -143,7 +143,7 @@ Hot-electron temperature from the ponderomotive scaling of [12-intensity-limits]
 
 The single-channel row is one Dira 1000-1 at the 500 mJ, 1 kHz point [12-intensity-limits](12-intensity-limits.md) §4 adopts, not the 1 J point of its §3.2 table, which is a peak-power figure the box cannot sustain at 1 kHz. That is why this row reads 6.2 x 10¹⁹ where §3.2 reads 1.2 x 10²⁰ for the same hardware.
 
-**Under the assumed proton spectrum, roughly three protons in four are above the modelled ⁶Li(p,n)⁶Be threshold**, so the reaction channel is neutron-free while the proton source may not be. [12-intensity-limits](12-intensity-limits.md) §5's 18.83 MeV is a modelled characteristic electron temperature, not a measured proton energy distribution. Comparing it with either a photon threshold or the approximately 2 MeV proton reaction threshold does not establish a yield; the proton spectrum and target response remain unmeasured.
+**Under the assumed proton spectrum, roughly three protons in four are above the modelled ⁶Li(p,n)⁶Be threshold**, so the wanted reaction emits no neutron while competing reactions in the same target may. [12-intensity-limits](12-intensity-limits.md) §5's 18.83 MeV is a modelled characteristic electron temperature, not a measured proton energy distribution. Comparing it with a photon threshold, or with the proton thresholds of the neutron channels in §4.4, does not establish a yield; the proton spectrum and target response remain unmeasured.
 
 **Correcting it costs nothing optically.** Focal intensity goes as the inverse square of the focal ratio ([12-intensity-limits](12-intensity-limits.md) §2.1), so the required derate is bought with a longer focal length and nothing else.
 
@@ -199,7 +199,7 @@ Expressed as a current, the §4.3 rate chain at 5 kW and 5% delivers 250 W of pr
 
 The table compares hypothetical currents at the same assumed particle energy. It establishes no accelerator performance record or facility cost.
 
-The comparison is not one-sided and should not be quoted as though it were. An accelerator brings an ion source, an RF plant, a vacuum system and its own shielding, it delivers a beam that has to be swept across a target it is heating, and it makes no gammas, so it cannot serve the gamma-source mission that is the reason this machine exists at all. For a **demonstration** of ⁶Li(p,α)³He on hardware the programme already owns, TNSA costs no new capital and that is a real argument. For production it does not compete, and neither does anything else. The scale the mission asks for, at 50 g/day and the §4.2 thick-target yield:
+The comparison is not one-sided and should not be quoted as though it were. An accelerator brings an ion source, an RF plant, a vacuum system and its own shielding, it delivers a beam that has to be swept across a target it is heating, and it provides no gamma beam, so it cannot serve the gamma-source mission that is the reason this machine exists at all. The programme owns none of this hardware: the bench in [section 08](08-proof-of-concept.md) is a reference allocation with nothing procured, and [section 09](09-roadmap.md) plans stage 0 only. A demonstration of ⁶Li(p,α)³He by TNSA would therefore need new capital, which is not costed here. For production it does not compete, and neither does anything else. The scale the mission asks for, at 50 g/day and the §4.2 thick-target yield:
 
 ```
   product atoms per second      = 50 / 3.016 x 6.022 x 10²³ / 86,400 = 1.155 x 10²⁰
@@ -214,21 +214,21 @@ The extrapolation implies about 617,000 times the illustrative 100 mA case. The 
 
 ## 5. What this does not change
 
-**The production verdict is unmoved and this section must not be read as moving it.** The best neutron-free rate here is 2.47 x 10⁻⁴ g/yr at 50 kW, which is short of 50 g/day by 7.4 x 10⁷. The levers analysis in [03-feasibility](03-feasibility.md) Part 3 applies unchanged: the cross-section is nuclear data, the target absorbed fraction and the conversion efficiency are both bounded above by 1, and only average power is unbounded and it is unbounded at a price nobody will pay.
+**The production verdict is unmoved and this section must not be read as moving it.** The highest laser-driven ⁶Li(p,α)³He rate modelled here is 2.47 x 10⁻⁴ g/yr at 50 kW, which is short of 50 g/day by 7.4 x 10⁷. That reaction emits no neutron, but the source as a whole has not been shown to be neutron-free. The levers analysis in [03-feasibility](03-feasibility.md) Part 3 applies unchanged: the cross-section is nuclear data, the target absorbed fraction and the conversion efficiency are both bounded above by 1, and only average power is unbounded and it is unbounded at a price nobody will pay.
 
-At the [historical allocation price](00-summary.md) of about $7,400/g, the modelled 2.47 × 10⁻⁵ g/yr would represent roughly $0.18 per year. This is an illustration of scale only.
+At the [historical allocation price](00-summary.md) of about $7,400/g, the modelled 2.47 × 10⁻⁵ g/yr of the 5 kW case would represent roughly $0.18 per year, and the 2.47 × 10⁻⁴ g/yr of the 50 kW case roughly $1.80. This is an illustration of scale only.
 
 What does change:
 
 | Claim | Status |
 |---|---|
 | Two reactions emit no neutron directly | ⁷Li(γ,t) and ⁶Li(p,α). The photon window and the neutron yield from competing proton reactions remain unverified. |
-| The best of them needs no GeV accelerator | **Yes.** ⁶Li(p,α)³He is proton-driven and exothermic |
+| One of the two needs no GeV accelerator | **Yes.** ⁶Li(p,α)³He is proton-driven and exothermic |
 | It is the highest laser-route rate in the repository | **Yes**, 364x the canonical inverse Compton figure |
 | The continuum in [section 12](12-intensity-limits.md) §6 meets the neutron constraint | **No.** It extends above the neutron threshold. |
 | The array's design focus suits this route | **No**, §4.5. It is 60x too intense and three protons in four exceed the ⁶Li(p,n)⁶Be threshold |
 | Coherent combining is required by this route | **No**, §4.6. It buys radiance, which this route discards; the gamma-source mission still requires it |
-| A laser is the natural proton source for this route | **No**, §4.6. A 1 mA accelerator outproduces the whole array, and the verdict moves either way |
+| A laser is the natural proton source for this route | **No**, §4.6. A 1 mA accelerator outproduces the whole array, and the production verdict is unchanged either way |
 | The reaction channel decision in [00-summary](00-summary.md) §11 | **Retired** when the production mission closed on 2026-09-11. Neither alternative was adopted. |
 | The production verdict | **Unchanged.** Short by 10⁷ to 10⁹ |
 

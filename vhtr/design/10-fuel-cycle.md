@@ -72,11 +72,11 @@ With a 12-month interval and 6-10 batches, each batch would nominally remain in-
 
 The proposed refuelling schedule has not been reconciled with turbine maintenance, fuel handling, inspection or outage duration.
 
-## Spent Fuel: A Manageable Waste Form
+## Spent Fuel: Composition and Waste Form Unresolved
 
 ### Spent Fuel Isotopic Composition
 
-Spent-fuel composition depends on fuel loading, irradiation history and discharge burnup. The following draft composition estimates are not supported by a depletion calculation and are withdrawn pending one.
+Spent-fuel composition depends on fuel loading, irradiation history and discharge burnup. No depletion calculation has been made for this concept.
 
 Residual uranium, plutonium, minor actinides and fission-product inventories are unknown for this concept. They require a depletion calculation with a specified fuel loading, neutron spectrum, power history and discharge point. Release to the compact and coolant also requires fuel-specific modelling and tests.
 
@@ -113,9 +113,7 @@ The graphite moderator is a potential additional waste stream. Its activation an
 - Waste classification is jurisdiction-specific and requires an activity and waste-acceptance assessment
 - **Irradiation damage:** neutron displacement can change graphite properties; stored energy and its relevance require material-specific assessment
 
-Waste quantities, packaging, classification and any separation of fuel and reflector blocks are unresolved. No comparison of graphite mass per unit power or disposal burden has been calculated.
-
-Waste classification and any separation during refuelling depend on handling, activation and disposal requirements and are unresolved.
+Waste quantities, packaging, classification and any separation of fuel and reflector blocks during refuelling depend on handling, activation and disposal requirements and are unresolved. No comparison of graphite mass per unit power or disposal burden has been calculated.
 
 ## Fresh Fuel Supply Chain
 

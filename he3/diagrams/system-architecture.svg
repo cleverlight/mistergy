@@ -61,28 +61,31 @@
   <line x1="220" y1="400" x2="248" y2="400" stroke="#B3261E" stroke-width="3" marker-end="url(#arrIR)"/>
 
   <g>
-    <rect x="250" y="340" width="170" height="120" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
-    <rect x="250" y="340" width="170" height="22" rx="3" fill="#F2F6F8"/>
-    <text class="panelhdr" x="260" y="356">2  COMBINING</text>
-    <text class="dlabel" x="260" y="384">phase locked</text>
-    <text class="dvalue" x="260" y="402">λ/20 RMS, 51.5 nm</text>
-    <text class="dlabel" x="260" y="420">pairwise sensing</text>
-    <text class="callbody muted" x="260" y="444">07-ai-control §9</text>
+    <rect x="250" y="340" width="120" height="120" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
+    <rect x="250" y="340" width="120" height="22" rx="3" fill="#F2F6F8"/>
+    <text class="panelhdr" x="260" y="356">2  ARMS</text>
+    <text class="callbody" x="260" y="376">drive group</text>
+    <text class="callbody muted" x="260" y="406">assigned by</text>
+    <text class="callbody muted" x="260" y="418">channel</text>
+    <text class="callbody" x="260" y="434">scatter group</text>
+    <text class="callbody muted" x="260" y="450">sheet 2</text>
   </g>
 
-  <line x1="420" y1="400" x2="448" y2="400" stroke="#B3261E" stroke-width="3" marker-end="url(#arrIR)"/>
+  <line x1="370" y1="372" x2="398" y2="372" stroke="#B3261E" stroke-width="3" marker-end="url(#arrIR)"/>
+  <line x1="370" y1="430" x2="398" y2="430" stroke="#B3261E" stroke-width="2" marker-end="url(#arrIR)"/>
 
   <g>
-    <rect x="450" y="340" width="100" height="120" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
-    <rect x="450" y="340" width="100" height="22" rx="3" fill="#F2F6F8"/>
-    <text class="panelhdr" x="460" y="356">3  SPLIT</text>
-    <text class="callbody" x="460" y="384">drive arm</text>
-    <text class="callbody" x="460" y="400">scatter arm</text>
-    <text class="callbody muted" x="460" y="426">sheet 2</text>
+    <rect x="400" y="340" width="150" height="120" rx="3" fill="#FFFFFF" stroke="#CCD8DE" stroke-width="1.4"/>
+    <rect x="400" y="340" width="150" height="22" rx="3" fill="#F2F6F8"/>
+    <text class="panelhdr" x="410" y="356">3  COMBINING</text>
+    <text class="callbody" x="410" y="376">drive arm, on its own</text>
+    <text class="dvalue" x="410" y="398">λ/20 RMS, 51.5 nm</text>
+    <text class="callbody muted" x="410" y="414">pairwise sensing, 07 §9</text>
+    <text class="callbody" x="410" y="434">scatter arm, on its own</text>
   </g>
 
   <path d="M550,372 L575,372 L575,300 L600,300" fill="none" stroke="#B3261E" stroke-width="3" marker-end="url(#arrIR)"/>
-  <text class="callbody" x="556" y="290">drive</text>
+  <text class="callbody" x="546" y="284">drive</text>
   <path d="M550,430 L575,430 L575,650 L1152,650 L1152,514" fill="none" stroke="#B3261E" stroke-width="2" marker-end="url(#arrIR)"/>
   <text class="callbody" x="600" y="642">scattering arm, routed to the interaction point</text>
 
@@ -97,15 +100,15 @@
     <text class="panelnote" x="968" y="248" text-anchor="end">05-gamma-source</text>
     <text class="callhdr" x="612" y="284">This is not an optic.</text>
     <text class="callbody" x="612" y="304">A GeV-class particle accelerator, and the stage that</text>
-    <text class="callbody" x="612" y="320">dominates cost, footprint and complexity.</text>
+    <text class="callbody" x="612" y="320">needs its own shielding and beam dump.</text>
     <text class="dlabel" x="612" y="352">plasma stage</text><text class="dvalue" x="800" y="352">centimetres, not metres</text>
     <text class="dlabel" x="612" y="372">ideal electron energy</text><text class="dvalue" x="800" y="372">1.06-1.21 GeV</text>
     <text class="dlabel" x="612" y="392">Lorentz factor γ</text><text class="dvalue" x="800" y="392">about 2,070 for 20.635 MeV</text>
     <text class="dlabel" x="612" y="412">preliminary design allowance</text><text class="dvalue" x="800" y="412">1.25 GeV, awaiting validation</text>
     <line x1="612" y1="432" x2="968" y2="432" stroke="#DBE4E9" stroke-width="1"/>
-    <text class="callbody muted" x="612" y="454">Why the array suits it: wakefield accelerators lack</text>
-    <text class="callbody muted" x="612" y="470">repetition rate and average power, which is exactly</text>
-    <text class="callbody muted" x="612" y="486">what a combined fibre or thin-disk array is good at.</text>
+    <text class="callbody muted" x="612" y="454">Why the array could suit it: accelerators lack</text>
+    <text class="callbody muted" x="612" y="470">repetition rate and average power, which a combined</text>
+    <text class="callbody muted" x="612" y="486">fibre or thin-disk array could supply. Unverified.</text>
     <text class="callbody muted" x="612" y="510">03-feasibility Part 4, the pivot.</text>
   </g>
 
@@ -167,8 +170,8 @@
     <rect x="420" y="760" width="300" height="54" rx="3" fill="#FDEDE0" stroke="#E8701A" stroke-width="1.6"/>
     <text class="callbody" x="432" y="782">a GeV-class particle accelerator</text>
     <text class="callbody" x="432" y="800">plus a synchronised second laser arm</text>
-    <text class="callbody" x="60" y="850">That single substitution carried most of the system cost and complexity out of view. It is the reason the</text>
-    <text class="callbody" x="60" y="866">concept note's architecture looked like an optical bench and costed like one.</text>
+    <text class="callbody" x="60" y="850">That single substitution kept the accelerator's cost and complexity out of view. It is the reason the</text>
+    <text class="callbody" x="60" y="866">concept note's architecture looked like an optical bench and was costed like one.</text>
     <text class="callbody muted" x="60" y="894">01-overview §5, 05-gamma-source §1.</text>
   </g>
 

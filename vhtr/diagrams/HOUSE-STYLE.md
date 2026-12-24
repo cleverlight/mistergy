@@ -8,7 +8,7 @@ Sheet D is a **deliberate register break**: it alone sits on a dark ground. Ever
 
 ## 1. Temperature colour language
 
-One ramp. Every helium tag, pipe stroke, plenum fill, thermometer and legend bar on every sheet takes its colour from these anchors. Do not invent intermediate colours by eye — a bar must be built by interpolating **between exactly these anchors**, at each anchor's true linear position across whatever temperature domain that bar spans.
+One ramp. Every helium tag, pipe stroke, plenum fill, thermometer and legend bar on every sheet takes its colour from these anchors. Do not invent intermediate colours by eye - a bar must be built by interpolating **between exactly these anchors**, at each anchor's true linear position across whatever temperature domain that bar spans.
 
 | Temperature | Role | Light ground (A, B, C) | Dark ground (D) |
 |---|---|---|---|
@@ -23,9 +23,11 @@ One ramp. Every helium tag, pipe stroke, plenum fill, thermometer and legend bar
 
 The dark column is the same hue sequence lightened for contrast on the dark ground. Hue order and relative warmth must read identically to a viewer comparing sheets side by side.
 
-**Two domains, one language.** Legend bars showing the *working fluid* span 0–1,000 °C. Bars showing *fuel* temperature span 0–1,600 °C. Both interpolate the same anchors; only the domain differs. Label the domain on the bar.
+**Two domains, one language.** Legend bars showing the *working fluid* span 0-1,000 °C. Bars showing *fuel* temperature span 0-1,600 °C. Both interpolate the same anchors; only the domain differs. Label the domain on the bar.
 
-**The bar must agree with the tags.** If a sheet draws a 950 °C tag, its colour must be the same value the sheet's own legend bar shows at 950 °C. This is currently the single most visible inconsistency in the set — check it explicitly.
+Every gradient that reads as temperature carries a stop for each anchor inside its range, whether it is a legend bar or a fill. Duct shading, material glows and the title rule are not temperature ramps.
+
+**The bar must agree with the tags.** If a sheet draws a 950 °C tag, its colour must be the same value the sheet's own legend bar shows at 950 °C. This is currently the single most visible inconsistency in the set - check it explicitly.
 
 ## 2. Non-temperature colours
 
@@ -45,7 +47,7 @@ The dark column is the same hue sequence lightened for contrast on the dark grou
 | RCCS air (cool, passive) | `#2FA88C` | `#3FD8B0` |
 | Electrical / generator | `#5B4EA8` | `#8E82D8` |
 
-**Area fills vs line work.** The values above are specified at full strength for *line work, arrows, tags and legend swatches*. Where the same system is expressed as a large *area* fill, use the same hue at low saturation — roughly 12–18% opacity over the sheet ground, or an equivalent pre-computed light tint. Large areas must recede. **The primary helium circuit is always the dominant read**; no secondary system may out-weigh it.
+**Area fills vs line work.** The values above are specified at full strength for *line work, arrows, tags and legend swatches*. Where the same system is expressed as a large *area* fill, use the same hue at low saturation - roughly 12-18% opacity over the sheet ground, or an equivalent pre-computed light tint. Large areas must recede. **The primary helium circuit is always the dominant read**; no secondary system may out-weigh it.
 
 ## 2b. Recurring objects — drawn identically on every sheet
 
@@ -65,7 +67,7 @@ Canonical, taken from sheet B, whose layer-stack panel is the most developed:
 
 Kernel gradient, where a sheet shades it: `#DC501B → #D24218 → #BE3013 → #A81D0E`.
 
-D may raise lightness on any of these by up to ~12% for contrast on the dark ground, but must not change hue. The SiC ring carries the ★ mark and the "primary fission-product barrier" callout on every sheet that draws it.
+D may raise lightness on any of these by up to ~12% for contrast on the dark ground, but must not change hue. The SiC ring carries the ★ mark and the "intended primary fission-product barrier" callout on every sheet that draws it.
 
 ### Hexagonal fuel block and gyroid (appears on A, B and D)
 
@@ -79,7 +81,7 @@ Single stack, on every text element of every sheet:
 font-family="Helvetica Neue, Helvetica, Arial, Liberation Sans, sans-serif"
 ```
 
-Do not use `system-ui` or `-apple-system` — they resolve to different faces on different machines, which is unacceptable in a drawing set where sheets are compared side by side.
+Do not use `system-ui` or `-apple-system` - they resolve to different faces on different machines, which is unacceptable in a drawing set where sheets are compared side by side.
 
 | Role | Size | Weight | Tracking |
 |---|---|---|---|
@@ -146,16 +148,18 @@ Use these eight cells in order with the labels shown, except for the portrait la
 
 | # | Value | Label |
 |---|---|---|
-| 1 | 100–150 | MW(th) THERMAL POWER |
-| 2 | 43–70 | MW(e) NET TO GRID |
-| 3 | ~47 % | BRAYTON CYCLE EFFICIENCY |
-| 4 | 950 °C | CORE OUTLET AT 4 MPa |
+| 1 | 100-150 | MW(th) THERMAL · CONCEPT RANGE |
+| 2 | 43-70 | MW(e) NET · CONCEPT RANGE |
+| 3 | ~47 % | CYCLE EFFICIENCY · TARGET |
+| 4 | 950 °C | CORE OUTLET · TARGET, 4 MPa |
 | 5 | 4.8 % ²³⁵U | LEU ENRICHMENT |
-| 6 | 80–100 | GWd/tHM DISCHARGE BURNUP |
+| 6 | 80-100 | GWd/tHM DISCHARGE BURNUP · TARGET |
 | 7 | 20 × 20 × 20 m | ENVELOPE, 12 m BELOW GRADE |
 | 8 | 1,240 / 1,600 °C | NORMAL PEAK / AGR-2 TEST CONDITION |
 
 Position is free — top band, bottom band, or a column — whatever suits the sheet. Content is not.
+
+The two power figures are labelled as the concept range and the efficiency and outlet temperature as targets, on every layout. Drawn geometry is the 100 MW(th) case and is labelled so.
 
 **Portrait layouts.** These are the only exceptions to the strip content and typography.
 
@@ -180,4 +184,16 @@ Position is free — top band, bottom band, or a column — whatever suits the s
 
 ## 8. Facts — do not change
 
-The number audit found **no contradictions** between the four sheets. Do not alter any value, range, unit or derived figure while conforming to this style. If conforming appears to require changing a number, stop and report it instead.
+A drawing states what the design sections state and no more. Do not alter any value, range, unit or derived figure while conforming to this style. If conforming appears to require changing a number, stop and report it instead.
+
+These rules hold on every drawing that shows the thing:
+
+- **Arrangement**: the reactor vessel is wholly below grade, the turbine above grade, the generator and compressor below it on the same shaft, the recuperator and precooler beside the turbomachine vessel, and the cross-vessel coaxial at the hot plenum ([plant arrangement](../design/08-power-conversion.md#plant-arrangement)).
+- **Building**: the confinement building is drawn 20 m wide on the cavity footprint and ~8 m tall, with the air inlets and precooler louvres in its walls at grade and the step-up transformer outside on the plot ([surface expression](../design/11-siting.md#above-grade-surface-expression)).
+- **Case**: sizes are the 100 MW(th) case ([drawn case](../design/00-summary.md#drawn-case-and-arrangement)).
+- **Turbomachine outline**: every scaled view draws the vessel to the one outline and grade datum of the [drawn case](../design/00-summary.md#drawn-case-and-arrangement), a drawing convention and not a validated height. A view that is not to scale says so on the drawing.
+- **Cycle points**: 1 is core outlet, 2 turbine outlet, 3 recuperator hot-side outlet, 4 precooler outlet, 5 compressor outlet and 6 core inlet.
+- **Pressures**: 4 MPa and 1.6 MPa are nominal sides before the circuit loss. Point pressures await calculation.
+- **Open quantities**: the fuel column and control rod counts await calculation.
+
+Open in the design, so no drawing settles them: the 125 and 150 MW(th) vessels do not fit the cavity ([siting](../design/11-siting.md)), and the annual reload implies a burnup above the target range at the higher rating ([reload and burnup](../design/12-economics.md#reload-and-burnup)).

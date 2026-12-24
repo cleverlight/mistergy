@@ -1,6 +1,6 @@
 # He-3 Programme - 04 Laser Array
 
-The array is the part of this programme that is real. It is a coherently combined, actively phase-locked ultrafast laser system delivering 10-50 J per pulse at 100 Hz in 100 fs, and it is the driver for the wakefield stage in [05-gamma-source](05-gamma-source.md). This section takes the specification from [00-summary](00-summary.md) at face value, finds the one number in it that cannot be met as written, sets out the three ways out and recommends one. It then covers coherent combining and what phase-locking a femtosecond array actually requires, the thermal problem, the transport and combining architecture, and what happens when channels fail. The alignment control loop that holds all of this together is [07-ai-control](07-ai-control.md); this section defines the plant that controller has to stabilise.
+The array is the proposed driver of this programme. It is specified as a coherently combined, actively phase-locked ultrafast laser system delivering 10-50 J per pulse at 100 Hz in 100 fs. No such array has been built or demonstrated here. It is the intended driver for the wakefield stage in [05-gamma-source](05-gamma-source.md). This section takes the specification from [00-summary](00-summary.md) at face value, finds the one number in it that cannot be met as written, sets out the three ways out and recommends one. It then covers coherent combining and what phase-locking a femtosecond array actually requires, the thermal problem, the transport and combining architecture, and what happens when channels fail. The alignment control loop that holds all of this together is [07-ai-control](07-ai-control.md); this section defines the plant that controller has to stabilise.
 
 ---
 
@@ -36,7 +36,7 @@ A further note on the intensity rows, developed in [05-gamma-source](05-gamma-so
 
 Single-channel femtosecond fibre chirped-pulse amplification in the 100 fs class delivers of order 0.1-1 mJ, with research rod-type and large-pitch fibres reaching a few mJ at reduced repetition rate. Taking the optimistic end, 1 mJ, the specification asks for **roughly 100× more pulse energy per channel than the technology delivers**, and large-mode-area and rod-type fibres push that ceiling by factors of a few, not by two orders of magnitude.
 
-Two independent limits set the mJ ceiling, and they arrive at the same place, which is why the number is robust rather than a matter of engineering effort.
+Two independent estimates put the limit near the mJ scale, and they arrive at the same place. It is a design estimate rather than a demonstrated physical ceiling.
 
 **Nonlinearity (the B-integral).** The accumulated nonlinear phase along an amplifier is
 
@@ -58,7 +58,7 @@ For a large-mode-area fibre with 5,000 µm² (5 × 10⁻⁵ cm²) mode area and 
 
 **Optical damage at the facet.** That same 0.6 mJ over 5,000 µm² is a fluence of ~13 J/cm² in a 2 ns stretched pulse. Fused silica surface damage at nanosecond duration sits in the 10-20 J/cm² region. The two limits land within a factor of two of each other, which is the signature of a technology already operating at its ceiling on both axes rather than one with obvious headroom.
 
-Stretching further helps both limits linearly, and 2 ns is not the maximum; but the stretcher and compressor grow with the stretch ratio, and the compressor is already the array's most expensive and most damage-limited component (§4.3). This is a trade with a few times of headroom in it, not a hundred times.
+Stretching further helps both limits linearly, and 2 ns is not the maximum; but the stretcher and compressor grow with the stretch ratio, and the compressor is the array's most damage-limited component and is expected to be among its most expensive (§4.3). This is a trade with a few times of headroom in it, not a hundred times.
 
 ### 2.2 The identity that constrains the design
 
@@ -86,7 +86,7 @@ The specification fixes **four** quantities: P_avg = 1-5 kW, f = 100 Hz, N = 100
 | Modularity and redundancy | excellent, per-channel hot-swap | poor, each element is a large fraction of the array | neutral |
 | 100 Hz average-power handling | excellent, fibre is surface-area rich | good for thin-disk, harder for slabs | neutral |
 | Lineage | ICAN, XCAN | conventional high-energy laser practice | n/a |
-| Capital cost | dominated by channel count, very high at 10⁴ | dominated by amplifier heads and the compressor | negligible on its own |
+| Capital cost (unpriced) | expected to be driven by channel count, high at 10⁴ | expected to sit mainly in amplifier heads and the compressor | expected to be small on its own |
 
 Route (c) needs correcting rather than simply listing, because it looks like a way out and is not. The amplifier chain sees the **stretched** pulse, typically 1-3 ns, so the compressed duration does not enter the B-integral or the facet fluence at all. Relaxing 100 fs to 300 fs buys nothing at the amplifier. It does relieve the compressor gratings and the final transport optics, which is worth having, but it is a second-order benefit. Worse, it hurts the stage it is meant to serve: in the blowout regime the drive pulse length is tied to the plasma density, and a longer pulse forces a lower density, which increases the matched spot size and therefore the **power** required to reach the same normalised amplitude a₀. Lengthening the pulse makes the wakefield stage more demanding, not less. See [05-gamma-source](05-gamma-source.md) §4.2.
 
@@ -104,9 +104,9 @@ Five reasons, in order of weight.
 4. **It keeps the compressor problem small.** Compressing per channel at ~1 mJ is routine. Route (b) puts 10-50 J through one compressor, which is a metre-class grating problem (§4.3).
 5. **Redundancy is free.** Losing one channel of 10,000 is a 0.02% loss of combined intensity (§6). Losing one thin-disk head of twenty is a 10% loss.
 
-**Route (b) is the faster route to a working gamma beam, and that should be said plainly.** Thin-disk and slab amplifiers reach joule class at 100 Hz today, in tens of elements rather than tens of thousands. If the only objective were a gamma source, the correct engineering decision would be to buy a commercial system and skip the array entirely. The array is justified by the control research, by the ICAN lineage, and by the long-term average-power argument, not by being the shortest path to photons.
+**Route (b) may be the shorter route to a working gamma beam, and that should be said plainly.** Thin-disk and slab amplifiers reach joule class today, in tens of elements rather than tens of thousands. If the only objective were a gamma source, buying a commercial system would be the first option to price. Neither route has been priced or compared on delivery time. The array is justified by the control research, by the ICAN lineage, and by the long-term average-power argument, not by being the shortest path to photons.
 
-**The cost consequence is severe and belongs on the record here rather than buried in [10-economics](10-economics.md).** The concept note budgeted ~$3.1M for a 100-beam prototype. A 10⁴-channel array is two orders of magnitude more channels, and even at an aggressive per-channel cost it does not land anywhere near that figure. Three things soften it without removing it: per-channel cost falls steeply with volume and with monolithic integration, which is the core of the ICAN cost argument; the array can be built and useful in stages, so a 10³-channel machine at 1 J is a real instrument on the way to 10 J; and the reference bench design in [08-proof-of-concept](08-proof-of-concept.md) retains 5-10 channels either way. Route (a) raises the full-scale capital cost above the concept note's estimate. [09-roadmap](09-roadmap.md) and [10-economics](10-economics.md) retain the reference case as an illustrative budget.
+**The cost consequence could be severe and belongs on the record here rather than buried in [10-economics](10-economics.md).** The concept note budgeted ~$3.1M for a 100-beam prototype. A 10⁴-channel array is two orders of magnitude more channels, and unless the per-channel cost falls by about two orders of magnitude it will not land near that figure. No unit price for this architecture has been established. Three things soften it without removing it: per-channel cost is expected to fall with volume and with monolithic integration, which is the core of the ICAN cost argument; the array can be built and useful in stages, so a 10³-channel machine at 1 J is a real instrument on the way to 10 J; and the reference bench design in [08-proof-of-concept](08-proof-of-concept.md) retains 5-10 channels either way. Route (a) is therefore expected to raise the full-scale capital cost above the concept note's estimate. [09-roadmap](09-roadmap.md) and [10-economics](10-economics.md) retain the reference case as an illustrative budget.
 
 ---
 
@@ -231,7 +231,7 @@ First, **the concept note's stepper motors cannot do phase.** A stepper with 10-
 
 Second, **a 10 Hz camera loop cannot do phase either.** It can handle beam pointing, fill-factor optimisation, slow thermal drift and group-delay acquisition. A future bench could test these functions. The planned proof of concept covers software only. The camera loop cannot close a kHz phase loop.
 
-Third, the correct architecture is therefore a **two-rate loop**: a fast, local, per-channel electronic phase lock (dither-and-demodulate tagging in the LOCSET style, or stochastic parallel gradient descent, with an electro-optic modulator as the actuator) running at kHz to MHz, underneath a slow global controller that handles alignment, group delay, fill factor, drift and fault reconfiguration. **The learned controller belongs in the upper tier.** That upper tier reads pairwise pick-off sensing on the two-tier graph of [07-ai-control](07-ai-control.md) §9 rather than camera imagery, which §9.1 shows carries only a 1/N share of the information about any one channel; a camera remains the right sensor for the slow non-common-path calibration of §9.6 and for a possible future bench. The "two-rate" name is deliberate here, because §9.4's "two-tier" names the sensing graph's depth and the two are different structures. This reconciles the concept note's camera-and-motor scheme with what phase-locking requires: the scheme is right for the layer it can reach, and a second layer beneath it is not optional.
+Third, the correct architecture is therefore a **two-rate loop**: a fast, local, per-channel electronic phase lock (dither-and-demodulate tagging in the LOCSET style, or stochastic parallel gradient descent, with an electro-optic modulator as the actuator) running at kHz to MHz, underneath a slow global controller that handles alignment, group delay, fill factor, drift and fault reconfiguration. **The learned controller belongs in the upper tier.** At full scale that tier would read pairwise pick-off sensing on the two-tier hierarchy of [07-ai-control](07-ai-control.md) §9 rather than camera imagery, which §9.1 shows carries only a 1/N share of the information about any one channel; a camera remains the right sensor for the slow non-common-path calibration of §9.6 and for a possible future bench. The "two-rate" name is deliberate here, because "two-tier" in §9.4 names the clustering of the sensing graph, which is a different structure from the control loops and does not give its depth. The recommended graph is at least three edges deep, while the 0.222 rad per-edge figure holds only for a two-edge idealisation. No phase estimator has been chosen and none of this sensing has been tested on a bench. This reconciles the concept note's camera-and-motor scheme with what phase-locking requires: the scheme is right for the layer it can reach, and a second layer beneath it is not optional.
 
 The scaling argument that makes the upper tier interesting is convergence time. Dither tagging assigns each channel its own modulation frequency, so the available bandwidth is divided among N channels and per-channel loop bandwidth falls roughly as 1/N. Gradient-descent schemes converge in a number of iterations that grows at least linearly with N. At N ≈ 100 both are comfortable. At the N ≈ 10⁴ that §2.4 recommends, both are the binding constraint, and a controller that can predict rather than search is the difference between an array that locks and one that does not.
 
@@ -272,7 +272,7 @@ Whatever route is chosen, the last dispersive and combining elements are the arr
 | 10 J | ~33 cm² | ~3.6 cm |
 | 50 J | ~167 cm² | ~8 cm |
 
-The grazing incidence geometry stretches the footprint along the dispersion axis by 1/cos(72°) ≈ 3.2, so the 50 J case needs gratings of order half a metre long. Metre-class gratings are the dominant cost line in petawatt-class facilities. **This is the strongest single argument for compressing per channel and combining afterwards**, which removes the problem entirely: each channel's compressor handles 1 mJ.
+The grazing incidence geometry stretches the footprint along the dispersion axis by 1/cos(72°) ≈ 3.2, so the 50 J case needs gratings of order half a metre long. Metre-class gratings are expected to be a major cost at this scale, which is not priced here. **This is the strongest single argument for compressing per channel and combining afterwards**, which removes the problem entirely: each channel's compressor handles 1 mJ.
 
 **Absorbed average power.** Dielectric coatings absorb of order 0.1-0.5% of incident average power. At 1-5 kW that is 1-25 W deposited into optics whose surface figure must hold to about λ/10. The resulting thermal lensing and surface deformation is slow, deterministic and cumulative, and it is precisely the kind of disturbance a learned controller can anticipate rather than merely chase.
 
@@ -299,24 +299,30 @@ Three consequences:
 
 ### 4.5 Electrical supply, and why there is no capacitor bank
 
-High-energy laser facilities are normally associated with enormous pulsed-power installations, and the question of whether this array needs one has a clean answer that falls out of a single ratio: the **pulse period divided by the gain medium's upper-state lifetime**.
+High-energy laser facilities are normally associated with enormous pulsed-power installations, and the question of whether an array needs one has a clean answer that falls out of a single ratio: the **pulse period divided by the gain medium's upper-state lifetime**.
 
 A laser that fires more slowly than its gain medium can hold energy must buffer that energy somewhere else, and the only practical place is a capacitor bank. A laser whose pulse period is comparable to the storage time can be pumped continuously, because the medium itself is the store.
 
 | System | Rep rate | Pulse period | Period / τ | Consequence |
 |---|---|---|---|---|
-| **Dira 1000-1** | **1 kHz** | **1 ms** | **1.05** | **CW diode pumping, smooth mains draw, no bank** |
+| **Thin-disk example, 100 × Dira 1000-1** | **1 kHz** | **1 ms** | **1.05** | **CW diode pumping, smooth mains draw, no bank** |
+| Fibre reference case and route (a) | 100 Hz | 10 ms | 10.5 | pulsed or quasi-CW pumping with storage in the drivers, not yet designed |
 | Typical Ti:sapphire PW | 10 Hz | 100 ms | 105 | flashlamp or QCW pumping, modest banks |
-| CoReLS at the 2021 record | 0.1 Hz | 10 s | 1.05 x 10⁴ | electrical buffering unavoidable |
+| CoReLS, 2021 reported experiment | 0.1 Hz | 10 s | 1.05 x 10⁴ | electrical buffering unavoidable |
 | NIF | ~1 per 4 hours | 4 h | 3.8 x 10⁶ | ~400 MJ capacitor bank |
 
-τ is the Yb:YAG upper-state lifetime, approximately 0.95 ms.
+τ is the Yb:YAG upper-state lifetime, approximately 0.95 ms. The fibre row applies the same figure as a screening value, because no lifetime for the ytterbium fibre is stated here:
 
-**The array sits at the top row, and it sits there because of the repetition rate that [§2.4](#24-recommendation-route-a) and [12-intensity-limits](12-intensity-limits.md) §4.2 already identify as its whole advantage.** The two properties are the same design choice seen from different ends: a machine built for flux rather than for a single record shot is also a machine that draws its power steadily. This is worth stating explicitly because it removes what would otherwise be the largest single item of site infrastructure.
+```
+  10 / 0.95 = 10.5
+  1 / 0.95 = 1.05
+```
 
-What is stored per channel is optical, not electrical: about 1.7 J sitting in the Yb:YAG upper laser level, refilled by roughly 1.7 kW of continuous pump light. That is eight orders of magnitude below a NIF-class bank. The only electrical storage anywhere in the system is the local bulk capacitance inside each diode driver, which is ordinary switch-mode supply design at the joule scale.
+**Only the thin-disk example sits at the top row.** It is the 1 kHz configuration of [12-intensity-limits](12-intensity-limits.md) §4.2, and at that rate it can be pumped continuously. The fibre reference case and route (a) run at 100 Hz, so continuous pumping would waste most of the pump power between shots. They need pulsed pumping, as §4.1 assumes, and their mains draw and driver storage have not been worked out. Neither case calls for a facility-scale capacitor bank on the figures here.
 
-**The facility budget.** Wall-plug efficiency for a thin-disk CPA chain is the product of the optical-to-optical efficiency of the disk and regenerative amplifier (20 to 30%) and the diode wall-plug efficiency (50 to 55%), so 10 to 16.5% overall, with the stretcher, pulse picker and compressor losses inside the first figure.
+In the thin-disk example, what is stored per channel is optical, not electrical: about 1.7 J sitting in the Yb:YAG upper laser level, refilled by roughly 1.7 kW of continuous pump light. That is eight orders of magnitude below a NIF-class bank. The only electrical storage anywhere in the system is the local bulk capacitance inside each diode driver, which is ordinary switch-mode supply design at the joule scale.
+
+**The thin-disk facility budget.** Wall-plug efficiency for a thin-disk CPA chain is the product of the optical-to-optical efficiency of the disk and regenerative amplifier (20 to 30%) and the diode wall-plug efficiency (50 to 55%), so 10 to 16.5% overall, with the stretcher, pulse picker and compressor losses inside the first figure.
 
 | Assumption | Laser heads | Chillers at COP 3 | Total | At 400 V three-phase |
 |---|---|---|---|---|
@@ -329,9 +335,9 @@ The table covers a 50 kW optical array. It assumes balanced three-phase power at
 **The requirement that does cost money is power quality, not power quantity.** Two consequences follow and both are harder than the connection:
 
 - **Pump current regulation feeds straight into optical phase.** Diode current sets gain, gain sets the thermal and index state of the disk, and that sets optical path. The array must hold λ/20 = 51.5 nm ([§3.2](#32-what-phase-locking-actually-requires)), so per-channel drivers need low-noise regulation across the disturbance band in [§3.4](#34-actuators-and-the-disturbance-spectrum), not merely adequate average current. This is a specification on ripple and drift, and it is where the per-channel electronics cost sits.
-- **A hundred switch-mode supplies in one hall is an EMI problem for the phase electronics.** The inner phase loop runs at kHz to MHz, which is exactly the band switch-mode supplies pollute. Grounding, screening and supply layout are a first-class design task rather than an installation detail.
+- **A hundred switch-mode supplies in one hall, as in the thin-disk example, is an EMI problem for the phase electronics.** The inner phase loop runs at kHz to MHz, which is exactly the band switch-mode supplies pollute. Grounding, screening and supply layout are a first-class design task rather than an installation detail.
 
-And the residual difficulty is thermal rather than electrical, which [§4.2](#42-per-channel-load-and-why-route-a-changes-the-problem) already states: 250 to 450 kW of heat rejected from a hall whose optical paths must hold to tens of nanometres, where [§4.4](#44-why-thermal-drift-is-the-dominant-disturbance) shows one millikelvin over ten metres is already λ/9. The supply is easy. Keeping the building still while 400 kW passes through it is not.
+And the residual difficulty is thermal rather than electrical, which [§4.2](#42-per-channel-load-and-why-route-a-changes-the-problem) already states: 250 to 450 kW of heat rejected, in the 50 kW thin-disk example, from a hall whose optical paths must hold to tens of nanometres, where [§4.4](#44-why-thermal-drift-is-the-dominant-disturbance) shows one millikelvin over ten metres is already λ/9. In that example the supply is easy. Keeping the building still while 400 kW passes through it is not.
 
 ---
 
@@ -386,9 +392,9 @@ The recommended architecture: one seed oscillator, a passive split to N channels
                    └───────────────┬───────────────┘         │
                                    │                         │
                         ┌──────────▼──────────┐              │
-                        │  BEAM SPLIT (§05)   │              │
-                        │  ~80% drive arm     │              │
-                        │  ~20% scatter arm   │              │
+                        │  ONE PATH PER ARM   │              │
+                        │  ~80% drive group   │              │
+                        │  ~20% scatter group │              │
                         └──────────┬──────────┘              │
                                    │                         │
                                    ▼                         │
@@ -405,7 +411,7 @@ The recommended architecture: one seed oscillator, a passive split to N channels
 
 Four design decisions are visible in that diagram and are worth naming.
 
-**The split to the drive and scatter arms is by channel group, not by beamsplitter.** Splitting the combined beam requires an optic that carries 10-50 J at 100 fs, which is the damage problem §4.3 exists to avoid. Assigning, say, 8,000 channels to the drive arm and 2,000 to the scatter arm avoids it entirely, and has the further advantage that the two arms can be independently phased and independently pointed. See [05-gamma-source](05-gamma-source.md) §5.
+**The split to the drive and scatter arms is by channel group, not by beamsplitter.** Splitting the combined beam requires an optic that carries 10-50 J at 100 fs, which is the damage problem §4.3 exists to avoid. The diagram draws one path for simplicity: the channels are assigned to the two arms first, and each group is combined, sampled and focused on its own. Assigning, say, 8,000 channels to the drive arm and 2,000 to the scatter arm avoids it entirely, and has the further advantage that the two arms can be independently phased and independently pointed. See [05-gamma-source](05-gamma-source.md) §5.
 
 **Compression is per channel and before combining.** This follows from §3.1 and §4.3. The cost is that every compressor must be dispersion-matched to every other, which is a tolerance rather than a controllable degree of freedom.
 

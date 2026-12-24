@@ -19,30 +19,30 @@ A useful stopgap supply for a fusion developer is therefore of order:
   30 kg/yr / 90 kg per GW(e)-yr  =  0.333 GW(e)  =  333 MW(e)
 ```
 
-**So the mission band is 3 to 30 kg/yr**, which fuels 33 to 333 MW(e) of D-³He plant. This is the same order as the originating concept note's 50-100 g/day target, which §1.4 records as 18 to 37 kg/yr, so the band is not a new ambition. It is the old one, restated in the unit a customer buys in.
+**So the mission band is 3 to 30 kg/yr**, which fuels 33 to 333 MW(e) of D-³He plant. The originating concept note's 50-100 g/day target, which §1.4 records as 18 to 37 kg/yr, overlaps this band. The band starts six times lower and stops short of that target's upper end, so a shortfall quoted against one is not a shortfall against the other.
 
-Against it, the best route in this repository produces **12 g/yr** ([00-summary](00-summary.md) §8). The gap is a factor of 250.
+Against it, the conditional lithium-6 example models **12 g/yr** at its 1% capture case ([00-summary](00-summary.md) §8). The gap at the mission floor is a factor of 250.
 
 ---
 
-## 2. There are four ways to make a helium-3 nucleus, and only four
+## 2. A helium-3 nucleus has four possible origins
 
-This is nuclear structure rather than a survey of proposals, which is what makes the list complete. Helium-3 is two protons and one neutron, so a route must either remove a neutron from something with one more, convert a neutron to a proton, assemble it from lighter nuclei, or find one that already exists.
+The classification is by origin, which is what makes it complete. A helium-3 nucleus either exists already or is produced. A produced one comes from tritium decay or directly from a reaction, and the direct reactions divide into neutron removal from helium-4 and all others.
 
-| # | Origin | Representative routes | Closed by |
+| # | Origin | Representative routes | Examined in |
 |---|---|---|---|
-| A | Convert a neutron to a proton in ³H | Li-6 breeding, fission, hybrids, spallation, ⁷Li(γ,t) | §3, the decay constant |
-| B | Remove a neutron from ⁴He | ⁴He(γ,n)³He, spallation on helium | §4, threshold and the competing proton channel |
-| C | Assemble from lighter nuclei | D-D fusion, ⁶Li(p,α)³He | §5, fusion gain and §6, thick-target yield |
-| D | Find helium-3 that already exists | natural helium, lunar regolith | §7, the size of the resource |
+| A | Tritium decay | Li-6 breeding, fission, hybrids, spallation, ⁷Li(γ,t) | §3, the decay constant |
+| B | Direct, by removing a neutron from ⁴He | ⁴He(γ,n)³He, spallation on helium | §4, threshold and the competing proton channel |
+| C | Direct, in another nuclear reaction | D-D fusion's helium-3 branch, ⁶Li(p,α)³He | §5, fusion gain and §6, thick-target yield |
+| D | Helium-3 that already exists | natural helium, lunar regolith | §7, the size of the resource |
 
-There is no fifth origin. Every proposal that has been put to this programme, including every one raised while this section was being written, falls into one of these four.
+A route with two branches counts under both: D-D fusion is in C for its helium-3 branch and in A for its tritium branch.
 
 ---
 
 ## 3. Origin A: the tritium routes, and why the inventory cannot be reduced
 
-Family A is the whole of the fission and breeding literature, and it is where every serious proposal lands. It is closed by a single relation.
+Family A covers the fission and breeding routes. One relation fixes what each of them has to hold.
 
 ### 3.1 The inventory relation
 
@@ -61,8 +61,8 @@ Tritium and helium-3 have the same molar mass to four figures, 3.016 g/mol, so t
 
 | He-3 produced | Tritium held at all times | Comparison |
 |---|---|---|
-| 12 g/yr (the repository's best route) | 0.21 kg | illustrative steady-state inventory |
-| 60 g/yr (the same route at its 5% capture case) | 1.1 kg | illustrative steady-state inventory |
+| 12 g/yr (lithium-6 example, 1% capture) | 0.21 kg | illustrative steady-state inventory |
+| 60 g/yr (the same example, 5% capture) | 1.1 kg | illustrative steady-state inventory |
 | **3 kg/yr (mission floor)** | **53.4 kg** | For scale, ITER gives a prospective site maximum of 4 kg |
 | 30 kg/yr (mission ceiling) | 534 kg | illustrative steady-state inventory; licensing status is jurisdiction- and design-specific |
 
@@ -124,20 +124,25 @@ This is the route the programme was built on, and it is closed twice over.
 
 [13-neutron-free-routes](13-neutron-free-routes.md) §1 records the structural problem: the ⁴He(γ,p)³H separation energy is 19.814 MeV, which is 0.764 MeV **below** the 20.578 MeV ⁴He(γ,n)³He separation energy. Recoil raises the stationary-target photon thresholds to about 19.867 and 20.635 MeV respectively, so the proton channel is open whenever the helium-3 channel is. A helium-4 target has no tritium-free photon window, which means family B also produces tritium.
 
-The rate verdict belongs to [03-feasibility](03-feasibility.md) and is unchanged here: short of the originating target by 2.7 × 10¹¹ in the canonical conditional case. Against the mission band of this section the shortfall is larger still, because the band is larger than the originating target.
+The rate verdict belongs to [03-feasibility](03-feasibility.md) and is unchanged here: short of the originating 50 g/day target by 2.7 × 10¹¹ in the canonical conditional case. Against the mission band of this section, using the same annual output of 6.78 × 10⁻⁸ g/yr at both ends:
+
+```
+  3,000 g/yr / 6.78 × 10⁻⁸ g/yr = 4.4 × 10¹⁰     → canonical conditional shortfall at the mission floor
+  30,000 g/yr / 6.78 × 10⁻⁸ g/yr = 4.4 × 10¹¹    → canonical conditional shortfall at the mission ceiling
+```
 
 ---
 
 ## 5. Origin C by fusion: the D-D route, and why it is circular
 
-D-D fusion is the one route that produces helium-3 **directly**, with no tritium intermediate, no 17.8 yr holding time and no inventory:
+D-D fusion has a branch that produces helium-3 **directly**, as ⁶Li(p,α)³He in §6 also does. Its other branch produces a triton, which becomes helium-3 only by decay:
 
 ```
   D + D  ->  ³He + n   (3.27 MeV)   about half of reactions
   D + D  ->  T   + p   (4.03 MeV)   about half of reactions
 ```
 
-It escapes every objection in §3. The fusion power needed is startlingly small. Taking the helium-3 branch as half of all D-D reactions, and 3.65 MeV as the mean energy released per reaction:
+The direct branch needs no 17.8 yr holding time and no tritium inventory. The other branch carries both unless its triton is burnt, and a burnt triton yields no helium-3. The figures here count the direct branch only; [section 11](11-alternative-routes.md) §3.3 credits both. The fusion power needed is startlingly small. Taking the helium-3 branch as half of all D-D reactions, and 3.65 MeV as the mean energy released per reaction:
 
 ```
   3,000 g/yr / 3.016 g/mol = 995 mol/yr
@@ -170,7 +175,7 @@ Under those inputs, **Q(D-D) = 0.1 corresponds to roughly the power-density rati
 
 ## 6. Origin C by accelerator: ⁶Li(p,α)³He and the thick-target ceiling
 
-[13-neutron-free-routes](13-neutron-free-routes.md) §4 identifies this reaction and it is the most attractive on paper anywhere in the set: direct helium-3, no tritium, no free neutron, exothermic at Q = +4.02 MeV, and MeV protons rather than a GeV accelerator.
+[13-neutron-free-routes](13-neutron-free-routes.md) §4 identifies this reaction. On paper it offers direct helium-3, no tritium, no free neutron, exothermic at Q = +4.02 MeV, and MeV protons rather than a GeV accelerator.
 
 This example estimates the competition between energy loss and reactions in a thick target. It assumes a mass stopping power of 100 MeV cm²/g and a cross-section of 100 mb for a 2 MeV proton in 95% enriched lithium metal. Both are unverified round inputs. The model also treats them as constants throughout the path.
 
@@ -189,7 +194,7 @@ This example estimates the competition between energy loss and reactions in a th
 | 100 mb | 10.6 GeV | 32 GW |
 | 1,000 mb, generous | 1.1 GeV | 3.2 GW |
 
-This reproduces the independently derived rate in [13-neutron-free-routes](13-neutron-free-routes.md) §5 to within an order of magnitude, which is the check that the method is sound. **⁶Li(p,α)³He is a milligram-per-year reaction.** It is why medical isotopes come from accelerators and bulk isotopes come from reactors, and no accelerator improvement addresses it, because the loss is to atomic electrons rather than to inefficiency.
+This agrees with the rate in [13-neutron-free-routes](13-neutron-free-routes.md) §5 to within an order of magnitude. Both rest on unverified cross-section and stopping inputs, so the agreement checks the arithmetic and does not validate either. **Under the 100 mb case, a 1 MW beam would make about 0.09 g of helium-3 a year** (3,000 g × 1 MW / 32,000 MW). In this thick-target model the loss is to atomic electrons, which a more efficient accelerator does not change.
 
 ---
 
@@ -216,21 +221,21 @@ The calculation is bounded by the commodity-flow assumption rather than by deman
 
 **No route assessed here is demonstrated to deliver 3 kg/yr of helium-3.** The conclusion for natural-helium extraction is conditional on isotope abundance, recoverable feed and process performance that are not established by the cited commodity data.
 
-| Origin | Best case against the mission | Closed by |
+| Origin | Best case against the mission | Limit |
 |---|---|---|
 | A, tritium decay | 53.4 kg illustrative steady-state tritium inventory at 3 kg/yr output; licensing is not assessed | the decay constant, a weak-interaction property |
-| B, ⁴He(γ,n) | short by more than 10¹¹, and co-produces tritium by construction | threshold physics and the lower proton channel |
+| B, ⁴He(γ,n) | canonical conditional shortfall of 4.4 × 10¹⁰ at the floor and 4.4 × 10¹¹ at the ceiling; co-produces tritium by construction | threshold physics and the lower proton channel |
 | C, D-D fusion | 22.2 MW under the stated branch and energy assumptions; comparative reactivity inputs remain provisional | requires a fusion system; the performance comparison is not verified |
 | C, ⁶Li(p,α) | 32 GW of beam power for 3 kg/yr | thick-target yield near 10⁻⁴ |
 | D, extraction | 14% of modelled world helium flow at an assumed 10⁻⁶ abundance; global abundance and recovery are unverified | missing isotope and process data |
 
 Three implications follow, and they are the reason this section is worth its length:
 
-1. **Fission has no path to kilogram-scale helium-3.** Its only access is family A, and family A is closed by a constant of nature. The absence of breeder reactors supplying helium-3 is not an oversight in the industry.
+1. **Fission reaches helium-3 only through tritium, so kilogram output carries a very large tritium inventory.** Its access in this assessment is family A, where a constant of nature fixes 17.8 kg held for every kg/yr, or 53.4 kg at the mission floor. That is a severe constraint and not a proof that no facility could hold it, since licensing is not assessed. This section does not establish why breeder reactors supply no helium-3 at that scale.
 2. **A fusion developer's helium-3 strategy may require offtake and its own D-D breeding.** The present assessment does not establish a reliable external source at kilogram scale; extraction remains conditional on isotope and process measurements.
 3. **This does not touch the VHTR, the laser array, the coherent combining or the gamma source.** The verdict is on one mission, reached by arithmetic. [14-surviving-mission](14-surviving-mission.md) is unaffected, and so is the reason the array is worth building.
 
-The lithium-6 route remains what [11-alternative-routes](11-alternative-routes.md) §4 says it is: the strongest helium-3 option assessed in this repository for instrumentation-scale quantities, subject to its stated capture and facility assumptions. This section does not establish that scaling it can serve a kilogram-scale market.
+The lithium-6 route remains what [11-alternative-routes](11-alternative-routes.md) §4 says it is: a candidate for further assessment at instrumentation-scale quantities, subject to its stated capture and facility assumptions. This section does not establish that scaling it can serve a kilogram-scale market.
 
 ---
 
@@ -240,4 +245,4 @@ The lithium-6 route remains what [11-alternative-routes](11-alternative-routes.m
 - [ ] **The proton mass stopping power in §6 is a round 100 MeV cm²/g rather than a tabulated value.** A stopping-power table for lithium at 0.5 to 3 MeV would replace both it and the single-energy treatment, which ignores the cross-section's variation over the slowing-down range.
 - [ ] **The helium-3 abundance in natural helium is the number that decides whether §7 has a route at all**, and it is quoted across the order of magnitude that decides it. Abundances are measured per field and vary with the radiogenic helium-4 fraction, so a single world figure may not be the right form for the question.
 - [ ] **The D-T to D-D power density ratio in §5 is evaluated at a single temperature.** A real comparison optimises each reaction over its own temperature profile and confinement, and 175 is an estimate of the penalty rather than a calculated one.
-- [ ] **Nothing here establishes what cryogenic helium isotope separation actually costs** at the scale §7 needs. That number, not the physics, is what decides the only surviving route, and it is outside this repository's competence as currently written.
+- [ ] **Nothing here establishes what cryogenic helium isotope separation actually costs** at the scale §7 needs. That number and the abundance above bear on whether the extraction scenario can work. The other routes in §8 remain conditional on their own open inputs. Costing separation is outside this repository's competence as currently written.

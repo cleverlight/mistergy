@@ -72,6 +72,8 @@ The table shows three hypothetical configurations: a first unit at 850 °C with 
 | **Net output (MWe)** | **~55** | **~60** | **~60** | Same thermal power; efficiency differs |
 | **$/kW(e)** | **~5,900** | **~5,800** | **~3,600** | |
 
+The confinement building line has not been re-estimated for the larger building of at least 20 m × 20 m in plan ([§11](11-siting.md#above-grade-surface-expression)).
+
 These totals are arithmetic sums of the assumed line items. They do not establish that either configuration can be procured at these values or that the turbine at 850 °C is qualified for the stated helium service.
 
 ### Mature Fleet Scenario (assumed 50th+ unit)
@@ -91,7 +93,7 @@ The proposed burnup and fuel price assumptions do not establish a fuel cost adva
 | Current-cost sensitivity input | $20,000-40,000/kg(U), unverified and not a supplier quotation |
 | Scaled-cost sensitivity input | $5,000-10,000/kg(U), unverified planning range |
 | Estimate used for FOAK and NOAK cases | $10,000/kg(U), a scenario input |
-| Annual reload mass | ~0.41 t HM, a fuel-cycle assumption |
+| Annual reload mass | ~0.41 t HM, a fuel-cycle assumption; see [reload and burnup](#reload-and-burnup) |
 | Annual fuel cost at $10,000/kg(U) | ~$4.1M for FOAK and NOAK cases |
 | Annual fuel cost in mature-fleet case | $3.5M, a separate scenario input |
 | Fuel cost at $20,000-40,000/kg(U) for 0.41 t/year | ~$8.2-16.4M/year, unverified price sensitivity |
@@ -100,6 +102,17 @@ The proposed burnup and fuel price assumptions do not establish a fuel cost adva
 | Fuel cost per MWh at $3.5M/year | ~$7.24/MWh at 483,552 MWh/year |
 
 The assumed prices cover a wide range. A comparison with conventional fuel would also need the same fuel-cycle boundary, burnup and price year. This model cannot establish parity.
+
+### Reload and Burnup
+
+The ~0.41 t HM annual reload and the 80-100 GWd/tHM burnup target do not agree at every power. At the 92% capacity factor used here:
+
+| Thermal power | Energy per year | Burnup implied by 0.41 t/year |
+|---|---|---|
+| 100 MW(th) | 100 × 365 × 0.92 = 33,580 MWd | ~82 GWd/tHM |
+| ~130 MW(th), the cost cases | 130 × 365 × 0.92 = 43,654 MWd | ~106 GWd/tHM |
+
+The second figure is above the target. The mismatch is open: neither the reload nor any cost figure is changed here.
 
 ## Operating Cost
 

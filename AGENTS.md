@@ -20,17 +20,19 @@ It is the checks-only package described in the active_development workspace `AGE
 
 | Checked mechanically | Still maintained only by reading |
 |---|---|
-| written arithmetic and targeted LCOE, facility-cost, optics, production-shortfall and chart-scale cases | whether a figure traces to its summary page |
+| written arithmetic and targeted LCOE, facility-cost, optics, production-shortfall and chart-scale cases; named VHTR drawing cases, including shared vessel and building geometry, temperature ramp stops, cycle point numbers and selected labels | whether a figure traces to its summary page |
 | relative links and heading anchors in design docs and reports, contained within this checkout | whether a number is the *right* number |
 | British spelling, on a curated word list | whether a citation is real |
-| new em dash and en dash glyphs | whether a diagram agrees with the prose |
-| section numbering, indexing and structure | everything in `vhtr/diagrams/HOUSE-STYLE.md` |
+| a change in any file's em dash and en dash count | whether a diagram agrees with the prose |
+| section numbering, indexing and structure | `vhtr/diagrams/HOUSE-STYLE.md` beyond the named drawing cases, and layout |
 
 The right-hand column contains every rule that matters most. A green suite means the mechanical floor holds, not that a document is correct; the number discipline in `CODING_STANDARDS.md` is the rule this repository is built on.
 
-`__tests__/maths.test.ts` reports checked arithmetic per design section and summary, including zero-match sections, and applies one global minimum. It does not measure the proportion of quantitative claims covered. `__tests__/publication.test.ts` adds the named scenario and diagram checks; it does not validate a whole engineering model or establish that an input is correct.
+`__tests__/maths.test.ts` reports checked arithmetic per design section, summary and the timeline, including zero-match sections. It applies one global minimum and requires at least one checked expression in each section it names as carrying arithmetic. It does not measure the proportion of quantitative claims covered. `__tests__/publication.test.ts` adds the named scenario and diagram checks; it does not validate a whole engineering model or establish that an input is correct.
 
 ## Git workflow
+
+Before any push, check the Release lines on the [story board](docstech/users/cleverlight/todo.md) for an operator-only publication hold. While one stands, no agent pushes, whether by `git push`, `merge-main.sh` or `/push-prod`.
 
 With no arguments, `sh/git/merge-main.sh` fetches all remotes, fast-forwards local `main` to local `staging` and pushes `main` to `origin`. Mistergy has no deployed app or database, so the script needs neither a staging healthcheck nor a production migration.
 
@@ -49,7 +51,7 @@ Use `--help` or `-h` for usage and `--dry-run` to preview the operations. Both e
 
 ## Do not quietly make the He-3 programme sound better than it is
 
-The feasibility assessment in [`he3/design/03-feasibility.md`](he3/design/03-feasibility.md) states its verdict in its opening headline: the production target is unreachable at the canonical conditional rate, even granting a working single-photon mechanism. Quote the verdict figure from there. The smaller shortfall it gives beside it is the optimistic case and is only ever quoted labelled as one. The "eight to nine orders of magnitude" found elsewhere in the set is a different comparison, the lithium-6 route against the laser route's canonical conditional rate, and is never the verdict. The reasons are thermodynamic rather than engineering, and the conclusion was reached by working the arithmetic, not by taste.
+The feasibility assessment in [`he3/design/03-feasibility.md`](he3/design/03-feasibility.md) states its verdict in its opening headline: the production target is unreachable at the canonical conditional rate, even granting a working single-photon mechanism. Quote the verdict figure from there. The smaller shortfall it gives beside it is the optimistic case and is only ever quoted labelled as one. The "eight to nine orders of magnitude" found elsewhere in the set is a different comparison, the lithium-6 route against the laser route's canonical conditional rate, and is never the verdict. At a fixed array power the bound is energy conservation rather than engineering, and the conclusion was reached by working the arithmetic, not by taste.
 
 An agent asked to "improve", "polish" or "expand" these documents will feel pressure to soften it, because the surrounding material is enthusiastic and the conclusion is not. Do not. If you think the assessment is wrong, say so with a number and a derivation, in the document, changing the verdict explicitly. Quietly warming the language is how a repository stops being trustworthy.
 
@@ -66,5 +68,5 @@ Run `pnpm run lint` and `pnpm run test-jest`, then read. The suite catches a nar
 - Re-read the section you edited, in full, not just the diff.
 - If you changed a number, grep the whole repository for that number and for the figures derived from it. The suite checks arithmetic a document writes out; it cannot tell you a figure is the wrong one.
 - If you changed a heading or a filename, run the suite: `__tests__/links.test.ts` resolves every relative link and anchor.
-- The suite fails on a new em dash or en dash, or either HTML entity, in a markdown or SVG file, but only outside the directories `__tests__/helpers.ts` excludes from discovery. `docstech/` is one of them, so a glyph written into the story board passes silently; the ban still applies there. Use a hyphen. Do not regenerate the baseline to silence the check: it records what predates the rule, and `sh/dash-baseline.sh` is for edits that legitimately move a count, not for new text.
+- The suite compares each markdown and SVG file's count of em dashes, en dashes and their HTML entities with a baseline. An added glyph can hide behind a removed one in the same file, so read changed labels. The check covers only files outside the directories `__tests__/helpers.ts` excludes from discovery. `docstech/` is one of them, so a glyph written into the story board passes silently; the ban still applies there. Use a hyphen. Do not regenerate the baseline to silence the check: it records what predates the rule, and `sh/dash-baseline.sh` is for edits that legitimately move a count, not for new text.
 - If you rendered a diagram to check it, delete the PNG afterwards per the workspace browser-snapshot rule.

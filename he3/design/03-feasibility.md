@@ -10,7 +10,7 @@ The array and its alignment controller remain proposed research. Coherent combin
 
 The multi-photon absorption mechanism does not work. Helium-4 has no bound excited state to absorb into. Its first excited state, the 0⁺₂ resonance, sits at roughly 20.21 MeV of excitation energy, essentially at the breakup threshold, and it is the largest first-excitation gap of any nucleus. A 2.35 MeV photon cannot leave a helium-4 nucleus in any state at all, real or long-lived, so there is no ladder to climb. This is a physics-level rejection rather than an engineering difficulty, and no amount of intensity fixes it.
 
-Under the stated separation-energy photon-count basis, the production target is short by **2.7 × 10¹¹** in the canonical conditional case, even granting a working single-photon mechanism. The clearly labelled, deliberately optimistic 10⁻² conversion case gives **2.7 × 10⁹**. These are separate scenarios, not a range of expected outcomes. At the 26 MeV design point, the photon-count sensitivity is 53.7 ng/yr and about 3.4 × 10¹¹ below the lower target. The reasons are thermodynamic rather than technological. 50 g/day of helium-3 is 381 MW of gamma-ray power absorbed in the reaction channel on the 20.578 MeV basis. The array delivers 1-5 kW of infrared. Efficiency improvements are bounded and, when driven to their physical limits, still leave a factor of 7.6 × 10⁴ that only raw average power can pay.
+Under the stated separation-energy photon-count basis, the production target is short by **2.7 × 10¹¹** in the canonical conditional case, even granting a working single-photon mechanism. The clearly labelled, deliberately optimistic 10⁻² conversion case gives **2.7 × 10⁹**. These are separate scenarios, not a range of expected outcomes. At the 26 MeV design point, the photon-count sensitivity is 53.7 ng/yr and about 3.4 × 10¹¹ below the lower target. At the array's power the reasons are thermodynamic rather than technological. 50 g/day of helium-3 is 381 MW of gamma-ray power absorbed in the reaction channel on the 20.578 MeV basis. The array delivers 1-5 kW of infrared. Efficiency improvements are bounded and, when driven to their physical limits, still leave 5 kW short by a factor of 7.6 × 10⁴. Only average power could make up that factor. Physics does not cap it, so the power needed is a separate, conditional figure: 381 MW with perfect conversion and absorption, and 1.35 PW on the canonical conditional assumptions.
 
 **The programme is worth continuing with a different mission.** The recommendation in Part 5 is to proceed with the alignment work unchanged, proceed with the gamma-source design, and hand the production mission to the lithium-6 route in [11-alternative-routes](11-alternative-routes.md). The operator closed that production mission outright on 2026-09-11, so the lithium-6 analysis stands as a finding and this programme carries no production requirement at all.
 
@@ -147,7 +147,7 @@ Two multiplicative losses stand between laser light and reactions, and both are 
 | He-4 gas, 10 bar, 300 K | 2.41 × 10²⁰ /cm³ | 10 cm | 3.14 × 10⁻⁶ |
 | Liquid He-4 (He-II, ~2 K) | 2.18 × 10²² /cm³ | 100 cm | 2.83 × 10⁻³ |
 
-Liquid helium over a metre buys three orders of magnitude over the gas cell in the concept note's architecture, and is the only target configuration worth designing around. See [06-target-and-capture](06-target-and-capture.md).
+Under the assumed densities and path lengths, liquid helium over a metre gives about 900 times the reacting fraction of the gas cell in the concept note's architecture. It is the reference target for this comparison, which does not show that the liquid cell is the preferred buildable target. See [06-target-and-capture](06-target-and-capture.md).
 
 ### Step 6: the chain, end to end
 
@@ -195,7 +195,7 @@ The right way to test a negative result is to ask what would have to change, by 
 | (γ,n) cross-section | ≈ 10³ (1.3 mb to 1.3 b) | nuclear data, not a design variable; no nucleus has a photoabsorption peak approaching 1 b, and heavy-nucleus giant dipole peaks top out in the hundreds of mb | **Forbidden.** Unavailable at any price |
 | Target absorbed fraction | ≈ 10³ beyond liquid | the absorbed fraction cannot exceed 1, so at most ×353 from the liquid-metre case and ×3.2 × 10⁵ from the gas case | **Bounded.** Caps out roughly 3× short of the ask |
 | Laser to gamma conversion | ≈ 10⁴ | efficiency cannot exceed 1, so at most ×10⁴ from an assumed 10⁻⁴ | **Bounded.** Saturable in principle, unreachable in practice |
-| Laser average power | ≈ 10⁶ | not bounded by physics | **Absurd but not forbidden.** 1-5 GW average optical |
+| Laser average power | 7.6 × 10⁴ over 5 kW with both efficiency levers at their limits; 2.7 × 10¹¹ on the canonical conditional case | not bounded by physics | **Absurd but not forbidden.** 381 MW or 1.35 PW average optical respectively |
 
 Three of the four are physically bounded and one is merely ridiculous, which is what makes the combination decisive.
 
@@ -222,7 +222,7 @@ None of these figures closes the gap. The verdict headline stays the shortfall a
 
 **The closure.** Drive both bounded efficiency levers to their absolute physical maxima simultaneously. The target lever gives ×353 and the conversion lever gives ×10⁴, a combined ×3.5 × 10⁶ applied to the canonical conditional case of 4.3 × 10⁸ reactions/s. That lands at 1.5 × 10¹⁵ reactions/s, which is precisely the thermodynamic ceiling from Part 2, Step 2. **With every efficiency in the system perfect, the remaining gap is 7.6 × 10⁴, and it can only be paid in average power: 381 MW of it.**
 
-No combination of the four levers reaches the target. Three of them, taken together and driven to perfection, recover only the efficiency chain and return the problem to where Part 2 started it.
+At 5 kW of average power no combination of the other three levers reaches the target. Driven to perfection, the efficiency levers recover only the efficiency chain and return the problem to where Part 2 started it: average power.
 
 ---
 
@@ -243,7 +243,7 @@ Coherently combining a large number of fibre amplifiers requires holding relativ
 The problem is unusually well suited to a learned controller, for structural reasons rather than fashionable ones:
 
 - The map from a far-field intensity image to per-element phase, which is the proof-of-concept formulation rather than the full-scale one ([07-ai-control](07-ai-control.md) §9 replaces the camera with pairwise sensing above roughly 30 to 100 channels), is a high-dimensional, nonlinear inverse problem with no closed-form solution, which is the class of problem where learned inverses do well.
-- The forward model is cheap and differentiable, so synthetic training data is effectively free and model-based approaches are available. The proposed software study would use that model for training and evaluation. [08-proof-of-concept](08-proof-of-concept.md) retains the $16,700 bench specification and test criteria for reference.
+- The forward model is cheap and differentiable, so synthetic training data is effectively free and model-based approaches are available. The proposed software study would use that model for training and evaluation. [08-proof-of-concept](08-proof-of-concept.md) retains the bench specification and test criteria for reference: $16,700 on the original ten-source allowance, about $16,900 with one seed split ten ways.
 - The residual after the physics model is exactly the part that is hard to model analytically: thermal transients, mount hysteresis, vibration coupling. That residual is what a learned controller is for.
 - The proposed test would compare recovered phases with known offsets in held-out synthetic images. The reference bench criteria describe how fringe contrast, encircled energy and phase error RMS could test the controller in hardware.
 
@@ -255,7 +255,7 @@ The array's peak power is 100 TW at 100 lasers and 500 TW at 500. That is square
 
 This matters because [00-summary](00-summary.md) §7 identifies the missing subsystem: a photon near the recoil-corrected stationary-target threshold of 20.635 MeV requires about a 1.06 GeV electron beam under ideal inverse-Compton kinematics, and 1.21 GeV reaches 27 MeV before the Compton recoil correction. A preliminary 1.25 GeV allowance is not a completed accelerator specification. The concept note's architecture diagram showed this step as a single block labelled "Compton backscatter converter", as though it were an optical component. It is a GeV-class particle accelerator.
 
-**The array is the correct driver for that accelerator, and the fit is better than it first appears.** Petawatt-class titanium-sapphire systems reach GeV energies but typically at 1 Hz or less, and their average power is a few tens of watts. A coherently combined fibre array at 100 Hz and 1-5 kW average power is a fundamentally different kind of driver: repetition rate and average power are precisely what laser-plasma accelerators lack and precisely what fibre technology is good at. That is the entire thesis of ICAN and XCAN, and this programme arrives at it from the other direction. See [05-gamma-source](05-gamma-source.md).
+**The array is a candidate driver for that accelerator, and the fit is better than it first appears, though its performance is unverified.** Petawatt-class titanium-sapphire systems reach GeV energies but typically at 1 Hz or less, and their average power is a few tens of watts. A coherently combined fibre array at 100 Hz and 1-5 kW average power is a fundamentally different kind of driver: repetition rate and average power are precisely what laser-plasma accelerators lack and precisely what fibre technology is good at. That is the entire thesis of ICAN and XCAN, and this programme arrives at it from the other direction. See [05-gamma-source](05-gamma-source.md).
 
 ### The gamma source has real users
 
@@ -278,11 +278,11 @@ A minor additional product: any (γ,n) target is also a photoneutron source. The
 
 | Strand | Decision | Reasoning |
 |---|---|---|
-| **AI-driven coherent alignment, PoC** | **Go for software and bill of materials** | The planned simulation and training address a control problem genuinely unsolved at 100+ elements and relevant to every laser array. The $16,700 reference bench estimate falls below the $20,000 cap. See [00-summary](00-summary.md) §9 for the estimate |
+| **AI-driven coherent alignment, PoC** | **Go for software and bill of materials** | The planned simulation and training address a control problem genuinely unsolved at 100+ elements and relevant to every laser array. Both bench estimates, $16,700 on the original ten-source allowance and about $16,900 with one seed split ten ways, fall below the $20,000 cap. See [00-summary](00-summary.md) §9 for the estimate |
 | **Scaling to 20 and 100 beams** | **Reference stages gated on PoC results** | The reference path retains the go/no-go structure and success criteria, with beam quality and wakefield drive performance as the 100-beam milestone |
 | **Gamma source design** | **Go** | The proposed inverse Compton source uses the 100-500 TW array at 100 Hz to drive a wakefield accelerator. [05-gamma-source](05-gamma-source.md) §2 gives an ideal electron energy envelope of about 1.06-1.21 GeV and a preliminary design allowance of 1.25 GeV. |
 | **Multi-photon absorption** | **No-go, permanently** | Rejected on nuclear structure in Part 1. Not an engineering difficulty, not addressable by intensity, not worth a line item |
-| **Helium-3 production by this route** | **Do not fund** | The canonical conditional case falls short by a factor of 2.7 × 10¹¹. Even the optimistic stress test falls short by a factor of 2.7 × 10⁹. Thermodynamic limits prevent any combination of the four available levers from reaching the target |
+| **Helium-3 production by this route** | **Do not fund** | The canonical conditional case falls short by a factor of 2.7 × 10¹¹. Even the optimistic stress test falls short by a factor of 2.7 × 10⁹. At 5 kW, thermodynamic limits prevent any combination of the three bounded levers from reaching the target; closing the gap needs at least 381 MW of average optical power |
 | **Helium-3 production mission** | **Closed** | Assessed here, reassigned to the lithium-6 route in [11-alternative-routes](11-alternative-routes.md), and closed outright by operator decision 2026-09-11. The lithium-6 analysis stands as a finding; this programme does not carry the requirement |
 
 ### On the reassignment

@@ -94,17 +94,23 @@ And the refrigerator is expensive in a way that is easy to underestimate. A 4.2 
 
 Against a laser array drawing perhaps 3 to 17 kW from the wall. **At the notional ceiling, the target refrigerator is the largest electrical load on the site, several times larger than the laser array it exists to serve.**
 
-On the illustrative inverse-Compton scenario, the gamma power is of order 0.1 W and the estimated target deposit is of order 20 mW. This is a thermal-load estimate, not a measured operating point or a cryostat specification. A facility design still needs energy-resolved attenuation, heat-load, cryogenic and beam-dump calculations. The production-scale thermal problem is far larger than this instrument scenario.
+With 1 kW of laser average power and the canonical conditional conversion of 10⁻⁴, the gamma power is 0.1 W:
+
+```
+  1,000 W × 1e-4 = 0.1 W
+```
+
+A 5 kW array gives five times that, and the illustrative conversion of about 10⁻⁵ in [05-gamma-source](05-gamma-source.md) §6.3 gives a tenth. On the 1 kW case at the canonical conversion, the estimated target deposit is of order 20 mW. This is a thermal-load estimate, not a measured operating point or a cryostat specification. A facility design still needs energy-resolved attenuation, heat-load, cryogenic and beam-dump calculations. The production-scale thermal problem is far larger than this instrument scenario.
 
 ### 4.1 Normal liquid or superfluid
 
-The canonical density of 2.18 × 10²² cm⁻³ corresponds to about 0.145 g/cm³, which is the density of helium-4 below the lambda point rather than of normal liquid at 4.2 K and one atmosphere (0.125 g/cm³, or 1.88 × 10²² cm⁻³). This matters, and the resolution is probably to run the target deliberately as He-II at around 2 K, for three separate reasons:
+The canonical density of 2.18 × 10²² cm⁻³ corresponds to about 0.145 g/cm³, which is the density of helium-4 below the lambda point rather than of normal liquid at 4.2 K and one atmosphere (0.125 g/cm³, or 1.88 × 10²² cm⁻³). This matters, and the reference target is therefore deliberately He-II at around 2 K, for three separate reasons:
 
 1. It is 16% denser, and density is the whole argument for a liquid target.
 2. He-II has an effective thermal conductivity far above any ordinary material, so it moves deposited heat to the walls without a boiling front forming in the beam path. A boiling front in the beam path is a density modulation the diagnostic cannot correct for.
 3. It makes superfluid heat-flush separation available for product recovery (§6).
 
-The cost is a pumped-helium refrigerator at 2 K instead of 4.2 K, which is a further factor of two to three on the refrigeration power, and a critical heat flux above which He-II reverts to normal fluid and boils anyway. The choice is flagged in the open questions because the canonical number set should say which it is.
+The cost is a pumped-helium refrigerator at 2 K instead of 4.2 K, which is a further factor of two to three on the refrigeration power, and a critical heat flux above which He-II reverts to normal fluid and boils anyway. [00-summary](00-summary.md) §5 records He-II as the reference case.
 
 ## 5. Windows and beam entry
 
@@ -112,15 +118,15 @@ A cryogenic cell needs windows: a cold window at each end of the liquid volume a
 
 **Helium-4 has the highest (γ,n) threshold of any stable nuclide, and an anomalously small giant dipole resonance cross-section on top of that. Every material that can be made into a window is therefore more photo-reactive than the thing the window contains.**
 
-| Material | (γ,n) threshold | Peak (γ,n) σ, order | n (cm⁻³) | n·σ per cm |
+| Material | (γ,n) separation energy | Peak (γ,n) σ, order | n (cm⁻³) | n·σ per cm |
 |---|---|---|---|---|
-| **He-4 (the target)** | **20.578 MeV** | **1.3 mb, working value** | 2.18 × 10²² | **2.8 × 10⁻⁵** |
+| **He-4 (the target)** | **20.578 MeV** (photon threshold about 20.635 MeV) | **1.3 mb, working value** | 2.18 × 10²² | **2.8 × 10⁻⁵** |
 | Beryllium | 1.665 MeV | ~1 mb, but open from 1.7 MeV | 1.24 × 10²³ | ~1.2 × 10⁻⁴ |
 | Carbon (C-12) | 18.72 MeV | ~10 mb | ~1.0 × 10²³ | ~1.0 × 10⁻³ |
 | Aluminium (Al-27) | 13.06 MeV | ~25 mb | 6.03 × 10²² | ~1.5 × 10⁻³ |
 | Iron (Fe-56, stainless) | 11.20 MeV | ~50 mb | 8.49 × 10²² | ~4.2 × 10⁻³ |
 
-The peak cross-sections are order-of-magnitude values from giant-dipole-resonance systematics and await a data-library lookup; the thresholds are nuclear data and are exact.
+The peak cross-sections are order-of-magnitude values from giant-dipole-resonance systematics and await a data-library lookup. The separation energies are evaluated mass data, rounded: to 0.001 MeV for helium-4 and beryllium and to 0.01 MeV for the rest. A stationary-target photon threshold adds the recoil energy S²/(2Mc²). That is about 0.057 MeV for helium-4, 0.016 MeV for carbon, 0.003 MeV for aluminium, 0.001 MeV for iron and below 0.001 MeV for beryllium. At the precision shown, the helium and carbon thresholds differ from their separation energies, at 20.635 MeV and 18.74 MeV. Adding the terms to the rounded separation energies leaves the aluminium and iron figures unchanged. Beryllium's term is only bounded, and a bound of 0.001 MeV cannot settle the third decimal of 1.665 MeV, so that row's rounding is unresolved and the table gives the separation energy.
 
 Putting those numbers against the target:
 
@@ -134,7 +140,7 @@ Three consequences follow, and they are the reason this subsection exists:
 
 - **For a gas target the windows are the experiment.** They produce roughly two orders of magnitude more photoneutrons than the helium does. Any neutron signal measured from a windowed gas cell is overwhelmingly a measurement of the windows.
 - **For a high-pressure vessel the containment out-produces the contents.** This is the second and decisive argument against the high-pressure route in §3, and it is worse than the first, because the containment cannot be made thin.
-- **Even for the liquid target the windows are an 11% contamination of the signal**, and their products are not benign in the way helium's are. Al-27(γ,n) gives Al-26 with a 7.2 × 10⁵ year half-life; the target's own products are stable helium-3 and a free neutron.
+- **Even for the liquid target the windows add reactions estimated at 11% of the target's.** This is a ratio of reaction rates built on order-of-magnitude cross-sections, not a measured share of detected counts. Their products are not benign in the way helium's are. Al-27(γ,n) gives Al-26 with a 7.2 × 10⁵ year half-life; the target's own products are stable helium-3 and a free neutron.
 
 **Mitigations, in order of effect.** Choose carbon, which has the highest (γ,n) threshold after helium itself and so is blind to the whole sub-18.7 MeV part of the beam. Make the windows as thin as the pressure differential permits, which for a cold window across a few hundred millibars can be tens of microns. Avoid beryllium despite its status as the default X-ray window material: its 1.665 MeV threshold is the lowest of any stable nuclide, so it produces neutrons from the entire low-energy tail of the beam, which is far more intense than the useful above-threshold part. Avoid hydrogenous polymers containing deuterium for the same reason at 2.225 MeV. For gas targets, eliminate the windows entirely with differentially pumped apertures, which is standard practice on gas-jet targets. For the liquid target, windows are unavoidable, and the residual contamination has to be subtracted rather than eliminated (§8).
 
@@ -155,11 +161,15 @@ Take a circulating inventory of 10 litres of liquid helium-4, which is a modest 
 
 The last row is the one that decides how the experiment is designed. Ordinary helium carries helium-3 at an atomic abundance of order 10⁻⁶, lower in crustal well gas where radiogenic helium-4 dilutes it. For the 10 litre inventory above that is 3.05 × 10²⁰ atoms, about 1.5 mg, present in the charge before the beam is ever switched on.
 
-**A year of running at the theoretical 1 kW ceiling would add about 31 times the native content. A year of running at the canonical conditional rate would add about 4.4 × 10⁻⁵ of it.** That is a part in twenty-three thousand change in an isotope ratio of 1.4 × 10⁻⁶, accumulated over a full year of beam time, and it sits two orders below what noble-gas mass spectrometry does routinely. Two things follow: the target must be charged with isotopically purified helium-4 if the product is ever to be assayed directly, and the primary diagnostic must not be the product at all (§8).
+**A year of running at the theoretical 1 kW ceiling would add about 31 times the native content. A year of running at the canonical conditional rate would add about 4.4 × 10⁻⁵ of it.** That is a part in twenty-three thousand change in an isotope ratio of 1.4 × 10⁻⁶, accumulated over a full year of beam time. Two things follow: the target must be charged with isotopically purified helium-4 if the product is ever to be assayed directly, and whether the product can serve as a diagnostic at all is open (§8.1), so neutron detection is the first candidate to develop (§8.2).
 
 ### 6.2 Cryogenic distillation
 
-Helium-3 boils at 3.19 K and helium-4 at 4.21 K, a large enough difference that the relative volatility near 3 K is of order 8 to 10. That is a generous single-stage separation factor by the standards of isotope separation, and the stage count is correspondingly small: lifting a feed at 4.4 × 10⁻⁵ to 99% purity is a change of about 2.2 × 10⁴ in the abundance ratio, which is ln(2.2 × 10⁴)/ln(8) ≈ 4.8 theoretical stages.
+Helium-3 boils at 3.19 K and helium-4 at 4.21 K, a large enough difference that the relative volatility near 3 K is of order 8 to 10. That is a generous single-stage separation factor by the standards of isotope separation, and the stage count is correspondingly small: lifting a feed at a mole fraction of 4.4 × 10⁻⁵ to 99% purity changes the isotope ratio x/(1 − x) from about 4.4 × 10⁻⁵ to 99, a factor of about 2.25 × 10⁶, which is ln(2.25 × 10⁶)/ln(8) ≈ 7.0 theoretical stages at total reflux.
+
+```
+  99 / 4.4e-5 = 2.25e6
+```
 
 The stage count is not what makes this hard. What makes it hard is:
 
@@ -215,12 +225,12 @@ The product-assay estimate depends on mass-spectrometer sensitivity, feedstock c
 
 For scale only, assume a moderated counter array subtends about half of 4π and has about 20% intrinsic efficiency after moderation, for an assumed total detection efficiency near 10%. These efficiencies and the shielded background below are illustrative assumptions, not a detector design or measured facility background:
 
-| Reaction rate | Detected counts/s | Against a ~1 count/s shielded background |
+| Reaction rate | Assumed detected counts/s | Ratio to an assumed ~1 count/s background, and likely counting mode |
 |---|---|---|
-| 1 kW ceiling, 3.03 × 10¹⁴ /s | 3.0 × 10¹³ | detector saturated, use current mode |
-| 5 kW ceiling, 1.52 × 10¹⁵ /s | 1.5 × 10¹⁴ | detector saturated, use current mode |
-| **Canonical conditional, 4.29 × 10⁸ /s** | **4.3 × 10⁷** | **4 × 10⁷ : 1, and already above pulse-counting rates** |
-| Pessimistic (10⁻⁵ conversion), 4.29 × 10⁷ /s | 4.3 × 10⁶ | 4 × 10⁶ : 1, still above pulse-counting rates |
+| 1 kW ceiling, 3.03 × 10¹⁴ /s | 3.0 × 10¹³ | 3 × 10¹³ : 1; pulse counting would likely saturate, current mode is a candidate |
+| 5 kW ceiling, 1.52 × 10¹⁵ /s | 1.5 × 10¹⁴ | 1.5 × 10¹⁴ : 1; pulse counting would likely saturate, current mode is a candidate |
+| **Canonical conditional, 4.29 × 10⁸ /s** | **4.3 × 10⁷** | **4 × 10⁷ : 1; likely above pulse-counting rates, detector not selected** |
+| Pessimistic (10⁻⁵ conversion), 4.29 × 10⁷ /s | 4.3 × 10⁶ | 4 × 10⁶ : 1; likely above pulse-counting rates, detector not selected |
 
 Under those assumptions, the calculated conditional target rate would produce a large count rate. The result does not establish that a detector can resolve the pulsed source or subtract window, dump and room backgrounds. It supports further instrument design; it is not evidence that the measurement has been demonstrated.
 
@@ -228,22 +238,22 @@ Under those assumptions, the calculated conditional target rate would produce a 
 
 **Pulse structure may saturate a counting chain.** The 100 Hz, 100 fs array assumption gives about 4.3 × 10⁶ target neutrons per pulse at the canonical conditional rate. Their moderation-time distribution, detector dead time and pile-up response have not been modelled for a specific instrument. Current-mode or Campbelling detectors and activation foils are candidate methods, not selected or validated instruments. A source-specific design needs an overlap region for cross-calibration; changing repetition rate alone does not change within-pulse pile-up.
 
-**Window photoneutrons are indistinguishable from target photoneutrons.** §5 puts them at 11% of the signal for a liquid target with thin aluminium windows, and there will be further photoneutrons from collimators, the electron beam dump and the interaction region. A neutron counter cannot tell them apart by energy or timing. Two subtractions work:
+**Window photoneutrons are indistinguishable from target photoneutrons.** §5 estimates window reactions at 11% of target reactions for a liquid target with thin aluminium windows. The share of detected counts also depends on geometry and detector response, which are not modelled. There will be further photoneutrons from collimators, the electron beam dump and the interaction region. A neutron counter cannot tell them apart by energy or timing. Two subtractions are candidates:
 
-- **Fill-empty subtraction.** Run with the cell full and with it evacuated and take the difference. This is standard practice and it works, at the cost of doubling the beam time and requiring the beam to be stable between the two runs.
+- **Fill-empty subtraction.** Run with the cell full and with it evacuated and take the difference. This is standard practice, though its adequacy here is unverified, and it comes at the cost of doubling the beam time and requiring the beam to be stable between the two runs.
 - **A threshold scan is a candidate measurement.** The stationary-target (γ,n) onset is about 20.635 MeV, not the 20.578 MeV separation energy. Whether apparatus backgrounds are smooth enough for a scan from 19 to 23 MeV depends on the measured spectrum, material response, excitation functions and background subtraction. At 26.5 MeV the cited central values differ by 2.26 / 0.8 = 2.825 ([02-nuclear-physics](02-nuclear-physics.md) §4.3). A publishable measurement is a research objective, not a demonstrated result.
 
-### 8.4 The detector consumes more helium-3 than the experiment makes
+### 8.4 One detector tube holds more helium-3 than the conditional case makes
 
-Worth stating because it is true, checkable and a fair summary of the whole programme. The standard thermal-neutron detector is a helium-3 proportional tube. A 25 mm diameter, 300 mm long tube filled to 10 bar holds 147 cm³ at 2.41 × 10²⁰ cm⁻³, which is 3.55 × 10²² atoms, or **0.178 g of helium-3**. Annual production at the 1 kW theoretical ceiling, with perfect conversion and perfect absorption, is 0.048 g. **A single detector tube contains about 3.7 years of the programme's theoretical maximum output, and about 2.6 million years of its canonical conditional output.** A counter array uses several such tubes. Boron trifluoride or lithium-6 glass detectors avoid the irony at some cost in efficiency, and should be specified for that reason as much as for supply-chain ones.
+Worth stating because it is true, checkable and a fair summary of the whole programme. The standard thermal-neutron detector is a helium-3 proportional tube. A 25 mm diameter, 300 mm long tube filled to 10 bar holds 147 cm³ at 2.41 × 10²⁰ cm⁻³, which is 3.55 × 10²² atoms, or **0.178 g of helium-3**. Annual production at the 1 kW theoretical ceiling, with perfect conversion and perfect absorption, is 0.048 g. **A single detector tube contains about 3.7 years of output at the 1 kW theoretical ceiling, and about 2.6 million years of the 5 kW canonical conditional output.** At the 5 kW ceiling of 0.240 g/yr the same quantity would take about 0.74 years. A counter array uses several such tubes. Boron trifluoride or lithium-6 glass detectors avoid the irony at some cost in efficiency, and should be specified for that reason as much as for supply-chain ones.
 
 ## Open questions
 
 - [X] **Which liquid phase is the canonical target?** Resolved in favour of this section's reading. 2.18 × 10²² cm⁻³ is the density of He-II at about 2 K, not of normal liquid at 4.2 K and one atmosphere (1.88 × 10²² cm⁻³). [00-summary](00-summary.md) carried the right value under the wrong label and has been corrected: the canonical target is now **superfluid He-II at ~2 K**, adopted deliberately on the density, heat-transport and separation grounds argued in §4.1, with the 4.2 K figure recorded alongside it as the alternative. Every figure derived from 2.18 × 10²² stands unchanged.
 - [ ] **Photon attenuation in helium at 20 to 30 MeV.** The ~0.015 cm²/g figure driving the whole cryogenic load estimate in §4 is from systematics, not from a data library. A lookup would settle the deposited power to within a factor rather than an order.
-- [ ] **Giant dipole resonance peak cross-sections for candidate window materials.** The window table in §5 uses order-of-magnitude values. The conclusions are robust to a factor of two but the 11% signal contamination figure is not quotable until these are looked up properly.
+- [ ] **Giant dipole resonance peak cross-sections for candidate window materials.** The window table in §5 uses order-of-magnitude values. The conclusions are robust to a factor of two but the 11% reaction ratio is not quotable until these are looked up properly.
 - [ ] **Window thickness against pressure differential and thermal cycling.** How thin can a cold carbon window be at a few hundred millibars differential across 20 mm of bore, surviving repeated cooldowns from 300 K to 2 K?
-- [ ] **Critical heat flux for a He-II target in a one-metre bore.** Sets the deposited power at which the superfluid reverts to normal fluid and the density in the beam path stops being uniform. The separate illustrative inverse-Compton calculation's deposit of about 20 mW is nowhere near binding, so this is a question for the ceiling case in §4 rather than that illustration.
+- [ ] **Critical heat flux for a He-II target in a one-metre bore.** Sets the deposited power at which the superfluid reverts to normal fluid and the density in the beam path stops being uniform. The estimated deposit of about 20 mW in the 1 kW case of §4, at the canonical conditional conversion, is nowhere near binding, so this is a question for the ceiling case in §4 rather than that case.
 - [ ] **Superfluid heat flush as a collection rather than a purification technique.** Established for removing helium-3 to parts in 10¹⁵; unestablished as a way of concentrating and drawing it off. Throughput and achievable concentration factor both awaiting calculation.
 - [ ] **Native helium-3 abundance in the specific feedstock available.** The 1.4 × 10⁻⁶ figure is atmospheric; crustal well helium is generally lower. The number matters because it sets the floor for any direct product assay.
 - [ ] **Detector response to the assumed 100 Hz pulse structure.** At the conditional rate, the model gives about 4.3 × 10⁶ target neutrons per pulse. Moderation, dead time and pile-up need analysis for a selected detector; current-mode and pulse-counting roles remain unverified.

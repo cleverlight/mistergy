@@ -76,6 +76,10 @@ The turbine, compressor and generator would share a vertical shaft. The proposed
 
 Magnetic bearings are preferred over oil-lubricated bearings to avoid helium contamination.
 
+### Plant Arrangement
+
+The turbine sits above grade, with the generator and compressor on the same shaft below it, in a turbomachine vessel of ~2.5 m outer diameter. The recuperator and precooler stand beside that vessel, below grade, not inside it. The [coaxial cross-vessel](05-thermal-hydraulics.md#coaxial-cross-vessel) carries the core outlet and return helium. With a 4 MPa high side and a pressure ratio of 2.5, the nominal low side is 4 ÷ 2.5 = 1.6 MPa before circuit losses; the pressure at each cycle point awaits calculation.
+
 ### Shaft Speed
 
 Helium's low molecular weight (4 g/mol) means low enthalpy drop per turbine stage. To achieve the required pressure ratio without an impractical number of stages, the shaft runs at high speed — likely 3,000–6,000 RPM for this power class. A frequency converter decouples shaft speed from grid frequency (50/60 Hz), avoiding a gearbox.

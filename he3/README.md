@@ -10,7 +10,7 @@ One of the two programmes in this repository - see the [repository index](../REA
 
 > The array and gamma-source concepts are research proposals, not demonstrated systems. Relevant prior art does not establish that this programme's proposed array, controller or wakefield source will meet its targets. The originating 100-500 channel case is an illustrative roadmap budget basis, not an established cost floor; no priced, validated full-scale design is available. See [the array summary](design/00-summary.md#3-laser-array-specification).
 >
-> The production claim is a different matter. The 20.578 MeV value is the reaction separation energy; a stationary helium-4 target requires a photon near 20.635 MeV after recoil. On the canonical separation-energy basis, the 5 kW case has a lower-target shortfall of **2.7 × 10¹¹** under the conditional 10⁻⁴ conversion, 1.3 mb and liquid-target assumptions. The separate deliberately optimistic 10⁻² conversion case gives **2.7 × 10⁹**. At the 26 MeV design point, the photon-count sensitivity is 53.7 ng/yr and about 3.4 × 10¹¹ below the lower target. These are calculated scenarios, not measured production rates or a combined range. The production gap is thermodynamic under the stated assumptions.
+> The production claim is a different matter. The 20.578 MeV value is the reaction separation energy; a stationary helium-4 target requires a photon near 20.635 MeV after recoil. On the canonical separation-energy basis, the 5 kW case has a lower-target shortfall of **2.7 × 10¹¹** under the conditional 10⁻⁴ conversion, 1.3 mb and liquid-target assumptions. The separate deliberately optimistic 10⁻² conversion case gives **2.7 × 10⁹**. At the 26 MeV design point, the photon-count sensitivity is 53.7 ng/yr and about 3.4 × 10¹¹ below the lower target. These are calculated scenarios, not measured production rates or a combined range. Energy conservation bounds the output at a fixed array power; the two shortfalls above also depend on their assumed efficiencies, cross-section and target.
 >
 > The programme is therefore rescoped as a gamma-ray source and photonuclear instrument proposal. The production mission was reassigned to the lithium-6 breeding scenario in [11-alternative-routes](design/11-alternative-routes.md) and then closed on 2026-09-11. That route is a conditional estimate, not a demonstrated supply solution. See [14-surviving-mission](design/14-surviving-mission.md).
 >
@@ -32,7 +32,7 @@ A thumbnail of every drawing in [`diagrams/`](diagrams/README.md). The system sh
 
 Helium-4 can absorb a single photon above the stationary-target ⁴He(γ,n)³He threshold of about 20.635 MeV, including recoil, and split into helium-3 plus a free neutron. To make photons in this band from a 1.03 µm infrared laser, inverse Compton scattering uses a relativistic electron beam: the idealised energy is about **1.06 GeV** near threshold and 1.21 GeV near 27 MeV, before the separate Compton recoil correction.
 
-The array's 100-500 TW peak power is squarely in laser-wakefield-acceleration territory, so the beam can be produced in centimetres of plasma rather than tens of metres of conventional linac. That makes the coherently combined fibre array not an incidental power source but the correct driver for the accelerator, which is exactly the argument the ICAN and XCAN programmes make. The nuclear endpoint is wrong; the architecture underneath it is not.
+The array's 100-500 TW peak power is squarely in laser-wakefield-acceleration territory, so the beam might be produced in centimetres of plasma rather than tens of metres of conventional linac. That makes the coherently combined fibre array a candidate driver for the accelerator rather than an incidental power source, which is the argument the ICAN and XCAN programmes make. Its beam performance is unverified. The nuclear endpoint is wrong; the verdict on it does not test the architecture underneath.
 
 Three corrections to the originating concept note run through the whole set. The (γ,n) separation energy is 20.578 MeV and its stationary-target photon threshold is about 20.635 MeV including recoil; 19.814 MeV is the (γ,p) separation energy, whose products are **tritium and a proton**. The reported (γ,n) central values run from 0.8 mb to 2.26 mb, while 1.3 mb is a working assumption rather than a measured point. The concept note's 8 mb sits above those reported values. The stated 100-channel reference case gives 1.3 × 10²² W/cm² at a 1 µm spot under its ideal focusing assumptions, not 10²⁴. The N² comparison is against one beamlet at one sub-aperture; against one ideal beam filling the same full aperture at equal total power, the ideal gain is unity.
 
@@ -48,14 +48,14 @@ Three corrections to the originating concept note run through the whole set. The
 | 05 | [Gamma Source](design/05-gamma-source.md) | Draft | Wakefield acceleration and inverse Compton scattering |
 | 06 | [Target and Capture](design/06-target-and-capture.md) | Draft | Helium-4 target, product separation, neutron handling |
 | 07 | [AI Control](design/07-ai-control.md) | Draft | Alignment as a learning problem; pairwise sampling at full scale |
-| 08 | [Proof of Concept](design/08-proof-of-concept.md) | Draft | Planned simulation and training, unfinished bill of materials. The $16,700 bench specification and test criteria are retained for reference. |
+| 08 | [Proof of Concept](design/08-proof-of-concept.md) | Draft | Planned simulation and training, unfinished bill of materials. The bench specification and test criteria are retained for reference: $16,700 on the original ten-source allowance, about $16,900 with one seed split ten ways. |
 | 09 | [Roadmap](design/09-roadmap.md) | Draft | Reference staged path and the decision gate |
 | 10 | [Economics](design/10-economics.md) | Draft | Budget, cost per gram, why the gamma-source framing changes it |
 | 11 | [Alternative Routes](design/11-alternative-routes.md) | Draft | Li-6 breeding, VHTR coupling, spallation, lunar regolith |
 | 12 | [Intensity Limits](design/12-intensity-limits.md) | Draft | What superposition buys, the focusing ceiling, the commercial laser survey, the temperature question |
 | 13 | [Neutron-Free Routes](design/13-neutron-free-routes.md) | Draft | Why the current route cannot be clean, the Li-7 window, and the proton route that needs no accelerator |
 | 14 | [The Surviving Mission](design/14-surviving-mission.md) | Draft | What the gamma source is for, why inverse Compton, the applications and the market |
-| 15 | [Kilogram-Scale Closure](design/15-kilogram-scale-closure.md) | Draft | The 3-30 kg/yr mission, the four origins of a helium-3 nucleus, and why none of them reaches it |
+| 15 | [Kilogram-Scale Closure](design/15-kilogram-scale-closure.md) | Draft | The 3-30 kg/yr mission, the four origins of a helium-3 nucleus, and why none is shown to reach it |
 | 16 | [Hafnium Isomer Propulsion](design/16-hafnium-isomer-propulsion.md) | **Disproved** | A considered idea: why a laser-triggered hafnium-178m2 gamma rocket fails three times over |
 | - | [References](references.md) | Draft | Nuclear data, coherent combining, wakefield sources |
 | - | [Literature frontier](../docstech/reports/literature-frontier/summary.md) | Research report | Recent literature review and its scope |
@@ -81,7 +81,7 @@ Three corrections to the originating concept note run through the whole set. The
 
 Ranked by confidence that the work is worth doing:
 
-1. **AI-driven coherent beam alignment.** An unsolved control problem with applications across coherent laser arrays. The plan is to build a simulator, generate a synthetic training set and train a network to estimate beam phases. The bill of materials still needs finalising. The $16,700 bench hardware specification is retained for reference.
+1. **AI-driven coherent beam alignment.** An unsolved control problem with applications across coherent laser arrays. The plan is to build a simulator, generate a synthetic training set and train a network to estimate beam phases. The bill of materials still needs finalising. The bench hardware specification is retained for reference: $16,700 on the original ten-source allowance, about $16,900 with one seed split ten ways.
 2. **A high-flux quasi-monochromatic gamma source** driven by a fibre-laser-driven wakefield stage, for photonuclear cross-section measurement, isotope work and nuclear resonance fluorescence assay.
 3. **Independently checking the published ⁴He(γ,n)³He cross-section spread.** At 26.5 MeV the cited laser-Compton active-target central values differ by 2.26 / 0.8 = 2.825; a proposed repeat measurement needs to state how it checks the existing data.
 4. **Helium-3 production.** Not by this route.

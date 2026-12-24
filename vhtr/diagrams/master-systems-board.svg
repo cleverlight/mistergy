@@ -45,19 +45,22 @@
   <!-- core: cold top to hot bottom (top-down flow) -->
   <linearGradient id="coreGrad" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#E8A31E"/>
-    <stop offset="0.45" stop-color="#EF8B1F"/>
+    <stop offset="0.054054" stop-color="#EF8B1F"/>
     <stop offset="1" stop-color="#D9481A"/>
   </linearGradient>
   <linearGradient id="hotBand" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#EF8B1F"/>
+    <stop offset="0.051948" stop-color="#E8A31E"/>
     <stop offset="1" stop-color="#2E8FB4"/>
   </linearGradient>
   <linearGradient id="coldBand" x1="0" y1="1" x2="0" y2="0">
     <stop offset="0" stop-color="#1D76B8"/>
+    <stop offset="0.051948" stop-color="#2E8FB4"/>
     <stop offset="1" stop-color="#E8A31E"/>
   </linearGradient>
   <linearGradient id="precoolGrad" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#2E8FB4"/>
+    <stop offset="0.111111" stop-color="#1D76B8"/>
     <stop offset="1" stop-color="#12417F"/>
   </linearGradient>
   <!-- pressure-boundary steel #8FA3B0, shaded only with white and black -->
@@ -120,18 +123,18 @@
 <path d="M23,18 H1897 A3,3 0 0 1 1900,21 V22 H20 V21 A3,3 0 0 1 23,18 Z" fill="url(#titleRule)"/>
 <rect x="20" y="18" width="1880" height="72" rx="3" fill="none" stroke="#CCD8DE" stroke-width="1.4"/>
 <text x="40" y="52" font-size="30" font-weight="bold" letter-spacing="-0.2" fill="#12242E">Direct Helium Brayton VHTR</text>
-<text x="40" y="72" font-size="12.5" letter-spacing="0.3" fill="#5A7280">Whole-design plate &#183; 950 &#176;C, 100 MW(th) reference case; 850 &#176;C FOAK ghosted</text>
+<text x="40" y="72" font-size="12.5" letter-spacing="0.3" fill="#5A7280">Whole-design plate &#183; 950 &#176;C, 100 MW(th) case; 850 &#176;C FOAK ghosted</text>
 <text x="1892" y="34" text-anchor="end" font-size="9.5" font-weight="bold" letter-spacing="1.1" fill="#5A7280">VHTR DESIGN PROJECT &#183; MASTER SET &#183; SHEET 3 OF 4</text>
 <line x1="560" y1="28" x2="560" y2="82" stroke="#DBE4E9" stroke-width="1"/>
 
 <!-- headline statistic strip: eight cells, x0 580, pitch 164 -->
 <g font-size="18" font-weight="bold" fill="#12242E">
-  <text x="580" y="64">100&#8211;150</text><text x="744" y="64">43&#8211;70</text><text x="908" y="64">~47 %</text><text x="1072" y="64">950 &#176;C</text>
-  <text x="1236" y="64">4.8 % &#178;&#179;&#8309;U</text><text x="1400" y="64">80&#8211;100</text><text x="1564" y="64">20 &#215; 20 &#215; 20 m</text><text x="1728" y="64">1,240 / 1,600 &#176;C</text>
+  <text x="580" y="64">100-150</text><text x="744" y="64">43-70</text><text x="908" y="64">~47 %</text><text x="1072" y="64">950 &#176;C</text>
+  <text x="1236" y="64">4.8 % &#178;&#179;&#8309;U</text><text x="1400" y="64">80-100</text><text x="1564" y="64">20 &#215; 20 &#215; 20 m</text><text x="1728" y="64">1,240 / 1,600 &#176;C</text>
 </g>
 <g font-size="8.5" fill="#90A4AE" letter-spacing="0.6">
-  <text x="580" y="79">MW(th) THERMAL POWER</text><text x="744" y="79">MW(e) NET TO GRID</text><text x="908" y="79">BRAYTON CYCLE EFFICIENCY</text><text x="1072" y="79">CORE OUTLET AT 4 MPa</text>
-  <text x="1236" y="79">LEU ENRICHMENT</text><text x="1400" y="79">GWd/tHM DISCHARGE BURNUP</text><text x="1564" y="79">ENVELOPE, 12 m BELOW GRADE</text><text transform="translate(1728,79) scale(0.76,1)">NORMAL PEAK / AGR-2 TEST CONDITION</text>
+  <text transform="translate(580,79) scale(0.76,1)">MW(th) THERMAL &#183; CONCEPT RANGE</text><text transform="translate(744,79) scale(0.76,1)">MW(e) NET &#183; CONCEPT RANGE</text><text x="908" y="79">CYCLE EFFICIENCY &#183; TARGET</text><text transform="translate(1072,79) scale(0.76,1)">CORE OUTLET &#183; TARGET, 4 MPa</text>
+  <text x="1236" y="79">LEU ENRICHMENT</text><text transform="translate(1400,79) scale(0.76,1)">GWd/tHM DISCHARGE BURNUP · TARGET</text><text x="1564" y="79">ENVELOPE, 12 m BELOW GRADE</text><text transform="translate(1728,79) scale(0.76,1)">NORMAL PEAK / AGR-2 TEST CONDITION</text>
 </g>
 <g stroke="#DBE4E9" stroke-width="1">
   <line x1="732" y1="44" x2="732" y2="84"/><line x1="896" y1="44" x2="896" y2="84"/><line x1="1060" y1="44" x2="1060" y2="84"/><line x1="1224" y1="44" x2="1224" y2="84"/>
@@ -147,8 +150,8 @@
 <line x1="20" y1="120" x2="1268" y2="120" stroke="#CCD8DE" stroke-width="1"/>
 <rect x="20" y="98" width="1248" height="648" rx="3" fill="none" stroke="#CCD8DE" stroke-width="1.4"/>
 <text x="36" y="113" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#12242E">01&#8195;PRIMARY CIRCUIT &#8212; DIRECT HELIUM BRAYTON</text>
-<text x="500" y="113" font-size="9.5" fill="#5A7280">One fluid, one loop. Dry-cooled heat rejection; no cooling-water circuit in the cycle.</text>
-<text x="1258" y="113" text-anchor="end" font-size="9.5" fill="#5A7280">100 MW(th) &#183; 52 kg/s He</text>
+<text x="500" y="113" font-size="9.5" fill="#5A7280">One fluid, one loop. Dry cooling; no cycle cooling water. Schematic, not to scale.</text>
+<text x="1258" y="113" text-anchor="end" font-size="9.5" fill="#5A7280">100 MW(th) case &#183; 52 kg/s He</text>
 
 <!-- = REACTOR VESSEL + ANNULAR PRISMATIC CORE  (vessel 5.5 m = 240 px, 43.7 px/m) = -->
 <rect x="56" y="178" width="240" height="250" rx="17" fill="url(#vesselSkin)" stroke="#5A7280" stroke-width="3"/>
@@ -183,16 +186,21 @@
   <line x1="119.2" y1="248" x2="119.2" y2="278"/><line x1="119.2" y1="296" x2="119.2" y2="326"/><line x1="119.2" y1="334" x2="119.2" y2="364"/>
   <line x1="232.8" y1="248" x2="232.8" y2="278"/><line x1="232.8" y1="296" x2="232.8" y2="326"/><line x1="232.8" y1="334" x2="232.8" y2="364"/>
 </g>
-<!-- control rod drives on the cool head -->
+<!-- 580 C return rising between core and vessel wall to the top plenum -->
+<g fill="#E8A31E"><rect x="61" y="194" width="13" height="218"/><rect x="278" y="194" width="13" height="218"/></g>
+<g stroke="#ffffff" stroke-width="1.6" marker-end="url(#ahDim)">
+  <line x1="67.5" y1="370" x2="67.5" y2="335"/><line x1="67.5" y1="290" x2="67.5" y2="255"/><line x1="284.5" y1="370" x2="284.5" y2="335"/><line x1="284.5" y1="290" x2="284.5" y2="255"/>
+</g>
+<!-- control rod drives on the cool head (drawn rods schematic) -->
 <g stroke="#5A7280" stroke-width="2">
   <line x1="110" y1="160" x2="110" y2="194"/><line x1="146" y1="160" x2="146" y2="194"/>
   <line x1="206" y1="160" x2="206" y2="194"/><line x1="242" y1="160" x2="242" y2="194"/>
 </g>
 <g fill="#5A7280"><rect x="105" y="153" width="10" height="8"/><rect x="141" y="153" width="10" height="8"/><rect x="201" y="153" width="10" height="8"/><rect x="237" y="153" width="10" height="8"/></g>
-<text x="306" y="168" font-size="9.5" fill="#5A7280">control rod drives &#8212; on the</text>
-<text x="306" y="180" font-size="9.5" fill="#5A7280">cool head (top-down flow)</text>
+<text x="306" y="168" font-size="9.5" fill="#5A7280">control rods &#183; count open - drives</text>
+<text x="306" y="180" font-size="9.5" fill="#5A7280">on the cool head (top-down flow)</text>
 <text x="52" y="446" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#12242E">REACTOR &#8212; ANNULAR PRISMATIC CORE</text>
-<text x="52" y="461" font-size="9.5" fill="#5A7280">Reactor vessel &#8960; 5.5 m &#183; core &#8960; 4.6 m &#183; active height 3.0 m</text>
+<text x="52" y="461" font-size="9.5" fill="#5A7280">Reactor vessel &#8960; 5.5 m &#183; core &#8960; 4.6 m &#183; active height 3.0 m (100 MW(th) case)</text>
 <text x="52" y="474" font-size="9.5" fill="#5A7280">~200 t IG-110 nuclear graphite &#183; TRISO 4.8% LEU &#183; 4 MW(th)/m&#179; &#183; core &#916;T = 370 &#176;C</text>
 
 <!-- = RECUPERATOR  (true counter-flow) = -->
@@ -217,9 +225,9 @@
   <line x1="654" y1="476" x2="594" y2="476"/><line x1="654" y1="516" x2="594" y2="516"/>
 </g>
 <text x="624" y="388" text-anchor="middle" font-size="9" fill="#A81D0E">q</text>
-<text x="556" y="586" font-size="9.5" fill="#12242E">Each stream changes by</text>
-<text x="556" y="597" font-size="9.5" fill="#12242E">exactly <tspan font-weight="bold">385 K</tspan> &#8212; this is</text>
-<text x="556" y="608" font-size="9.5" fill="#12242E">what makes 47% possible.</text>
+<text x="556" y="586" font-size="9.5" fill="#12242E">Scenario temperatures:</text>
+<text x="556" y="597" font-size="9.5" fill="#12242E">each stream changes <tspan font-weight="bold">385 K</tspan>.</text>
+<text x="556" y="608" font-size="9.5" fill="#12242E">47% efficiency is a target.</text>
 
 <!-- = PRECOOLER = -->
 <rect x="780" y="648" width="260" height="70" rx="4" fill="url(#precoolGrad)" stroke="#12417F" stroke-width="2"/>
@@ -233,8 +241,8 @@
   <line x1="812" y1="732" x2="812" y2="722"/><line x1="870" y1="732" x2="870" y2="722"/><line x1="948" y1="732" x2="948" y2="722"/><line x1="1006" y1="732" x2="1006" y2="722"/>
   <line x1="812" y1="644" x2="812" y2="633"/><line x1="870" y1="644" x2="870" y2="633"/><line x1="948" y1="644" x2="948" y2="633"/><line x1="1006" y1="644" x2="1006" y2="633"/>
 </g>
-<text x="1176" y="702" font-size="9.5" fill="#90A4AE">ambient air</text>
-<text x="1176" y="714" font-size="9.5" fill="#90A4AE">~15 &#176;C ISO</text>
+<text x="1186" y="702" font-size="9.5" fill="#90A4AE">ambient air</text>
+<text x="1186" y="714" font-size="9.5" fill="#90A4AE">~15 &#176;C ISO</text>
 
 <!-- = TURBOMACHINE VESSEL  (single vertical shaft) = -->
 <rect x="880" y="160" width="210" height="460" rx="28" fill="#F4F6F7" stroke="#5A7280" stroke-width="2.5"/>
@@ -277,68 +285,80 @@
 </g>
 <text x="1104" y="452" font-size="9.5" fill="#5A7280">total circuit &#916;P ~0.30 MPa</text>
 <text x="1104" y="464" font-size="9.5" fill="#5A7280">= 7.5% of 4 MPa; core &lt; 0.15</text>
+<g font-size="9.5" fill="#5A7280"><text x="1158" y="540">Nominal sides</text><text x="1158" y="552">before the</text><text x="1158" y="564">~0.30 MPa</text><text x="1158" y="576">circuit loss;</text><text x="1158" y="588">point pressures</text><text x="1158" y="600">await</text><text x="1158" y="612">calculation</text></g>
 
 <!-- = PIPES : stroke width proportional to sqrt(volumetric flow) = -->
 <g fill="none" stroke-linejoin="round" stroke-linecap="butt">
-  <path d="M 296 400 L 360 400 L 360 208 L 903 208" stroke="#D9481A" stroke-width="8.5"/>
   <path d="M 1030 262 L 1030 300 L 706 300 L 706 350" stroke="#EF8B1F" stroke-width="11"/>
   <path d="M 706 570 L 706 683 L 780 683" stroke="#2E8FB4" stroke-width="8"/>
   <path d="M 1040 683 L 1152 683 L 1152 510 L 1069 510" stroke="#12417F" stroke-width="6.5"/>
   <path d="M 1030 546 L 1030 618 L 720 618 A 14 14 0 0 0 692 618 L 538 618 L 538 570" stroke="#1D76B8" stroke-width="5"/>
-  <path d="M 538 350 L 538 220 A 12 12 0 0 1 538 196 L 538 146 L 176 146 L 176 178" stroke="#E8A31E" stroke-width="7"/>
+</g>
+<!-- coaxial cross-vessel at the bottom hot plenum: 950 C inner duct, 580 C return in the outer passage -->
+<rect id="cross-vessel" x="290" y="386" width="132" height="30" rx="3" fill="#E8A31E" stroke="#5A7280" stroke-width="1.5"/>
+<rect id="cold-port" x="288.5" y="387" width="3.5" height="28" fill="#E8A31E"/>
+<path id="cold-riser" d="M 538 350 L 538 336 L 440 336 L 440 390.5 L 421 390.5" fill="none" stroke="#E8A31E" stroke-width="7"/>
+<rect id="hot-duct" x="286" y="395" width="126.25" height="12" fill="#D9481A"/>
+<path id="hot-riser" d="M 408 407 L 408 208 L 903 208" fill="none" stroke="#D9481A" stroke-width="8.5"/>
+<g stroke="#ffffff" stroke-width="1.4" marker-end="url(#ahDim)">
+  <line x1="392" y1="390.5" x2="362" y2="390.5"/><line x1="392" y1="411.5" x2="362" y2="411.5"/><line x1="362" y1="401" x2="392" y2="401"/>
+</g>
+<g font-size="9.5" fill="#12242E">
+  <text x="306" y="429" font-weight="bold">COAXIAL CROSS-VESSEL</text>
+  <text x="306" y="440" fill="#5A7280">950 &#176;C inside, 580 &#176;C outside</text>
 </g>
 <!-- flow direction arrows -->
 <g fill="none" stroke-width="3">
-  <g stroke="#D9481A" marker-end="url(#ah950)"><line x1="360" y1="330" x2="360" y2="296"/><line x1="700" y1="208" x2="748" y2="208"/></g>
+  <g stroke="#D9481A" marker-end="url(#ah950)"><line x1="408" y1="320" x2="408" y2="286"/><line x1="700" y1="208" x2="748" y2="208"/></g>
   <g stroke="#EF8B1F" marker-end="url(#ah600)"><line x1="920" y1="300" x2="874" y2="300"/><line x1="706" y1="318" x2="706" y2="342"/></g>
   <g stroke="#2E8FB4" marker-end="url(#ah215)"><line x1="706" y1="600" x2="706" y2="628"/><line x1="730" y1="683" x2="762" y2="683"/></g>
   <g stroke="#12417F" marker-end="url(#ah035)"><line x1="1058" y1="683" x2="1090" y2="683"/><line x1="1152" y1="600" x2="1152" y2="560"/></g>
   <g stroke="#1D76B8" marker-end="url(#ah195)"><line x1="900" y1="618" x2="858" y2="618"/><line x1="538" y1="604" x2="538" y2="582"/></g>
-  <g stroke="#E8A31E" marker-end="url(#ah580)"><line x1="538" y1="336" x2="538" y2="306"/><line x1="326" y1="146" x2="284" y2="146"/></g>
+  <g stroke="#E8A31E" marker-end="url(#ah580)"><line x1="505" y1="336" x2="474" y2="336"/><line x1="440" y1="348" x2="440" y2="374"/></g>
 </g>
 
 <!-- = STATE POINT TAGS  (T, P at the six cycle corners) = -->
 <g>
-  <rect x="376" y="220" width="112" height="34" rx="3" fill="#ffffff" stroke="#D9481A" stroke-width="1"/>
-  <text x="432" y="236" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#D9481A">950 &#176;C</text>
-  <text x="432" y="249" text-anchor="middle" font-size="9.5" fill="#5A7280">4.00 MPa &#183; core out</text>
-  <circle cx="432" cy="208" r="11" fill="#ffffff" stroke="#D9481A" stroke-width="2"/>
-  <text x="432" y="212" text-anchor="middle" font-size="11" font-weight="bold" fill="#D9481A">1</text>
+  <rect x="424" y="220" width="112" height="34" rx="3" fill="#ffffff" stroke="#D9481A" stroke-width="1"/>
+  <text x="480" y="236" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#D9481A">950 &#176;C</text>
+  <text x="480" y="249" text-anchor="middle" font-size="9.5" fill="#5A7280">4 MPa side &#183; core out</text>
+  <circle cx="480" cy="208" r="11" fill="#ffffff" stroke="#D9481A" stroke-width="2"/>
+  <text x="480" y="212" text-anchor="middle" font-size="11" font-weight="bold" fill="#D9481A">1</text>
 </g>
 <g>
   <rect x="704" y="256" width="112" height="34" rx="3" fill="#ffffff" stroke="#EF8B1F" stroke-width="1"/>
   <text x="760" y="272" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#EF8B1F">600 &#176;C</text>
-  <text x="760" y="285" text-anchor="middle" font-size="9.5" fill="#5A7280">1.60 MPa &#183; turbine out</text>
+  <text x="760" y="285" text-anchor="middle" font-size="9.5" fill="#5A7280">1.6 MPa side &#183; turbine out</text>
   <circle cx="760" cy="300" r="11" fill="#ffffff" stroke="#EF8B1F" stroke-width="2"/>
   <text x="760" y="304" text-anchor="middle" font-size="11" font-weight="bold" fill="#EF8B1F">2</text>
 </g>
 <g>
-  <rect x="578" y="638" width="118" height="34" rx="3" fill="#ffffff" stroke="#2E8FB4" stroke-width="1"/>
-  <text x="637" y="654" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#2E8FB4">215 &#176;C</text>
-  <text x="637" y="667" text-anchor="middle" font-size="9.5" fill="#5A7280">1.60 MPa &#183; recup. hot out</text>
+  <rect x="550" y="638" width="140" height="34" rx="3" fill="#ffffff" stroke="#2E8FB4" stroke-width="1"/>
+  <text x="620" y="654" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#2E8FB4">215 &#176;C</text>
+  <text x="620" y="667" text-anchor="middle" font-size="9.5" fill="#5A7280">1.6 MPa side &#183; recup. hot out</text>
   <circle cx="706" cy="655" r="11" fill="#ffffff" stroke="#2E8FB4" stroke-width="2"/>
   <text x="706" y="659" text-anchor="middle" font-size="11" font-weight="bold" fill="#2E8FB4">3</text>
 </g>
 <g>
-  <rect x="1052" y="698" width="116" height="34" rx="3" fill="#ffffff" stroke="#12417F" stroke-width="1"/>
+  <rect x="1040" y="698" width="140" height="34" rx="3" fill="#ffffff" stroke="#12417F" stroke-width="1"/>
   <text x="1110" y="714" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#12417F">35 &#176;C</text>
-  <text x="1110" y="727" text-anchor="middle" font-size="9.5" fill="#5A7280">1.60 MPa &#183; compressor in</text>
+  <text x="1110" y="727" text-anchor="middle" font-size="9.5" fill="#5A7280">1.6 MPa side &#183; compressor in</text>
   <circle cx="1110" cy="683" r="11" fill="#ffffff" stroke="#12417F" stroke-width="2"/>
   <text x="1110" y="687" text-anchor="middle" font-size="11" font-weight="bold" fill="#12417F">4</text>
 </g>
 <g>
-  <rect x="736" y="574" width="120" height="34" rx="3" fill="#ffffff" stroke="#1D76B8" stroke-width="1"/>
+  <rect x="730" y="574" width="132" height="34" rx="3" fill="#ffffff" stroke="#1D76B8" stroke-width="1"/>
   <text x="796" y="590" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#1D76B8">195 &#176;C</text>
-  <text x="796" y="603" text-anchor="middle" font-size="9.5" fill="#5A7280">4.00 MPa &#183; compressor out</text>
+  <text x="796" y="603" text-anchor="middle" font-size="9.5" fill="#5A7280">4 MPa side &#183; compressor out</text>
   <circle cx="796" cy="618" r="11" fill="#ffffff" stroke="#1D76B8" stroke-width="2"/>
   <text x="796" y="622" text-anchor="middle" font-size="11" font-weight="bold" fill="#1D76B8">5</text>
 </g>
 <g>
-  <rect x="410" y="272" width="116" height="34" rx="3" fill="#ffffff" stroke="#E8A31E" stroke-width="1"/>
-  <text x="468" y="288" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#E8A31E">580 &#176;C</text>
-  <text x="468" y="301" text-anchor="middle" font-size="9.5" fill="#5A7280">4.00 MPa &#183; core in</text>
-  <circle cx="538" cy="289" r="11" fill="#ffffff" stroke="#E8A31E" stroke-width="2"/>
-  <text x="538" y="293" text-anchor="middle" font-size="11" font-weight="bold" fill="#E8A31E">6</text>
+  <rect x="450" y="292" width="116" height="34" rx="3" fill="#ffffff" stroke="#E8A31E" stroke-width="1"/>
+  <text x="508" y="308" text-anchor="middle" font-size="11.5" font-weight="bold" fill="#E8A31E">580 &#176;C</text>
+  <text x="508" y="321" text-anchor="middle" font-size="9.5" fill="#5A7280">4 MPa side &#183; core in</text>
+  <circle cx="508" cy="336" r="11" fill="#ffffff" stroke="#E8A31E" stroke-width="2"/>
+  <text x="508" y="340" text-anchor="middle" font-size="11" font-weight="bold" fill="#E8A31E">6</text>
 </g>
 
 <!-- = ELECTRICAL TAKE-OFF = -->
@@ -358,8 +378,8 @@
 <g font-size="9.5" fill="#5A7280">
   <text x="54" y="521">&#10007;&#8194;intermediate heat exchanger</text><text x="248" y="521">&#10007;&#8194;cooling water supply</text>
   <text x="54" y="535">&#10007;&#8194;secondary working fluid loop</text><text x="248" y="535">&#10007;&#8194;feedwater / condenser</text>
-  <text x="54" y="549">&#10007;&#8194;steam generators</text><text x="248" y="549">&#10007;&#8194;emergency core cooling</text>
-  <text x="54" y="563">&#10007;&#8194;secondary circulators</text><text x="248" y="563">&#10007;&#8194;emergency diesel generators</text>
+  <text x="54" y="549">&#10007;&#8194;steam generators</text><text x="248" y="549">&#10007;&#8194;water-based ECCS</text>
+  <text x="54" y="563">&#10007;&#8194;secondary circulators</text>
 </g>
 <text x="54" y="581" font-size="9.5" fill="#5A7280">This concept omits a secondary loop and its equipment; no cost or safety benefit</text>
 <text x="54" y="593" font-size="9.5" fill="#5A7280">is established until the plant design and accident analyses are complete.</text>
@@ -382,11 +402,11 @@
 </g>
 <g>
   <line x1="52" y1="679" x2="90" y2="679" stroke="#EF8B1F" stroke-width="11"/>
-  <text x="98" y="682" font-size="9.5" fill="#5A7280">11 px &#8801; 59 m&#179;/s &#8212; turbine exhaust, 600 &#176;C at 1.6 MPa</text>
+  <text x="98" y="682" font-size="9.5" fill="#5A7280">11 px &#8801; 59 m&#179;/s - turbine exhaust, 600 &#176;C, 1.6 MPa side</text>
   <line x1="52" y1="693" x2="90" y2="693" stroke="#E8A31E" stroke-width="7"/>
-  <text x="98" y="696" font-size="9.5" fill="#5A7280">7 px &#8801; 23 m&#179;/s &#8212; core inlet, 580 &#176;C at 4 MPa</text>
+  <text x="98" y="696" font-size="9.5" fill="#5A7280">7 px &#8801; 23 m&#179;/s - core inlet, 580 &#176;C, 4 MPa side</text>
   <line x1="52" y1="707" x2="90" y2="707" stroke="#1D76B8" stroke-width="5"/>
-  <text x="98" y="710" font-size="9.5" fill="#5A7280">5 px &#8801; 12.6 m&#179;/s &#8212; compressor discharge, 195 &#176;C at 4 MPa</text>
+  <text x="98" y="710" font-size="9.5" fill="#5A7280">5 px &#8801; 12.6 m&#179;/s - compressor discharge, 195 &#176;C, 4 MPa side</text>
 </g>
 <path d="M 52 723 L 62 723 A 6 6 0 0 1 74 723 L 84 723" fill="none" stroke="#5A7280" stroke-width="2"/>
 <line x1="68" y1="715" x2="68" y2="729" stroke="#5A7280" stroke-width="2"/>
@@ -698,68 +718,87 @@
 <line x1="494" y1="776" x2="794" y2="776" stroke="#CCD8DE" stroke-width="1"/>
 <rect x="494" y="754" width="300" height="256" rx="3" fill="none" stroke="#CCD8DE" stroke-width="1.4"/>
 <text x="510" y="769" font-size="12" font-weight="bold" letter-spacing="1.1" fill="#12242E">07&#8195;ENVELOPE</text>
-<text x="784" y="769" text-anchor="end" font-size="9.5" fill="#5A7280">elevation, 6.2 px/m</text>
-<text x="504" y="794" font-size="9.5" fill="#5A7280">20 &#215; 20 &#215; 20 m envelope, 12 m below grade.</text>
+<text x="784" y="769" text-anchor="end" font-size="9.5" fill="#5A7280">6.2 px/m · exchangers schematic</text>
+<text x="504" y="794" font-size="9.5" fill="#5A7280">20 &#215; 20 &#215; 20 m, 12 m below grade.</text>
 
 <!-- soil -->
-<rect x="500" y="902" width="14" height="74.4" fill="url(#soilHatch)"/>
-<rect x="638" y="902" width="18" height="74.4" fill="url(#soilHatch)"/>
-<!-- pre-cast cavity, -12 m -->
+<rect x="500" y="902" width="14" height="81" fill="url(#soilHatch)"/>
+<rect x="638" y="902" width="18" height="81" fill="url(#soilHatch)"/>
+<!-- pre-cast cavity: floor -12 m, base slab beneath -->
 <rect x="514" y="902" width="124" height="74.4" fill="url(#concrete)" stroke="#90A4AE" stroke-width="1"/>
-<rect x="522" y="908" width="108" height="62" fill="#F4F6F7" stroke="#90A4AE" stroke-width="0.8"/>
-<!-- confinement building, +8 m -->
-<rect x="514" y="852.4" width="124" height="49.6" fill="#F4F6F7" stroke="#90A4AE" stroke-width="1"/>
+<rect x="522" y="905" width="108" height="71.4" fill="#F4F6F7" stroke="#90A4AE" stroke-width="0.8"/>
+<rect x="514" y="976.4" width="124" height="6.6" fill="url(#concrete)" stroke="#90A4AE" stroke-width="1"/>
+<!-- confinement building, +8 m, 20 m wide on the cavity footprint; the wide wall stays visible behind the dashed envelope -->
+<rect id="building" x="514" y="852.4" width="124" height="49.6" fill="#F4F6F7" stroke="#90A4AE" stroke-width="4"/>
 <line x1="514" y1="852.4" x2="638" y2="852.4" stroke="#5A7280" stroke-width="1.6"/>
 <!-- 20 x 20 m envelope -->
 <rect x="514" y="852.4" width="124" height="124" fill="none" stroke="#12242E" stroke-width="1.6" stroke-dasharray="5,3"/>
+<text x="504" y="806" font-size="9.5" fill="#5A7280">Dashed: nominal envelope.</text>
 <!-- grade -->
-<line x1="500" y1="902" x2="660" y2="902" stroke="#6D4C41" stroke-width="2.5" stroke-dasharray="12,4,3,4"/>
-<!-- reactor vessel, 5.5 m -->
-<rect x="540" y="908" width="34.1" height="62" rx="9" fill="url(#vesselSkin)" stroke="#5A7280" stroke-width="1.4"/>
-<rect x="543.5" y="920" width="27" height="34" fill="url(#coreGrad)" opacity="0.85"/>
-<!-- turbomachine, 2.5 m -->
-<rect x="596" y="908" width="15.5" height="49.6" rx="4" fill="url(#vesselSkin)" stroke="#5A7280" stroke-width="1.2"/>
-<rect x="598.5" y="912" width="10.5" height="11" fill="#D9481A"/>
-<rect x="598.5" y="928" width="10.5" height="10" fill="#5B4EA8"/>
-<rect x="598.5" y="943" width="10.5" height="10" fill="#1D76B8"/>
-<!-- proposed RCCS air path -->
-<g stroke="#2FA88C" stroke-width="2" marker-end="url(#ahTeal)">
-  <line x1="528" y1="968" x2="528" y2="858"/><line x1="625" y1="968" x2="625" y2="858"/>
+<line id="grade-line" x1="500" y1="902" x2="660" y2="902" stroke="#6D4C41" stroke-width="2.5" stroke-dasharray="12,4,3,4"/>
+<!-- coaxial cross-vessel at the bottom hot plenum -->
+<rect x="568" y="957" width="17" height="9" fill="#E8A31E"/>
+<rect x="568" y="960" width="17" height="3" fill="#D9481A"/>
+<path d="M584,961.5 L582,961.5 L582,889 L590,889" fill="none" stroke="#D9481A" stroke-width="3"/>
+<!-- reactor vessel, 5.5 m OD, 11 m including rod drives, wholly below grade -->
+<g stroke="#5A7280" stroke-width="1.4"><line x1="547" y1="907.8" x2="547" y2="918"/><line x1="553" y1="907.8" x2="553" y2="918"/><line x1="559" y1="907.8" x2="559" y2="918"/></g>
+<rect id="reactor-vessel" x="536" y="916" width="34.1" height="60" rx="9" fill="url(#vesselSkin)" stroke="#5A7280" stroke-width="1.4"/>
+<rect x="539.5" y="932" width="27" height="18.6" fill="url(#coreGrad)" opacity="0.85"/>
+<!-- turbomachine, 2.5 m: turbine above grade, compressor below -->
+<rect id="turbomachine-vessel" x="590" y="881.5" width="15.5" height="37.2" rx="4" fill="url(#vesselSkin)" stroke="#5A7280" stroke-width="1.2"/>
+<rect x="592.5" y="883.5" width="10.5" height="10" fill="#D9481A"/>
+<rect x="592.5" y="895" width="10.5" height="10" fill="#5B4EA8"/>
+<rect x="592.5" y="906.5" width="10.5" height="10" fill="#1D76B8"/>
+<!-- recuperator and precooler beside the turbomachine vessel -->
+<rect x="611" y="904" width="15" height="24" fill="#EEF8F6" stroke="#5A7280" stroke-width="1"/>
+<rect x="611" y="934" width="15" height="22" fill="#2E8FB4" stroke="#5A7280" stroke-width="1"/>
+<!-- proposed RCCS air path, reactor vessel only: in at grade, down, up beside the vessel, out at the roof -->
+<!-- louvred air inlet in the building wall at grade -->
+<rect id="air-inlet" x="510.5" y="891.5" width="7" height="11" fill="#E3F0EA" stroke="#5A7280" stroke-width="1"/>
+<path d="M511.5,894.5 h5 M511.5,897.0 h5 M511.5,899.5 h5" fill="none" stroke="#5A7280" stroke-width="0.7"/>
+<g fill="none" stroke="#2FA88C" stroke-width="2">
+  <path d="M509,897 L525,897 L525,940" marker-end="url(#ahTeal)"/>
+  <path d="M525,938 L525,972 L532.5,972 L532.5,940" marker-end="url(#ahTeal)"/>
+  <path d="M532.5,942 L532.5,844" marker-end="url(#ahTeal)"/>
 </g>
-<text x="576" y="848" text-anchor="middle" font-size="9.5" fill="#12242E">RCCS exhaust</text>
+<text x="540" y="848" font-size="9.5" fill="#12242E">RCCS exhaust</text>
 <!-- human, 1.8 m -->
-<circle cx="645" cy="892.6" r="1.8" fill="#12242E"/>
-<line x1="645" y1="894.4" x2="645" y2="898" stroke="#12242E" stroke-width="1.3"/>
-<line x1="642.4" y1="902" x2="645" y2="898" stroke="#12242E" stroke-width="1"/>
-<line x1="647.6" y1="902" x2="645" y2="898" stroke="#12242E" stroke-width="1"/>
-<line x1="641.6" y1="895.6" x2="648.4" y2="895.6" stroke="#12242E" stroke-width="1"/>
+<circle cx="648" cy="892.6" r="1.8" fill="#12242E"/>
+<line x1="648" y1="894.4" x2="648" y2="898" stroke="#12242E" stroke-width="1.3"/>
+<line x1="645.4" y1="902" x2="648" y2="898" stroke="#12242E" stroke-width="1"/>
+<line x1="650.6" y1="902" x2="648" y2="898" stroke="#12242E" stroke-width="1"/>
+<line x1="644.6" y1="895.6" x2="651.4" y2="895.6" stroke="#12242E" stroke-width="1"/>
 <!-- dimensions -->
 <line x1="507" y1="852.4" x2="507" y2="976.4" stroke="#12242E" stroke-width="1" marker-start="url(#ahGrey)" marker-end="url(#ahGrey)"/>
 <text x="501" y="914" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#12242E" transform="rotate(-90,501,914)">20 m</text>
-<line x1="514" y1="988" x2="638" y2="988" stroke="#12242E" stroke-width="1" marker-start="url(#ahGrey)" marker-end="url(#ahGrey)"/>
-<text x="576" y="985" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#12242E">20 m</text>
+<line x1="514" y1="994" x2="638" y2="994" stroke="#12242E" stroke-width="1" marker-start="url(#ahGrey)" marker-end="url(#ahGrey)"/>
+<text x="576" y="1005" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#12242E">20 m</text>
 <!-- annotations -->
 <g font-size="9.5" fill="#5A7280">
-  <text x="664" y="806" font-weight="bold">CONFINEMENT BUILDING</text>
-  <text x="664" y="817">+8 m; low-leakage, not</text>
-  <text x="664" y="828">pressure-rated</text>
-  <text x="664" y="846"><tspan font-weight="bold" fill="#6D4C41">GRADE</tspan> &#8212; figure is 1.8 m</text>
-  <text x="664" y="864" font-weight="bold">PRE-CAST CAVITY, &#8722;12 m</text>
-  <text x="664" y="875">Seismic response,</text>
-  <text x="664" y="886">shielding and security</text>
-  <text x="664" y="897">await analysis.</text>
-  <text x="664" y="915"><tspan font-weight="bold">REACTOR VESSEL</tspan> &#8960; 5.5 m</text>
-  <text x="664" y="926" font-weight="bold">TURBOMACHINE VESSEL</text>
-  <text x="664" y="937">&#8960; 2.5 m</text>
-  <text x="664" y="955" fill="#12242E" font-weight="bold">Nominal span ~20 m</text>
-  <text x="664" y="966">Effective stack height</text>
-  <text x="664" y="977">awaits calculation.</text>
+  <text x="664" y="798" font-weight="bold">CONFINEMENT BUILDING</text>
+  <text x="664" y="809">+8 m, at least 20 &#215; 20 m;</text>
+  <text x="664" y="820">functions unspecified</text>
+  <text x="664" y="838"><tspan font-weight="bold" fill="#6D4C41">GRADE</tspan> - figure for scale</text>
+  <text x="664" y="856" font-weight="bold">PRE-CAST CAVITY, &#8722;12 m</text>
+  <text x="664" y="867">Base slab beneath;</text>
+  <text x="664" y="878">seismic, shielding and</text>
+  <text x="664" y="889">security await analysis.</text>
+  <text x="664" y="908"><tspan font-weight="bold">REACTOR VESSEL</tspan> &#8960; 5.5 m</text>
+  <text x="664" y="919">~11 m with rod drives</text>
+  <text x="664" y="933" font-weight="bold">TURBOMACHINE VESSEL</text>
+  <text x="664" y="944">&#8960; 2.5 m</text>
+  <text x="664" y="958">Recuperator and</text>
+  <text x="664" y="969">precooler beside it</text>
+  <text x="664" y="985" fill="#12242E" font-weight="bold">Nominal span ~20 m</text>
+  <text x="664" y="995">Effective stack height</text>
+  <text x="664" y="1005">awaits calculation.</text>
 </g>
-<g stroke="#5A7280" stroke-width="0.8">
-  <line x1="638" y1="866" x2="660" y2="814"/>
-  <line x1="656" y1="902" x2="660" y2="850"/>
-  <line x1="574" y1="944" x2="660" y2="911"/>
-  <line x1="611.5" y1="938" x2="660" y2="922"/>
+<g stroke="#5A7280" stroke-width="0.8" fill="none">
+  <line x1="622.5" y1="864" x2="660" y2="806"/>
+  <line x1="656" y1="902" x2="660" y2="842"/>
+  <path d="M564,926 L580,906 L660,906"/>
+  <path d="M605.5,890 L650,890 L660,930"/>
+  <line x1="626" y1="945" x2="660" y2="956"/>
 </g>
 
 <!-- ============================================================================ -->
@@ -786,7 +825,7 @@
 
   <rect x="1090" y="796" width="110" height="60" rx="3" fill="#FBEDE8" stroke="#D9481A" stroke-width="1.2"/>
   <text x="1145" y="815" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#A81D0E">DISCHARGE</text>
-  <text x="1145" y="829" text-anchor="middle" font-size="9.5" fill="#A81D0E">80&#8211;100 GWd/tHM</text>
+  <text x="1145" y="829" text-anchor="middle" font-size="9.5" fill="#A81D0E">80-100 GWd/tHM</text>
   <text x="1145" y="843" text-anchor="middle" font-size="9.5" fill="#A81D0E">~0.41 t HM per year</text>
 
   <rect x="1214" y="796" width="90" height="60" rx="3" fill="#E0F2EE" stroke="#2FA88C" stroke-width="1.2"/>
@@ -812,7 +851,7 @@
   <line x1="900" y1="925" x2="1024.4" y2="925" stroke="#DBE4E9" stroke-width="1" stroke-dasharray="2,2"/>
   <rect x="1024.4" y="918" width="31.2" height="14" fill="#D9481A"/>
   <text x="894" y="929" text-anchor="end" font-size="9.5" font-weight="bold" fill="#12242E">this design</text>
-  <text x="1062" y="929" font-size="9.5" font-weight="bold" fill="#A81D0E">80&#8211;100</text>
+  <text x="1062" y="929" font-size="9.5" font-weight="bold" fill="#A81D0E">80-100</text>
 </g>
 <line x1="900" y1="962" x2="1190" y2="962" stroke="#5A7280" stroke-width="1"/>
 <g stroke="#5A7280" stroke-width="1"><line x1="900" y1="962" x2="900" y2="967"/><line x1="977.8" y1="962" x2="977.8" y2="967"/><line x1="1055.6" y1="962" x2="1055.6" y2="967"/><line x1="1133.3" y1="962" x2="1133.3" y2="967"/></g>
@@ -826,8 +865,8 @@
   <text x="1242" y="940">classify spent fuel or</text>
   <text x="1242" y="952">assess proliferation risk.</text>
 </g>
-<text x="822" y="992" font-size="9.5" fill="#5A7280">The model assumes a reload of ~0.41 t of heavy metal per 12-month cycle.</text>
-<text x="822" y="1003" font-size="9.5" fill="#5A7280">Spent-fuel handling, transport and collection dates remain open.</text>
+<text x="822" y="992" font-size="9.5" fill="#5A7280">~0.41 t HM/year gives ~82 GWd/tHM at 100 MW(th), ~106 at ~130 MW(th): above the 80-100 target; open (design/12-economics.md).</text>
+<text x="822" y="1003" font-size="9.5" fill="#5A7280">Reload is assumed. Spent-fuel handling, transport and collection dates remain open.</text>
 
 <!-- ============================================================================ -->
 <!--  PANEL 09 : OUTPUT   cols 9-11   x 1442..1900   y 754..1010                  -->
@@ -843,7 +882,7 @@
 <text x="1454" y="794" font-size="9.5" fill="#5A7280">100 MW(th) core, drawn to scale &#8212; the whole panel is one bar wide</text>
 <rect x="1454" y="800" width="202.1" height="30" fill="#5B4EA8"/>
 <rect x="1656.1" y="800" width="227.9" height="30" fill="#8FA3B0"/>
-<text x="1555" y="820" text-anchor="middle" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#ffffff">47 MW(e) &#183; 47%</text>
+<text x="1555" y="820" text-anchor="middle" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#ffffff">47 MW(e) &#183; 47% target</text>
 <text x="1770" y="814" text-anchor="middle" font-size="9.5" fill="#ffffff">53 MW rejected to air</text>
 <text x="1770" y="826" text-anchor="middle" font-size="9.5" fill="#12242E">precooler, dry-cooled 215 &#8594; 35 &#176;C</text>
 <g stroke="#5A7280" stroke-width="1"><line x1="1454" y1="830" x2="1454" y2="836"/><line x1="1561.5" y1="830" x2="1561.5" y2="836"/><line x1="1669" y1="830" x2="1669" y2="836"/><line x1="1776.5" y1="830" x2="1776.5" y2="836"/><line x1="1884" y1="830" x2="1884" y2="836"/></g>
@@ -859,7 +898,7 @@
 <rect x="1454" y="868" width="210" height="46" rx="3" fill="#EBEAF5" stroke="#5B4EA8" stroke-width="1.2"/>
 <text x="1559" y="884" text-anchor="middle" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#12242E">ELECTRICITY MODE</text>
 <text x="1559" y="896" text-anchor="middle" font-size="9.5" fill="#5A7280">100% of output to the grid</text>
-<text x="1559" y="908" text-anchor="middle" font-size="9.5" fill="#5A7280">43&#8211;70 MW(e); 43&#8211;65 at the 850 &#176;C FOAK</text>
+<text x="1559" y="908" text-anchor="middle" font-size="9.5" fill="#5A7280">43-70 MW(e); 43-65 at the 850 &#176;C FOAK</text>
 
 <rect x="1674" y="868" width="210" height="46" rx="3" fill="#E0F2EE" stroke="#2FA88C" stroke-width="1.2"/>
 <text x="1779" y="884" text-anchor="middle" font-size="11" font-weight="bold" letter-spacing="0.2" fill="#12242E">HYDROGEN MODE</text>
@@ -879,7 +918,7 @@
   <text x="1650" y="968">38 electrical, 47 total including heat.</text>
   <text x="1454" y="979">Optional precooler heat recovery needs analysis of power conversion and plant interfaces.</text>
 </g>
-<text x="1454" y="990" font-size="9.5" fill="#90A4AE">The S-I cycle requires an intermediate heat exchanger for ~850 &#176;C process heat.</text>
+<text x="1454" y="990" font-size="9.5" fill="#90A4AE">S-I takes high-temperature process heat through an intermediate heat exchanger.</text>
 <text x="1454" y="1002" font-size="9.5" fill="#90A4AE">The electrical-only SOEC connection assumes no change to the nuclear island.</text>
 
 <!-- ============================================================================ -->

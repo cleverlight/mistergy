@@ -26,7 +26,7 @@ TRISO (TRi-structural ISOtropic) is a coated fuel particle: a uranium oxide kern
 
 ### Why TRISO Works at These Conditions
 
-At the proposed 80-100 GWd/tHM discharge burnup and calculated normal-operation temperatures, performance would depend on the selected kernel, coating process, irradiation history and exposure conditions. These outcomes have not been demonstrated for the proposed fuel specification:
+At the proposed 80-100 GWd/tHM discharge burnup and proposed normal-operation temperatures, performance would depend on the selected kernel, coating process, irradiation history and exposure conditions. These outcomes have not been demonstrated for the proposed fuel specification:
 - SiC layer integrity and fission-product release require qualification tests
 - Buffer gas pressure and kernel swelling require fuel-performance analysis
 - PyC layer integrity requires manufacturing and irradiation evidence
@@ -77,7 +77,7 @@ The **Gen 1 block** retains discrete cylindrical fuel compact seats machined or 
   ∿ = gyroid TPMS coolant channels (optimised geometry)
 ```
 
-The compact positions provide geometric regularity for neutronics (uniform moderation ratio across the block). The TPMS coolant geometry provides optimised heat transfer between compact surfaces and the helium. The two geometries are independently optimised and then co-located.
+The compact positions provide geometric regularity for neutronics (uniform moderation ratio across the block). The TPMS coolant geometry is intended to improve heat transfer between compact surfaces and the helium. The proposal is to optimise the two geometries separately and then co-locate them.
 
 **Manufacturing route:** Additive graphite block (binder jetting of IG-110 grade powder, sintered) with the TPMS coolant void and compact seat geometry defined in the print. Compact insertion at fuel fabrication.
 
@@ -103,7 +103,7 @@ Every surface of the TPMS structure is simultaneously:
 - A moderating surface (thermalising neutrons from the fuel)
 - A structural surface (carrying the block loads)
 
-Peak fuel temperature in Gen 2 is lower than Gen 1 for the same thermal power, because the maximum distance from any fuel particle to the nearest coolant surface is set by the TPMS unit cell size (Gen 2 target: ~10–15 mm, smaller than the Gen 1 baseline of 15–20 mm), not by the compact diameter (12.5 mm) plus the graphite land between compact and coolant channel.
+The hypothesis behind Gen 2 is that its peak fuel temperature would be lower than that of Gen 1 for the same thermal power. In Gen 2 the TPMS unit cell size (target ~10-15 mm, against a Gen 1 baseline of 15-20 mm) sets the maximum distance from a fuel particle to coolant, rather than the compact diameter (12.5 mm) plus the graphite land between compact and coolant channel. No thermal calculation for either block tests this, and fuel loading and conductivity would also affect the result.
 
 **Manufacturing route:** Requires infiltration of a pre-formed TPMS graphite skeleton with TRISO-bearing graphite matrix slurry, followed by sintering. An alternative is to print the TPMS structure using a TRISO-doped graphite feedstock — a significant additive manufacturing challenge but physically feasible. This route awaits qualification of the fabrication process.
 

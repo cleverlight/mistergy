@@ -60,7 +60,7 @@ The tightest useful focusing is of order f/1, so the practical statement is that
 
 ### 2.2 The derate a real system suffers
 
-The formula is the diffraction limit of a perfect wavefront, and no system delivers it. The verified benchmark is the world intensity record: Yoon et al. focused the CoReLS petawatt laser with a two-stage adaptive optical system onto an f/1.1 (f = 300 mm) off-axis parabola, reached a 1.1 µm FWHM spot, and measured **(1.1 ± 0.2) x 10²³ W/cm²** over 80 consecutive shots at 0.1 Hz.
+The formula is the diffraction limit of a perfect wavefront, and no system delivers it. The benchmark used here is a dated reported result, not a claim about the current record. In 2021 Yoon et al. focused the CoReLS petawatt laser with a two-stage adaptive optical system onto an f/1.1 (f = 300 mm) off-axis parabola, reached a 1.1 µm FWHM spot, and reported **(1.1 ± 0.2) x 10²³ W/cm²** over 80 consecutive shots at 0.1 Hz.
 
 Running the formula at 800 nm and f/1.1 against the plausible range of CoReLS peak powers gives:
 
@@ -83,7 +83,7 @@ The Schwinger field is the intensity at which the vacuum itself becomes unstable
 
 Conventions differ by a factor of about two depending on whether one or two counter-propagating waves are counted, so 2.3 x 10²⁹ and 4.6 x 10²⁹ both appear in the literature and mean the same thing.
 
-The 2021 record sits **2.1 x 10⁶** below it. That gap is the entire remaining headroom in laser intensity as a physical quantity, and no route to closing it is known. It is quoted here only to fix the scale: everything this programme discusses happens in the bottom millionth of the available range.
+The 2021 reported intensity sits **2.1 x 10⁶** below it. That gap is the entire remaining headroom in laser intensity as a physical quantity, and no route to closing it is known. It is quoted here only to fix the scale: everything this programme discusses happens in the bottom millionth of the available range.
 
 ---
 
@@ -107,11 +107,11 @@ Catalogue figures, taken from manufacturers' published specifications and reprod
 
 Three observations that matter more than the individual rows.
 
-**Every one of these is at 1030 nm.** Ytterbium has taken over the industrial ultrafast market completely, which means an array assembled from mixed vendors is at least plausibly spectrally compatible. That is a real and underappreciated advantage: the wavelength that ICAN, XCAN and this programme all assume is the wavelength the catalogue actually sells.
+**Every system in this table is at 1030 nm**, so an array assembled from these vendors is at least plausibly spectrally compatible. That is a useful advantage: the wavelength that ICAN, XCAN and this programme all assume is one these catalogues sell. The rows are a selection and do not survey the whole market.
 
-**The pulse energy spread across the catalogue is a factor of 2000, and it maps onto gain medium.** Fibre systems (Satsuma, Tangor) top out below 1 mJ, exactly as [04-laser-array](04-laser-array.md) §2.1 derives from the B-integral and facet-damage limits, and the derivation is confirmed by what is actually for sale. Thin-disk systems (Dira) reach 1 J, three orders of magnitude higher, by putting the gain in a geometry with no fibre core to damage.
+**The pulse energy spread across the catalogue is a factor of 2000, and it maps onto gain medium.** The fibre systems listed (Satsuma, Tangor) reach at most 1 mJ, the same order as the ~0.6 mJ that [04-laser-array](04-laser-array.md) §2.1 estimates from the B-integral and facet-damage limits; their listed durations differ from the 100 fs assumed there, so this is not a test of the estimate. The thin-disk systems listed (Dira) reach 1 J on request, three orders of magnitude higher, by putting the gain in a geometry with no fibre core to damage.
 
-**This is [04-laser-array](04-laser-array.md) route (b) sitting in a catalogue.** Section 04 lists "change the gain medium, thin-disk or slab amplifiers at 0.1 to 1 J per element" as route (b), recommends against it in favour of route (a), and says plainly that "if the only objective were a gamma source, the correct engineering decision would be to buy a commercial system". The Dira 1000-1 row is what that sentence refers to, and this section is the first time the set has priced the observation in physical units rather than leaving it as an aside.
+**This is [04-laser-array](04-laser-array.md) route (b) sitting in a catalogue.** Section 04 lists "change the gain medium, thin-disk or slab amplifiers at 0.1 to 1 J per element" as route (b), recommends against it in favour of route (a), and says that "if the only objective were a gamma source, buying a commercial system would be the first option to price". The Dira 1000-1 row is what that sentence refers to, and this section is the first time the set has put physical figures on the observation rather than leaving it as an aside.
 
 **Route (b) capital cost remains unknown.** These systems are priced to order. The supplier-quotation work was dropped on 24 November 2026, and the architecture choice remains open.
 
@@ -145,11 +145,11 @@ Configuration: N channels, tiled aperture, f/1 focusing, combining efficiency 0.
 
 A 500 mJ compressed pulse at 600 fs run at 0.3 J/cm² on the last dielectric optic needs a 1.5 cm beam. One hundred of those on a hexagonal grid, at a pitch of two to three beam diameters for mounts and clearance, gives an array 36 to 53 cm across, focused by an off-axis parabola of the same diameter at f/1.
 
-**The record-setting CoReLS experiment used a 28 cm beam on a 30 cm focal length parabola.** The array is in the same physical envelope as an existing, working, record-holding instrument. Whatever else is hard about this, the optical geometry is not exotic.
+**The 2021 CoReLS experiment used a 28 cm beam on a 30 cm focal length parabola.** The array is in the same physical envelope as an instrument that has been built and operated. Whatever else is hard about this, the optical geometry is not exotic.
 
 ### 4.2 Where the array wins, and where it does not
 
-| | 100 x Dira 1000-1, coherently combined | CoReLS PW, 2021 record |
+| | 100 x Dira 1000-1, coherently combined | CoReLS PW, 2021 reported result |
 |---|---|---|
 | Focused intensity | 3.7 x 10²¹ W/cm² | 1.1 x 10²³ W/cm² |
 | Shot rate | 1 kHz | 0.1 Hz |
@@ -206,9 +206,9 @@ It is worth stating why this does not contradict [03-feasibility](03-feasibility
 
 Three reasons, and the third is decisive.
 
-**The temperature belongs to the electrons, not the nucleus.** The field couples through charge over mass, so a helium-4 nucleus responds about 7300 times more weakly than an electron and experiences the field almost entirely as a centre-of-mass push, which excites no internal degrees of freedom. [03-feasibility](03-feasibility.md) Part 1 makes this point and it is unchanged: the residual coupling to the nuclear dipole is the 0.53 eV figure computed there.
+**The temperature belongs to the electrons, not the nucleus.** The field couples through charge over mass. A helium-4 nucleus has twice the charge of an electron and about 7,300 times its mass, so its charge-to-mass ratio is about 3,650 times smaller. It experiences the field almost entirely as a centre-of-mass push, which excites no internal degrees of freedom. [03-feasibility](03-feasibility.md) Part 1 makes this point and it is unchanged: the residual coupling to the nuclear dipole is the 0.53 eV figure computed there.
 
-**The focal volume is tiny.** A 1 µm³ focus holds of order 10¹⁰ helium nuclei at liquid density. Even a per-nucleus reaction probability of 10⁻⁶ per shot at 1 kHz is 10⁷ reactions per second, which is 8.77 x 10⁸ / 10⁷ = 88 times below the isotropic reference rate of §6, and thirteen below what 50 g/day needs. Concentration is the thing superposition buys, and concentration is precisely the wrong currency for a rate problem: every joule spent making the spot smaller is a joule not spent making more of them.
+**The focal volume is tiny.** A 1 µm³ focus holds of order 10¹⁰ helium nuclei at liquid density. Even a per-nucleus reaction probability of 10⁻⁶ per shot at 1 kHz is 10⁷ reactions per second, which is 8.77 x 10⁸ / 10⁷ = 88 times below the isotropic reference rate of §6, and thirteen orders of magnitude below what 50 g/day needs. Concentration is the thing superposition buys, and concentration is precisely the wrong currency for a rate problem: every joule spent making the spot smaller is a joule not spent making more of them.
 
 **The rate is set by average power, and average power is the one quantity superposition cannot increase.** This is §1.1 restated where it bites. A hundred catalogue amplifiers deliver 50 kW whether they are phase-locked or scattered across a car park. Phase-locking changes where those 50 kW land, not how many there are, and [03-feasibility](03-feasibility.md) Part 2 depends only on how many there are.
 
@@ -389,6 +389,6 @@ The production mission is closed, and the isotropic reference rate at 5 kW is st
 - [ ] **The converter's energy-resolved collection is awaiting calculation.** Specify its material, thickness and position, the incident electron energy, position and angular distributions, and the window geometry; then transport the photons into the documented cell and fold their paths with σ(E). The 7.83 x 10⁻³ isotropic point-source reference is not that calculation.
 - [ ] **The 0.6 combining efficiency is inherited, not derived for thin-disk beams.** It comes from [04-laser-array](04-laser-array.md) §3.2 for a fibre array with small beamlets. A 100-element array of 1.5 cm beams has a different fill factor and a different pointing-stability budget, and the number should be recomputed rather than carried across.
 - [ ] **The tritium ratio in §6.5 is not an integral over measured excitation functions.** It uses the p-wave factors of [02-nuclear-physics](02-nuclear-physics.md) §2.2 and a 10 MeV envelope. Evaluated curves would replace the 1.15; the midpoint sum is what this section can check.
-- [ ] **Whether 100 thin-disk amplifiers can be phase-locked at all is unestablished.** Every demonstration in the record, including the 107-beam result that holds the channel-count record, is a fibre array. Thin-disk amplifiers have no equivalent of a fibre stretcher and their thermal lensing is a different problem. This is the assumption most likely to be wrong in this section.
+- [ ] **Whether 100 thin-disk amplifiers can be phase-locked at all is unestablished.** Every demonstration in the record, including the 107-beam result published in 2020, is a fibre array. Thin-disk amplifiers have no equivalent of a fibre stretcher and their thermal lensing is a different problem. This is the assumption most likely to be wrong in this section.
 - [ ] **Which scaling best describes a tiled array at normal incidence?** Compare both forms with laser-solid interaction studies for that geometry. The factor of two applies to the a₀² term inside the square root (§5.1). The Wilks temperature is about 42% higher in both catalogue cases in §5.2.
 - [ ] **T_hot is a scaling law, not a simulation.** Every temperature in §5.2 comes from an analytic formula with no particle-in-cell run behind it, which is the standing warning for this repository applied to the one number this section is built on.

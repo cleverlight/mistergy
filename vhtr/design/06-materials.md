@@ -113,7 +113,7 @@ The **helium inventory system** consists of:
 - Re-pressurisation path back to primary circuit at restart
 - Make-up supply for topping-up losses and providing fresh helium after purging
 
-The storage system is proposed for the main building above grade. Conditions for personnel access require a site-specific radiological assessment.
+The storage system is proposed for the confinement building above grade. Conditions for personnel access require a site-specific radiological assessment.
 
 ## Graphite
 

@@ -78,6 +78,16 @@ For thermal power Q and core ΔT:
 
 These are energy-balance estimates, not a detailed flow or turbomachinery design.
 
+### Volumetric Flow
+
+At 100 MW(th) the 52 kg/s of helium occupies the following volumes, taking it as an ideal gas with R = 2,077 J/(kg·K), so that volumetric flow is ṁRT/P. These are values at the nominal side pressures, before circuit losses:
+
+| Point | Condition | Volumetric flow |
+|---|---|---|
+| 2, turbine outlet | 600 °C, 1.6 MPa | ~59 m³/s |
+| 6, core inlet | 580 °C, 4 MPa | ~23 m³/s |
+| 5, compressor outlet | 195 °C, 4 MPa | ~12.6 m³/s |
+
 ### Flow Direction in Core
 
 In the proposed flow arrangement, helium at 580 °C enters the top plenum, flows downward through the fuel channels, and exits via the bottom hot plenum at 950 °C. This could reduce top-head temperature relative to the hot outlet, but the layout, temperatures and sealing implications require design analysis. HTTR and GT-MHR are precedents for particular flow arrangements, not validation of this one.
@@ -101,6 +111,10 @@ In the proposed flow arrangement, helium at 580 °C enters the top plenum, flows
        │
   HOT PLENUM → cross-vessel duct → turbine inlet
 ```
+
+### Coaxial Cross-Vessel
+
+A single coaxial cross-vessel joins the reactor vessel to the power conversion equipment at the level of the bottom hot plenum. The 950 °C helium leaves through the inner duct, and the 580 °C helium returns through the outer passage around it. The drawings show the return rising between the core and the reactor vessel wall to the top plenum, a layout assumption. Duct sizing, insulation, seals and the pressure loss in each passage await design.
 
 ## Core Heat Transfer
 
@@ -244,7 +258,7 @@ The helium circulator (compressor in the Brayton cycle) must overcome:
 - Recuperator pressure drop: ~0.05 MPa (each side)
 - Precooler pressure drop: ~0.03 MPa
 
-The estimated total circuit pressure drop (excluding the turbomachine) is ~0.30 MPa. This represents ~7.5% of the 4 MPa circuit pressure, an acceptable loss that should still be minimised. Each 0.01 MPa of unnecessary pressure drop reduces net electrical output slightly.
+The estimated total circuit pressure drop (excluding the turbomachine) is ~0.30 MPa. By arithmetic on these estimates this is ~7.5% of the 4 MPa circuit pressure. Whether a loss of that size is acceptable has not been established, and it should be minimised. Each 0.01 MPa of unnecessary pressure drop reduces net electrical output slightly.
 
 The TPMS channel study (§03) would evaluate pressure drop and heat transfer. The target circuit pressure loss and cycle penalty have not been validated.
 

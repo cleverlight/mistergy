@@ -60,7 +60,7 @@ A thumbnail of every sheet in [`diagrams/`](diagrams/). Each image links to the 
 | Fuel management | 6–10 batch, 12-month cycle, target 80–100 GWd/tHM |
 | Precooler | Air-cooled baseline; hot-climate bolt-on module |
 | RCCS | Natural draught proposed over a nominal ~20 m vertical span. [Effective stack height and capacity await calculation](design/07-safety.md#chimney-height-and-siting). |
-| Installation | Below-grade; ~12 m cavity, ~8 m above-grade building |
+| Installation | Below-grade; ~12 m cavity, ~8 m above-grade building of at least 20 m × 20 m in plan |
 | Hydrogen | HTE/SOEC electrical secondary |
 
 ## Relationship to the He-3 programme

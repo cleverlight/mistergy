@@ -43,7 +43,7 @@ The two snapshots preserve the original programme directories, including line br
 | [07](../../../vhtr/design/07-safety.md) | 84 | PBMR air-cooled RCCS modelling | unverifiable | The proposed air-cooling arrangement requires its own capacity analysis. |
 | [07](../../../vhtr/design/07-safety.md) | 106-126 | Graphite oxidation/reaction thresholds | unverifiable | Reaction rates depend on the exposure conditions. No universal threshold is claimed. |
 | [08](../../../vhtr/design/08-power-conversion.md) | 89-119 | IN-738 / CM-247 / CMSX-4 and SiC/SiC table | unverifiable | The property table identifies missing service data and qualification needs. |
-| [09](../../../vhtr/design/09-hydrogen.md) | 7, 69-73 | Sulfur-iodine heat and maturity benchmarks | unverifiable | The comparison describes process boundaries without assuming a demonstrated temperature or plant readiness. |
+| [09](../../../vhtr/design/09-hydrogen.md) | 7, 69-73 | Sulfur-iodine heat and maturity benchmarks | unverifiable | The comparison describes process interfaces only. It requires high-temperature heat through an intermediate heat exchanger, gives no temperature and ranks no maturity. |
 | [09](../../../vhtr/design/09-hydrogen.md) | 66-74 | 2025 SOEC and S-I TRL ratings | unverifiable | Technology-wide readiness scores were removed. DOE status and targets are distinguished. |
 | [10](../../../vhtr/design/10-fuel-cycle.md) | 3-25, 153 | LEU <5% terminology | wrong | The ceiling belongs to this project. Higher-assay fuel can still be low enriched. |
 | [10](../../../vhtr/design/10-fuel-cycle.md) | 41-42 | AVR/THTR and HTR-10 burnup heritage | unverifiable | Burnup is a design objective. No heritage plant is relied upon to achieve it. |

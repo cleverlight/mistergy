@@ -51,7 +51,7 @@ Sections are numbered with a two-digit prefix and referenced by relative link. *
 
 The link check also covers Markdown files under `docstech/reports/`; their relative targets must stay inside this checkout even when an outside sibling happens to exist. It checks cross-file and in-page heading anchors, and rejects absolute filesystem paths. It does not validate external URLs.
 
-`__tests__/maths.test.ts` reports the number of written arithmetic expressions checked in every numbered design section, summary and the timeline, including zero-match sections. Its minimum applies only to the combined count.
+`__tests__/maths.test.ts` reports the number of written arithmetic expressions checked in every numbered design section, summary and the timeline, including zero-match sections. Its numeric minimum applies to the combined count, and each section named in `SECTIONS_WITH_ARITHMETIC` must also keep at least one checked expression.
 
 `__tests__/publication.test.ts` separately recalculates all four VHTR LCOE scenarios from the economic summary inputs, compares the stage 3 facility component sums with both displayed totals, checks the N²/N/1 optics comparison and verifies the energy-flow SVG's logarithmic ticks and bar endpoints. It derives the canonical He-3 shortfall from the target and rate, checks that the verdict and mission summaries pair the canonical conditional and optimistic shortfalls with the correct scenarios, and rejects the obsolete shortfall range in He-3 Markdown. These checks cover only the named cases and do not establish whether the source inputs are correct.
 

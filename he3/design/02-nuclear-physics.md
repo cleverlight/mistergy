@@ -48,7 +48,7 @@ The measurable consequence is the separation energy, and it is extreme:
 | ²⁰⁸Pb | 7.37 |
 | ²³⁸U | 6.15 |
 
-Helium-4 has the largest neutron separation energy of any stable nucleus. **This single fact is the root cause of everything difficult in this programme.** It sets the photon energy that has to be manufactured, it forces the GeV electron accelerator that dominates the system cost, it suppresses the cross-section, and it makes the energy bookkeeping of the fuel cycle marginal even before any efficiency is applied. Nothing downstream can be optimised around it.
+Helium-4 has the largest neutron separation energy of any stable nucleus. **This single fact is the root cause of everything difficult in this programme.** It sets the photon energy that has to be manufactured, it forces a GeV electron accelerator into the system, it suppresses the cross-section, and it makes the energy bookkeeping of the fuel cycle marginal even before any efficiency is applied. Nothing downstream can be optimised around it.
 
 ---
 
@@ -156,7 +156,7 @@ The reason is a sum rule, and it can be checked in three lines. The classical Th
   integral sigma_abs dE  =  60 x (NZ/A)  MeV.mb
 ```
 
-For helium-4, N = Z = 2 and A = 4, so **NZ/A = 1**, the smallest value any nucleus of A > 1 can have. The entire dipole strength available to helium-4 is 60 MeV·mb, full stop.
+For helium-4, N = Z = 2 and A = 4, so **NZ/A = 1**, and the classical sum gives helium-4 60 MeV·mb of dipole strength. That is the smallest of the nuclei compared here. It is not the smallest possible: the deuteron has NZ/A = 1 × 1 / 2 = 0.5.
 
 | Nucleus | NZ/A | TRK integral (MeV·mb) | GDR centroid | Approximate peak σ |
 |---|---|---|---|---|
@@ -281,7 +281,7 @@ Each ⁴He(γ,n)³He reaction releases one neutron. The helium-3 production rate
 | 1 kW ceiling | 3.03 × 10¹⁴ | 3.03 × 10¹⁴ | stating the bound only |
 | 5 kW ceiling | 1.52 × 10¹⁵ | 1.52 × 10¹⁵ | stating the bound only |
 
-The two ceiling rows assume 100% conversion of laser light into threshold-energy gammas and 100% of those gammas causing a reaction. Neither is approachable, so they describe a source that will not exist and they must not be used to size anything. See [00-summary](00-summary.md) §4 and §6. Section [06-target-and-capture](06-target-and-capture.md) also shows the difference in beam heating: the ceiling asks for 200 W into the liquid, while a separate illustrative inverse-Compton case deposits about 20 mW. This section applies the ceiling-versus-scenario distinction to neutrons.
+The two ceiling rows assume 100% conversion of laser light into threshold-energy gammas and 100% of those gammas causing a reaction. Neither is approachable, so they describe a source that will not exist and they must not be used to size anything. See [00-summary](00-summary.md) §4 and §6. Section [06-target-and-capture](06-target-and-capture.md) also shows the difference in beam heating: the ceiling asks for 200 W into the liquid, while the 1 kW case of §4 there, at the canonical conditional conversion of 10⁻⁴, deposits about 20 mW. The illustrative conversion of about 10⁻⁵ would give a tenth of that. This section applies the ceiling-versus-scenario distinction to neutrons.
 
 For scale, against the canonical conditional figure:
 
@@ -344,7 +344,7 @@ One can also put an upper bound on the additional yield from neutron capture in 
 
 Even if every target neutron produced tritium and every decay product were recovered, the eventual yield would at most double. Doubling the canonical conditional 68 ng/yr gives 136 ng/yr, and doubling the unreachable 1 kW ceiling of 0.048 g/yr gives only 0.096 g/yr. Actual capture efficiency, cost and shielding performance remain unknown.
 
-The productive step in this whole chain is a neutron being captured in lithium, so compare the neutron supplies directly. **This target supplies 4.29 × 10⁸ n/s in the canonical conditional case. A 100 MW(th) VHTR supplies 7.58 × 10¹⁸ n/s, a factor of 1.8 × 10¹⁰ - about ten orders of magnitude more - as a by-product of doing something else it is already paid for.** Even against this target's unreachable 1 kW ceiling the VHTR is twenty-five thousand times better. That comparison, not the laser physics, is the argument of [11-alternative-routes](11-alternative-routes.md).
+The productive step in this whole chain is a neutron being captured in lithium, so compare the neutron supplies directly. **This target supplies 4.29 × 10⁸ n/s in the canonical conditional case. A 100 MW(th) VHTR would produce 7.58 × 10¹⁸ n/s, a factor of 1.8 × 10¹⁰ or about ten orders of magnitude more.** The lithium scenario assumes only 1 to 5% of those are captured in targets, in a reactor that is assumed to be built and paid for by electricity sales. Even against this target's unreachable 1 kW ceiling the reactor produces twenty-five thousand times as many neutrons. That comparison, not the laser physics, is the argument of [11-alternative-routes](11-alternative-routes.md).
 
 ---
 

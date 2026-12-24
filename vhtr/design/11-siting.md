@@ -10,10 +10,12 @@ The 20 m × 20 m × 20 m envelope spans **total installed height**, split betwee
 
 | Zone | Approximate depth | Contents |
 |---|---|---|
-| Above grade | 0 to +8 m | Upper turbomachine, RCCS exhaust stack, maintenance building |
-| Below grade | 0 to −12 m | Reactor vessel, cross-vessel, lower turbomachine, recuperator, precooler |
+| Above grade | 0 to +8 m | Turbine (upper turbomachine), RCCS exhaust stack, confinement building |
+| Below grade | 0 to −12 m | Reactor vessel including control rod drives, coaxial cross-vessel, lower turbomachine, recuperator, precooler |
 
 The cavity floor sits ~12 m below grade. The tallest above-grade element (RCCS exhaust stack or maintenance crane structure) reaches ~8 m. Total vertical span: 20 m.
+
+On the drawings, the 100 MW(th) reactor vessel, ~11 m tall including its control rod drives, stands wholly below grade. The ~12 m (125 MW(th)) and ~13 m (150 MW(th)) vessels of [§03](03-core.md#sizing-estimate) do not fit a 12 m deep cavity once their supports and a roof slab are added. Nothing here solves that.
 
 ### What the Below-Grade Layout Still Needs to Demonstrate
 
@@ -46,7 +48,11 @@ No cost saving has been established for the pre-cast cavity. Geotechnical work, 
 
 ## Above-Grade Surface Expression
 
-The preliminary above-grade building allowance is roughly 15 m × 12 m in plan and 8 m tall. The layout and equipment clearances are not validated. Proposed functions include:
+The preliminary above-grade building covers the same footprint as the reactor cavity, at least 20 m × 20 m in plan, and is ~8 m tall. It is called the confinement building here and on the drawings, although its pressure, leakage and filtration functions are not specified (see [§07](07-safety.md#confinement-approach)). The layout and equipment clearances are not validated.
+
+As a layout assumption, the RCCS air inlets and the precooler louvres sit in the building walls at grade, and the step-up transformer stands outside the building on the plot. Louvre sizes, separation of the two air circuits and transformer clearances have not been analysed.
+
+Proposed functions include:
 
 - Maintenance access hatch and crane over the reactor vessel and turbomachine
 - RCCS exhaust stack (perforated or louvred to allow hot air discharge)
@@ -62,7 +68,7 @@ The building appearance and exhaust arrangement are concept illustrations. The p
 ```
   AMBIENT AIR
        │
-       ▼  [louvred inlets at grade, around cavity perimeter]
+       ▼  [louvred inlets in the building walls at grade, around the cavity perimeter]
   ANNULAR GAP between reactor vessel and cavity liner
        │  (air rises, heated by radiation and convection from vessel wall)
        ▼
@@ -124,7 +130,7 @@ Unit separation, shared services, common-cause hazards, safety-system dependenci
 
 | Requirement | Value | Notes |
 |---|---|---|
-| Plot area (per unit) | ~30 m × 30 m | Layout assumption only. Exclusion zone undetermined. |
+| Plot area (per unit) | ~30 m × 30 m | Layout assumption only. A 20 m building leaves about 5 m on each side if centred; clearances are not checked. Exclusion zone undetermined. |
 | Excavation depth | ~12–14 m | Rock or firm soil preferred |
 | Grid connection | HV cable or overhead line | Standard industrial connection |
 | Water supply | Site dependent | Air cooling is proposed for power conversion; hydrogen feedwater, fire protection and site services are not included |
@@ -139,6 +145,7 @@ Unit separation, shared services, common-cause hazards, safety-system dependenci
 - [ ] Refuelling machine design: integral to vessel head or removable tool?
 - [ ] Exclusion zone radius: requires source-term calculation from safety analysis (§07)
 - [ ] Seismic qualification basis: site-independent envelope or site-specific?
+- [ ] Fit of the 125 and 150 MW(th) reactor vessels: a ~12-13 m vessel, its supports and a roof slab exceed the 12 m cavity depth
 
 ---
 

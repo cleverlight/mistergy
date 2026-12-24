@@ -11,7 +11,7 @@ This roadmap describes a proposed autonomous alignment controller and compact ga
 | Stage | What it is | Duration | Hardware | All-in cost | Exit criterion |
 |---|---|---|---|---|---|
 | **0** | Simulation and training | Months 1-2 | none | staff time only | The CNN must recover phase on held-out synthetic data and the BOM must be finalised |
-| **1** | Proof-of-concept bench, 10 beams | Months 2-6 | $16.7k | ~$170k | **autonomous phase-locking of 10 beams** |
+| **1** | Proof-of-concept bench, 10 beams | Months 2-6 | $16.7k (ten-source allowance; about $16.9k split-seed) | ~$170k | **autonomous phase-locking of 10 beams** |
 | **2** | 20-beam prototype | 3-6 months | ~$25k | ~$325k | coherence held autonomously for over an hour, and a measured scaling law |
 | **GATE** | **Decision gate** | - | - | - | **see [section 6](#6-the-decision-gate-after-stage-2)** |
 | **3** | 100-beam system with a wakefield stage | 24-36 months | see [section 7](#7-stage-3---100-beam-system-with-a-wakefield-stage) | **$19-68M** | characterised gamma beam above the stationary-target photon threshold, one published cross-section point |
@@ -46,7 +46,7 @@ See [07-ai-control](07-ai-control.md) for the three control approaches and why t
 
 To pass, the trained network must recover per-beam phase on a **held-out** synthetic set to better than 0.3 rad RMS across 5 to 10 beams, and the simulator must reproduce the analytic two-beam fringe spacing and contrast to numerical tolerance. The bill of materials must be ready for review. If the network cannot recover phases in simulation, where the labels are exact and the noise model is the one it was trained on, it will not do it on a bench.
 
-**Failure here is cheap and informative.** A simulator that cannot be inverted is a sign that the observation is under-determined, which is a design problem to fix in software before $16,700 of optics is committed.
+**Failure here is cheap and informative.** A simulator that cannot be inverted is a sign that the observation is under-determined, which is a design problem to fix in software before the optics ($16,700 of hardware on the original ten-source allowance, about $16,900 with one seed split ten ways) are committed.
 
 ---
 
@@ -54,35 +54,35 @@ To pass, the trained network must recover per-beam phase on a **held-out** synth
 
 Stage 1 is a reference experiment outside the current scope.
 
-**Months 2-6. Hardware $16,700, one FTE, roughly $170k all-in.**
+**Months 2-6. Hardware $16,700 on the original ten-source allowance (about $16,900 with one seed split ten ways), one FTE, roughly $170k all-in.**
 
 ### Goal
 
-Demonstrate that a learned controller can align and phase-lock ten cheap lasers from commodity camera feedback alone, with no wavefront sensor and no human in the loop. This is the claim the whole programme rests on, and it is the cheapest claim in the programme to test.
+Demonstrate that a learned controller can align and phase-lock ten channels, split from one cheap seed laser, from commodity camera feedback alone, with no wavefront sensor and no human in the loop. This is the claim the whole programme rests on, and it is the cheapest claim in the programme to test.
 
 [08-proof-of-concept](08-proof-of-concept.md) describes the reference bench, its hardware estimate, test phases and success criteria. This roadmap gives the proposed schedule, costs and conditions for moving to the next stage.
 
 ### Deliverables
 
-- Optical bench assembled: 10 sources collimated and mounted, motorised kinematic mounts on three degrees of freedom per beam, spatial filtering, combining optics, focal lens.
+- Optical bench assembled: one seed laser split ten ways ([08-proof-of-concept](08-proof-of-concept.md) §2.1), ten channels collimated and mounted, a piezo stack per channel for fine phase, motorised kinematic mounts on three degrees of freedom per beam for coarse alignment, spatial filtering, combining optics, focal lens.
 - The candidate loop sensor at the observation plane is a monochrome USB3 machine-vision CMOS camera with a global shutter and no IR-cut filter. It must stream at 10 Hz or better. An external IR-pass filter cannot recover light blocked inside the camera. See [the sensor assessment](08-proof-of-concept.md#32-the-ir-cut-filter-which-is-the-trap).
-- Microcontroller and stepper driver stack, with a Python control interface over serial.
+- Microcontroller and stepper driver stack for the coarse axes, and a DAC and high-voltage amplifier for the piezo stacks, with a Python control interface.
 - Human alignment baseline documented: time taken, fringe contrast achieved, drift over five minutes. The controller has to beat a person, and nobody can say whether it has without this number.
 - Computer vision pipeline as a fallback and a cross-check on the network: FFT-based fringe frequency extraction and contrast measurement.
-- The stage 0 network deployed on the live camera feed, closing the loop through the motors.
+- The stage 0 network deployed on the live camera feed, closing the phase loop through the piezo stacks and coarse alignment through the motors.
 - Disturbance rejection demonstrated: a deliberate mirror nudge and an induced thermal drift, both recovered from without intervention.
 
 ### Cost
 
 | Item | Cost |
 |---|---|
-| Hardware (see [08-proof-of-concept](08-proof-of-concept.md) for the itemised estimate) | $16,700 |
-| Shipping, spares, one replacement laser, consumables | $3,000 |
+| Hardware (see [08-proof-of-concept](08-proof-of-concept.md) for the itemised estimate), original ten-source allowance | $16,700 |
+| Shipping, spares, a replacement-source allowance, consumables | $3,000 |
 | Software and simulation tooling | $0, open source |
 | Personnel, 6 months at 1 FTE | $150,000 |
 | **Total** | **~$170,000** |
 
-**The hardware line is $16,700, not the concept note's "~$12,000".** The note's eight rows in fact sum to $12,200, and they omit fine phase actuation entirely - without which the bench cannot demonstrate phase locking at all, which is the one thing it exists to demonstrate. The piezo stacks and their drive electronics add $4,500. The itemised estimate is in [08-proof-of-concept](08-proof-of-concept.md) §5 and the canonical figure is in [00-summary](00-summary.md) §9. **Shipping, spares and consumables stay a separate $3,000 line and are not hardware**, so the under-$20,000 metric below is met with $3,300 of margin, exactly as [08-proof-of-concept](08-proof-of-concept.md) §5 states. The cash actually committed before the bench runs would be $19,700 under that reference plan.
+**The hardware line is the $16,700 ten-source allowance, not the concept note's "~$12,000".** The note's eight rows in fact sum to $12,200, and they omit fine phase actuation entirely - without which the bench cannot demonstrate phase locking at all, which is the one thing it exists to demonstrate. The piezo stacks and their drive electronics add $4,500. That line keeps the concept note's allowance for ten separate sources; the reference design is one seed split ten ways, which [08-proof-of-concept](08-proof-of-concept.md) §5 estimates at about $16,900. The itemised estimate is in [08-proof-of-concept](08-proof-of-concept.md) §5 and the canonical figure is in [00-summary](00-summary.md) §9. **Shipping, spares and consumables stay a separate $3,000 line and are not hardware**, so the under-$20,000 metric below is met with $3,300 of margin on the ten-source allowance and about $3,100 on the split-seed estimate, as [08-proof-of-concept](08-proof-of-concept.md) §5 states. The cash committed before the bench runs would be $19,700 on the ten-source allowance, or about $19,900 with one seed split ten ways.
 
 ### Exit criterion
 
@@ -116,9 +116,9 @@ Establish that the control approach scales, and measure *how* it scales. Doublin
 
 ### The substantive hardware change
 
-Stepper motors moving a kinematic mount are a coarse alignment actuator with a response time of order one second. At ten beams on a thermally quiet bench that is adequate. At twenty beams held for an hour it is not: the phase noise that has to be tracked is acoustic and thermal, and it lives at frequencies a one-second actuator cannot reach.
+Stage 1 already separates the actuators: stepper motors handle coarse alignment, and a piezo stack per channel trims piston phase inside a 10 Hz camera loop. At twenty beams held for an hour that is not enough: the phase noise that has to be tracked includes acoustic and thermal terms at frequencies a 10 Hz loop cannot reach.
 
-**Stage 2 therefore adds a fast phase actuator per channel** - a piezoelectric fibre stretcher or an electro-optic modulator - and demotes the steppers to coarse alignment. This splits the control problem into a slow spatial loop and a fast phase loop, which is how coherent beam combining is done at scale and is the architecture stage 3 would inherit. See [04-laser-array](04-laser-array.md) for the combining architecture and [07-ai-control](07-ai-control.md) for how the two loops divide.
+**Stage 2 therefore upgrades the fine actuation to a faster phase actuator per channel** - a piezoelectric fibre stretcher or an electro-optic modulator - in a kilohertz loop. This splits the control problem into a slow spatial loop and a fast phase loop, which is how coherent beam combining is done at scale and is the architecture stage 3 would inherit. See [04-laser-array](04-laser-array.md) for the combining architecture and [07-ai-control](07-ai-control.md) for how the two loops divide.
 
 This is the single most important thing stage 2 buys, and it is worth being explicit that it is a change of approach rather than a scale-up of stage 1.
 
@@ -213,7 +213,7 @@ Produce and characterise a quasi-monochromatic photon beam above the stationary-
 At 100 elements the array reaches 1 kW average and 100 TW peak, which is squarely in laser-wakefield territory and is the genuine strength of the architecture. It is also the point at which the following all become true at once, and none of them appear in the concept note's costing:
 
 - **A GeV-class electron accelerator is required.** Reaching the approximately 20.635 MeV stationary-target photon threshold by inverse Compton scattering off 1.03 µm light requires a Lorentz factor γ of about 2,070, or **1.06 GeV**, in the [Thomson approximation](00-summary.md#7-the-missing-subsystem-a-gev-electron-accelerator). Reaching the 26-28 MeV measurement region needs **about 1.21 GeV**. The 20.578 MeV value is the reaction separation energy, before recoil. The concept note's architecture diagram showed this as a single block labelled "Compton backscatter converter" costed at $500k, as though it were an optical element.
-- **A radiation-controlled facility is required.** A GeV electron beam, a >20 MeV photon field and the photoneutrons that come with it need a shielded vault, interlocks, area monitoring, a beam dump and a radiation protection programme. This is the cost that dominates if the wakefield stage works, because a wakefield stage is cheap in hardware and does nothing at all to reduce the shielding.
+- **A radiation-controlled facility is required.** A GeV electron beam, a >20 MeV photon field and the photoneutrons that come with it need a shielded vault, interlocks, area monitoring, a beam dump and a radiation protection programme. A wakefield stage does nothing to reduce the shielding; the share of the system cost that this takes has not been established.
 - **Licensing before construction.** The plan allows 12-24 months for licensing. The site-specific schedule remains unverified.
 - **A cryogenic target is required.** [00-summary](00-summary.md) gives the reacting fraction as 3.14 × 10⁻⁶ for 10 bar gas over 10 cm against 2.83 × 10⁻³ for liquid helium-4 over a metre. The gas target is not worth building; the liquid one brings a cryoplant and a helium inventory.
 
@@ -225,22 +225,22 @@ Three consequences follow, and only the second is comfortable:
 
 - **No rate, energy-balance or feasibility figure moves.** Those depend on total average power, which is identical in both cases, so nothing in [03-feasibility](03-feasibility.md) or in [section 8](#8-stage-4---500-beam-production-system) changes.
 - **The control work gets more valuable, not less.** At 10⁴ independent phases the convergence time of a hand-tuned dithering scheme becomes the binding constraint, which is the case for a learned controller stated at its strongest.
-- **The capital cost rises substantially.** Capital here is dominated by channel count, and a hundredfold increase in channels is not absorbed anywhere inside the ranges below, wide as they are. The same limit applies to the ranges in [10-economics](10-economics.md).
+- **The capital cost is expected to rise substantially.** Channel count is expected to be a major capital driver, but neither case is priced, and a hundredfold increase in channels cannot be assumed to fit inside the ranges below, wide as they are. The same limit applies to the ranges in [10-economics](10-economics.md).
 
 **The budget below illustrates the original array scenario. Its cost has yet to be established.** The programme closed the restaging decision in [00-summary](00-summary.md) §3. The stage 3 facility totals below include personnel and the wakefield stage but exclude the conventional GeV linac fallback ($25-60M). They are planning ranges assembled from unquoted assumptions, not supplier quotations or a funded estimate.
 
 ### Corrected cost estimate
 
-**These are estimates with wide error bars, awaiting proper costing.** The accelerator and the facility dominate, and the split between the two depends entirely on whether the wakefield stage performs or a conventional linac is needed as a fallback.
+**These are estimates with wide error bars, awaiting proper costing.** The accelerator and facility lines depend on whether the wakefield stage performs or a conventional linac is needed as a fallback, and on whether an existing host is available.
 
 | Item | Concept note | Corrected | Note |
 |---|---|---|---|
-| Laser array, 100 × 10 W, combining optics, phase control | $1.9M | $4-8M | the note implies ~$19k per channel all-in; femtosecond fibre CPA with per-channel phase control is more. **Reference case only** - at route (a)'s ~10⁴ channels this becomes the dominant line and rises by orders of magnitude |
+| Laser array, 100 × 10 W, combining optics, phase control | $1.9M | $4-8M | the note implies ~$19k per channel all-in; femtosecond fibre CPA with per-channel phase control is more. **Reference case only** - at route (a)'s ~10⁴ channels this is expected to become the largest line, possibly by orders of magnitude; unpriced |
 | "Compton backscatter converter" | $0.5M | withdrawn | not an optical component |
 | Laser-wakefield stage: gas target, plasma diagnostics, magnetic transport, spectrometer, beam dump | not costed | $3-6M | assumes the wakefield route works |
 | Conventional GeV linac fallback | not costed | $25-60M | only if the wakefield stage cannot deliver the beam quality or rep rate |
 | Shielded facility, interlocks, monitoring - new build | not costed | $10-30M | |
-| Shielded facility - fit-out within an existing host | not costed | $2-5M | the single largest cost lever in the programme |
+| Shielded facility - fit-out within an existing host | not costed | $2-5M | replaces the new-build line |
 | Licensing and radiation protection programme | not costed | $2-6M | 12-24 months for licensing, an unverified planning assumption |
 | Cryogenic liquid helium-4 target and handling | not costed | $1-3M | |
 | Photon and neutron diagnostics, data acquisition | not costed | $1-3M | |
@@ -306,7 +306,7 @@ Sustained operation as a user facility: a stated availability figure, delivered 
 
 ### Cost
 
-$60-200M, dominated by the same accelerator and facility terms as stage 3 at five times the array scale. **This range is a placeholder awaiting proper costing** and should not be quoted as though it were an estimate. The concept note's figure of $1.5M per unit derives from the same omission as its stage 3 figure and is withdrawn.
+$60-200M, covering the same accelerator and facility terms as stage 3 at five times the array scale. **This range is a placeholder awaiting proper costing** and should not be quoted as though it were an estimate. The concept note's figure of $1.5M per unit derives from the same omission as its stage 3 figure and is withdrawn.
 
 ---
 
@@ -334,14 +334,7 @@ The current work is simulation and training (§10.2) and finalising the bill of 
 
 ### 10.1 Finalise the laser source
 
-The reference bench's source choice trades stability against cost:
-
-| Option | Unit cost | Trade |
-|---|---|---|
-| Fibre | ~$1,000 | More stable output and better beam quality, so less of the observed phase noise is the source's own |
-| Diode | ~$300 | Cheaper, so more channels for the same money, but less stable |
-
-The decision is not purely a budget question. A noisier source makes the control problem *harder*, which arguably makes a successful demonstration stronger, but it also confounds the diagnosis when the controller fails: source noise and control failure look the same on a camera. **The recommendation is fibre for the proof of concept**, on the grounds that stage 1 is a test of the controller and every confound removed from it is worth $700. Cost-optimised diodes belong at stage 2 where the failure modes are already understood. See [04-laser-array](04-laser-array.md).
+The reference design takes one seed laser split ten ways ([08-proof-of-concept](08-proof-of-concept.md) §2.1), so the choice is the seed: single frequency, linewidth below 1 MHz, polarisation-maintaining fibre output. The concept note's choice between ten separate fibre or diode sources no longer applies, because independent free-running lasers cannot be phase-locked at the camera rate. Its $5,000 allowance is what the $16,700 ten-source allowance carries, against about $5,200 for the seed, splitter and patch cords. A quiet seed keeps source noise from being mistaken for control failure. See [04-laser-array](04-laser-array.md).
 
 ### 10.2 Simulate first
 
@@ -353,7 +346,7 @@ Use this reference parts list to complete the stage 0 bill of materials. Orderin
 
 | Item | Quantity |
 |---|---|
-| Laser sources | 10 |
+| Laser sources (original ten-source allowance; the reference design is one seed, a 1 × 10 splitter and ten patch cords) | 10 |
 | Motorised kinematic mounts, 3 degrees of freedom | 10 |
 | Stepper motors and drivers | 30 |
 | Optical elements: lenses, filters, combiners | 1 set |
@@ -364,7 +357,7 @@ Use this reference parts list to complete the stage 0 bill of materials. Orderin
 | Piezo actuators, 10 µm stack, one per channel | 10 |
 | Piezo drive electronics: 10-channel HV amplifier and DAC board | 1 |
 
-Total **$16,700**, with **$19,700** the realistic figure once shipping, spares and one replacement laser are allowed for. The under-$20,000 metric in [section 3](#3-stage-1---the-proof-of-concept-bench) is a hardware metric, so it is the $16,700 that is measured against it, with $3,300 of margin. The concept note's "~$12,000" omitted the fine phase actuators, which are the last two rows above and are not optional; see [08-proof-of-concept](08-proof-of-concept.md) §5. The reference hardware schedule assumes a **4-6 week procurement lead time**, which sets its month 1-2 timing if hardware work resumes.
+Total **$16,700** on the original ten-source allowance, about $16,900 with the split-seed design. Adding $3,000 for shipping, spares and a replacement-source allowance gives **$19,700** and about $19,900 respectively. The under-$20,000 metric in [section 3](#3-stage-1---the-proof-of-concept-bench) is a hardware metric, so hardware alone is measured against it: $3,300 of margin on the ten-source allowance and about $3,100 with one seed split ten ways. The concept note's "~$12,000" omitted the fine phase actuators, which are the last two rows above and are not optional; see [08-proof-of-concept](08-proof-of-concept.md) §5. The reference hardware schedule assumes a **4-6 week procurement lead time**, which sets its month 1-2 timing if hardware work resumes.
 
 ### 10.4 Form the team
 
@@ -372,7 +365,7 @@ Total **$16,700**, with **$19,700** the realistic figure once shipping, spares a
 |---|---|
 | Optical engineer | Bench layout, alignment, combining optics, beam diagnostics |
 | Software engineer | Simulator, training, controller, real-time loop |
-| Electronics technician | Motor drivers, microcontroller firmware, later the fast phase actuators |
+| Electronics technician | Motor drivers, piezo drive, microcontroller firmware, later the faster phase actuators |
 | Project lead | Integration, success criteria, and ownership of the stage 2 gate decision |
 
 At stage 1 this is one FTE spread across four skill sets in practice, not four people. The staffing in the cost tables reflects that. Stage 2 doubles it; stage 3 changes it entirely, adding health physics, accelerator operations and cryogenics.
@@ -415,9 +408,9 @@ The 13-24 month band is the one most often left out of roadmaps of this kind. It
 - **Can the wakefield stage deliver the beam quality inverse Compton needs at 100 Hz**, or does the practical rep rate collapse towards single-shot? Rep rate is what makes the source useful to external users, and it is the single largest unknown in stage 3.
 - **Hosted or standalone for stage 3?** The planning ranges are $19-43M hosted and $27-68M standalone, excluding the conventional linac fallback. Site-specific scope and quotes are needed; approaching candidate hosts is an information-gathering step, not a settled month-one cost decision.
 - **Which stage 3 cost should guide the decision after stage 2?** [Section 7](#7-stage-3---100-beam-system-with-a-wakefield-stage) lists the wakefield stage ($3-6M) and the conventional GeV linac fallback ($25-60M) separately. The fallback alone is comparable to the $27-68M standalone budget. If the hosted project incurs the full fallback cost after trying the wakefield stage, its range rises from $19-43M to $44-103M ($19M + $25M to $43M + $60M). The ranges overlap, but the hosted upper estimate then exceeds the $68M standalone ceiling without the fallback. [Section 05](05-gamma-source.md) recommends assessing access to an existing facility for the initial measurement. Beam time remains uncosted and suitability is unverified. The linac fallback applies only if the wakefield stage falls short on beam quality or repetition rate.
-- **Answered: 0.10 J per laser per pulse is not achievable from fibre.** [04-laser-array](04-laser-array.md) §2.4 works the B-integral and the facet-damage limit independently and both land near a ~0.6 mJ ceiling, roughly 100× below the reference case, and lengthening the compressed pulse does not rescue it. The recommendation is route (a), about 10,000-50,000 channels at ~1 mJ for 1-5 kW. The stage 2 to stage 3 hardware continuity is **not** broken by this - the bench is 5-10 fibre channels either way - and the case for stages 0-2 as control research is strengthened, because 10⁴ independent phases is the regime in which a learned controller stops being a convenience. [00-summary](00-summary.md) §3 records the decision to retain the reference case as an illustrative budget.
+- **Answered: 0.10 J per laser per pulse is above the estimated fibre limit.** [04-laser-array](04-laser-array.md) §2.4 works the B-integral and the facet-damage limit independently and both land near a ~0.6 mJ design estimate, roughly 100× below the reference case, and lengthening the compressed pulse does not rescue it. The recommendation is route (a), about 10,000-50,000 channels at ~1 mJ for 1-5 kW. The stage 2 to stage 3 hardware continuity is **not** broken by this - the bench is 5-10 fibre channels either way - and the case for stages 0-2 as control research is strengthened, because 10⁴ independent phases is the regime in which a learned controller stops being a convenience. [00-summary](00-summary.md) §3 records the decision to retain the reference case as an illustrative budget.
 - **What is the minimum publishable control result?** The gate recommendation in [section 6](#6-the-decision-gate-after-stage-2) assumes stage 2 stands alone as a publication. That assumption is worth testing against a real venue early, because it is load-bearing for the "stop and publish" option.
-- **Does the lithium-6 route deserve a roadmap of its own?** It is the route that actually reaches useful quantities ([11-alternative-routes](11-alternative-routes.md)), and it currently has an assessment but no staged plan.
+- **Does the lithium-6 route deserve a roadmap of its own?** Its modelled output is far larger than the laser route's ([11-alternative-routes](11-alternative-routes.md)), but the neutron balance, leakage, outage plan and impacts are unassessed, and it has no staged plan.
 
 ---
 

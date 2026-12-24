@@ -51,6 +51,9 @@ The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outp
 | Total circuit pressure drop | ~0.30 MPa | [§05](05-thermal-hydraulics.md) |
 | Helium density at core inlet (4 MPa, 580 °C) | ~2.3 kg/m³ | [§05](05-thermal-hydraulics.md) |
 | Helium density at core outlet (4 MPa, 950 °C) | ~1.6 kg/m³ | [§05](05-thermal-hydraulics.md) |
+| Nominal low-side pressure | ~1.6 MPa | 4 MPa ÷ 2.5, before circuit losses; pressures at each cycle point await calculation; [§08](08-power-conversion.md) |
+| Volumetric flow, 100 MW(th) | ~59 / ~23 / ~12.6 m³/s at points 2, 6 and 5; nominal pressures, before circuit losses | [§05](05-thermal-hydraulics.md#volumetric-flow) |
+| Helium specific gas constant | 2,077 J/(kg·K) | [§05](05-thermal-hydraulics.md#volumetric-flow) |
 
 ### Turbomachine Performance Targets
 
@@ -59,6 +62,8 @@ The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outp
 | Turbine isentropic efficiency | 0.90 | [§08](08-power-conversion.md) |
 | Compressor isentropic efficiency | 0.88 | [§08](08-power-conversion.md) |
 | Recuperator effectiveness | 0.95 | [§08](08-power-conversion.md) |
+| Shaft speed | 3,000-6,000 RPM, preliminary | [§08](08-power-conversion.md#shaft-speed) |
+| Turbine and compressor stages | 4-6 each, preliminary | [§08](08-power-conversion.md#number-of-stages) |
 
 ---
 
@@ -110,6 +115,8 @@ The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outp
 | Project enrichment ceiling | < 5% ²³⁵U |
 | Target discharge burnup | 80–100 GWd/tHM |
 | Refuelling interval | 12 months |
+| Annual reload | ~0.41 t HM, a fuel-cycle assumption; it implies ~82 GWd/tHM at 100 MW(th) and ~106 at ~130 MW(th) (92% capacity factor), so its agreement with the burnup target is [open](12-economics.md#reload-and-burnup) |
+| Fuel form drawn | Gen 1: compacts with gyroid coolant channels; [Gen 2](02-fuel.md) only where a drawing labels it |
 | Batch management | 6–10 batches |
 | Cycle length (per batch in core) | 6–10 years |
 
@@ -133,6 +140,8 @@ The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outp
 | Power density (fuel annulus) | ~4 MW(th)/m³ | [§03](03-core.md) |
 | Core C/U ratio (core-average) | ~180–250 | [§04](04-neutronics.md) |
 | Helium flow direction | Top-down | [§05](05-thermal-hydraulics.md) |
+| Number of fuel columns | Awaiting calculation | [§03](03-core.md#open-questions) |
+| Number of control rods | Awaiting calculation | [§03](03-core.md#open-questions) |
 
 ---
 
@@ -143,7 +152,7 @@ The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outp
 | Neutron spectrum | Thermal / epithermal | [§04](04-neutronics.md) |
 | k-effective target (BOL, fresh) | ≥ 1.05 | [§04](04-neutronics.md) |
 | Doppler coefficient | −2 to −5 × 10⁻⁵ Δk/k per °C | [§04](04-neutronics.md) |
-| Helium void coefficient | ≈ 0 | [§04](04-neutronics.md) |
+| Helium void coefficient | ≈ 0, a void-only estimate; the loss-of-cooling response is open | [§04](04-neutronics.md) |
 | BOC/EOC reactivity swing | ~3–6% Δk/k | [§04](04-neutronics.md) |
 | Xenon equilibrium worth | ~3–5% Δk/k | [§04](04-neutronics.md) |
 | Radial peaking factor (target) | < 1.3 | [§04](04-neutronics.md) |
@@ -195,6 +204,23 @@ The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outp
 | Reactor vessel OD | ~5.5 m | [§03](03-core.md) |
 | Turbomachine vessel OD | ~2.5 m | [§08](08-power-conversion.md) |
 | Cooling-water supply for power conversion | None in the air-cooled concept | Does not include hydrogen-process feedwater, fire protection or site services; [§11](11-siting.md) |
+| Above-grade confinement building | At least 20 m × 20 m plan, the cavity footprint; ~8 m tall | [§11](11-siting.md#above-grade-surface-expression) |
+
+### Drawn Case and Arrangement
+
+The drawings show the 100 MW(th) case and label it. Headline ranges remain the 100-150 MW(th) concept range.
+
+| Parameter | Value | Source |
+|---|---|---|
+| Drawn thermal power | 100 MW(th) | [§03](03-core.md#sizing-estimate) |
+| Drawn reactor vessel height, including control rod drives | ~11 m | [§03](03-core.md#sizing-estimate) |
+| Drawn active core height | ~3.0 m | [§03](03-core.md#sizing-estimate) |
+| Reactor vessel position | Wholly below grade | [§11](11-siting.md#the-20-m-envelope-interpreted) |
+| Turbomachine position | Turbine above grade, lower turbomachine below it | [§11](11-siting.md#the-20-m-envelope-interpreted) |
+| Recuperator and precooler | Beside the turbomachine vessel, not inside it | [§08](08-power-conversion.md#plant-arrangement) |
+| Drawn turbomachine vessel outline | ~2.5 m OD × ~6 m tall | Drawing convention, not a validated height |
+| Drawn turbomachine vessel datum | Top ~3.3 m above grade, base ~2.7 m below | Drawing convention, not a layout calculation |
+| Core inlet and outlet ducting | Coaxial cross-vessel: 950 °C inside, 580 °C return in the outer passage | [§05](05-thermal-hydraulics.md#coaxial-cross-vessel) |
 
 ---
 
@@ -203,7 +229,7 @@ The hydrogen and feedwater rows assume ~130 MW(th) input and net electrical outp
 | Topic | Decision | Rationale |
 |---|---|---|
 | Coolant | Helium, direct Brayton | Inert, single-phase, no IHX needed |
-| Primary pressure | 4 MPa | Thinner vessel, lower tritium permeation vs 7 MPa |
+| Primary pressure | 4 MPa | Intended to thin the vessel wall and lower tritium permeation vs 7 MPa; both need analysis |
 | Core geometry | Annular prismatic concept | Intended to provide a radial decay-heat path; thermal performance unverified |
 | Coolant channel geometry | TPMS gyroid candidate | Potential heat-transfer geometry; no validated improvement or pressure-drop recovery for this core |
 | Fuel form | TRISO in graphite | Coated-particle retention depends on fuel and exposure conditions |

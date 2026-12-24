@@ -1,12 +1,136 @@
 # Todo
 
 
+### Make the VHTR drawings show one reactor [](?received_from=session:ask-2f2c6e1a&tokens_estimated=30.0&status=code-review)
+
+The 13 drawings in `vhtr/diagrams/` agree on most headline numbers but not on the plant they depict: where the turbomachine sits, how the hot and return helium travel, how tall the vessel is and how the cycle points are numbered. Once done, every drawing shows the same arrangement, each figure on a drawing traces to the design documents, and no drawing claims more than the text supports.
+
+#### Questions
+
++ decision 2026-12-24 (operator): the turbine sits above grade and the lower turbomachine below it, as in the cutaway and `11-siting.md`; the envelope elevation, both cascades and the board are redrawn to match
++ decision 2026-12-24 (operator): the recuperator and precooler stand beside the 2.5 m turbomachine vessel, not inside it
++ decision 2026-12-24 (operator): the 580 °C helium returns through the outer passage of a coaxial cross-vessel, with the 950 °C helium inside; `05-thermal-hydraulics.md` says so, and the isometric and board lose their separate pipe
++ decision 2026-12-24 (operator): the drawings show the 100 MW case, labelled as such, with an ~11 m vessel and a 3.0 m active core
+  + the ~11 m counts the control rod drives above the vessel (`03-core.md`, vessel sizing)
+  + the ~12 m (125 MW) and ~13 m (150 MW) vessels do not fit a cavity 12 m deep once supports and roof slab are added; record that in `11-siting.md` as an open design problem and qualify the 20 m sentence in `03-core.md`, but do not solve it here
++ decision 2026-12-24 (operator): "102 columns" becomes "column count awaiting calculation"
+  + the 8.2 m² annulus has the area of about 73 columns, and `03-core.md` leaves the count open
++ decision 2026-12-24 (operator): the drawings show Gen 1 fuel, compacts with gyroid coolant channels, with Gen 2 only where labelled
++ decision 2026-12-24 (operator): the above-grade building covers the same footprint as the reactor cavity, at least 20 m x 20 m in plan, replacing the 15 m x 12 m allowance; the 8 m height is unchanged
++ proceeded on the recommendation 2026-12-24, for the operator to confirm: the air inlets and precooler louvres sit in the building walls at grade and the step-up transformer stays outside on the plot, recorded in `11-siting.md` as a layout assumption
++ proceeded on the recommendation 2026-12-24, for the operator to confirm: headline strips keep the 100-150 MW(th) concept range, while drawn geometry is labelled as the 100 MW case
++ proceeded on the recommendation 2026-12-24, for the operator to confirm: the reload and burnup mismatch is recorded as open, not resolved
++ proceeded on the recommendation 2026-12-24, for the operator to confirm: the above-grade building is the "confinement building" everywhere, and 4 MPa and 1.6 MPa are shown as nominal sides before the circuit loss
++ proceeded on the recommendation 2026-12-24, for the operator to confirm: every scaled view draws the turbomachine vessel 2.5 m wide and 6 m tall, from 3.3 m above grade to 2.7 m below, as a drawing convention and not a validated height
++ proceeded on the recommendation 2026-12-24, for the operator to confirm: the cutaways draw the cavity cooling louvres just under the roof, so the discharge stays at 8 m above grade
++ proceeded on the recommendation 2026-12-24, for the operator to confirm: the 580 °C return is drawn rising between the core and the vessel wall, recorded in `05-thermal-hydraulics.md` as a layout assumption; control rod symbols stay, marked as count open
+
+#### Tasks
+
++ [X] Draw the solid in the fuel block close-up as plain graphite on both cascades, and check it.
++ [X] Record the 20 m x 20 m confinement building in `11-siting.md` and `00-summary.md`.
++ [X] Redraw the building at 20 m wide on every drawing that shows or states it, with its comments and checks.
++ [X] Move the air inlets and precooler louvres into the building walls and check the air path and plot still read correctly.
++ [X] Say in `12-economics.md` that the confinement building cost has not been re-estimated for the larger building.
++ [X] Move the labels that lines cross on both cutaways clear of them.
++ [X] Use hyphens in every drawing label this story rewrote and lower the glyph baseline to match.
++ [X] Separate the two recuperator paths on the portrait cascade.
++ [X] Mark the cycle temperature changes as scenario inputs and 47% as a target on both boards.
++ [X] Keep the 580 to 950 °C ramp on the whole core and use neutral voids on the block and close-up.
++ [X] Fit both exploded-view colour scales to the projected ends of the 3.0 m core.
++ [X] Join each coaxial passage to its own riser on both boards and the envelope elevation.
++ [X] Mark the control rod symbols as count open on every drawing that shows them.
++ [X] End the 195 °C leader in its own passage and mark burnup and cycle length as targets on the cutaways.
++ [X] Draw and check the turbomachine at 2.5 m by 6 m to its outside edge on both exploded views.
++ [X] Match the building height, roof and width dimensions to `11-siting.md` on the four master sheets that show them.
++ [X] Place the 600 °C stop on the systems board gradients by the linear temperature key.
++ [X] Name the case behind the hydrogen bound on both cutaway strips.
++ [X] Draw the turbomachine vessel at one height and grade datum on every scaled view and check it in metres.
++ [X] Match the portrait fuel temperature ramp and 580 °C inlet arrows to the house style.
++ [X] Keep the loss-of-cooling response open throughout the neutronics and safety chapters.
++ [X] Use the confinement building name and leave the control arrangement open on every drawing.
++ [X] Mark the wall, stored energy, pressure drop and rod count on the drawings as estimates, targets or open.
++ [X] Correct the additive manufacture caption and the six whitespace errors in the cutaways.
++ [X] record the decisions above in `vhtr/design/` and `00-summary.md` before changing a drawing
++ [X] align the plant arrangement on every drawing that shows it
+  + turbomachine height, recuperator and precooler position, and 580 °C return route, as decided
+  + shaft order turbine, generator, compressor from the top; the portrait cascade has it upside down
+  + cross-vessel at the bottom hot plenum; the envelope elevation, landscape cascade and defence-in-depth join it at mid-core
+  + reactor vessel wholly below grade; defence-in-depth and the portrait cascade show its top above
+  + portrait isometric: its separate 580 °C pipe ends in space; the coaxial return replaces it
++ [X] draw the vessels, cavity and building to the sizes on their labels
+  + cutaway: shorten the active core from the 4.6 m of the 150 MW case to 3.0 m; keep the overall height, since shell and rod drives together already measure about 11 m
+  + cutaway: the rod drives reach about 0.3 m above grade; bring them level with or below it
+  + isometric "true elevation" inset: labelled ~13 m, drawn 9.2 m tall and 7.2 m wide, on unequal axes
+  + envelope elevation: reactor drawn ~6.4 m wide for 5.5 m, turbomachine ~4.4 m for 2.5 m
+  + landscape cascade: turbomachine drawn 5.7 m wide for 2.5 m
+  + building: 15 m wide in `11-siting.md`, drawn 20 m in the envelope elevation, portrait cascade and board
+  + cavity floor at -12 m with the slab beneath it, as in `11-siting.md`; the cutaway has the floor at -11 m and the slab base at -12 m
+  + use one name for the above-grade building
++ [X] correct the cavity cooling air on every drawing
+  + envelope elevation and defence-in-depth: the arrows run opposite to their own source comments
+  + show the same extent throughout; the envelope elevation cools both vessels, the others only the reactor
++ [X] correct the core and fuel panels
+  + replace "102 columns" on both cascades, as decided
+  + cascade: 580 to 950 °C is shown across one 793 mm block, but it is the rise over the whole core
+  + core cross-section: its rings are to scale and its hexagons are not, so fix "not to scale" and fill the annulus
++ [X] use one numbering for the cycle points, with 1 as the core outlet as in `05-thermal-hydraulics.md`
+  + both cascades start at the compressor inlet, so every number differs
++ [X] correct the cycle drawing and the pressures
+  + `brayton-cycle.svg`: 600 °C is plotted below 580 °C, and compression and expansion are drawn as ideal
+  + board: 4.00 MPa and 1.60 MPa all round the loop leave no room for the ~0.30 MPa loss it states
++ [X] make every figure on a drawing traceable
+  + the portrait board says all its values come from `00-summary.md`; rotor speed, stage count and reload mass do not
+  + six control rods has no source; the rod count is open in `03-core.md`
+  + headline strips: keep 100-150 MW(th) and 43-70 MW(e), labelled as the concept range, and mark 47% and 950 °C as the target case; the portrait board already separates them
+  + change the strip table in `HOUSE-STYLE.md` section 6 to match
+  + reload of 0.41 t/year gives ~82 GWd/tHM at 100 MW(th) but ~106 at the ~130 MW(th) cost case, above the 80-100 target; record the mismatch as open in `12-economics.md` and on the board, and change neither the reload nor any cost figure
++ [X] reduce claims that go further than the text
+  + cutaway and cascade: gyroid heat-transfer and pressure gains, which section 05 lists as not established
+  + board: "no emergency diesel generators"; `12-economics.md` leaves emergency power open
+  + TRISO, cascade and defence-in-depth: fission-product retention stated as settled
+  + cutaway: natural draught for the precooler, which no design section proposes
++ [X] bring the portrait sheets onto the colours in `HOUSE-STYLE.md`
+  + the portrait cutaway, board and isometric use none of the listed temperature colours
+  + the TRISO kernel is green on the portrait cutaway and isometric, and red in the style
+  + the 580 °C plenum is blue on the portrait board and amber on the landscape one
+  + portrait cutaway: add the missing envelope cell to the headline strip
++ [X] fix overlapping labels in the defence-in-depth, core cross-section and Brayton cycle drawings
++ [X] replace the "no contradictions" statement in `HOUSE-STYLE.md` section 8 with what the finished audit found
++ [X] add checks for what a test can read: cycle-point numbering, "102 columns" and the vessel height label
++ [X] render all 13 drawings, compare them side by side, then run `pnpm run lint` and `pnpm run test-jest`
+
+#### Review
+
++ review 2026-12-24: applied 3, disproved 0, rejected 0. Labels this story rewrote use hyphens, the two recuperator inputs on the portrait cascade run 14 units apart, and both boards call the 385 K change a scenario input and 47% a target. Labels crossed by lines on both cutaways were moved or backed, checked in Inkscape at twice sheet width.
++ review 2026-12-24: applied 5, disproved 0, rejected 0. The core temperature ramp appears only on the whole core and fits its 3.0 m height, both coaxial passages read as unbroken on the boards and elevation, rod symbols say the count is open, and burnup and cycle length are marked as targets. Rendered the changed drawings and moved one caption clear of an arrow.
++ review 2026-12-24: applied 4, disproved 0, rejected 0. The exploded views drew the turbomachine 2.28 m wide at its outer rim and now draw 2.5 m by 6 m, checked at the rim against the 3.0 m active core. The cutaway roofs moved from 7.28 m to 8 m, every temperature ramp follows the linear key, and the hydrogen bound names its 60 MW(e) case.
++ review 2026-12-24: applied 6, disproved 0, rejected 0. The turbomachine vessel is 2.5 m by 6 m at one grade datum on all nine scaled views, checked in metres. Rendered every changed drawing and corrected a clipped heading, a crowded temperature key and a missing cooling air line.
++ review 2026-12-24: operator review of the finished batch, applied 2, disproved 0, rejected 0. The block close-up solid is plain graphite on both cascades, and the confinement building is 20 m wide on the cavity footprint in the design text and on every drawing that shows it, with the air inlets and precooler louvres in its walls, at the foot of the shell walls on both isometrics.
+  + New checks for the close-up label, the superseded size, the inlet position and the envelope caption fail on the committed drawings, and the isometric check also fails with the slab louvres restored. Changed drawings were rendered in Inkscape and viewed.
++ review 2026-12-24: closing review applied 4, disproved 0, rejected 0. The air-inlet callout on both cutaways lost a doubled word, the two rewritten section labels use hyphens with the baseline lowered, the elevation's air arrow clears its label and the isometric check also requires precooler louvres in the walls.
++ acceptance: a reader moving between any two drawings finds the same components, in the same places, with the same numbers
++ acceptance: no engineering figure changes without its design section and `00-summary.md` changing with it
++ manual: look through the four master sheets and confirm the arrangement is the reactor you intend
+
+#### Background
+
++ source: 20261224T111026Z-409983
++ source: 20261224T182918Z-f9106e, operator review changes folded into the same unpushed commit
++ PATTERNS.md: none
++ measured 2026-12-24: all 13 VHTR drawings were rendered and viewed, and sizes were taken from the SVG coordinates and each drawing's own scale
++ measured 2026-12-24: both cascades draw 102 hexagons at the right size, but that counts every one touching the annulus, including those cut by its edge; 102 whole columns need about 11.4 m²
++ measured 2026-12-24: these already agree: TRISO layers, compact size, core radii, temperature at each named location, mass flow and the peak-fuel temperature chain
++ note: the three He-3 drawings do not depict this reactor and are outside this story
+
+
 ### Remove personal details from Mistergy history [](?received_from=coordinator:fleet-shared&tokens_estimated=8.0&status=code-review)
 
 Prepare a local copy of every branch and tag with the cleverlight board path and without the operator's name or email. Preserve uncommitted work and unpushed commits when switching checkouts at release.
 
 #### Tasks
 
++ [X] Point the release instructions at the operator-only publication hold.
 + [X] Compare the source refs with origin and account for the local board move and all unpushed commits.
 + [X] Keep a verified private mirror backup outside the checkout until the operator explicitly requests deletion.
 + [X] Rewrite every branch and tag with `git filter-repo` in a separate fresh mirror only.
@@ -21,6 +145,7 @@ Prepare a local copy of every branch and tag with the cleverlight board path and
 
 #### Review
 
++ review 2026-12-24: applied 1, disproved 0, rejected 0. `AGENTS.md` tells agents to check this board for an operator-only publication hold before any push. The local rewrite covers `2fa0279`, so later commits need the fresh verified rewrite described under Release.
 + acceptance: The local mirror passes the identifier scan and tree comparisons. The source checkout keeps its history.
 + review 2026-12-20: applied 1, disproved 0, rejected 0. Publication remains with the operator. The source history still contains the old board path.
 + review 2026-12-20: applied 1, disproved 0, rejected 0. The local commit message covers both the checkout realignment instructions and the He-3 manuscript changes.
@@ -152,6 +277,45 @@ The design set's citations are verified against published sources, and its figur
 
 #### Tasks
 
++ [X] State the status of the cited VEGA figure in the He-3 references in place of the note to an author.
++ [X] Reject any per-litre price in the current He-3 documents other than the dated $1,000 allocation price.
++ [X] Make the arithmetic coverage test fail when a section that carries checked arithmetic loses it.
++ [X] Remove the unsupported sulfur-iodine temperature and maturity claims from section 09 and both boards.
++ [X] Name the ten-source allowance and the split-seed estimate apart wherever the bench budget appears.
++ [X] Leave the beryllium rounding open where the evidence is only a bound, and test the boundary.
++ [X] Treat federal loan eligibility as one part of the commercial test in the forecast.
++ [X] Describe in `AGENTS.md` which drawing rules the tests check and what the glyph count misses.
++ [X] Keep Gen 2 fuel temperature and spent-fuel composition open in the VHTR fuel chapters.
++ [X] Label detector limits and background fractions as conditional and name the 1 kW comparator.
++ [X] Separate the fixed-power bound from the conditional power needed in the feasibility and economics chapters.
++ [X] Name the operating point and energy convention behind each gamma-source claim.
++ [X] Report the laser catalogue range with its endpoint and keep cost rankings conditional.
++ [X] Make the lithium and D-D assumptions agree across the He-3 chapters.
++ [X] Remove neutron and activation assurances that nothing has assessed.
++ [X] Keep the extraction scenario open in the kilogram-scale conclusion.
++ [X] Compare the Helion tritium trigger only on a matching basis.
++ [X] Correct the rounding claim for carbon in section 06.
++ [X] Name the 20 mW heat-load case the same way in sections 02 and 06.
++ [X] Withdraw the unverified cost and footprint rankings of the accelerator system.
++ [X] Show the arm assignment before combining on the system architecture drawing.
++ [X] Limit the direct-route and best-candidate statements in sections 13 and 15 to the cases compared.
++ [X] State the same Darlington and salt triggers in the forecast prose and table.
++ [X] Align the lithium and tritium statements with the open fuel-cycle arrangements.
++ [X] Qualify the VHTR connection, pressure-loss and fuel-temperature statements.
++ [X] Describe the laser array as proposed and the feasibility comparisons within their evidence.
++ [X] State the basis of the gamma source factor-of-ten comparisons.
++ [X] Distinguish the ⁴He photon threshold from the separation energy in section 06.
++ [X] Scope the fibre and thin-disk electrical assumptions to their own examples.
++ [X] Use one bench topology and actuation plan throughout the reference roadmap.
++ [X] Recompute the controller stability example and qualify the bottleneck claim.
++ [X] Align the gamma source description with the split two-arm design.
++ [X] Qualify the detector conclusions and name the heat load scenario in section 06.
++ [X] Correct the arithmetic generalisations in sections 02, 06 and 12.
++ [X] Apply the lithium scenario caveats to the operating, licensing and schedule claims.
++ [X] Keep the neutron and activation qualifications throughout section 13.
++ [X] Correct the kilogram mission comparison and reconcile the two route tables.
++ [X] Date the intensity benchmark and qualify the demand, novelty and Orion statements.
++ [X] Make the forecast triggers consistent with its commercial test.
 + [X] Align the proposed accelerator allowance and energy convention in the He-3 index, section 02 and architecture drawing.
 + [X] Restore the five-column reaction table and reconcile photon thresholds and neutron energy rounding.
 + [X] Name both comparators for the optimistic conversion case.
@@ -285,6 +449,11 @@ The design set's citations are verified against published sources, and its figur
 
 #### Review
 
++ review 2026-12-24: applied 3, disproved 0, rejected 0. The He-3 references call 19.5 MeV a design specification. The price test rejects any per-litre figure other than $1,000 outside the origin note, with no exceptions today. The coverage test names the 17 sections that carry checked arithmetic and fails when one loses it. All 151 tests pass.
++ review 2026-12-24: applied 5, disproved 0, rejected 0. Section 09 and both boards compare sulfur-iodine by process interface alone. The $16,700 bench figure is named as the ten-source allowance beside about $16,900 for the split seed, with margins of $3,300 and about $3,100. The beryllium rounding is unresolved, and loan eligibility settles only one part of the commercial test. No forecast date moved and the 50 g/day verdict stands.
++ review 2026-12-24: applied 9, disproved 0, rejected 0. The 5 kW energy bound (7.6 × 10⁴ short) is stated apart from the conditional power needed (381 MW or 1.35 PW), and the power row no longer says 1-5 GW. Fuel temperature, detector limits, laser costs, lithium pins, activation and extraction stay conditional. No forecast date moved and the 50 g/day verdict stands.
++ review 2026-12-24: applied 10, disproved 0, rejected 0. Sibling passages now agree on the window thresholds, heat-load case, arm order, compared routes, forecast triggers and open fuel-cycle arrangements. No forecast date moved and the 50 g/day verdict stands.
++ review 2026-12-24: applied 12, disproved 0, rejected 0. The manual alignment limit is about 15 channels and the distillation estimate 7.0 stages. The kilogram shortfall is 4.4 × 10¹⁰ at 3 kg/yr and 4.4 × 10¹¹ at 30 kg/yr. No forecast date moved and the 50 g/day verdict stands.
 + review 2026-12-22: applied 6, disproved 0, rejected 0. Checked the ideal electron energies and preliminary allowance against the rendered architecture drawing. Verified five columns in the reaction table and recalculated the neutron energy shares. The conversion comparison names both assumptions. The lithium comparison remains conditional. The forecast dates the cost evidence and cites one permit. The chart test rejects swapped bars and duplicate ticks independently.
 + review 2026-12-22: applied 5, disproved 0, rejected 0. Both cutaways fit at twice sheet width in Inkscape. The comparison assumes a shared nuclear island. The roadmap and source chapter agree on the linac fallback. Both isotropic ratios use the annual target. The forecast records its evidence limits. Link tests cover internal, external and dangling symbolic links.
 + review 2026-12-21: applied 3, disproved 0, rejected 0. Both VHTR chapters use electrolyser. The 500-channel catalogue row gives 42.72 MeV and 60.63 MeV. The Wilks estimate is about 42% higher in both catalogue cases.
@@ -392,6 +561,11 @@ The channel-count reference case provides an illustrative roadmap budget. The al
 
 #### Tasks
 
++ [X] Mark the 0.222 rad notes on this story as conditional on the two-edge idealisation.
++ [X] State which faults closure residuals cannot see and separate temporal overlap from spectral readout.
++ [X] Separate the sensing tiers from the graph depth in sections 01 and 04.
++ [X] Correct the thirty-times comparison against the displayed phase figures.
++ [X] Match the phase error budget to the measured graph, or condition it on a two-edge idealisation.
 + [X] compute the photon budget per spectral element for the dispersed pick-off read in §9.7
 + [X] establish whether fringe visibility survives the dispersion and the pick-off amplitude imbalance
 + [X] establish whether a sensor exists with the rows, well depth and frame rate for the edges the chosen topology instruments, which §9.5 bounds above at ~1,500
@@ -401,6 +575,10 @@ The channel-count reference case provides an illustrative roadmap budget. The al
 
 #### Review
 
++ review 2026-12-24: applied 1, disproved 0, rejected 0. The notes on this story say 0.222 rad holds only for the two-edge idealisation and is not established for the built graph.
++ review 2026-12-24: applied 1, disproved 0, rejected 0. All 1,095 edges inside clusters lie on a loop and none of the 26 routed edges does, so closure residuals cannot see a fault on a routed edge. Section 07 lists four such blind spots and names no check for them yet.
++ review 2026-12-24: applied 2, disproved 0, rejected 0. Sections 01 and 04 carry the sensing limits of section 07, and a chain needs about 22 times finer measurement than the combining budget, not thirty.
++ review 2026-12-24: applied 1, disproved 0, rejected 0. In the most favourable tree 299 of the 500 sites are three hops from the reference, so 0.222 rad and the results derived from it are conditional on a two-edge idealisation. No phase estimator has been chosen.
 + review 2026-11-13: added the candidate sensor format, frame rate and minimum full well to summary section 10.1 with the pinned brochure and unverified-layout caveats.
 + review 2026-11-25: corrected the synchronisation diagram to show illustrative sensing bounds and unverified bench performance.
 
@@ -409,11 +587,11 @@ The channel-count reference case provides an illustrative roadmap budget. The al
 + decision 2026-11-13 (operator): retain the verified sensing calculations and detask both physical measurements because no bench measurements are possible; close the story without a bench story.
 + measure the residual non-common-path drift of a routed pick-off bench against the 51.5 nm budget
   + detasked by the operator; no bench in this repository can measure a routed pick-off drift; section 07 retains 51.5 nm as an unverified requirement
-+ measure the per-edge phase error a real bench achieves, against the 0.222 rad requirement of §9.4
-  + detasked by the operator; no bench phase-error measurement exists here; 0.222 rad stays a requirement, and section 07 only moves the shot-noise floor
++ measure the per-edge phase error a real bench achieves, against the 0.222 rad of §9.4, which holds only for the two-edge idealisation
+  + detasked by the operator; no bench phase-error measurement exists here; 0.222 rad is not established for the built graph, which is at least three edges deep, and section 07 only moves the shot-noise floor
 + note: review pinned the sensor brochure to v6 and retained shot noise and quantum efficiency in the count model
   + §9.7 and summary §10 now give an illustrative 213.1 detected electrons and a detector-input fraction of 5.611 x 10^-13
-  + 0.222 rad and 51.5 nm remain requirements; no bench performance is claimed
+  + 51.5 nm remains the requirement; 0.222 rad and the counts derived from it are conditional on the two-edge idealisation; no bench performance is claimed
 + note: the source of record is the Open questions list in `07-ai-control.md`; keep the figures there and tick here
 + note: this is full-scale sensing only, distinct from the camera-only proof of concept in [Prepare the software-only alignment proof of concept](?nt_ref=prepare-the-software-only-alignment-proof-of-concept)
 + note: the non-common-path item is a measurement rather than a calculation, and it decides whether routed pick-offs are usable at all
@@ -421,7 +599,7 @@ The channel-count reference case provides an illustrative roadmap budget. The al
 
 ### Decide whether the bremsstrahlung route replaces inverse Compton [](?status=code-review)
 
-`he3/design/12-intensity-limits.md` §6 costs direct laser-driven bremsstrahlung for the first time and finds it roughly 260x more efficient than the inverse Compton route the set designs around, because it skips the wakefield stage entirely. It also produces a continuum rather than a quasi-monochromatic beam, which disqualifies it for the cross-section measurement that is the programme's best surviving justification.
+`he3/design/12-intensity-limits.md` §6 costs direct laser-driven bremsstrahlung for the first time and finds it, before collection, roughly 260x more efficient than the inverse Compton route the set designs around, because it skips the wakefield stage entirely. For an illustrative isotropic source the advantage falls to 2.04x once collection is counted, and the actual collection has not been calculated. It also produces a continuum rather than a quasi-monochromatic beam, which disqualifies it for the cross-section measurement that is the programme's best surviving justification.
 
 #### Tasks
 
@@ -443,8 +621,9 @@ The channel-count reference case provides an illustrative roadmap budget. The al
   + the previous tick did not establish the converter's angular distribution; a broad source is not necessarily isotropic
   + limitation: converter material, thickness, position, electron phase space and window geometry are unspecified
   + the isotropic reference remains illustrative; it does not establish actual collection
-+ note: production is short by 1e9 on the better of the two routes, so this decides the instrument, not the verdict
++ note: production is short by 1e9 on the better of the two routes even if every photon is collected, so this decides the instrument, not the verdict
 + note: the 1e9 figure is the collection-equals-1 step. The isotropic cell reference is 1.31 x 10¹¹ short. Actual collection has not been calculated.
++ review 2026-12-24: the introduction gives the 260x ratio before collection and the 2.04x isotropic illustration beside it. The source decision stands.
 + review 2026-12-22: corrected the illustrative ratio using the annual target and the yield before rounding. The source decision stands.
 
 
@@ -479,6 +658,8 @@ Each section's front page shows a thumbnail of every image in that section, so s
 
 #### Tasks
 
++ [X] Check that each gallery shows every drawing exactly once.
++ [X] Check each gallery thumbnail source separately from its link.
 + [X] add a thumbnail of every `vhtr/diagrams/` SVG to `vhtr/README.md`
   + link each thumbnail to the full drawing
   + order them so a newcomer can follow the set
@@ -488,6 +669,11 @@ Each section's front page shows a thumbnail of every image in that section, so s
 + [X] add a short pointer on `README.md` to each section gallery
 + [X] keep `pnpm run lint` and `pnpm run test-jest` green
   + add no package
+
+#### Review
+
++ review 2026-12-24: applied 1, disproved 0, rejected 0. The link tests compare each gallery with the drawings on disk and reject a missing or repeated one. The galleries show all 13 VHTR and four He-3 drawings.
++ review 2026-12-24: applied 1, disproved 0, rejected 0. The link tests compare each thumbnail source with its linked drawing and reject a broken source behind a valid link.
 
 #### Background
 

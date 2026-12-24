@@ -1,6 +1,6 @@
 # He-3 Programme - 14 The Surviving Mission
 
-[03-feasibility](03-feasibility.md) Part 5 reassigned the production mission and recorded "Gamma source design: Go" in the same table. Every section since has referred to that decision in passing without any section owning it. This one owns it: what the mission is, why inverse Compton scattering is the only mechanism that serves it, where the instrument would sit against the two facilities that already exist, what each application actually needs, and who would use the thing if it were built.
+[03-feasibility](03-feasibility.md) Part 5 reassigned the production mission and recorded "Gamma source design: Go" in the same table. Every section since has referred to that decision in passing without any section owning it. This one owns it: what the mission is, why inverse Compton scattering is the mechanism selected among the options compared, where the instrument would sit against two facility programmes, what each application actually needs, and who would use the thing if it were built.
 
 The production verdict stands. The canonical conditional case falls short of the 50 g/day target by a factor of 2.7 × 10¹¹. Even the optimistic stress test falls short by a factor of 2.7 × 10⁹.
 
@@ -8,12 +8,14 @@ The production verdict stands. The canonical conditional case falls short of the
 
 ## 1. The mission, in one statement
 
-**The proposed instrument splits the coherently combined laser beam into two arms. One drives a laser-wakefield accelerator. Electrons from that stage scatter photons from the second arm by inverse Compton scattering. The aim is a tunable, quasi-monochromatic, polarised gamma-ray beam covering 1 to 30 MeV.**
+**The proposed instrument assigns the array's channels to two groups and combines each coherently as its own arm. The drive arm powers a laser-wakefield accelerator. Electrons from that stage scatter photons from the second arm by inverse Compton scattering. The aim is a tunable, quasi-monochromatic, polarised gamma-ray beam covering 1 to 30 MeV.**
+
+The split is by channel group and not by beamsplitter ([04-laser-array](04-laser-array.md) §5, [05-gamma-source](05-gamma-source.md) §5.1).
 
 [05-gamma-source](05-gamma-source.md) §2 gives an ideal electron energy envelope of about 1.06-1.21 GeV from the stationary-target photon threshold to 27 MeV. The preliminary 1.25 GeV accelerator allowance for the reference band does not establish that the instrument can cover the full tuning target.
 
 ```
-  array  ->  coherent combining  ->  two-arm split
+  array channels  ->  split by channel group  ->  coherent combining in each arm
                                        |
              drive arm  ->  laser wakefield accelerator  ->  electron beam
                                                                      |
@@ -28,7 +30,7 @@ Drawn at [`../diagrams/system-architecture.svg`](../diagrams/system-architecture
 
 ---
 
-## 2. Why inverse Compton, and why nothing else will do
+## 2. Why inverse Compton, among the options compared
 
 A photon of energy E_L meeting an electron of Lorentz factor γ head-on is Doppler-shifted into the electron frame by ~2γ, scatters approximately elastically there, and is shifted again by ~2γ on the way back out. The two factors multiply:
 
@@ -173,5 +175,5 @@ Several options have been examined in this set and only one of them is the missi
 - [ ] **What fraction of the full array's pulse energy reaches the gamma beam?** The average-power case in §3 assumes 10⁻⁴. The illustrative calculation in [05-gamma-source](05-gamma-source.md) §6.3 gives about 10⁻⁵ under the pulse and overlap assumptions of §6.2. The two models still need to be reconciled. Neither figure has been measured for the proposed instrument.
 - [ ] **What flux can the array deliver within 1% bandwidth?** [05-gamma-source](05-gamma-source.md) §6.2 estimates 2.5 x 10⁷ γ/s at the reference 100 Hz. The effect of the wakefield beam's energy spread on that estimate remains open. The HIgS total intensity and VEGA design spectral density in §3 use different measures. A comparison requires matched energy, bandwidth, angular acceptance and duty conditions.
 - [ ] **How much space would the facility need and what would it cost?** A smaller accelerator could still require a large hall. The layout and cost estimates must include shielding, beam transport, target handling and the equipment needed to support the wakefield stage.
-- [ ] **No laser-wakefield-driven Compton source is a user facility anywhere.** That is either the opportunity or the reason it has not been done, and this set does not know which.
-- [ ] **The applied markets are named but not sized.** NRF portal screening and medical isotope production both have real demand and neither has a number in this section beyond the flux gap.
+- [ ] **Is any laser-wakefield-driven Compton source operating as a user facility?** Neither facility compared in §3 is one. This section has not surveyed the field, so it claims neither novelty nor a reason for any absence.
+- [ ] **How large are the applied markets?** NRF portal screening and medical isotope production are named but not sized. Demand for either from this instrument is not established.

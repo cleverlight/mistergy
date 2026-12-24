@@ -3,8 +3,8 @@
   <rect width="840" height="480" fill="#ffffff" rx="6"/>
 
   <!-- Title -->
-  <text x="420" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#24292f">Defence in Depth — Five Barriers to Fission Product Release</text>
-  <text x="420" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#78909c">Multi-scale radionuclide retention system (INL/NRC functional containment model)</text>
+  <text x="420" y="28" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#24292f">Defence in Depth: Five Proposed Fission-Product Barriers</text>
+  <text x="420" y="46" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#78909c">Retention, independence and performance of each barrier are not demonstrated for this design</text>
 
   <!-- ============================================ -->
   <!-- PANEL 1: TRISO Particle (Barriers 1 & 2)    -->
@@ -47,8 +47,8 @@
   <line x1="205" y1="225" x2="222" y2="225" stroke="#00695c" stroke-width="1"/>
   <circle cx="205" cy="225" r="2.5" fill="#00695c"/>
   <text x="52" y="340" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#00695c">② TRISO Coatings</text>
-  <text x="52" y="355" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">SiC layer is primary</text>
-  <text x="52" y="367" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">fission product barrier</text>
+  <text x="52" y="355" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">SiC is the intended primary</text>
+  <text x="52" y="367" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">fission-product barrier</text>
 
   <!-- SiC highlight arrow -->
   <line x1="206" y1="230" x2="215" y2="320" stroke="#00695c" stroke-width="1" stroke-dasharray="3,2"/>
@@ -98,21 +98,18 @@
     <circle cx="385" cy="220" r="5.5"/>
   </g>
 
-  <!-- Coolant channel holes (TPMS simplified as open channels) -->
-  <g fill="#ffffff" stroke="#78909c" stroke-width="1">
-    <circle cx="340" cy="152" r="3.5"/>
-    <circle cx="340" cy="172" r="3.5"/>
-    <circle cx="340" cy="192" r="3.5"/>
-    <circle cx="420" cy="152" r="3.5"/>
-    <circle cx="420" cy="172" r="3.5"/>
-    <circle cx="420" cy="192" r="3.5"/>
-    <circle cx="380" cy="135" r="3.5"/>
-    <circle cx="380" cy="225" r="3.5"/>
+  <!-- Gen 1 gyroid coolant channels between the compact rows, schematic -->
+  <g fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round">
+    <path d="M335,154 q5,-3.5 10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0"/>
+    <path d="M335,169.5 q5,-3.5 10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0"/>
+    <path d="M335,184.5 q5,-3.5 10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0"/>
+    <path d="M335,199.5 q5,-3.5 10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0 t10,0"/>
+    <path d="M350,214 q5,-3.5 10,0 t10,0 t10,0 t10,0 t10,0 t10,0"/>
   </g>
 
   <!-- Block label -->
   <text x="380" y="268" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#455a64">Prismatic fuel block</text>
-  <text x="380" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#78909c">TRISO in graphite matrix</text>
+  <text x="380" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#78909c">TRISO compacts · gyroid coolant channels</text>
 
   <!-- Barrier 3 callout -->
   <rect x="310" y="67" width="140" height="18" rx="3" fill="#607d8b"/>
@@ -120,8 +117,8 @@
 
   <!-- Graphite function note -->
   <text x="295" y="340" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#455a64">③ Fuel Element Matrix</text>
-  <text x="295" y="355" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">Graphite absorbs, delays</text>
-  <text x="295" y="367" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">fission product diffusion</text>
+  <text x="295" y="355" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">Graphite may retain or delay</text>
+  <text x="295" y="367" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">some released species</text>
 
   <!-- Particle scale note -->
   <text x="380" y="395" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#9e9e9e">360 mm block width</text>
@@ -139,61 +136,57 @@
   <!-- Panel background -->
   <rect x="515" y="62" width="300" height="350" rx="6" fill="#fafafa" stroke="#e0e0e0" stroke-width="1"/>
 
-  <!-- Confinement building (Barrier 5) -->
-  <rect x="540" y="82" width="250" height="280" rx="8" fill="#e8eaf6" stroke="#5c6bc0" stroke-width="2.5"/>
-
-  <!-- Grade level -->
-  <line x1="530" y1="200" x2="800" y2="200" stroke="#8d6e63" stroke-width="2" stroke-dasharray="8,3,2,3"/>
-  <text x="803" y="204" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6d4c41">GRADE</text>
-
-  <!-- Earth fill below grade -->
-  <rect x="540" y="200" width="250" height="162" fill="#efebe9" opacity="0.5"/>
-
-  <!-- RCCS air gap -->
-  <rect x="560" y="110" width="210" height="240" rx="4" fill="#e0f2f1" stroke="#80cbc4" stroke-width="1"/>
-
-  <!-- RCCS arrows — cold air down (blue) -->
-  <g fill="#42a5f5" stroke="none" opacity="0.7">
-    <polygon points="567,130 570,122 573,130"/>
-    <polygon points="567,160 570,152 573,160"/>
-    <polygon points="567,190 570,182 573,190"/>
-    <polygon points="567,220 570,212 573,220"/>
-    <polygon points="567,250 570,242 573,250"/>
-    <polygon points="567,280 570,272 573,280"/>
-    <polygon points="567,310 570,302 573,310"/>
-  </g>
-  <!-- RCCS arrows — hot air up (red) -->
-  <g fill="#ef5350" stroke="none" opacity="0.7">
-    <polygon points="757,310 760,318 763,310"/>
-    <polygon points="757,280 760,288 763,280"/>
-    <polygon points="757,250 760,258 763,250"/>
-    <polygon points="757,220 760,228 763,220"/>
-    <polygon points="757,190 760,198 763,190"/>
-    <polygon points="757,160 760,168 763,160"/>
-    <polygon points="757,130 760,138 763,130"/>
-  </g>
-
-  <!-- Reactor vessel (Barrier 4) -->
-  <rect x="590" y="120" width="95" height="210" rx="10" fill="#b0bec5" stroke="#37474f" stroke-width="3.5"/>
-
-  <!-- Core region -->
-  <rect x="605" y="155" width="65" height="120" rx="4" fill="#ff8f00" stroke="#ef6c00" stroke-width="1.2" opacity="0.8"/>
-  <!-- TRISO particles in core -->
-  <g fill="#bf360c" opacity="0.6">
-    <circle cx="620" cy="175" r="3"/><circle cx="635" cy="172" r="3"/><circle cx="650" cy="175" r="3"/>
-    <circle cx="618" cy="190" r="3"/><circle cx="633" cy="188" r="3"/><circle cx="648" cy="190" r="3"/>
-    <circle cx="620" cy="205" r="3"/><circle cx="635" cy="203" r="3"/><circle cx="650" cy="205" r="3"/>
-    <circle cx="618" cy="220" r="3"/><circle cx="633" cy="218" r="3"/><circle cx="648" cy="220" r="3"/>
-    <circle cx="620" cy="235" r="3"/><circle cx="635" cy="233" r="3"/><circle cx="650" cy="235" r="3"/>
-    <circle cx="618" cy="250" r="3"/><circle cx="633" cy="248" r="3"/><circle cx="648" cy="250" r="3"/>
-  </g>
-
-  <!-- Turbomachine vessel -->
-  <rect x="715" y="160" width="45" height="140" rx="6" fill="#b0bec5" stroke="#37474f" stroke-width="2.5"/>
-  <text x="738" y="225" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="bold" fill="#37474f" transform="rotate(-90,738,225)">TURBOMACHINE</text>
-
-  <!-- Cross-vessel -->
-  <rect x="685" y="222" width="30" height="14" rx="2" fill="#90a4ae" stroke="#37474f" stroke-width="1.5"/>
+  <!-- scale: 11 px = 1 m; grade y=183, +8 m y=95, -12 m y=315; 100 MW(th) case -->
+  <rect x="555" y="183" width="220" height="132" fill="#efebe9"/>
+  <rect x="555" y="183" width="6" height="132" fill="#bdbdbd"/><rect x="769" y="183" width="6" height="132" fill="#bdbdbd"/><rect x="555" y="315" width="220" height="7" fill="#bdbdbd"/>
+  <!-- Confinement building (Barrier 5), 20 m wide on the cavity footprint, 8 m tall -->
+  <rect id="building" x="555" y="95" width="220" height="88" rx="3" fill="#e8eaf6" stroke="#5c6bc0" stroke-width="2.5"/>
+  <line x1="540" y1="183" x2="796" y2="183" stroke="#8d6e63" stroke-width="2" stroke-dasharray="8,3,2,3"/>
+  <text x="798" y="186" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#6d4c41">GRADE</text>
+  <!-- RCCS: reactor vessel only; cool air down beside the liner, heated air up beside the vessel -->
+  <rect x="561" y="188" width="76" height="127" fill="#e0f2f1" stroke="#80cbc4" stroke-width="1"/>
+  <polygon points="562,206 567,206 564.5,214" fill="#42a5f5"/><polygon points="631,206 636,206 633.5,214" fill="#42a5f5"/>
+  <polygon points="563.5,224 568.5,224 566,216" fill="#ef5350"/>
+  <polygon points="625.5,224 630.5,224 628,216" fill="#ef5350"/>
+  <polygon points="562,236 567,236 564.5,244" fill="#42a5f5"/><polygon points="631,236 636,236 633.5,244" fill="#42a5f5"/>
+  <polygon points="563.5,254 568.5,254 566,246" fill="#ef5350"/>
+  <polygon points="625.5,254 630.5,254 628,246" fill="#ef5350"/>
+  <polygon points="562,266 567,266 564.5,274" fill="#42a5f5"/><polygon points="631,266 636,266 633.5,274" fill="#42a5f5"/>
+  <polygon points="563.5,284 568.5,284 566,276" fill="#ef5350"/>
+  <polygon points="625.5,284 630.5,284 628,276" fill="#ef5350"/>
+  <polygon points="562,296 567,296 564.5,304" fill="#42a5f5"/><polygon points="631,296 636,296 633.5,304" fill="#42a5f5"/>
+  <polygon points="563.5,314 568.5,314 566,306" fill="#ef5350"/>
+  <polygon points="625.5,314 630.5,314 628,306" fill="#ef5350"/>
+  <!-- cool air enters through a louvre in the building wall at grade -->
+  <path d="M 558 174 L 564.5 174 L 564.5 200" fill="none" stroke="#42a5f5" stroke-width="1.5"/>
+  <rect id="air-inlet" x="551" y="167" width="8" height="14" fill="#eceff1" stroke="#546e7a" stroke-width="1.2"/>
+  <path d="M 552 170.5 h 6 M 552 174 h 6 M 552 177.5 h 6" fill="none" stroke="#546e7a" stroke-width="0.8"/>
+  <polygon points="550,174 541,170 541,178" fill="#42a5f5"/>
+  <!-- Reactor vessel (Barrier 4): 5.5 m wide, 11 m including rod drives, wholly below grade -->
+  <rect x="584" y="188" width="4" height="30" fill="#1565c0"/><rect x="595" y="188" width="4" height="30" fill="#1565c0"/><rect x="606" y="188" width="4" height="30" fill="#1565c0"/>
+  <text x="613" y="195" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1565c0">control rods</text>
+  <text x="613" y="203" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#1565c0">count open</text>
+  <rect x="569" y="216" width="58" height="93" rx="9" fill="#b0bec5" stroke="#37474f" stroke-width="3"/>
+  <rect x="577" y="248" width="42" height="33" rx="3" fill="#ff8f00" stroke="#ef6c00" opacity="0.85"/>
+  <circle cx="586" cy="255" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <circle cx="598" cy="255" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <circle cx="610" cy="255" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <circle cx="586" cy="265" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <circle cx="598" cy="265" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <circle cx="610" cy="265" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <circle cx="586" cy="274" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <circle cx="598" cy="274" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <circle cx="610" cy="274" r="2.5" fill="#bf360c" opacity="0.7"/>
+  <!-- coaxial cross-vessel at the bottom hot plenum, then to the turbomachine -->
+  <rect x="627" y="290" width="45" height="14" fill="#E8A31E" stroke="#37474f" stroke-width="1"/><rect x="627" y="294" width="45" height="6" fill="#D9481A"/>
+  <path d="M 672 297 L 676 297 L 676 158 L 680 158" fill="none" stroke="#90a4ae" stroke-width="5"/>
+  <!-- turbomachine vessel 2.5 m wide: turbine above grade, compressor below -->
+  <rect x="680" y="148" width="28" height="65" rx="4" fill="#b0bec5" stroke="#37474f" stroke-width="2"/>
+  <rect x="683" y="152" width="22" height="18" fill="#e65100"/><rect x="683" y="173" width="22" height="17" fill="#4527a0"/><rect x="683" y="193" width="22" height="17" fill="#0277bd"/>
+  <path d="M 602 188 L 602 186 L 593 186 L 593 101" fill="none" stroke="#ef5350" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polygon points="589,104 593,96 597,104" fill="#ef5350"/>
+  <text x="694" y="142" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#37474f">turbomachine</text>
+  <text x="598" y="112" font-family="Arial, Helvetica, sans-serif" font-size="8" fill="#546e7a">RCCS exhaust</text>
 
   <!-- Barrier 4 callout -->
   <rect x="555" y="67" width="180" height="18" rx="3" fill="#37474f"/>
@@ -205,10 +198,10 @@
 
   <!-- Barrier 5 label -->
   <text x="540" y="378" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#3949ab">⑤ Confinement Building</text>
-  <text x="540" y="393" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">Low-leakage; passive RCCS</text>
+  <text x="540" y="393" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#546e7a">Leakage and filtration functions not specified</text>
 
   <!-- Building scale note -->
-  <text x="665" y="395" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#9e9e9e">~20 m envelope</text>
+  <text x="665" y="406" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" fill="#9e9e9e">100 MW(th) case · schematic, not to scale</text>
 
   <!-- ============================================ -->
   <!-- Bottom safety note                           -->

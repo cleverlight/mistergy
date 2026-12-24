@@ -6,6 +6,27 @@ import { designSections, PROGRAMMES, readLines } from './helpers.ts';
 // a floor far below the current count, so a parser regression that silently stops reading the documents still fails
 const MINIMUM_EXPRESSIONS_CHECKED = 20;
 
+// sections that carry checked arithmetic, each of which must keep at least one checked expression
+const SECTIONS_WITH_ARITHMETIC = [
+    'vhtr/design/05-thermal-hydraulics.md',
+    'he3/design/00-summary.md',
+    'he3/design/01-overview.md',
+    'he3/design/02-nuclear-physics.md',
+    'he3/design/03-feasibility.md',
+    'he3/design/04-laser-array.md',
+    'he3/design/05-gamma-source.md',
+    'he3/design/06-target-and-capture.md',
+    'he3/design/07-ai-control.md',
+    'he3/design/08-proof-of-concept.md',
+    'he3/design/10-economics.md',
+    'he3/design/11-alternative-routes.md',
+    'he3/design/12-intensity-limits.md',
+    'he3/design/13-neutron-free-routes.md',
+    'he3/design/15-kilogram-scale-closure.md',
+    'he3/design/16-hafnium-isomer-propulsion.md',
+    'landscape/timeline.md',
+];
+
 /** Passes when actual is within half a unit of the given decimal place of expected. */
 function assertCloseTo(actual: number, expected: number, digits: number): void {
     assert.ok(Math.abs(actual - expected) < 10 ** -digits / 2, `${actual} is not close to ${expected}`);
@@ -124,6 +145,10 @@ describe('the design documents', () => {
 
     it('reports arithmetic coverage for every section, including sections with zero matches', (t) => {
         for (const [section, count] of sectionCoverage) t.diagnostic(`${section}: ${count}`);
-        assert.equal(sectionCoverage.size, sections.length);
+    });
+
+    it('keeps checked arithmetic in every section known to carry it', () => {
+        const lost = SECTIONS_WITH_ARITHMETIC.filter((section) => !sectionCoverage.get(section));
+        assert.deepEqual(lost, []);
     });
 });

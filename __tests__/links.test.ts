@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { describe, it } from 'node:test';
 import * as fs from 'fs';
 import * as path from 'path';
-import { markdownFiles, readLines, REPO_ROOT } from './helpers.ts';
+import { markdownFiles, readLines, REPO_ROOT, svgFiles } from './helpers.ts';
 
 /*
  * CODING_STANDARDS.md > Structure names this file as what validates the section cross-references,
@@ -99,6 +99,28 @@ function brokenHeadingLinks(links: Link[], root = REPO_ROOT): string[] {
     }).map(location);
 }
 
+/** Each thumbnail must be wrapped in a link to the drawing it shows, and that drawing must exist. */
+function brokenThumbnails(file: string, text: string): string[] {
+    const linked = [...text.matchAll(/\[<img\s[^>]*?src="([^"]*)"[^>]*>\]\(([^)\s]+)\)/g)];
+    const sources = [...text.matchAll(/<img\s[^>]*?src="([^"]*)"/g)];
+    const broken = linked
+        .filter(([, source, target]) => source !== target || resolveMarkdownTarget(file, source) === null)
+        .map(([, source, target]) => `${file}: ${source} -> ${target}`);
+    if (linked.length !== sources.length) broken.push(`${file}: ${sources.length - linked.length} thumbnail(s) without a link`);
+    return broken;
+}
+
+/** Differences between the drawings a gallery shows and the drawings that exist, counting repeats. */
+function galleryMismatch(text: string, drawings: string[]): string[] {
+    const shown = [...text.matchAll(/<img\s[^>]*?src="(diagrams\/[^"]*)"/g)].map((match) => match[1]).sort();
+    const expected = [...drawings].sort();
+    if (shown.join() === expected.join()) return [];
+    const count = (list: string[], source: string): number => list.filter((item) => item === source).length;
+    return [...new Set([...shown, ...expected])]
+        .filter((source) => count(shown, source) !== count(expected, source))
+        .map((source) => `${source}: shown ${count(shown, source)}, expected ${count(expected, source)}`);
+}
+
 function checkLinks(files: string[], minimum: number): void {
     const links = collectLinks(files).filter((link) => !/^(https?:|mailto:)/i.test(link.target));
 
@@ -122,6 +144,46 @@ function checkLinks(files: string[], minimum: number): void {
 
 describe('relative links', () => checkLinks(markdownFiles(), 30));
 describe('report links', () => checkLinks(markdownFiles(reports), 100));
+
+describe('gallery thumbnails', () => {
+    for (const file of ['he3/README.md', 'vhtr/README.md']) {
+        it(`shows the linked drawing in every thumbnail of ${file}`, () => {
+            const text = fs.readFileSync(path.join(REPO_ROOT, file), 'utf8');
+            assert.ok(text.includes('<img '), 'no gallery found');
+            assert.deepEqual(brokenThumbnails(file, text), []);
+        });
+    }
+
+    for (const programme of ['he3', 'vhtr']) {
+        it(`shows every ${programme} drawing exactly once`, () => {
+            const text = fs.readFileSync(path.join(REPO_ROOT, programme, 'README.md'), 'utf8');
+            const drawings = svgFiles().filter((file) => file.startsWith(`${programme}/diagrams/`))
+                .map((file) => file.slice(programme.length + 1));
+            assert.deepEqual(galleryMismatch(text, drawings), []);
+        });
+    }
+
+    it('rejects a gallery with a removed or duplicated drawing, ignoring order and other images', () => {
+        const drawings = ['diagrams/a.svg', 'diagrams/b.svg'];
+        const image = (source: string) => `<img src="${source}" alt="x">`;
+        const [a, b] = drawings.map(image);
+        assert.deepEqual(galleryMismatch(`${b}${a}${image('logo.png')}`, drawings), []);
+        assert.deepEqual(galleryMismatch(a, drawings), ['diagrams/b.svg: shown 0, expected 1']);
+        assert.deepEqual(galleryMismatch(`${a}${a}${b}`, drawings), ['diagrams/a.svg: shown 2, expected 1']);
+        assert.deepEqual(galleryMismatch(`${a}${a}`, drawings),
+            ['diagrams/a.svg: shown 2, expected 1', 'diagrams/b.svg: shown 0, expected 1']);
+    });
+
+    it('rejects a broken, mismatched or unlinked source behind a valid outer link', () => {
+        const drawing = 'diagrams/energy-flow.svg';
+        const cell = (source: string, target: string) => `[<img src="${source}" alt="x">](${target})`;
+        assert.deepEqual(brokenThumbnails('he3/README.md', cell(drawing, drawing)), []);
+        assert.equal(brokenThumbnails('he3/README.md', cell('diagrams/missing.svg', drawing)).length, 1);
+        assert.equal(brokenThumbnails('he3/README.md', cell('diagrams/missing.svg', 'diagrams/missing.svg')).length, 1);
+        assert.equal(brokenThumbnails('he3/README.md', cell('diagrams/system-architecture.svg', drawing)).length, 1);
+        assert.equal(brokenThumbnails('he3/README.md', `<img src="${drawing}">`).length, 1);
+    });
+});
 
 describe('link resolution', () => {
     const source = 'docstech/reports/citation-audit/README.md';

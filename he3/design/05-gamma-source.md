@@ -17,7 +17,7 @@ The architecture diagram in the originating note reads:
    Hard X-ray Focusing Optics
 ```
 
-**That middle block is drawn as an optic.** It sits between two optical stages, in the same visual weight as a beam combiner and a mirror, with an input wavelength and an output wavelength as though it were a frequency converter. It is not. It is a particle accelerator, a beam transport line, an interaction point, a beam dump and a shielded enclosure, and by any measure of cost, footprint, schedule or licensing burden it is larger than everything else in the diagram put together.
+**That middle block is drawn as an optic.** It sits between two optical stages, in the same visual weight as a beam combiner and a mirror, with an input wavelength and an output wavelength as though it were a frequency converter. It is not. It is a particle accelerator, a beam transport line, an interaction point, a beam dump and a shielded enclosure. Its cost, footprint, schedule and licensing burden have not been estimated against the rest of the chain, and none of them is that of an optic.
 
 The scale of the understatement does not depend on which photon energy you take as the target.
 
@@ -147,7 +147,7 @@ This is why established narrow-band gamma facilities use well-characterised elec
 | Repetition rate | kHz to continuous | set entirely by the driving laser |
 | Maturity | decades of routine operation | roughly two decades of research |
 | Relevant examples | **EuroGammaS** (earlier linac design for ELI-NP) | **BELLA** (wakefield accelerator research) |
-| Capital cost | tens of millions, plus tunnel and shielding | dominated by the laser system |
+| Capital cost | tens of millions, plus tunnel and shielding | expected to be driven by the laser system, unpriced |
 | Role of the laser array | none required | drives the plasma wake |
 
 **For an initial cross-section measurement, assess access to an existing facility first.** HIgS and NewSUBARU BL01 use storage rings. Neither has been verified here to offer the required beam time, target support or reproducible narrow spectrum. Compare photon energy, bandwidth, flux definition, acceptance and duty conditions on the same basis. The separate ELI-NP VEGA storage-ring design specifies a maximum of 19.5 MeV, below this reaction's threshold.
@@ -190,7 +190,7 @@ Combining these gives the standard blowout-regime energy-gain scaling, in which 
 
 Three things follow, and they are the qualitative shape of the whole design space:
 
-- **Energy gain rises only as the cube root of power.** Doubling the final energy needs **eight times** the peak power at fixed density. This is why the difference between 100 TW and 500 TW is a factor of 1.7 in energy, not a factor of five, and why the 100-laser configuration is already sufficient.
+- **Energy gain rises only as the cube root of power.** Doubling the final energy needs **eight times** the peak power at fixed density. This is why the difference between 100 TW and 500 TW is a factor of 1.7 in energy, not a factor of five, and why, on these unsimulated scalings, the 100-laser configuration is enough to reach the recoil-corrected photon threshold, which needs about 1.06 GeV. That is not sufficiency for the 25-27 MeV band, which the split of §5.1 leaves short.
 - **Lowering the plasma density raises the energy gain** as n_e^(-2/3), because dephasing takes longer. But the accelerating field falls as √n_e, so the stage gets much longer, and the matched spot grows as n_e^(-1/2), so more power is needed to reach the same a₀. Lower density buys energy and costs length and power.
 - **Shorter wavelength helps strongly**, as λ^(-4/3). The 1.03 µm of an ytterbium fibre array is a ~29% penalty against the 0.8 µm of a titanium-sapphire system, which is visible as the factor 0.714 in every calculation below. It is a real cost of choosing fibre and it should be carried openly.
 
@@ -217,9 +217,9 @@ Both assume the 100-laser configuration, 10 J in 100 fs, with the whole pulse us
 
 Two observations matter more than the individual numbers.
 
-**Point A hits the requirement directly.** 100 TW at 10¹⁸ cm⁻³ over about 1.3 cm gives roughly 1.2 GeV, which is what §2.1 asks for to reach 27 MeV. The two independent estimates, the published scaling and the crude E_z × L_d product, agree to within about 20%, which is the level of confidence such scalings carry. The compromise at point A is that a 100 fs pulse is roughly 1.7 times longer than the blowout-matched duration at that density, which reduces the wake amplitude and the energy-transfer efficiency. It is workable but not optimal, and only a particle-in-cell simulation settles how much is lost. **Nothing here has been simulated.**
+**Point A, the unsplit ideal, comes close to the 27 MeV point.** 100 TW at 10¹⁸ cm⁻³ over about 1.3 cm gives roughly 1.2 GeV on the scaling. That is about the 1.21 GeV of the Thomson estimate for 27 MeV in §2.1 and short of the recoil-adjusted 1.22 GeV. The proposed two-arm source drives the stage with less than the full array (§5.1). The two independent estimates, the published scaling and the crude E_z × L_d product, agree to within about 20%, which is the level of confidence such scalings carry. The compromise at point A is that a 100 fs pulse is roughly 1.7 times longer than the blowout-matched duration at that density, which reduces the wake amplitude and the energy-transfer efficiency. It is workable but not optimal, and only a particle-in-cell simulation settles how much is lost. **Nothing here has been simulated.**
 
-**Point B overshoots, which is a good problem.** At the density where a 100 fs pulse is properly matched, the same 100 TW reaches roughly 3.5 GeV in an 11 cm channel. That is three times more energy than the gamma source needs, so the stage would be run with a shortened channel, a reduced drive fraction, or at an intermediate density. **The programme has energy headroom, not an energy shortfall**, and that is the strongest technical statement in this section.
+**Point B overshoots, which is a good problem.** At the density where a 100 fs pulse is properly matched, the same 100 TW reaches roughly 3.5 GeV in an 11 cm channel. That is three times more energy than the gamma source needs, so the stage would be run with a shortened channel, a reduced drive fraction, or at an intermediate density. **On these unsimulated scalings point B has energy headroom**, which is the most encouraging estimate in this section.
 
 **Guiding is mandatory, not optional.** At both operating points the required plasma length is tens of Rayleigh ranges, so the pulse cannot simply be focused into a gas jet and left to diffract. A capillary discharge waveguide or a hydrodynamically shaped plasma channel is required. This is established practice: BELLA has demonstrated GeV-class and multi-GeV electron beams from centimetre-to-decimetre-scale plasma channels, and the 1-11 cm lengths in the table are within that demonstrated range rather than beyond it.
 
@@ -227,7 +227,7 @@ Two observations matter more than the individual numbers.
 
 ### 4.3 Why the repetition rate is the hard part
 
-The energy requirement is met by point A. The requirement that is **not** met by any existing petawatt-class system is 100 Hz.
+On the scalings, point A reaches the threshold region with the full array, subject to §5.1 and to simulation. The requirement that is **not** met by any existing petawatt-class system is 100 Hz.
 
 | Driver technology | Typical energy class | Typical repetition rate | Limit |
 |---|---|---|---|
@@ -276,6 +276,14 @@ An illustrative split for the 100-laser configuration:
 | Scattering | 20% | 2 J | 20 TW | collision at the interaction point |
 
 At 80 TW the point A energy gain becomes 1.7 × (0.8)^(1/3) × 0.714 = **1.12 GeV**, still above the 1.06 GeV needed for threshold photons. The cube-root scaling that makes power expensive to add also makes it cheap to give away, which is why an 80/20 split costs only 7% of the electron energy.
+
+That energy is short of the 25-27 MeV operating band. The same relations give about 23.1 MeV at 1.12 GeV, and about 22.7 MeV with the Compton recoil term:
+
+```
+  γ = 1,120 / 0.511 = 2,192
+  4 × 2,192² × 1.204 eV = 23.14 MeV
+  23.14 / 1.0207 = 22.7 MeV
+```
 
 ### 5.2 The scattering pulse has its own constraint
 
@@ -387,7 +395,7 @@ The production comparison uses 10⁻⁴ as the canonical conditional conversion 
 
 Three things could raise it, and none by orders of magnitude:
 
-- **More charge.** Flux is linear in N_e, so a nanocoulomb bunch buys a factor of ten. This is one of the strongest practical arguments for the linac route.
+- **More charge.** Flux is linear in N_e, so a 1 nC bunch would give ten times the flux of the 100 pC assumed in §6.2. This is one of the strongest practical arguments for the linac route.
 - **Tighter focus.** Flux goes as 1/A, but the a₀ ≲ 0.3 constraint (§5.2) caps how tight the focus can be without destroying the monochromaticity. There is perhaps a factor of two here, bought against bandwidth.
 - **Recirculating the scattering pulse.** An optical cavity that stores the scattering pulse and presents it to many electron bunches raises the effective photon number by the cavity finesse. This is standard practice at storage-ring Compton sources and is why HIgS operates the way it does. It is much harder for a 100 fs pulse than for a continuous-wave or picosecond one, because the cavity must preserve the pulse's spectral phase on every round trip.
 
@@ -425,7 +433,7 @@ The hazards are separate and each needs its own treatment.
 | Collimator | rejects roughly 99% of the gamma beam to get 1% bandwidth (§2.2) | the collimator is a second beam dump and must be shielded as one |
 | Gamma beam, 20-27 MeV | above the (γ,n) threshold of essentially every nuclide it strikes | anything in or near the beam becomes a neutron source and becomes activated |
 | Target neutrons | **produced by design**: ⁴He(γ,n)³He emits a neutron per reaction | [06-target-and-capture](06-target-and-capture.md) owns this |
-| **Tritium** | the competing (γ,p) channel at 19.814 MeV makes tritium in the helium target, at any beam bandwidth (§2.3) | a regulated radionuclide with a 12.32 year half-life; the target loop is a tritium containment problem |
+| **Tritium** | the competing (γ,p) channel, separation energy 19.814 MeV and photon threshold about 19.867 MeV, makes tritium in the helium target, at any beam bandwidth (§2.3) | a regulated radionuclide with a 12.32 year half-life; the target loop is a tritium containment problem |
 | Activation of structure | (γ,n) on copper, iron, concrete produces mostly short-lived and positron-emitting nuclides | material selection, access delay after beam off, activation survey |
 | Air activation | Ar-41, N-13, O-15 in the beam enclosure | controlled ventilation with hold-up, not direct discharge |
 | Laser hazards | class 4 throughout, plus a vacuum system at 10¹⁹ W/cm² focus | conventional laser safety, interlocked with the radiation enclosure |
@@ -445,7 +453,7 @@ Beyond the shielding itself, an installation of this class carries a compliance 
 - [ ] **Achievable energy spread from this specific stage is unknown**, and by the factor of two in §2.3 it sets the photon bandwidth and therefore the reaction channel mix (§2.3, and [02-nuclear-physics](02-nuclear-physics.md)). Whether energy selection with a chicane is worth the charge it costs cannot be decided until this is estimated.
 - [ ] **Shot-to-shot electron arrival jitter at the interaction point has not been quantified**, and §5.4 identifies it, rather than laser timing, as the limiting synchronisation problem.
 - [ ] **The accelerator and facility route is not selected.** The roadmap carries hosted and standalone stage 3 planning ranges of $19-43M and $27-68M respectively, excluding the accelerator fallback. Existing-facility access is another possible route, but availability, suitable beam conditions and cost have not been established for this measurement.
-- [ ] **Recirculating the scattering pulse in an optical cavity (§6.3) has not been assessed.** It is the only one of the three flux improvements that could be worth an order of magnitude, and it is substantially harder for 100 fs pulses than for the picosecond pulses at storage-ring sources.
+- [ ] **Recirculating the scattering pulse in an optical cavity (§6.3) has not been assessed.** Its gain has not been estimated, unlike the tenfold that a 1 nC bunch would give over the assumed 100 pC, and it is substantially harder for 100 fs pulses than for the picosecond pulses at storage-ring sources.
 - [ ] **Plasma source engineering at 100 Hz is unspecified** (§4.3): capillary electrode lifetime, differential pumping throughput, final-optic protection and debris mitigation are all real 100 Hz problems that are independent of the laser.
 - [ ] **The shielding design and source-term model are not done** (§8). The roadmap stage 3 planning ranges include facility and radiation-protection scope, but they are preliminary estimates, not quotations. Shield thicknesses, materials, layout, capture gammas, skyshine and the GeV beam-dump source term still need a facility-specific assessment. The 4.29 × 10⁸ n/s target term is a conditional calculation and does not establish which source sizes the facility.
 - [ ] **Tritium inventory from the competing (γ,p) channel has not been calculated.** It depends on the beam bandwidth and centre energy, and it determines whether the target loop is a minor radiological item or a licensed tritium facility in its own right. Shared with [06-target-and-capture](06-target-and-capture.md).
